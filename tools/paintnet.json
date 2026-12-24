@@ -542,5 +542,12 @@
    "checked": "2026-12-23"
   }
  ],
- "size": "indie"
+ "size": "indie",
+ "x": [
+  {
+   "handle": "rickbrewPDN",
+   "name": "Rick Brewster",
+   "seen": "2026-12-24"
+  }
+ ]
 }
