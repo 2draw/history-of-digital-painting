@@ -415,5 +415,12 @@
    "price": "paid",
    "checked": "2026-12-23"
   }
+ ],
+ "size": "small",
+ "x": [
+  {
+   "handle": "lucky_clan",
+   "seen": "2026-12-24"
+  }
  ]
 }

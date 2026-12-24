@@ -360,5 +360,6 @@
   "open": "no",
   "draw": true,
   "ai": "no"
- }
+ },
+ "size": "large"
 }

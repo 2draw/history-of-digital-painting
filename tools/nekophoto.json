@@ -441,5 +441,13 @@
   "version": "2026",
   "how": "developer",
   "read": "2026-12-24"
- }
+ },
+ "size": "indie",
+ "x": [
+  {
+   "handle": "vomitselfie",
+   "name": "Vomni",
+   "seen": "2026-12-24"
+  }
+ ]
 }

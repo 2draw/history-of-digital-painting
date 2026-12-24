@@ -401,5 +401,13 @@
    "price": "paid",
    "checked": "2026-12-23"
   }
+ ],
+ "size": "small",
+ "x": [
+  {
+   "handle": "jackboxgames",
+   "name": "Jackbox Games",
+   "seen": "2026-12-24"
+  }
  ]
 }

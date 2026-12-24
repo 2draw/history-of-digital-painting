@@ -436,5 +436,13 @@
   "how": "captured",
   "version": "December 24, 2026",
   "read": "2026-12-24"
- }
+ },
+ "size": "indie",
+ "x": [
+  {
+   "handle": "johnowhitaker",
+   "name": "Jonathan Whitaker",
+   "seen": "2026-12-24"
+  }
+ ]
 }

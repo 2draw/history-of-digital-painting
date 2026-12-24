@@ -459,5 +459,13 @@
    "price": "free",
    "checked": "2026-12-23"
   }
+ ],
+ "size": "indie",
+ "x": [
+  {
+   "handle": "wieslawsoltes",
+   "name": "Wiesław Šoltés",
+   "seen": "2026-12-24"
+  }
  ]
 }

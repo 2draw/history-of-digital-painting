@@ -554,5 +554,17 @@
  ],
  "approx": [
   "year"
+ ],
+ "size": "indie",
+ "x": [
+  {
+   "handle": "davidcapello",
+   "name": "David Capello",
+   "seen": "2026-12-24"
+  },
+  {
+   "handle": "aseprite",
+   "seen": "2026-12-24"
+  }
  ]
 }

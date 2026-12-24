@@ -269,5 +269,6 @@
   "open": "unknown",
   "draw": true,
   "ai": "no"
- }
+ },
+ "size": "community"
 }

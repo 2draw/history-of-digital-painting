@@ -457,5 +457,13 @@
   "how": "developer",
   "version": "version 1.0.14",
   "read": "2026-12-24"
- }
+ },
+ "size": "indie",
+ "x": [
+  {
+   "handle": "dnewcome",
+   "name": "dnuke",
+   "seen": "2026-12-24"
+  }
+ ]
 }

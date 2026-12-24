@@ -463,5 +463,12 @@
    "price": "free",
    "checked": "2026-12-23"
   }
+ ],
+ "size": "indie",
+ "x": [
+  {
+   "handle": "klad_studio",
+   "seen": "2026-12-24"
+  }
  ]
 }

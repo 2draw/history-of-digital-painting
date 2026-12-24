@@ -454,5 +454,17 @@
    "price": "free",
    "checked": "2026-12-23"
   }
+ ],
+ "size": "small",
+ "x": [
+  {
+   "handle": "Vjeux",
+   "name": "Christopher Chedeau",
+   "seen": "2026-12-24"
+  },
+  {
+   "handle": "excalidraw",
+   "seen": "2026-12-24"
+  }
  ]
 }

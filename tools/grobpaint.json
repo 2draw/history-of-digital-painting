@@ -383,5 +383,13 @@
   "how": "captured",
   "version": "December 24, 2026",
   "read": "2026-12-24"
- }
+ },
+ "size": "indie",
+ "x": [
+  {
+   "handle": "grover_burger",
+   "name": "Zach",
+   "seen": "2026-12-24"
+  }
+ ]
 }

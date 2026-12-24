@@ -377,5 +377,13 @@
    "price": "free",
    "checked": "2026-12-23"
   }
+ ],
+ "size": "indie",
+ "x": [
+  {
+   "handle": "mrdoob",
+   "name": "Mr.doob",
+   "seen": "2026-12-24"
+  }
  ]
 }
