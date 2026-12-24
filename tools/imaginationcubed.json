@@ -302,5 +302,17 @@
  "signals": {
   "hn": 0,
   "day": "2026-12-23"
+ },
+ "shot": {
+  "file": "screens/imaginationcubed.webp",
+  "w": 640,
+  "h": 280,
+  "alt": "Imagination Cubed as it opens: a felt marker draws a loop beside GE's logo and the words imagination at work.",
+  "by": "GE, via the Internet Archive",
+  "url": "https://web.archive.org/web/20100908033112/http://www.imaginationcubed.com/",
+  "site": "Internet Archive",
+  "how": "archive",
+  "version": "September 2010",
+  "read": "2026-12-24"
  }
 }

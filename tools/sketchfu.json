@@ -306,5 +306,17 @@
  "signals": {
   "hn": 0,
   "day": "2026-12-23"
+ },
+ "shot": {
+  "file": "screens/sketchfu.webp",
+  "w": 1020,
+  "h": 650,
+  "alt": "Sketchfu in May 2007: a small drawing area with a color, five brush sizes, undo, and replay, beside rows of visitors' drawings.",
+  "by": "sketchfu.com, via the Internet Archive",
+  "url": "https://web.archive.org/web/20070516041616/http://sketchfu.com/",
+  "site": "Internet Archive",
+  "how": "archive",
+  "version": "May 2007",
+  "read": "2026-12-24"
  }
 }

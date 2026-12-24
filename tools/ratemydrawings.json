@@ -398,5 +398,17 @@
  "approx": [
   "year",
   "ended"
- ]
+ ],
+ "shot": {
+  "file": "screens/ratemydrawings.webp",
+  "w": 1200,
+  "h": 850,
+  "alt": "RateMyDrawings in March 2010: its front page, with drawing competitions, recent hot drawings, and a shared drawing chat.",
+  "by": "ratemydrawings.com, via the Internet Archive",
+  "url": "https://web.archive.org/web/20100304171324/http://www.ratemydrawings.com/",
+  "site": "Internet Archive",
+  "how": "archive",
+  "version": "March 2010",
+  "read": "2026-12-24"
+ }
 }

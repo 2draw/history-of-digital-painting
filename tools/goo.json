@@ -415,5 +415,17 @@
    "price": "free",
    "checked": "2026-12-24"
   }
- ]
+ ],
+ "shot": {
+  "file": "screens/goo.webp",
+  "w": 1280,
+  "h": 960,
+  "alt": "A still life painted with goo: a white jug with a blue band, a pear, a red apple, and lemons on a brown table, with visible brush strokes.",
+  "by": "trustbutverafy",
+  "url": "https://github.com/trustbutverafy/goo/blob/main/docs/stilllife.png",
+  "site": "GitHub",
+  "license": "MIT",
+  "how": "developer",
+  "read": "2026-12-24"
+ }
 }

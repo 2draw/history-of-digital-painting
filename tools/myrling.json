@@ -387,5 +387,16 @@
    "price": "free",
    "checked": "2026-12-24"
   }
- ]
+ ],
+ "shot": {
+  "file": "screens/myrling.webp",
+  "w": 1280,
+  "h": 800,
+  "alt": "Myrling in a browser: an orange cat drawn pixel by pixel on a 32 by 32 grid, tools on the left, and the cat previewed on grass beside a rat and a knight.",
+  "url": "https://josiah-turnquist.github.io/myrling-sprite-editor/editor.html",
+  "site": "josiah-turnquist.github.io",
+  "how": "captured",
+  "version": "December 2026",
+  "read": "2026-12-24"
+ }
 }
