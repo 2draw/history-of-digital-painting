@@ -5,8 +5,9 @@ grew from, how many people it reached, and what it can do.
 
 **See it at [history-of-digital.2draw.net](https://history-of-digital.2draw.net).** This repo holds the page and its data.
 
-Built and researched with Opus 5.6, guided and partially written by a human. There are surely mistakes: for corrections or
-feedback, open an issue or pull request here, email marcello@2draw.net, or tweet @marcello3d.
+**This was vibe-coded with Opus 5.6.** It did the research and wrote the code and most of the text, guided by a human who wrote
+some of it too. There are surely mistakes, so corrections are very welcome: open an issue or a pull request
+([how to contribute](CONTRIBUTING.md), and [AGENTS.md](AGENTS.md) for coding agents), email marcello@2draw.net, or tweet @marcello3d.
 
 ## The data
 

@@ -1,0 +1,76 @@
+# Notes for coding agents
+
+This repo is the page and data behind https://history-of-digital.2draw.net: one HTML file, one JSON file per tool, and a few
+Node scripts. There are no dependencies, no bundler, and nothing to install. Read [CONTRIBUTING.md](CONTRIBUTING.md) first: it
+has the rules for facts and the fields of a record, and they apply to you too.
+
+## Files
+
+| Path | What it is | Edit it? |
+|---|---|---|
+| `tools/<id>.json` | one tool or art website | yes |
+| `events.json` | the milestones | yes |
+| `features.json` | the 58 features and their groups | only if the pull request is about them: every record needs a rating for each |
+| `index.html` | the whole page: styles, markup, and script | yes |
+| `build.js`, `check.js`, `serve.js`, `pages.js` | the scripts | yes |
+| `data.json` | every record in one file, written by `build.js` | never by hand |
+| `PICTURES.md`, `thumbs/`, `fonts/` | made by scripts that aren't in this repo | no |
+| `signals.mjs`, `releases.mjs` | refresh popularity counts and last releases | don't run them: they expect a folder this repo doesn't have |
+
+## Build and check
+
+```bash
+node build.js            # checks the records, writes data.json and preview.html
+node check.js            # opens preview.html in a hidden Chrome, fails on any error
+node serve.js            # http://localhost:8080
+```
+
+- Run `node build.js` after every change, to the page as well as the data: `check.js` reads its output.
+- `build.js` prints problems but still exits 0. Read what it prints. A good run ends with only the counts.
+- `check.js` looks for Chrome where a Mac keeps it. Elsewhere, set `CHROME` to its path.
+- Some counts, years, and names are typed into `index.html` in `data-live` elements so they show before the data loads. When
+  `check.js` says one is out of date, run `node check.js --write`, then build and check again. Don't edit them by hand.
+- Missing pictures are normal. This repo leaves out the ones that aren't ours to share, and `serve.js` gets them from the live
+  site.
+- `pages.js` needs every picture, so it doesn't run here.
+
+## Working on the data
+
+- Keep the JSON format: one-space indent, and a newline at the end if the file has one. Don't reorder keys or reformat records
+  you aren't changing.
+- Add new sources to the **end** of a record's `sources`. Footnotes point at a source by its position, so inserting or removing one
+  in the middle silently breaks the rest.
+- Never invent a date, a number, a quote, or a source. Open each page and check that it says what you're citing it for. If you
+  can't open it, leave the fact out and say so in the pull request.
+- Use `unknown` for a feature you couldn't confirm.
+- Fields under `manualEdits` name text that a person wrote by hand. Fix a mistake in it if that's the task, but don't reword it.
+
+## Working on the page
+
+- It is plain HTML, CSS, and JavaScript. Keep it that way: no frameworks, packages, or build step.
+- Check it at 375 px and 1280 px wide, in light and dark. Under 1000 px, each section's title is a bar that sticks to the top.
+- Keep text at 12 px or larger, touch targets at 44 px or larger, and contrast at 4.5 to 1 or better.
+- The note under the title, the line by Marcello, and the introduction are Marcello's own words. Don't reword them.
+- Text from a record goes through `esc()` before it becomes HTML.
+- Write in plain American English, with the Oxford comma. Put a translation next to anything in Japanese.
+
+## Make a pull request
+
+```bash
+gh repo fork 2draw/history-of-digital-painting --clone
+cd history-of-digital-painting
+git switch -c fix-paintbbs-date
+# make the change
+node build.js && node check.js
+git add -A && git commit -m "PaintBBS: correct the release year"
+git push -u origin HEAD
+gh pr create --repo 2draw/history-of-digital-painting
+```
+
+- One subject per pull request. Commit the `data.json` that `build.js` wrote along with your change.
+- In the description, say what changed and why, link the page behind each new fact, and note anything you couldn't check. For a
+  change to the page, add a screenshot.
+- Say that an agent helped. That's welcome here, since this project was vibe-coded too.
+- Get your user's go-ahead before you open a pull request, an issue, or a comment in their name.
+- This repo is a copy of the live site's files. Accepted changes go into the originals and show up here at the next publish, so a
+  pull request may be closed rather than merged even though its change went in.

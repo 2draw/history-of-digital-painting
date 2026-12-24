@@ -218,15 +218,20 @@ footer{padding:20px 16px 90px;color:var(--mute);font-size:14px}
    empty right end of that bar, so it never lies over text or buttons. */
 @media(max-width:999px){html{scroll-padding-top:60px}section{padding-top:0;padding-bottom:28px;scroll-margin-top:-60px}#timeline{padding-top:0}
 section>.wrap>h2{position:sticky;top:0;z-index:5;margin:0 -16px 16px;padding:3px 68px 3px 16px;min-height:49px;display:flex;align-items:center;background:var(--key);border-block:1px solid var(--edge);font-size:22px;line-height:1.02}
-.more[aria-expanded=true]{top:48px}#jump{top:2px;bottom:auto;right:max(8px,env(safe-area-inset-right))}#jb{order:-1;width:45px;height:45px;min-height:0;padding:0;justify-content:center;background:none;color:var(--ink);border:0;box-shadow:none}#jb:hover,#jb[aria-expanded=true]{background:var(--lav);color:light-dark(#16161d,#fff)}#jn{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}#jl{max-height:calc(100dvh - 140px)}
+.more[aria-expanded=true]{top:48px}#jump{top:2px;bottom:auto;right:max(8px,env(safe-area-inset-right))}#jb{order:-1;width:45px;height:45px;min-height:0;padding:0;justify-content:center;background:none;color:var(--ink);border:0;box-shadow:none}#jb:hover,#jb[aria-expanded=true]{background:var(--lav);color:light-dark(#16161d,#fff)}#jn{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}#jl{max-height:calc(100dvh - 62px)}#jl a{padding-block:8px}#jump.home:not(.stuck){top:10px;right:max(12px,env(safe-area-inset-right))}#jump.home:not(.stuck) #jb{border:1px solid var(--edge);background:var(--panel)}#jump.home:not(.stuck) #jb:is(:hover,[aria-expanded=true]){background:var(--lav)}
+.hbar{position:sticky;top:0;height:0;z-index:5}.hbar span{position:absolute;inset:0 -16px auto;display:flex;align-items:center;height:49px;padding:3px 68px 3px 16px;background:var(--key);border-block:1px solid var(--edge);font:400 20px/1.02 "DotGothic16","Dot fallback",monospace;white-space:nowrap}
+
 .cell,.fh{width:44px}.cell{height:44px}.srt{display:flex;align-items:center}#map .vn{font-size:12px}}
-@media(max-width:400px){section>.wrap>h2{font-size:20px}}
+@media(max-width:759px){.hbar span{inset:0 -12px auto;padding-left:12px}}
+@media(max-width:400px){section>.wrap>h2{font-size:20px}.hbar span{font-size:17px}}
+/* All eleven rows fit a phone held upright. On anything shorter they go in two columns. */
+@media(max-width:999px) and (max-height:555px){#jl{grid-template-columns:1fr 1fr;width:min(440px,100vw - 16px)}#jl a{padding:10px 8px;font-size:14px;white-space:nowrap}#jl a:nth-child(odd){border-right:1px solid var(--line)}}
 </style>
 </head>
 <body>
-<header id="top"><div class="wrap">
+<header id="top"><div class="hbar" hidden aria-hidden="true"><span>A History of Digital Painting</span></div><div class="wrap">
   <h1>A History of <span>Digital Painting</span></h1>
-  <p class="note" role="note"><b>Built/researched with Opus 5.6, guided and partially written by human.</b> I'm sure there are mistakes! Send me feedback via e-mail <a href="mailto:marcello@2draw.net">marcello@2draw.net</a> or tweet <a href="https://x.com/marcello3d" target="_blank" rel="noopener">@marcello3d</a>. <span class="upd">Last updated <time id="upd" datetime="2026-12-23">December 23, 2026</time>.</span></p>
+  <p class="note" role="note"><b>Built/researched with Opus 5.6, guided and partially written by human.</b> I'm sure there are mistakes! Send me feedback via e-mail <a href="mailto:marcello@2draw.net">marcello@2draw.net</a>, tweet <a href="https://x.com/marcello3d" target="_blank" rel="noopener">@marcello3d</a>, or file an issue or PR <a href="https://github.com/2draw/history-of-digital-painting" target="_blank" rel="noopener">on GitHub</a>. <span class="upd">Last updated <time id="upd" datetime="2026-12-24">December 24, 2026</time>.</span></p>
   <p class="by">By Marcello Bastéa-Forte, maker of <a href="https://2draw.net/">2draw.net</a>, an art community with free web-based tools made for the love of it. <a href="#about" id="wl">Read more about this site…</a></p>
   <!-- The years, names, counts, and small drawings below are typed in so they show before data.json loads. covers() sets them again
        from the records, and check.js fails when the two differ; "node check.js --write" types in the new ones. -->
@@ -728,7 +733,7 @@ function map(){
       bars+=`<g class="nb ln2" data-n="${esc(t.id)}" data-tool="${esc(t.id)}"><path class="lf" d="M${x0} ${py}V${ty-3}Q${x0} ${ty} ${x0+3} ${ty}H${x1}"></path>${x2-x1>2?seg(x1,x2,'st'):''}${rv?seg(x2,X(rv),'aw')+seg(X(rv),E,'lf'):''}${a2?`<circle${t.approx?.includes('ended')?' class="ap"':''} cx="${x2}" cy="${ty}" r="3.5"></circle>`:''}${t.approx?.includes('year')?`<circle class="ap" cx="${x0+2}" cy="${ty}" r="3.5"></circle>`:''}${vers(t,X,px+4,ty)}<line class="hz" x1="${x0}" x2="${rv||!a2?E:x2+4}" y1="${ty}" y2="${ty}"></line></g>`}
     else bars+=`<g class="nb" data-n="${esc(t.id)}"><rect class="gh" x="${px}" y="${py-H/2}" width="${H+6+lw(nm(t),t)}" height="${H}" rx="3"></rect></g>`;
     out+=`<g class="nd2${t.ghost?' gone':''}"${t.ghost?'':` tabindex="0" role="button" data-tool="${esc(t.id)}" aria-label="${esc(t.name+', '+span(t))}"`} data-n="${esc(t.id)}"><rect class="hit" x="${px-2}" y="${py-H/2-1}" width="${w0+9+lw(nm(t),t)}" height="${H+2}"></rect>${sh?`<rect x="${px}" y="${py-H/2}" width="${w0}" height="${H}" fill="var(--key)"></rect><image data-src="${esc(mini(sh[0]))}" x="${px}" y="${py-H/2}" width="${w0}" height="${H}" preserveAspectRatio="xMidYMid slice"></image><rect class="fr" x="${px}" y="${py-H/2}" width="${w0}" height="${H}"></rect>`:ic?`<image href="${ic}" x="${px}" y="${py-z/2}" width="${z}" height="${z}" style="clip-path:inset(0 round 3px)"></image>`:t.ghost?'':`<rect x="${px}" y="${py-z/2}" width="${z}" height="${z}" rx="3" fill="var(--key)"></rect><text x="${px+z/2}" y="${py+z*.27}" text-anchor="middle" style="font-size:${Math.max(12,z*.74)}px">${esc(t.name[0])}</text>`}<text class="hl" x="${px+w0+5}" y="${py+fs(t)*.36}" style="font-size:${fs(t)}px"${t.oekaki?' font-weight="700"':''}>${esc(nm(t))}</text></g>`}
-  s.setAttribute('viewBox',`0 0 ${W} ${B}`);s.setAttribute('width',W);s.setAttribute('height',B);if(s.dataset.at!==group+cat){s.dataset.at=group+cat;if(slim)requestAnimationFrame(()=>box.scrollLeft=first-10)}
+  s.setAttribute('viewBox',`0 0 ${W} ${B}`);s.setAttribute('width',W);s.setAttribute('height',B);if(s.dataset.at!==group+cat){s.dataset.at=group+cat;if(slim)requestAnimationFrame(()=>box.scrollLeft=first-10)}stay()
   s.innerHTML=`<defs>${Object.entries(RKL).map(([k,v])=>`<marker id="ah-${k}" viewBox="0 0 8 8" refX="5" refY="4" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L8 4L0 8Z" fill="${v[0]}"></path></marker>`).join('')}</defs>`+g+ms+bars+ln+out;
   if(near)mapPics();else nearMap.observe(box);
   const lg=(c,b)=>`<svg width="38" height="12" class="${c}">${b}</svg>`,ll=(c,x=37)=>`<line class="${c}" x1="1" x2="${x}" y1="6" y2="6"></line>`;
@@ -829,6 +834,9 @@ function gallery(){
 }
 // One section failing must not blank the others.
 const history_=()=>{for(const f of [sources,controls,draw,reach,ranks,milestones,gallery,families,shots,covers])try{f()}catch(e){console.error(f.name,e)}};
+// The purple bands' names follow a sideways scroll, so a band is never blank.
+function stay(){const b=$('mapbox'),on=b.scrollWidth>b.clientWidth+1;for(const x of document.querySelectorAll('#map .ch'))for(const e of [x,x.nextElementSibling])e.setAttribute('transform',`translate(${on?b.scrollLeft+12-x.getAttribute('x'):0} 0)`)}
+$('mapbox').addEventListener('scroll',stay,{passive:true});
 const ro=new ResizeObserver(()=>{if(view==='map')map();reach();usage()});ro.observe($('mapbox'));ro.observe($('us'));
 for(const ev of ['pointerover','pointerleave','focusin','focusout'])$('map').addEventListener(ev,mpick);
 for(const id of ['map','rc']){$(id).addEventListener('click',e=>{if(e.target.closest('a'))return;const r=e.target.closest('[data-tool]');if(r)openTool(r.dataset.tool)});$(id).addEventListener('keydown',e=>{const r=e.target.closest('[data-tool]');if(r&&(e.key==='Enter'||e.key===' ')){e.preventDefault();openTool(r.dataset.tool)}})}
@@ -837,8 +845,9 @@ let closing=false;addEventListener('keydown',e=>{if(e.key!=='Escape')return;unpi
 // ---- floating section menu: the button names the section on screen ----
 const secs=()=>[...document.querySelectorAll('#jl a')].map(a=>[a,$(a.hash.slice(1))]).filter(([a,x])=>x&&!x.hidden);
 function menu(open){$('jl').hidden=!open;$('jb').setAttribute('aria-expanded',open);where()}
-function where(){// Hidden while the contents are on screen. Under 1000 px it waits for the first section's title bar, which leaves room for it.
-  $('jump').classList.toggle('off',$('jl').hidden&&!$('jb').matches(':focus-visible')&&(bars.matches?$('timeline').getBoundingClientRect().top>1:$('contents').getBoundingClientRect().bottom>innerHeight*.3));const l=secs(),now=l.filter(([,x])=>x.getBoundingClientRect().top<innerHeight*.4).pop()||l[0];l.forEach(([a])=>a===now[0]?a.setAttribute('aria-current','true'):a.removeAttribute('aria-current'));$('jn').textContent=now[0].textContent;$('jb').setAttribute('aria-label','Sections, now at '+now[0].textContent);mark()}
+function where(){// Under 1000 px it is always there: beside the title, then in a bar. Wider, it is hidden while the contents are on screen.
+  const home=bars.matches&&$('timeline').getBoundingClientRect().top>1,bar=home&&document.querySelector('h1').getBoundingClientRect().bottom<49;document.querySelector('.hbar').hidden=!bar;$('jump').classList.toggle('home',home);$('jump').classList.toggle('stuck',bar);
+  $('jump').classList.toggle('off',$('jl').hidden&&!$('jb').matches(':focus-visible')&&!bars.matches&&$('contents').getBoundingClientRect().bottom>innerHeight*.3);const l=secs(),now=l.filter(([,x])=>x.getBoundingClientRect().top<innerHeight*.4).pop()||l[0];l.forEach(([a])=>a===now[0]?a.setAttribute('aria-current','true'):a.removeAttribute('aria-current'));$('jn').textContent=now[0].textContent;$('jb').setAttribute('aria-label','Sections, now at '+now[0].textContent);mark()}
 $('jb').addEventListener('click',()=>{menu($('jl').hidden);if(!$('jl').hidden)$('jl').querySelector('[aria-current]')?.scrollIntoView({block:'nearest'})});
 // Turning a phone or resizing a window changes every height, so the line being read is found again afterwards.
 let spot=null,lastW=document.documentElement.clientWidth,turn=0;const readAt=()=>bars.matches?70:24;
