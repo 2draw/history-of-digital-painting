@@ -1,0 +1,382 @@
+{
+ "id": "impasto-hy4",
+ "name": "IMPASTO (Remotional)",
+ "maker": "Remotional; code written by the HY4 model",
+ "kind": "open-source project",
+ "status": "prototype",
+ "url": "https://github.com/Remotional/impasto-oil-painting-simulator",
+ "platforms": "Browsers with WebGL2, run from source",
+ "price": "Free",
+ "tech": "TypeScript and WebGL2",
+ "summary": "An oil painting engine for the browser with four brushes, a palette knife, thick paint that catches the light, and a script interface. Its controls are in Chinese.",
+ "strengths": "Colors mix on the canvas as the brush drags wet paint, by the same formula as its mixing panel.",
+ "traction": "3 GitHub stars",
+ "sources": [
+  {
+   "url": "https://github.com/Remotional/impasto-oil-painting-simulator/commit/85dbab1da1999a72dc7f19f0a0ea5937bd234721",
+   "title": "IMPASTO: browser-native WebGL2 oil painting engine (first commit)",
+   "by": "Remotional",
+   "site": "GitHub",
+   "date": "2026-08-31",
+   "read": "2026-12-24"
+  },
+  {
+   "url": "https://github.com/Remotional/impasto-oil-painting-simulator",
+   "title": "IMPASTO · 浏览器油画渲染引擎 (README, in Chinese)",
+   "by": "Remotional",
+   "site": "GitHub",
+   "read": "2026-12-24"
+  },
+  {
+   "url": "https://github.com/Remotional/impasto-oil-painting-simulator/blob/main/index.html",
+   "title": "index.html",
+   "by": "Remotional",
+   "site": "GitHub",
+   "read": "2026-12-24"
+  },
+  {
+   "url": "https://github.com/Remotional/impasto-oil-painting-simulator/blob/main/src/ui/UI.ts",
+   "title": "UI.ts",
+   "by": "Remotional",
+   "site": "GitHub",
+   "read": "2026-12-24"
+  }
+ ],
+ "lastChecked": "2026-12-24",
+ "features": {
+  "browser": {
+   "v": "yes",
+   "note": "No public copy found; run it from source",
+   "src": [
+    2
+   ]
+  },
+  "ipad": {
+   "v": "unknown"
+  },
+  "iphone": {
+   "v": "unknown"
+  },
+  "android": {
+   "v": "unknown"
+  },
+  "desktop": {
+   "v": "no",
+   "note": "A web page",
+   "src": [
+    2
+   ]
+  },
+  "offline": {
+   "v": "unknown"
+  },
+  "gpu": {
+   "v": "yes",
+   "note": "WebGL2",
+   "src": [
+    2
+   ]
+  },
+  "free": {
+   "v": "yes",
+   "src": [
+    2
+   ]
+  },
+  "once": {
+   "v": "no",
+   "note": "Free under the MIT license",
+   "src": [
+    2
+   ]
+  },
+  "subscription": {
+   "v": "no",
+   "note": "Free under the MIT license",
+   "src": [
+    2
+   ]
+  },
+  "opensource": {
+   "v": "yes",
+   "note": "MIT",
+   "src": [
+    2
+   ]
+  },
+  "noaitraining": {
+   "v": "unknown"
+  },
+  "aifeatures": {
+   "v": "no",
+   "note": "Its text-to-painting button follows fixed local rules",
+   "src": [
+    2
+   ]
+  },
+  "noaccount": {
+   "v": "unknown"
+  },
+  "pigment": {
+   "v": "yes",
+   "note": "Kubelka-Munk mixing; 23 pigments",
+   "src": [
+    2
+   ]
+  },
+  "wetblend": {
+   "v": "yes",
+   "src": [
+    2
+   ]
+  },
+  "watercolor": {
+   "v": "no",
+   "note": "Fluid simulation is listed as not included",
+   "src": [
+    2
+   ]
+  },
+  "impasto": {
+   "v": "yes",
+   "src": [
+    2
+   ]
+  },
+  "drying": {
+   "v": "yes",
+   "note": "A slider sets how fast",
+   "src": [
+    2,
+    3
+   ]
+  },
+  "ground": {
+   "v": "partial",
+   "note": "Weave shows through thin paint",
+   "src": [
+    2
+   ]
+  },
+  "palette": {
+   "v": "partial",
+   "note": "A panel mixes two pigments",
+   "src": [
+    3
+   ]
+  },
+  "knife": {
+   "v": "yes",
+   "note": "Lays paint or scrapes it off",
+   "src": [
+    2
+   ]
+  },
+  "pressure": {
+   "v": "yes",
+   "src": [
+    4
+   ]
+  },
+  "tilt": {
+   "v": "unknown"
+  },
+  "bristles": {
+   "v": "yes",
+   "src": [
+    2
+   ]
+  },
+  "brusheditor": {
+   "v": "partial",
+   "note": "Sliders for thickness, viscosity, load, and drag",
+   "src": [
+    3
+   ]
+  },
+  "brushimport": {
+   "v": "unknown"
+  },
+  "smudge": {
+   "v": "yes",
+   "note": "A clean brush blends the wet paint",
+   "src": [
+    2
+   ]
+  },
+  "smoothing": {
+   "v": "unknown"
+  },
+  "layers": {
+   "v": "unknown"
+  },
+  "infinite": {
+   "v": "unknown"
+  },
+  "vector": {
+   "v": "unknown"
+  },
+  "guides": {
+   "v": "unknown"
+  },
+  "selection": {
+   "v": "unknown"
+  },
+  "animation": {
+   "v": "unknown"
+  },
+  "blendmodes": {
+   "v": "unknown"
+  },
+  "layermasks": {
+   "v": "unknown"
+  },
+  "symmetry": {
+   "v": "unknown"
+  },
+  "text": {
+   "v": "unknown"
+  },
+  "photos": {
+   "v": "unknown"
+  },
+  "filters": {
+   "v": "unknown"
+  },
+  "undo": {
+   "v": "yes",
+   "src": [
+    2
+   ]
+  },
+  "timelapse": {
+   "v": "unknown"
+  },
+  "replay": {
+   "v": "unknown"
+  },
+  "deterministic": {
+   "v": "unknown"
+  },
+  "editablestrokes": {
+   "v": "unknown"
+  },
+  "psd": {
+   "v": "unknown"
+  },
+  "agentapi": {
+   "v": "yes",
+   "note": "window.Painter in the browser console",
+   "src": [
+    2
+   ]
+  },
+  "plugins": {
+   "v": "unknown"
+  },
+  "cloudsync": {
+   "v": "unknown"
+  },
+  "multiplayer": {
+   "v": "unknown"
+  },
+  "gallery": {
+   "v": "unknown"
+  },
+  "chat": {
+   "v": "unknown"
+  },
+  "contests": {
+   "v": "unknown"
+  },
+  "game": {
+   "v": "unknown"
+  },
+  "boardpost": {
+   "v": "unknown"
+  },
+  "tones": {
+   "v": "unknown"
+  },
+  "masks": {
+   "v": "unknown"
+  }
+ },
+ "year": 2026,
+ "yearNote": "first commit August 31, 2026",
+ "era": "browser",
+ "oekaki": false,
+ "parents": [],
+ "story": "IMPASTO was published on GitHub on August 31, 2026, in a single commit.[^1] Its README says that all of the code was written by an AI model, HY4, during one long conversation with a person on the CodeBuddy platform.[^2] Each stroke lays down paint from many simulated bristles, and wet colors mix as the brush drags them together.[^2] Scripts can paint in it too, and it opens with a demonstration that paints itself.[^2]",
+ "cites": {
+  "year": [
+   1
+  ],
+  "maker": [
+   2
+  ],
+  "platforms": [
+   2
+  ],
+  "price": [
+   2
+  ],
+  "tech": [
+   2
+  ],
+  "summary": [
+   2,
+   3
+  ],
+  "strengths": [
+   2
+  ]
+ },
+ "icon": {
+  "file": "icons/impasto-hy4.webp",
+  "url": "https://github.com/Remotional/impasto-oil-painting-simulator/blob/main/index.html",
+  "title": "Icon",
+  "by": "Remotional",
+  "site": "GitHub",
+  "read": "2026-12-24",
+  "note": "The browser tab icon, from GitHub"
+ },
+ "signals": {
+  "stars": 3,
+  "day": "2026-12-24"
+ },
+ "lastRelease": {
+  "date": "2026-08-31",
+  "what": "its only commit",
+  "src": [
+   1
+  ]
+ },
+ "orgs": [
+  "Remotional"
+ ],
+ "byKind": "people",
+ "tags": {
+  "platforms": [
+   "Web"
+  ],
+  "cost": "free",
+  "open": "yes",
+  "license": "MIT",
+  "draw": true,
+  "ai": "yes",
+  "aiSrc": [
+   2
+  ]
+ },
+ "try": [
+  {
+   "url": "https://github.com/Remotional/impasto-oil-painting-simulator",
+   "label": "Source code",
+   "kind": "source",
+   "platform": "Web",
+   "price": "free",
+   "checked": "2026-12-24"
+  }
+ ]
+}

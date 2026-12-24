@@ -1,0 +1,387 @@
+{
+ "id": "grobpaint",
+ "name": "GrobPaint",
+ "maker": "groverburger",
+ "kind": "web-app",
+ "status": "released",
+ "url": "https://groverburger.github.io/grobpaint/",
+ "platforms": "Web; also macOS, Linux, and Windows, run from source with Python",
+ "price": "Free",
+ "tech": "Plain JavaScript, with a small Python program for the desktop window",
+ "summary": "A small, free paint program with layers that sits between MS Paint and Paint.NET. It runs in the browser or in its own window.",
+ "strengths": "It has layers, blend modes, and selection tools in about 5,000 lines of code, with nothing to install.",
+ "traction": "153 GitHub stars; 54 points on Hacker News",
+ "sources": [
+  {
+   "url": "https://github.com/groverburger/grobpaint",
+   "title": "GrobPaint (README)",
+   "by": "groverburger",
+   "site": "GitHub",
+   "read": "2026-12-24"
+  },
+  {
+   "url": "https://groverburger.github.io/grobpaint/",
+   "title": "GrobPaint",
+   "by": "groverburger",
+   "site": "groverburger.github.io",
+   "read": "2026-12-24"
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=47382072",
+   "title": "Show HN: GrobPaint: Somewhere Between MS Paint and Paint.net",
+   "by": "__grob",
+   "site": "Hacker News",
+   "date": "2026-03-14",
+   "read": "2026-12-24"
+  },
+  {
+   "url": "https://github.com/groverburger/grobpaint/commit/28e4879e731506893152f77c563910472a67560e",
+   "title": "Initial commit: GrobPaint image editor",
+   "by": "groverburger",
+   "site": "GitHub",
+   "date": "2026-03-02",
+   "read": "2026-12-24"
+  },
+  {
+   "url": "https://github.com/groverburger/grobpaint/commit/ece22c32647933137d5be426eeecd5641a279e67",
+   "title": "Use apple app icon (newest commit)",
+   "by": "groverburger",
+   "site": "GitHub",
+   "date": "2026-06-16",
+   "read": "2026-12-24"
+  }
+ ],
+ "year": 2026,
+ "yearNote": "first commit early March 2026; shown on Hacker News March 14, 2026",
+ "era": "browser",
+ "parents": [],
+ "story": "GrobPaint is a small paint program by groverburger, shown on Hacker News in March 2026.[^1,3] It was made because Paint.NET does not run on macOS, and it aims for the most needed tools rather than a copy of Paint.NET.[^1] It runs in a browser or in its own window, with layers, blend modes, and selection tools.[^1] Its README says it was built with significant help from Claude.[^1]",
+ "cites": {
+  "year": [
+   3,
+   4
+  ],
+  "maker": [
+   1
+  ],
+  "platforms": [
+   1
+  ],
+  "price": [
+   1
+  ],
+  "tech": [
+   1
+  ],
+  "traction": [
+   1,
+   3
+  ],
+  "strengths": [
+   1
+  ],
+  "summary": [
+   1
+  ]
+ },
+ "lastRelease": {
+  "date": "2026-06-16",
+  "what": "newest change in its repository",
+  "src": [
+   5
+  ]
+ },
+ "orgs": [
+  "groverburger"
+ ],
+ "byKind": "people",
+ "tags": {
+  "platforms": [
+   "Web",
+   "Mac",
+   "Windows",
+   "Linux"
+  ],
+  "cost": "free",
+  "open": "yes",
+  "license": "MIT",
+  "draw": true,
+  "ai": "yes",
+  "aiSrc": [
+   1
+  ]
+ },
+ "try": [
+  {
+   "url": "https://groverburger.github.io/grobpaint/",
+   "label": "Open GrobPaint",
+   "kind": "browser",
+   "platform": "Web",
+   "price": "free",
+   "checked": "2026-12-24"
+  },
+  {
+   "url": "https://github.com/groverburger/grobpaint",
+   "label": "Source code",
+   "kind": "source",
+   "platform": "Mac, Windows, and Linux",
+   "price": "free",
+   "checked": "2026-12-24"
+  }
+ ],
+ "lastChecked": "2026-12-24",
+ "features": {
+  "browser": {
+   "v": "yes",
+   "src": [
+    1,
+    2
+   ]
+  },
+  "ipad": {
+   "v": "unknown"
+  },
+  "iphone": {
+   "v": "unknown"
+  },
+  "android": {
+   "v": "unknown"
+  },
+  "desktop": {
+   "v": "partial",
+   "note": "From source, in its own window",
+   "src": [
+    1
+   ]
+  },
+  "offline": {
+   "v": "yes",
+   "src": [
+    1
+   ]
+  },
+  "gpu": {
+   "v": "unknown"
+  },
+  "free": {
+   "v": "yes",
+   "src": [
+    1
+   ]
+  },
+  "once": {
+   "v": "unknown"
+  },
+  "subscription": {
+   "v": "unknown"
+  },
+  "opensource": {
+   "v": "yes",
+   "note": "MIT",
+   "src": [
+    1
+   ]
+  },
+  "noaitraining": {
+   "v": "unknown"
+  },
+  "aifeatures": {
+   "v": "unknown"
+  },
+  "noaccount": {
+   "v": "yes",
+   "src": [
+    2
+   ]
+  },
+  "pigment": {
+   "v": "unknown"
+  },
+  "wetblend": {
+   "v": "unknown"
+  },
+  "watercolor": {
+   "v": "unknown"
+  },
+  "impasto": {
+   "v": "unknown"
+  },
+  "drying": {
+   "v": "unknown"
+  },
+  "ground": {
+   "v": "unknown"
+  },
+  "palette": {
+   "v": "unknown"
+  },
+  "knife": {
+   "v": "unknown"
+  },
+  "pressure": {
+   "v": "unknown"
+  },
+  "tilt": {
+   "v": "unknown"
+  },
+  "bristles": {
+   "v": "unknown"
+  },
+  "brusheditor": {
+   "v": "unknown"
+  },
+  "brushimport": {
+   "v": "unknown"
+  },
+  "smudge": {
+   "v": "unknown"
+  },
+  "smoothing": {
+   "v": "unknown"
+  },
+  "layers": {
+   "v": "yes",
+   "src": [
+    1
+   ]
+  },
+  "infinite": {
+   "v": "unknown"
+  },
+  "vector": {
+   "v": "unknown"
+  },
+  "guides": {
+   "v": "partial",
+   "note": "Grid only",
+   "src": [
+    1
+   ]
+  },
+  "selection": {
+   "v": "yes",
+   "src": [
+    1
+   ]
+  },
+  "animation": {
+   "v": "unknown"
+  },
+  "blendmodes": {
+   "v": "yes",
+   "note": "16 modes",
+   "src": [
+    1
+   ]
+  },
+  "layermasks": {
+   "v": "unknown"
+  },
+  "symmetry": {
+   "v": "unknown"
+  },
+  "text": {
+   "v": "yes",
+   "src": [
+    1
+   ]
+  },
+  "photos": {
+   "v": "yes",
+   "src": [
+    1
+   ]
+  },
+  "filters": {
+   "v": "yes",
+   "note": "Blur, sharpen, and color adjustments",
+   "src": [
+    1
+   ]
+  },
+  "undo": {
+   "v": "yes",
+   "src": [
+    1
+   ]
+  },
+  "timelapse": {
+   "v": "unknown"
+  },
+  "replay": {
+   "v": "unknown"
+  },
+  "deterministic": {
+   "v": "unknown"
+  },
+  "editablestrokes": {
+   "v": "unknown"
+  },
+  "psd": {
+   "v": "no",
+   "note": "PNG, JPEG, BMP, GIF, and its own format",
+   "src": [
+    1
+   ]
+  },
+  "agentapi": {
+   "v": "unknown"
+  },
+  "plugins": {
+   "v": "unknown"
+  },
+  "cloudsync": {
+   "v": "unknown"
+  },
+  "multiplayer": {
+   "v": "unknown"
+  },
+  "gallery": {
+   "v": "unknown"
+  },
+  "chat": {
+   "v": "unknown"
+  },
+  "contests": {
+   "v": "unknown"
+  },
+  "game": {
+   "v": "unknown"
+  },
+  "boardpost": {
+   "v": "unknown"
+  },
+  "tones": {
+   "v": "unknown"
+  },
+  "masks": {
+   "v": "unknown"
+  }
+ },
+ "oekaki": false,
+ "icon": {
+  "file": "icons/grobpaint.webp",
+  "url": "https://github.com/groverburger/grobpaint/blob/master/icons/icon-512.png",
+  "title": "Icon",
+  "by": "groverburger",
+  "site": "GitHub",
+  "read": "2026-12-24",
+  "note": "From GitHub"
+ },
+ "signals": {
+  "stars": 153,
+  "day": "2026-12-24"
+ },
+ "shot": {
+  "file": "screens/grobpaint.webp",
+  "w": 1280,
+  "h": 800,
+  "alt": "The GrobPaint window: wavy bands of flat color on a white canvas, with tools, colors, and layers around it.",
+  "by": "groverburger",
+  "url": "https://groverburger.github.io/grobpaint/",
+  "site": "groverburger.github.io",
+  "how": "captured",
+  "version": "December 24, 2026",
+  "read": "2026-12-24"
+ }
+}

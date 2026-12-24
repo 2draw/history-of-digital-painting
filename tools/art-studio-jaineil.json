@@ -1,0 +1,422 @@
+{
+ "id": "art-studio-jaineil",
+ "name": "Art Studio (Jaineil Rana)",
+ "maker": "Jaineil Rana (jaineil32624)",
+ "kind": "web-app",
+ "status": "released",
+ "url": "https://jaineil32624.github.io/Art-Studio/",
+ "platforms": "Web; also a ZIP that runs offline",
+ "price": "Free",
+ "tech": "Plain HTML, CSS, and JavaScript, with no libraries",
+ "summary": "A small free painting app for beginners that runs in the browser, with an infinite canvas, layers, and paint, pixel, and pattern brushes.",
+ "strengths": "It needs no install and works from a folder on disk with no network.",
+ "traction": "1 GitHub star",
+ "sources": [
+  {
+   "url": "https://github.com/jaineil32624/Art-Studio",
+   "title": "Art Studio (README)",
+   "by": "Jaineil Rana",
+   "site": "GitHub",
+   "read": "2026-12-24"
+  },
+  {
+   "url": "https://github.com/jaineil32624/Art-Studio/commit/d3bcdd5cab0e0b87ee1efba53a0edce3ba528f75",
+   "title": "App2: Art Studio (first commit)",
+   "by": "jaineil32624",
+   "site": "GitHub",
+   "date": "2026-10-22",
+   "read": "2026-12-24"
+  },
+  {
+   "url": "https://github.com/jaineil32624/Art-Studio/releases/tag/v1.0.0",
+   "title": "Art Studio 1.0.0 release",
+   "by": "jaineil32624",
+   "site": "GitHub",
+   "date": "2026-10-22",
+   "read": "2026-12-24"
+  },
+  {
+   "url": "https://api.github.com/repos/jaineil32624/Art-Studio",
+   "title": "jaineil32624/Art-Studio (repository record)",
+   "by": "GitHub",
+   "site": "GitHub API",
+   "read": "2026-12-24"
+  },
+  {
+   "url": "https://jaineil32624.github.io/Art-Studio/",
+   "title": "Art Studio",
+   "by": "jaineil32624",
+   "site": "jaineil32624.github.io",
+   "read": "2026-12-24"
+  },
+  {
+   "url": "https://api.github.com/repos/jaineil32624/Art-Studio/commits",
+   "title": "jaineil32624/Art-Studio commits",
+   "by": "GitHub",
+   "site": "GitHub API",
+   "read": "2026-12-24"
+  }
+ ],
+ "lastChecked": "2026-12-24",
+ "features": {
+  "browser": {
+   "v": "yes",
+   "src": [
+    1,
+    5
+   ]
+  },
+  "ipad": {
+   "v": "partial",
+   "note": "In the browser, with pen pressure",
+   "src": [
+    1
+   ]
+  },
+  "iphone": {
+   "v": "yes",
+   "note": "In the browser",
+   "src": [
+    1
+   ]
+  },
+  "android": {
+   "v": "yes",
+   "note": "In the browser",
+   "src": [
+    1
+   ]
+  },
+  "desktop": {
+   "v": "no"
+  },
+  "offline": {
+   "v": "yes",
+   "src": [
+    1
+   ]
+  },
+  "gpu": {
+   "v": "unknown"
+  },
+  "free": {
+   "v": "yes",
+   "src": [
+    1
+   ]
+  },
+  "once": {
+   "v": "unknown"
+  },
+  "subscription": {
+   "v": "unknown"
+  },
+  "opensource": {
+   "v": "yes",
+   "note": "MIT",
+   "src": [
+    1
+   ]
+  },
+  "noaitraining": {
+   "v": "unknown"
+  },
+  "aifeatures": {
+   "v": "no",
+   "note": "Its generative brushes are procedural",
+   "src": [
+    1
+   ]
+  },
+  "noaccount": {
+   "v": "yes",
+   "src": [
+    1
+   ]
+  },
+  "pigment": {
+   "v": "unknown"
+  },
+  "wetblend": {
+   "v": "partial",
+   "note": "The oil brush picks up and smears paint",
+   "src": [
+    1
+   ]
+  },
+  "watercolor": {
+   "v": "partial",
+   "note": "Wet edges, bleed, and granulation drawn as stamps",
+   "src": [
+    1
+   ]
+  },
+  "impasto": {
+   "v": "unknown"
+  },
+  "drying": {
+   "v": "unknown"
+  },
+  "ground": {
+   "v": "unknown"
+  },
+  "palette": {
+   "v": "unknown"
+  },
+  "knife": {
+   "v": "unknown"
+  },
+  "pressure": {
+   "v": "yes",
+   "src": [
+    1
+   ]
+  },
+  "tilt": {
+   "v": "unknown"
+  },
+  "bristles": {
+   "v": "yes",
+   "note": "Bristle streaks in the oil brush",
+   "src": [
+    1
+   ]
+  },
+  "brusheditor": {
+   "v": "partial",
+   "note": "Sliders for each brush",
+   "src": [
+    1
+   ]
+  },
+  "brushimport": {
+   "v": "unknown"
+  },
+  "smudge": {
+   "v": "unknown"
+  },
+  "smoothing": {
+   "v": "yes",
+   "src": [
+    1
+   ]
+  },
+  "layers": {
+   "v": "yes",
+   "src": [
+    1
+   ]
+  },
+  "infinite": {
+   "v": "yes",
+   "src": [
+    1
+   ]
+  },
+  "vector": {
+   "v": "unknown"
+  },
+  "guides": {
+   "v": "partial",
+   "note": "Symmetry and a pixel grid",
+   "src": [
+    1
+   ]
+  },
+  "selection": {
+   "v": "partial",
+   "note": "Rectangle only",
+   "src": [
+    1
+   ]
+  },
+  "animation": {
+   "v": "unknown"
+  },
+  "blendmodes": {
+   "v": "yes",
+   "note": "16",
+   "src": [
+    1
+   ]
+  },
+  "layermasks": {
+   "v": "unknown"
+  },
+  "symmetry": {
+   "v": "yes",
+   "note": "Mirror, radial, and kaleidoscope",
+   "src": [
+    1
+   ]
+  },
+  "text": {
+   "v": "unknown"
+  },
+  "photos": {
+   "v": "yes",
+   "src": [
+    1
+   ]
+  },
+  "filters": {
+   "v": "unknown"
+  },
+  "undo": {
+   "v": "yes",
+   "note": "Up to 100 steps",
+   "src": [
+    1
+   ]
+  },
+  "timelapse": {
+   "v": "unknown"
+  },
+  "replay": {
+   "v": "unknown"
+  },
+  "deterministic": {
+   "v": "unknown"
+  },
+  "editablestrokes": {
+   "v": "unknown"
+  },
+  "psd": {
+   "v": "unknown"
+  },
+  "agentapi": {
+   "v": "unknown"
+  },
+  "plugins": {
+   "v": "unknown"
+  },
+  "cloudsync": {
+   "v": "unknown"
+  },
+  "multiplayer": {
+   "v": "unknown"
+  },
+  "gallery": {
+   "v": "unknown"
+  },
+  "chat": {
+   "v": "unknown"
+  },
+  "contests": {
+   "v": "unknown"
+  },
+  "game": {
+   "v": "unknown"
+  },
+  "boardpost": {
+   "v": "no"
+  },
+  "tones": {
+   "v": "unknown"
+  },
+  "masks": {
+   "v": "unknown"
+  }
+ },
+ "year": 2026,
+ "yearNote": "first commit October 22, 2026",
+ "era": "browser",
+ "oekaki": false,
+ "parents": [],
+ "story": "Jaineil Rana published Art Studio on October 22, 2026, as a free painting app for beginners.[^1,2,4] It has an infinite canvas, layers, symmetry, and brushes for watercolor, oil, and pixel art.[^1] It is a very small project: five commits, all from that day, and each credits Claude as a co-author.[^2,6]",
+ "cites": {
+  "year": [
+   2
+  ],
+  "maker": [
+   1
+  ],
+  "platforms": [
+   1
+  ],
+  "price": [
+   1
+  ],
+  "tech": [
+   1
+  ],
+  "traction": [
+   4
+  ],
+  "strengths": [
+   1
+  ],
+  "summary": [
+   1,
+   4
+  ]
+ },
+ "icon": {
+  "file": "icons/art-studio-jaineil.webp",
+  "url": "https://jaineil32624.github.io/Art-Studio/",
+  "title": "Icon",
+  "by": "jaineil32624",
+  "site": "jaineil32624.github.io",
+  "read": "2026-12-24",
+  "note": "From its site"
+ },
+ "signals": {
+  "stars": 1,
+  "day": "2026-12-24"
+ },
+ "lastRelease": {
+  "date": "2026-10-22",
+  "what": "version 1.0.0",
+  "src": [
+   3
+  ]
+ },
+ "orgs": [
+  "Jaineil Rana"
+ ],
+ "byKind": "people",
+ "shot": {
+  "file": "screens/art-studio-jaineil.webp",
+  "w": 1280,
+  "h": 800,
+  "alt": "The Art Studio window: a purple and orange sunset over a lake with dark pine trees, a column of tools at left, and color and watercolor settings at right.",
+  "by": "Art Studio",
+  "url": "https://github.com/jaineil32624/Art-Studio/blob/main/docs/screenshots/01-watercolor-sunset.png",
+  "site": "GitHub",
+  "how": "developer",
+  "version": "1.0.0",
+  "read": "2026-12-24"
+ },
+ "tags": {
+  "platforms": [
+   "Web"
+  ],
+  "cost": "free",
+  "open": "yes",
+  "license": "MIT",
+  "ai": "yes",
+  "aiSrc": [
+   2,
+   6
+  ],
+  "draw": true
+ },
+ "try": [
+  {
+   "url": "https://jaineil32624.github.io/Art-Studio/",
+   "label": "Paint in your browser",
+   "kind": "browser",
+   "platform": "Web",
+   "price": "free",
+   "checked": "2026-12-24"
+  },
+  {
+   "url": "https://github.com/jaineil32624/Art-Studio",
+   "label": "Source code",
+   "kind": "source",
+   "platform": "Web",
+   "price": "free",
+   "checked": "2026-12-24"
+  }
+ ]
+}

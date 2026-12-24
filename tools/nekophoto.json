@@ -1,0 +1,445 @@
+{
+ "id": "nekophoto",
+ "name": "NekoPhoto",
+ "maker": "vomitselfie",
+ "kind": "app",
+ "status": "released",
+ "url": "https://github.com/vomitselfie/NekoPhoto",
+ "platforms": "Linux and Windows",
+ "price": "Free",
+ "tech": "C++20 and Qt 6, with MyPaint brushes",
+ "summary": "A free photo editor and painting program for Linux and Windows that opens Photoshop and Clip Studio files with their layers.",
+ "strengths": "It imports brushes from Photoshop, Procreate, and Clip Studio, and comes with 196 MyPaint brushes.",
+ "traction": "12 GitHub stars",
+ "sources": [
+  {
+   "url": "https://github.com/vomitselfie/NekoPhoto",
+   "title": "NekoPhoto (README)",
+   "by": "vomitselfie",
+   "site": "GitHub",
+   "read": "2026-12-24"
+  },
+  {
+   "url": "https://github.com/vomitselfie/NekoPhoto/blob/main/docs/features.md",
+   "title": "What NekoPhoto can do (docs/features.md)",
+   "by": "vomitselfie",
+   "site": "GitHub",
+   "read": "2026-12-24"
+  },
+  {
+   "url": "https://github.com/vomitselfie/NekoPhoto/releases/tag/v0.1.0",
+   "title": "compositor-linux 0.1.0 (release)",
+   "by": "vomitselfie",
+   "site": "GitHub",
+   "date": "2026-09-19",
+   "read": "2026-12-24"
+  },
+  {
+   "url": "https://github.com/vomitselfie/NekoPhoto/releases/tag/v1.8.14",
+   "title": "NekoPhoto release v1.8.14",
+   "by": "vomitselfie",
+   "site": "GitHub",
+   "date": "2026-10-12",
+   "read": "2026-12-24"
+  },
+  {
+   "url": "https://github.com/vomitselfie/NekoPhoto/commit/6bdb6032bc6c768b94c346ce099c961e3c0ddd15",
+   "title": "Version 1.4.0: Photoshop files that stay Photoshop (commit)",
+   "by": "vomitselfie",
+   "site": "GitHub",
+   "date": "2026-09-25",
+   "read": "2026-12-24"
+  }
+ ],
+ "year": 2026,
+ "yearNote": "first release, as compositor-linux 0.1.0, on September 19, 2026",
+ "era": "studio",
+ "parents": [
+  {
+   "id": "compositor",
+   "rel": "port of"
+  }
+ ],
+ "story": "NekoPhoto began as a Linux port of Compositor, the Mac image editor, and was called compositor-linux until version 1.0.[^1] Its first release came out on September 19, 2026.[^3] It added a Windows version and painting tools, with 196 MyPaint brushes and brush import from Photoshop, Procreate, and Clip Studio.[^1,2] Its commits credit Claude as a co-author.[^5]",
+ "cites": {
+  "year": [
+   3
+  ],
+  "maker": [
+   1
+  ],
+  "platforms": [
+   1
+  ],
+  "price": [
+   1
+  ],
+  "tech": [
+   1
+  ],
+  "traction": [
+   1
+  ],
+  "strengths": [
+   1,
+   2
+  ],
+  "summary": [
+   1
+  ],
+  "parents": [
+   [
+    1
+   ]
+  ]
+ },
+ "lastRelease": {
+  "date": "2026-10-12",
+  "what": "version 1.8.14",
+  "src": [
+   4
+  ]
+ },
+ "orgs": [
+  "vomitselfie"
+ ],
+ "byKind": "people",
+ "tags": {
+  "platforms": [
+   "Linux",
+   "Windows"
+  ],
+  "cost": "free",
+  "open": "yes",
+  "license": "GPL 3.0 or later",
+  "draw": true,
+  "ai": "yes",
+  "aiSrc": [
+   5
+  ]
+ },
+ "try": [
+  {
+   "url": "https://github.com/vomitselfie/NekoPhoto/releases/latest",
+   "label": "Download from GitHub",
+   "kind": "download",
+   "platform": "Linux and Windows",
+   "price": "free",
+   "checked": "2026-12-24"
+  },
+  {
+   "url": "https://github.com/vomitselfie/NekoPhoto",
+   "label": "Source code",
+   "kind": "source",
+   "platform": "Linux and Windows",
+   "price": "free",
+   "checked": "2026-12-24"
+  }
+ ],
+ "lastChecked": "2026-12-24",
+ "features": {
+  "browser": {
+   "v": "no",
+   "note": "Desktop program"
+  },
+  "ipad": {
+   "v": "no",
+   "note": "Desktop program"
+  },
+  "iphone": {
+   "v": "no",
+   "note": "Desktop program"
+  },
+  "android": {
+   "v": "no",
+   "note": "Desktop program"
+  },
+  "desktop": {
+   "v": "yes",
+   "src": [
+    1
+   ]
+  },
+  "offline": {
+   "v": "yes",
+   "note": "No cloud; models download once",
+   "src": [
+    1
+   ]
+  },
+  "gpu": {
+   "v": "unknown"
+  },
+  "free": {
+   "v": "yes",
+   "src": [
+    1
+   ]
+  },
+  "once": {
+   "v": "unknown"
+  },
+  "subscription": {
+   "v": "unknown"
+  },
+  "opensource": {
+   "v": "yes",
+   "note": "GPL 3.0 or later",
+   "src": [
+    1
+   ]
+  },
+  "noaitraining": {
+   "v": "unknown"
+  },
+  "aifeatures": {
+   "v": "unknown"
+  },
+  "noaccount": {
+   "v": "yes",
+   "src": [
+    1
+   ]
+  },
+  "pigment": {
+   "v": "unknown"
+  },
+  "wetblend": {
+   "v": "unknown"
+  },
+  "watercolor": {
+   "v": "partial",
+   "note": "MyPaint watercolor brushes",
+   "src": [
+    1
+   ]
+  },
+  "impasto": {
+   "v": "unknown"
+  },
+  "drying": {
+   "v": "unknown"
+  },
+  "ground": {
+   "v": "partial",
+   "note": "Grain in imported brushes",
+   "src": [
+    2
+   ]
+  },
+  "palette": {
+   "v": "unknown"
+  },
+  "knife": {
+   "v": "unknown"
+  },
+  "pressure": {
+   "v": "yes",
+   "src": [
+    1,
+    2
+   ]
+  },
+  "tilt": {
+   "v": "yes",
+   "src": [
+    1,
+    2
+   ]
+  },
+  "bristles": {
+   "v": "unknown"
+  },
+  "brusheditor": {
+   "v": "yes",
+   "note": "Dynamics, or any image as a tip",
+   "src": [
+    2
+   ]
+  },
+  "brushimport": {
+   "v": "yes",
+   "note": "Photoshop, Procreate, Clip Studio, and MyPaint",
+   "src": [
+    1,
+    2
+   ]
+  },
+  "smudge": {
+   "v": "yes",
+   "src": [
+    2
+   ]
+  },
+  "smoothing": {
+   "v": "yes",
+   "note": "Includes Pulled String",
+   "src": [
+    1,
+    2
+   ]
+  },
+  "layers": {
+   "v": "yes",
+   "src": [
+    1
+   ]
+  },
+  "infinite": {
+   "v": "unknown"
+  },
+  "vector": {
+   "v": "yes",
+   "src": [
+    1,
+    2
+   ]
+  },
+  "guides": {
+   "v": "yes",
+   "src": [
+    1,
+    2
+   ]
+  },
+  "selection": {
+   "v": "yes",
+   "src": [
+    1
+   ]
+  },
+  "animation": {
+   "v": "yes",
+   "note": "Frame timeline and GIF export",
+   "src": [
+    1,
+    2
+   ]
+  },
+  "blendmodes": {
+   "v": "yes",
+   "src": [
+    1
+   ]
+  },
+  "layermasks": {
+   "v": "yes",
+   "src": [
+    1
+   ]
+  },
+  "symmetry": {
+   "v": "unknown"
+  },
+  "text": {
+   "v": "yes",
+   "src": [
+    1
+   ]
+  },
+  "photos": {
+   "v": "yes",
+   "src": [
+    1
+   ]
+  },
+  "filters": {
+   "v": "yes",
+   "src": [
+    1
+   ]
+  },
+  "undo": {
+   "v": "yes",
+   "src": [
+    1
+   ]
+  },
+  "timelapse": {
+   "v": "unknown"
+  },
+  "replay": {
+   "v": "unknown"
+  },
+  "deterministic": {
+   "v": "unknown"
+  },
+  "editablestrokes": {
+   "v": "unknown"
+  },
+  "psd": {
+   "v": "yes",
+   "note": "PSD and PSB",
+   "src": [
+    1
+   ]
+  },
+  "agentapi": {
+   "v": "yes",
+   "note": "MCP bridge and command line",
+   "src": [
+    1
+   ]
+  },
+  "plugins": {
+   "v": "unknown"
+  },
+  "cloudsync": {
+   "v": "no",
+   "note": "No cloud",
+   "src": [
+    1
+   ]
+  },
+  "multiplayer": {
+   "v": "unknown"
+  },
+  "gallery": {
+   "v": "unknown"
+  },
+  "chat": {
+   "v": "unknown"
+  },
+  "contests": {
+   "v": "unknown"
+  },
+  "game": {
+   "v": "unknown"
+  },
+  "boardpost": {
+   "v": "unknown"
+  },
+  "tones": {
+   "v": "unknown"
+  },
+  "masks": {
+   "v": "unknown"
+  }
+ },
+ "oekaki": false,
+ "icon": {
+  "file": "icons/nekophoto.webp",
+  "url": "https://github.com/vomitselfie/NekoPhoto/blob/main/packaging/nekophoto.icns",
+  "title": "Icon",
+  "by": "vomitselfie",
+  "site": "GitHub",
+  "read": "2026-12-24",
+  "note": "From GitHub"
+ },
+ "signals": {
+  "stars": 12,
+  "day": "2026-12-24"
+ },
+ "shot": {
+  "file": "screens/nekophoto.webp",
+  "w": 1280,
+  "h": 712,
+  "alt": "The NekoPhoto window in dark plum and pink: a map with trees, a windmill, a town, ships, and a watercolor coast, with a brush list open at left and layers at right.",
+  "by": "vomitselfie",
+  "url": "https://github.com/vomitselfie/NekoPhoto",
+  "site": "GitHub",
+  "version": "2026",
+  "how": "developer",
+  "read": "2026-12-24"
+ }
+}

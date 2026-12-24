@@ -1,0 +1,526 @@
+{
+ "id": "pigment-app",
+ "name": "Pigment",
+ "maker": "Joeflynn",
+ "kind": "web-app",
+ "status": "released",
+ "url": "https://joeflynn.github.io/DigitalPaintingApp/",
+ "platforms": "Web, in browsers with WebGPU",
+ "price": "Free",
+ "tech": "TypeScript and React; brushes in WGSL shaders on WebGPU",
+ "summary": "A small one-person painting app for the browser, with oil, watercolor, ink, and pencil brushes that run on the graphics card.",
+ "strengths": "Its brushes pick up paint, mix it like pigment, and let it bleed and pool while a stroke is wet.",
+ "traction": "0 GitHub stars",
+ "sources": [
+  {
+   "url": "https://github.com/Joeflynn/DigitalPaintingApp",
+   "title": "DigitalPaintingApp",
+   "by": "Joeflynn",
+   "site": "GitHub",
+   "read": "2026-12-24"
+  },
+  {
+   "url": "https://api.github.com/repos/Joeflynn/DigitalPaintingApp",
+   "title": "Joeflynn/DigitalPaintingApp (repository record)",
+   "by": "GitHub",
+   "site": "GitHub API",
+   "read": "2026-12-24"
+  },
+  {
+   "url": "https://github.com/Joeflynn/DigitalPaintingApp/commit/8934e2936da6e0d4c7e99ca2937a0e648a178cbb",
+   "title": "feat: initial commit",
+   "by": "Joeflynn",
+   "site": "GitHub",
+   "date": "2026-11-04",
+   "read": "2026-12-24"
+  },
+  {
+   "url": "https://github.com/Joeflynn/DigitalPaintingApp/commit/60f6f55a4122af7140a3abdc506e35f941740315",
+   "title": "feat: add Pigment digital painting app (commit)",
+   "by": "Joeflynn",
+   "site": "GitHub",
+   "date": "2026-11-09",
+   "read": "2026-12-24"
+  },
+  {
+   "url": "https://github.com/Joeflynn/DigitalPaintingApp/commit/7a182dd2c580c3ac2f86a7317f3dd2d4e75ad773",
+   "title": "feat: render brushes with WGSL shaders on WebGPU (commit)",
+   "by": "Joeflynn",
+   "site": "GitHub",
+   "date": "2026-11-13",
+   "read": "2026-12-24"
+  },
+  {
+   "url": "https://github.com/Joeflynn/DigitalPaintingApp/commit/d69873d159ab9826dea4e2d9d73d189c7fcd1b35",
+   "title": "gradient tool added, and pan is fixed (commit)",
+   "by": "Joeflynn",
+   "site": "GitHub",
+   "date": "2026-11-20",
+   "read": "2026-12-24"
+  },
+  {
+   "url": "https://joeflynn.github.io/DigitalPaintingApp/",
+   "title": "Pigment: Digital Painting",
+   "by": "Joeflynn",
+   "site": "joeflynn.github.io",
+   "read": "2026-12-24"
+  },
+  {
+   "url": "https://github.com/Joeflynn/DigitalPaintingApp/blob/master/src/paint/shader-notes.md",
+   "title": "Brush renderer (shader notes)",
+   "by": "Joeflynn",
+   "site": "GitHub",
+   "read": "2026-12-24"
+  },
+  {
+   "url": "https://github.com/Joeflynn/DigitalPaintingApp/blob/master/src/components/paint/BrushStudio.tsx",
+   "title": "BrushStudio.tsx",
+   "by": "Joeflynn",
+   "site": "GitHub",
+   "read": "2026-12-24"
+  },
+  {
+   "url": "https://github.com/Joeflynn/DigitalPaintingApp/blob/master/src/components/paint/LayersPanel.tsx",
+   "title": "LayersPanel.tsx",
+   "by": "Joeflynn",
+   "site": "GitHub",
+   "read": "2026-12-24"
+  },
+  {
+   "url": "https://github.com/Joeflynn/DigitalPaintingApp/blob/master/src/components/paint/TopBar.tsx",
+   "title": "TopBar.tsx",
+   "by": "Joeflynn",
+   "site": "GitHub",
+   "read": "2026-12-24"
+  },
+  {
+   "url": "https://github.com/Joeflynn/DigitalPaintingApp/blob/master/src/components/paint/AidsPanel.tsx",
+   "title": "AidsPanel.tsx",
+   "by": "Joeflynn",
+   "site": "GitHub",
+   "read": "2026-12-24"
+  },
+  {
+   "url": "https://github.com/Joeflynn/DigitalPaintingApp/blob/master/src/components/paint/ToolRail.tsx",
+   "title": "ToolRail.tsx",
+   "by": "Joeflynn",
+   "site": "GitHub",
+   "read": "2026-12-24"
+  },
+  {
+   "url": "https://github.com/Joeflynn/DigitalPaintingApp/blob/master/src/paint/brushes.ts",
+   "title": "brushes.ts",
+   "by": "Joeflynn",
+   "site": "GitHub",
+   "read": "2026-12-24"
+  },
+  {
+   "url": "https://github.com/Joeflynn/DigitalPaintingApp/blob/master/src/paint/engine.ts",
+   "title": "engine.ts",
+   "by": "Joeflynn",
+   "site": "GitHub",
+   "read": "2026-12-24"
+  },
+  {
+   "url": "https://github.com/Joeflynn/DigitalPaintingApp/blob/master/src/paint/storage.ts",
+   "title": "storage.ts",
+   "by": "Joeflynn",
+   "site": "GitHub",
+   "read": "2026-12-24"
+  },
+  {
+   "url": "https://github.com/Joeflynn/DigitalPaintingApp/blob/master/src/components/paint/DistortPanel.tsx",
+   "title": "DistortPanel.tsx",
+   "by": "Joeflynn",
+   "site": "GitHub",
+   "read": "2026-12-24"
+  }
+ ],
+ "lastChecked": "2026-12-24",
+ "features": {
+  "browser": {
+   "v": "yes",
+   "src": [
+    7
+   ]
+  },
+  "ipad": {
+   "v": "unknown"
+  },
+  "iphone": {
+   "v": "unknown"
+  },
+  "android": {
+   "v": "unknown"
+  },
+  "desktop": {
+   "v": "no"
+  },
+  "offline": {
+   "v": "unknown"
+  },
+  "gpu": {
+   "v": "yes",
+   "note": "WebGPU",
+   "src": [
+    8,
+    5
+   ]
+  },
+  "free": {
+   "v": "yes",
+   "src": [
+    7
+   ]
+  },
+  "once": {
+   "v": "unknown"
+  },
+  "subscription": {
+   "v": "unknown"
+  },
+  "opensource": {
+   "v": "no",
+   "note": "The source is public, with no license",
+   "src": [
+    1
+   ]
+  },
+  "noaitraining": {
+   "v": "unknown"
+  },
+  "aifeatures": {
+   "v": "unknown"
+  },
+  "noaccount": {
+   "v": "yes",
+   "note": "Paintings are kept in the browser",
+   "src": [
+    16
+   ]
+  },
+  "pigment": {
+   "v": "yes",
+   "note": "Kubelka-Munk on three channels",
+   "src": [
+    8
+   ]
+  },
+  "wetblend": {
+   "v": "partial",
+   "note": "Only within one stroke",
+   "src": [
+    8
+   ]
+  },
+  "watercolor": {
+   "v": "yes",
+   "note": "Bleeding, pooling, and granulation; approximate, not a fluid solver",
+   "src": [
+    8
+   ]
+  },
+  "impasto": {
+   "v": "yes",
+   "note": "Lit height, fixed when the stroke ends",
+   "src": [
+    8
+   ]
+  },
+  "drying": {
+   "v": "partial",
+   "note": "A drying time setting for each brush",
+   "src": [
+    9
+   ]
+  },
+  "ground": {
+   "v": "yes",
+   "src": [
+    8
+   ]
+  },
+  "palette": {
+   "v": "unknown"
+  },
+  "knife": {
+   "v": "yes",
+   "note": "A palette knife brush",
+   "src": [
+    14
+   ]
+  },
+  "pressure": {
+   "v": "yes",
+   "src": [
+    15
+   ]
+  },
+  "tilt": {
+   "v": "yes",
+   "src": [
+    15,
+    8
+   ]
+  },
+  "bristles": {
+   "v": "yes",
+   "src": [
+    8
+   ]
+  },
+  "brusheditor": {
+   "v": "yes",
+   "src": [
+    9
+   ]
+  },
+  "brushimport": {
+   "v": "unknown"
+  },
+  "smudge": {
+   "v": "yes",
+   "src": [
+    8,
+    13
+   ]
+  },
+  "smoothing": {
+   "v": "yes",
+   "src": [
+    11
+   ]
+  },
+  "layers": {
+   "v": "yes",
+   "src": [
+    10
+   ]
+  },
+  "infinite": {
+   "v": "unknown"
+  },
+  "vector": {
+   "v": "yes",
+   "note": "Vector layers for shapes and text",
+   "src": [
+    10,
+    13
+   ]
+  },
+  "guides": {
+   "v": "yes",
+   "note": "Grids, perspective, and 3D models to trace",
+   "src": [
+    12
+   ]
+  },
+  "selection": {
+   "v": "yes",
+   "note": "Also warp and liquify",
+   "src": [
+    11,
+    17
+   ]
+  },
+  "animation": {
+   "v": "unknown"
+  },
+  "blendmodes": {
+   "v": "yes",
+   "src": [
+    10
+   ]
+  },
+  "layermasks": {
+   "v": "yes",
+   "src": [
+    10
+   ]
+  },
+  "symmetry": {
+   "v": "yes",
+   "note": "Vertical, horizontal, quadrant, and radial",
+   "src": [
+    12
+   ]
+  },
+  "text": {
+   "v": "yes",
+   "src": [
+    13
+   ]
+  },
+  "photos": {
+   "v": "yes",
+   "src": [
+    4
+   ]
+  },
+  "filters": {
+   "v": "yes",
+   "note": "As effect and adjustment layers",
+   "src": [
+    10
+   ]
+  },
+  "undo": {
+   "v": "yes",
+   "note": "50 steps",
+   "src": [
+    15
+   ]
+  },
+  "timelapse": {
+   "v": "unknown"
+  },
+  "replay": {
+   "v": "unknown"
+  },
+  "deterministic": {
+   "v": "unknown"
+  },
+  "editablestrokes": {
+   "v": "unknown"
+  },
+  "psd": {
+   "v": "unknown"
+  },
+  "agentapi": {
+   "v": "unknown"
+  },
+  "plugins": {
+   "v": "unknown"
+  },
+  "cloudsync": {
+   "v": "unknown"
+  },
+  "multiplayer": {
+   "v": "unknown"
+  },
+  "gallery": {
+   "v": "no",
+   "note": "Its gallery lists only your own paintings",
+   "src": [
+    16
+   ]
+  },
+  "chat": {
+   "v": "unknown"
+  },
+  "contests": {
+   "v": "unknown"
+  },
+  "game": {
+   "v": "unknown"
+  },
+  "boardpost": {
+   "v": "no"
+  },
+  "tones": {
+   "v": "partial",
+   "note": "A halftone marker brush",
+   "src": [
+    14
+   ]
+  },
+  "masks": {
+   "v": "unknown"
+  }
+ },
+ "year": 2026,
+ "yearNote": "first commit November 4, 2026; the painting app was added November 9, 2026",
+ "era": "browser",
+ "oekaki": false,
+ "parents": [],
+ "story": "Joeflynn put Pigment on GitHub in November 2026 as a painting app that runs in the browser.[^3,4] Its brushes were rewritten for WebGPU that month, with bristles, wet paint that bleeds, and pigment-style mixing.[^5,8] It is a small project of 19 commits, with no license and a README left over from its starter template.[^1,2] The commits that added the app and its WebGPU brushes credit Claude as a co-author.[^4,5]",
+ "cites": {
+  "year": [
+   3,
+   4
+  ],
+  "maker": [
+   1
+  ],
+  "platforms": [
+   7,
+   8
+  ],
+  "price": [
+   7
+  ],
+  "tech": [
+   5,
+   8
+  ],
+  "traction": [
+   2
+  ],
+  "strengths": [
+   8
+  ],
+  "summary": [
+   2,
+   14
+  ]
+ },
+ "signals": {
+  "stars": 0,
+  "day": "2026-12-24"
+ },
+ "lastRelease": {
+  "date": "2026-11-20",
+  "what": "latest commit",
+  "src": [
+   6
+  ]
+ },
+ "orgs": [
+  "Joeflynn"
+ ],
+ "byKind": "people",
+ "tags": {
+  "platforms": [
+   "Web"
+  ],
+  "cost": "free",
+  "open": "no",
+  "license": "none stated",
+  "ai": "yes",
+  "aiSrc": [
+   4,
+   5
+  ],
+  "draw": true
+ },
+ "try": [
+  {
+   "url": "https://joeflynn.github.io/DigitalPaintingApp/",
+   "label": "Paint in your browser",
+   "kind": "browser",
+   "platform": "Web",
+   "price": "free",
+   "checked": "2026-12-24"
+  },
+  {
+   "url": "https://github.com/Joeflynn/DigitalPaintingApp",
+   "label": "Source code",
+   "kind": "source",
+   "platform": "Web",
+   "price": "free",
+   "checked": "2026-12-24"
+  }
+ ],
+ "shot": {
+  "file": "screens/pigment-app.webp",
+  "w": 1280,
+  "h": 800,
+  "alt": "The Pigment window: strokes of blue oil, watercolor, and dry yellow paint on a cream canvas, with a list of brush previews, a color wheel, and layers at right.",
+  "by": "Joeflynn",
+  "url": "https://joeflynn.github.io/DigitalPaintingApp/",
+  "site": "joeflynn.github.io",
+  "how": "captured",
+  "version": "December 24, 2026",
+  "read": "2026-12-24"
+ }
+}

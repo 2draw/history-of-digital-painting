@@ -1,0 +1,498 @@
+{
+ "id": "vectorcraft",
+ "name": "VectorCraft",
+ "maker": "Brandon Thomas and contributors (ArtCraft)",
+ "kind": "open-source project",
+ "status": "beta",
+ "url": "https://getartcraft.com/apps/vectorcraft",
+ "platforms": "macOS, Windows, Linux, and FreeBSD; a web build to host yourself",
+ "price": "Free",
+ "tech": "Rust, with an egui interface",
+ "summary": "An open-source vector drawing program written in Rust, laid out like Adobe Illustrator. It is still an alpha.",
+ "strengths": "Blends, repeats, perspective art, and effects stay editable after they are made.",
+ "traction": "12,738 GitHub stars",
+ "sources": [
+  {
+   "url": "https://github.com/storytold/vectorcraft",
+   "title": "VectorCraft (README)",
+   "by": "ArtCraft",
+   "site": "GitHub",
+   "read": "2026-12-24"
+  },
+  {
+   "url": "https://getartcraft.com/apps/vectorcraft",
+   "title": "VectorCraft: Vector illustration, reimagined in pure Rust.",
+   "by": "ArtCraft",
+   "site": "getartcraft.com",
+   "read": "2026-12-24"
+  },
+  {
+   "url": "https://gizmodo.com/someone-vibe-coded-a-free-knockoff-of-adobe-creative-suite-2000823322",
+   "title": "Someone Vibe Coded a Free Knockoff of Adobe Creative Suite",
+   "by": "Mike Pearl",
+   "site": "Gizmodo",
+   "date": "2026-10-07",
+   "read": "2026-12-24"
+  },
+  {
+   "url": "https://digitaltrends.com/computing/artcraft-free-adobe-clones-have-promise-but-are-they-ready/",
+   "title": "The Adobe clones are real, but so is the work left to finish them",
+   "by": "Paulo Vargas",
+   "site": "Digital Trends",
+   "date": "2026-10-10",
+   "read": "2026-12-24"
+  },
+  {
+   "url": "https://www.aljazeera.com/amp/news/2026/10/14/how-ai-apps-are-offering-free-substitutes-for-big-tech-software",
+   "title": "How AI apps are offering free substitutes for Big Tech software",
+   "by": "Edna Mohamed",
+   "site": "Al Jazeera",
+   "date": "2026-10-14",
+   "read": "2026-12-24"
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=49959605",
+   "title": "Comment by the maker on the Crafting Apps",
+   "by": "echelon",
+   "site": "Hacker News",
+   "date": "2026-10-05",
+   "read": "2026-12-24"
+  },
+  {
+   "url": "https://github.com/storytold/vectorcraft/commit/fa1689bfd84558e95d11f598815cfe7e364b0333",
+   "title": "initial commit",
+   "by": "storytold/vectorcraft",
+   "site": "GitHub",
+   "date": "2026-09-30",
+   "read": "2026-12-24"
+  },
+  {
+   "url": "https://github.com/storytold/vectorcraft/releases/tag/v0.1.0",
+   "title": "VectorCraft release v0.1.0",
+   "by": "ArtCraft",
+   "site": "GitHub",
+   "date": "2026-10-02",
+   "read": "2026-12-24"
+  },
+  {
+   "url": "https://github.com/storytold/vectorcraft/releases/tag/v0.27.0",
+   "title": "VectorCraft release v0.27.0",
+   "by": "ArtCraft",
+   "site": "GitHub",
+   "date": "2026-12-21",
+   "read": "2026-12-24"
+  },
+  {
+   "url": "https://github.com/storytold/vectorcraft/commit/bea0c16636497a455bc481a46460ee1b5cbfe72a",
+   "title": "M0.7/M0.8: egui UI (Illustrator layout), control channel, desktop app (commit)",
+   "by": "storytold/vectorcraft",
+   "site": "GitHub",
+   "date": "2026-09-30",
+   "read": "2026-12-24"
+  },
+  {
+   "url": "https://raw.githubusercontent.com/storytold/vectorcraft/main/docs/target-app-parity.md",
+   "title": "Parity with Adobe Illustrator",
+   "by": "ArtCraft",
+   "site": "GitHub",
+   "read": "2026-12-24"
+  }
+ ],
+ "year": 2026,
+ "yearNote": "first commit September 30, 2026; version 0.1.0 released October 2, 2026",
+ "era": "vector",
+ "parents": [
+  {
+   "id": "illustrator",
+   "rel": "remake of"
+  }
+ ],
+ "story": "VectorCraft is an open-source vector drawing program in Rust, first released by ArtCraft in October 2026.[^1,8] Gizmodo reported that its maker, Brandon Thomas, recreated Illustrator and six other Adobe programs using Claude Opus 5.5, and early commits credit Claude as a co-author.[^3,10] The project measures itself against Illustrator feature by feature.[^11] The maker called the apps very early alphas in October 2026,[^6] and in December the project still rated VectorCraft an alpha, about 70% ready for real work by its own estimate.[^1]",
+ "cites": {
+  "year": [
+   7,
+   8
+  ],
+  "maker": [
+   3,
+   5
+  ],
+  "platforms": [
+   1,
+   2
+  ],
+  "price": [
+   2,
+   4
+  ],
+  "tech": [
+   1
+  ],
+  "traction": [
+   1
+  ],
+  "strengths": [
+   1,
+   2
+  ],
+  "summary": [
+   1,
+   10
+  ],
+  "parents": [
+   [
+    3,
+    11
+   ]
+  ]
+ },
+ "lastRelease": {
+  "date": "2026-12-21",
+  "what": "version 0.27.0",
+  "src": [
+   9
+  ]
+ },
+ "orgs": [
+  "ArtCraft"
+ ],
+ "byKind": "company",
+ "tags": {
+  "platforms": [
+   "Mac",
+   "Windows",
+   "Linux"
+  ],
+  "cost": "free",
+  "open": "yes",
+  "license": "MIT or Apache 2.0",
+  "draw": true,
+  "ai": "yes",
+  "aiSrc": [
+   3,
+   4,
+   10
+  ]
+ },
+ "try": [
+  {
+   "url": "https://getartcraft.com/apps/vectorcraft",
+   "label": "Download from ArtCraft",
+   "kind": "download",
+   "platform": "Mac, Windows, and Linux",
+   "price": "free",
+   "checked": "2026-12-24"
+  },
+  {
+   "url": "https://github.com/storytold/vectorcraft",
+   "label": "Source code",
+   "kind": "source",
+   "platform": "Mac, Windows, and Linux",
+   "price": "free",
+   "checked": "2026-12-24"
+  }
+ ],
+ "lastChecked": "2026-12-24",
+ "features": {
+  "browser": {
+   "v": "partial",
+   "note": "Web build to host yourself",
+   "src": [
+    1,
+    2
+   ]
+  },
+  "ipad": {
+   "v": "unknown"
+  },
+  "iphone": {
+   "v": "unknown"
+  },
+  "android": {
+   "v": "unknown"
+  },
+  "desktop": {
+   "v": "yes",
+   "src": [
+    1,
+    2
+   ]
+  },
+  "offline": {
+   "v": "unknown"
+  },
+  "gpu": {
+   "v": "unknown"
+  },
+  "free": {
+   "v": "yes",
+   "src": [
+    2,
+    4
+   ]
+  },
+  "once": {
+   "v": "unknown"
+  },
+  "subscription": {
+   "v": "no",
+   "note": "No subscription needed",
+   "src": [
+    4
+   ]
+  },
+  "opensource": {
+   "v": "yes",
+   "note": "MIT or Apache 2.0",
+   "src": [
+    1
+   ]
+  },
+  "noaitraining": {
+   "v": "unknown"
+  },
+  "aifeatures": {
+   "v": "no",
+   "note": "Listed as missing",
+   "src": [
+    1
+   ]
+  },
+  "noaccount": {
+   "v": "unknown"
+  },
+  "pigment": {
+   "v": "unknown"
+  },
+  "wetblend": {
+   "v": "unknown"
+  },
+  "watercolor": {
+   "v": "unknown"
+  },
+  "impasto": {
+   "v": "unknown"
+  },
+  "drying": {
+   "v": "unknown"
+  },
+  "ground": {
+   "v": "unknown"
+  },
+  "palette": {
+   "v": "unknown"
+  },
+  "knife": {
+   "v": "unknown"
+  },
+  "pressure": {
+   "v": "yes",
+   "src": [
+    1
+   ]
+  },
+  "tilt": {
+   "v": "unknown"
+  },
+  "bristles": {
+   "v": "partial",
+   "note": "Bristle brush, with gaps",
+   "src": [
+    11
+   ]
+  },
+  "brusheditor": {
+   "v": "yes",
+   "note": "Brush Options",
+   "src": [
+    11
+   ]
+  },
+  "brushimport": {
+   "v": "unknown"
+  },
+  "smudge": {
+   "v": "unknown"
+  },
+  "smoothing": {
+   "v": "partial",
+   "note": "Smooth tool",
+   "src": [
+    11
+   ]
+  },
+  "layers": {
+   "v": "yes",
+   "src": [
+    1
+   ]
+  },
+  "infinite": {
+   "v": "unknown"
+  },
+  "vector": {
+   "v": "yes",
+   "src": [
+    1,
+    2
+   ]
+  },
+  "guides": {
+   "v": "yes",
+   "note": "Perspective grid and Smart Guides",
+   "src": [
+    1
+   ]
+  },
+  "selection": {
+   "v": "yes",
+   "src": [
+    1,
+    2
+   ]
+  },
+  "animation": {
+   "v": "unknown"
+  },
+  "blendmodes": {
+   "v": "yes",
+   "src": [
+    11
+   ]
+  },
+  "layermasks": {
+   "v": "yes",
+   "note": "Clipping masks",
+   "src": [
+    1
+   ]
+  },
+  "symmetry": {
+   "v": "partial",
+   "note": "Live radial and mirror repeats",
+   "src": [
+    1,
+    2
+   ]
+  },
+  "text": {
+   "v": "yes",
+   "src": [
+    1
+   ]
+  },
+  "photos": {
+   "v": "yes",
+   "src": [
+    1
+   ]
+  },
+  "filters": {
+   "v": "yes",
+   "note": "57 raster filters",
+   "src": [
+    1
+   ]
+  },
+  "undo": {
+   "v": "yes",
+   "note": "Unlimited",
+   "src": [
+    1,
+    2
+   ]
+  },
+  "timelapse": {
+   "v": "unknown"
+  },
+  "replay": {
+   "v": "unknown"
+  },
+  "deterministic": {
+   "v": "unknown"
+  },
+  "editablestrokes": {
+   "v": "yes",
+   "note": "Vector paths",
+   "src": [
+    1,
+    2
+   ]
+  },
+  "psd": {
+   "v": "partial",
+   "note": "Opens with layers; limits on export",
+   "src": [
+    1
+   ]
+  },
+  "agentapi": {
+   "v": "yes",
+   "note": "Command line and MCP server",
+   "src": [
+    1,
+    2
+   ]
+  },
+  "plugins": {
+   "v": "partial",
+   "note": "Early; rated about 30% done",
+   "src": [
+    11
+   ]
+  },
+  "cloudsync": {
+   "v": "unknown"
+  },
+  "multiplayer": {
+   "v": "unknown"
+  },
+  "gallery": {
+   "v": "unknown"
+  },
+  "chat": {
+   "v": "unknown"
+  },
+  "contests": {
+   "v": "unknown"
+  },
+  "game": {
+   "v": "unknown"
+  },
+  "boardpost": {
+   "v": "unknown"
+  },
+  "tones": {
+   "v": "unknown"
+  },
+  "masks": {
+   "v": "unknown"
+  }
+ },
+ "oekaki": false,
+ "icon": {
+  "file": "icons/vectorcraft.webp",
+  "url": "https://github.com/storytold/vectorcraft/blob/main/assets/app-icon/hicolor/256x256/apps/ai.storyteller.vectorcraft.png",
+  "title": "Icon",
+  "by": "ArtCraft",
+  "site": "GitHub",
+  "read": "2026-12-24",
+  "note": "From GitHub"
+ },
+ "signals": {
+  "stars": 12738,
+  "day": "2026-12-24"
+ },
+ "shot": {
+  "file": "screens/vectorcraft.webp",
+  "w": 1280,
+  "h": 800,
+  "alt": "The VectorCraft window: a neon poster of a striped sun over purple mountains and a pink grid, its title selected, with tools at left and property panels at right.",
+  "by": "ArtCraft",
+  "url": "https://github.com/storytold/vectorcraft",
+  "site": "GitHub",
+  "version": "2026",
+  "how": "developer",
+  "read": "2026-12-24"
+ }
+}

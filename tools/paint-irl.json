@@ -1,0 +1,437 @@
+{
+ "id": "paint-irl",
+ "name": "PaintIRL",
+ "maker": "Lingdong Huang (LingDong-)",
+ "kind": "app",
+ "status": "released",
+ "url": "https://paint-irl.netlify.app/",
+ "platforms": "macOS, and browsers with WebGPU",
+ "price": "Free",
+ "tech": "Swift and Metal on the Mac; JavaScript and WebGPU in the browser",
+ "summary": "A thick-paint simulator for oil, acrylic, and gouache, laid out as a desk with tubes, a palette, brushes, a palette knife, and a pencil.",
+ "strengths": "Bristles, tubes, and palette behave like real ones, and other programs can drive the brush over OSC.",
+ "traction": "41 GitHub stars",
+ "sources": [
+  {
+   "url": "https://github.com/LingDong-/paint-irl/commit/b099b4c159a9d7875cd8c5f25bc6735de2d199a2",
+   "title": "first commit",
+   "by": "LingDong-",
+   "site": "GitHub",
+   "date": "2026-10-29",
+   "read": "2026-12-24"
+  },
+  {
+   "url": "https://github.com/LingDong-/paint-irl",
+   "title": "paint-irl (README)",
+   "by": "LingDong-",
+   "site": "GitHub",
+   "read": "2026-12-24"
+  },
+  {
+   "url": "https://github.com/LingDong-/paint-irl/blob/main/mac/README.md",
+   "title": "PaintIRL (mac/README.md)",
+   "by": "LingDong-",
+   "site": "GitHub",
+   "read": "2026-12-24"
+  },
+  {
+   "url": "https://github.com/LingDong-/paint-irl/blob/main/web/README.md",
+   "title": "PaintIRL (WebGPU) (web/README.md)",
+   "by": "LingDong-",
+   "site": "GitHub",
+   "read": "2026-12-24"
+  },
+  {
+   "url": "https://github.com/LingDong-/paint-irl/releases/tag/v0.0.1",
+   "title": "First Binary Release (v0.0.1)",
+   "by": "LingDong-",
+   "site": "GitHub",
+   "date": "2026-10-29",
+   "read": "2026-12-24"
+  },
+  {
+   "url": "https://github.com/LingDong-/paint-irl/blob/main/mac/osc.swift",
+   "title": "osc.swift",
+   "by": "LingDong-",
+   "site": "GitHub",
+   "read": "2026-12-24"
+  },
+  {
+   "url": "https://github.com/LingDong-/paint-irl/commit/d75abe684d439ade3c7f29cbb9d4df4a26740fe4",
+   "title": "fix rigger, new painting (commit)",
+   "by": "LingDong-",
+   "site": "GitHub",
+   "date": "2026-10-31",
+   "read": "2026-12-24"
+  },
+  {
+   "url": "https://paint-irl.netlify.app/",
+   "title": "PaintIRL",
+   "by": "LingDong-",
+   "site": "paint-irl.netlify.app",
+   "read": "2026-12-24"
+  },
+  {
+   "url": "https://github.com/LingDong-",
+   "title": "LingDong- (Lingdong Huang)",
+   "by": "LingDong-",
+   "site": "GitHub",
+   "read": "2026-12-24"
+  }
+ ],
+ "lastChecked": "2026-12-24",
+ "features": {
+  "browser": {
+   "v": "yes",
+   "note": "Needs WebGPU and a fast computer",
+   "src": [
+    5,
+    4
+   ]
+  },
+  "ipad": {
+   "v": "unknown"
+  },
+  "iphone": {
+   "v": "unknown"
+  },
+  "android": {
+   "v": "unknown"
+  },
+  "desktop": {
+   "v": "yes",
+   "note": "macOS",
+   "src": [
+    3
+   ]
+  },
+  "offline": {
+   "v": "unknown"
+  },
+  "gpu": {
+   "v": "yes",
+   "note": "Metal on the Mac, WebGPU in the browser",
+   "src": [
+    3,
+    4
+   ]
+  },
+  "free": {
+   "v": "yes",
+   "note": "Free download and web version",
+   "src": [
+    5
+   ]
+  },
+  "once": {
+   "v": "unknown"
+  },
+  "subscription": {
+   "v": "unknown"
+  },
+  "opensource": {
+   "v": "no",
+   "note": "Source is public, but no license is stated",
+   "src": [
+    2
+   ]
+  },
+  "noaitraining": {
+   "v": "unknown"
+  },
+  "aifeatures": {
+   "v": "unknown"
+  },
+  "noaccount": {
+   "v": "unknown"
+  },
+  "pigment": {
+   "v": "yes",
+   "note": "16 paint channels, Kubelka-Munk color",
+   "src": [
+    3
+   ]
+  },
+  "wetblend": {
+   "v": "yes",
+   "src": [
+    3
+   ]
+  },
+  "watercolor": {
+   "v": "unknown"
+  },
+  "impasto": {
+   "v": "yes",
+   "src": [
+    3
+   ]
+  },
+  "drying": {
+   "v": "yes",
+   "note": "A dry step of chosen length, with a preview",
+   "src": [
+    3
+   ]
+  },
+  "ground": {
+   "v": "yes",
+   "note": "Cotton, linen, or gessoed panel; the pencil catches the weave",
+   "src": [
+    3
+   ]
+  },
+  "palette": {
+   "v": "yes",
+   "src": [
+    3
+   ]
+  },
+  "knife": {
+   "v": "yes",
+   "note": "Mixes piles and scrapes the palette",
+   "src": [
+    3
+   ]
+  },
+  "pressure": {
+   "v": "yes",
+   "src": [
+    3,
+    4
+   ]
+  },
+  "tilt": {
+   "v": "yes",
+   "note": "Tilt and rotation",
+   "src": [
+    3,
+    4
+   ]
+  },
+  "bristles": {
+   "v": "yes",
+   "note": "A few hundred tufts per brush",
+   "src": [
+    3
+   ]
+  },
+  "brusheditor": {
+   "v": "partial",
+   "note": "Custom brushes can be sent from another program",
+   "src": [
+    6
+   ]
+  },
+  "brushimport": {
+   "v": "unknown"
+  },
+  "smudge": {
+   "v": "unknown"
+  },
+  "smoothing": {
+   "v": "unknown"
+  },
+  "layers": {
+   "v": "unknown"
+  },
+  "infinite": {
+   "v": "unknown"
+  },
+  "vector": {
+   "v": "unknown"
+  },
+  "guides": {
+   "v": "unknown"
+  },
+  "selection": {
+   "v": "unknown"
+  },
+  "animation": {
+   "v": "unknown"
+  },
+  "blendmodes": {
+   "v": "unknown"
+  },
+  "layermasks": {
+   "v": "unknown"
+  },
+  "symmetry": {
+   "v": "unknown"
+  },
+  "text": {
+   "v": "unknown"
+  },
+  "photos": {
+   "v": "unknown"
+  },
+  "filters": {
+   "v": "unknown"
+  },
+  "undo": {
+   "v": "yes",
+   "src": [
+    3
+   ]
+  },
+  "timelapse": {
+   "v": "unknown"
+  },
+  "replay": {
+   "v": "yes",
+   "note": "Replays the painting from its history",
+   "src": [
+    3
+   ]
+  },
+  "deterministic": {
+   "v": "unknown"
+  },
+  "editablestrokes": {
+   "v": "partial",
+   "note": "Files keep the full history of operations",
+   "src": [
+    3
+   ]
+  },
+  "psd": {
+   "v": "unknown"
+  },
+  "agentapi": {
+   "v": "yes",
+   "note": "OSC commands from other programs, Mac version",
+   "src": [
+    6
+   ]
+  },
+  "plugins": {
+   "v": "unknown"
+  },
+  "cloudsync": {
+   "v": "unknown"
+  },
+  "multiplayer": {
+   "v": "unknown"
+  },
+  "gallery": {
+   "v": "unknown"
+  },
+  "chat": {
+   "v": "unknown"
+  },
+  "contests": {
+   "v": "unknown"
+  },
+  "game": {
+   "v": "unknown"
+  },
+  "boardpost": {
+   "v": "unknown"
+  },
+  "tones": {
+   "v": "unknown"
+  },
+  "masks": {
+   "v": "unknown"
+  }
+ },
+ "year": 2026,
+ "yearNote": "first commit October 29, 2026",
+ "era": "browser",
+ "oekaki": false,
+ "parents": [],
+ "story": "PaintIRL appeared on GitHub in October 2026 as a Mac program, with a nearly identical version that runs in the browser.[^1,5] It models a painter's desk: paint is squeezed from tubes, mixed on a palette, and carried to the canvas by brushes made of a few hundred simulated tufts.[^3] Its README describes the program as mostly vibe-coded.[^2] A later update let other programs control the brush.[^2,6]",
+ "cites": {
+  "year": [
+   1
+  ],
+  "maker": [
+   9
+  ],
+  "platforms": [
+   2,
+   5
+  ],
+  "price": [
+   5
+  ],
+  "tech": [
+   3,
+   4
+  ],
+  "summary": [
+   3
+  ],
+  "strengths": [
+   3,
+   6
+  ]
+ },
+ "signals": {
+  "stars": 41,
+  "day": "2026-12-24"
+ },
+ "lastRelease": {
+  "date": "2026-10-31",
+  "what": "last change to its code",
+  "src": [
+   7
+  ]
+ },
+ "orgs": [
+  "Lingdong Huang"
+ ],
+ "byKind": "people",
+ "tags": {
+  "platforms": [
+   "Web",
+   "Mac"
+  ],
+  "cost": "free",
+  "open": "no",
+  "license": "No license stated in the repository",
+  "draw": true,
+  "ai": "yes",
+  "aiSrc": [
+   2
+  ]
+ },
+ "try": [
+  {
+   "url": "https://paint-irl.netlify.app/",
+   "label": "Open in your browser",
+   "kind": "browser",
+   "platform": "Web",
+   "price": "free",
+   "checked": "2026-12-24"
+  },
+  {
+   "url": "https://github.com/LingDong-/paint-irl/releases",
+   "label": "Download for Mac",
+   "kind": "download",
+   "platform": "Mac",
+   "price": "free",
+   "checked": "2026-12-24"
+  },
+  {
+   "url": "https://github.com/LingDong-/paint-irl",
+   "label": "Source code",
+   "kind": "source",
+   "platform": "Web and Mac",
+   "price": "free",
+   "checked": "2026-12-24"
+  }
+ ],
+ "shot": {
+  "file": "screens/paint-irl.webp",
+  "w": 1280,
+  "h": 800,
+  "alt": "The PaintIRL desk: bands of blue, orange, yellow, and red oil paint on a canvas, a palette with squeezed paint, a row of brushes, and a box of paint tubes.",
+  "by": "Lingdong Huang",
+  "url": "https://paint-irl.netlify.app/",
+  "site": "paint-irl.netlify.app",
+  "how": "captured",
+  "version": "December 24, 2026",
+  "read": "2026-12-24"
+ }
+}

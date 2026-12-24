@@ -1,0 +1,447 @@
+{
+ "id": "pikado",
+ "name": "Pikado",
+ "maker": "koneb71",
+ "kind": "web-app",
+ "status": "released",
+ "url": "https://pikado.koneb.me",
+ "platforms": "Web; also macOS, Windows, and Linux",
+ "price": "Free",
+ "tech": "JavaScript with Canvas2D, WebGL2, and WebGPU; Electron for the desktop app",
+ "summary": "A free, open-source image editor that runs in the browser, in the spirit of Photopea and Photoshop.",
+ "strengths": "Pictures stay in the browser, with no account and no upload, and it works offline.",
+ "traction": "18 GitHub stars",
+ "sources": [
+  {
+   "url": "https://github.com/koneb71/pikado",
+   "title": "Pikado (README)",
+   "by": "koneb71",
+   "site": "GitHub",
+   "read": "2026-12-24"
+  },
+  {
+   "url": "https://pikado.koneb.me",
+   "title": "Pikado",
+   "by": "koneb71",
+   "site": "pikado.koneb.me",
+   "read": "2026-12-24"
+  },
+  {
+   "url": "https://github.com/koneb71/pikado/commit/48b94c26e1f908ffee5c294ce6cc26d48a294c02",
+   "title": "Pikado: browser-based layered image editor (first commit)",
+   "by": "koneb71",
+   "site": "GitHub",
+   "date": "2026-07-30",
+   "read": "2026-12-24"
+  },
+  {
+   "url": "https://github.com/koneb71/pikado/releases/tag/v1.0.0",
+   "title": "Pikado release v1.0.0",
+   "by": "koneb71",
+   "site": "GitHub",
+   "date": "2026-11-19",
+   "read": "2026-12-24"
+  },
+  {
+   "url": "https://github.com/koneb71/pikado/blob/main/ARCHITECTURE.md",
+   "title": "Pikado architecture (ARCHITECTURE.md)",
+   "by": "koneb71",
+   "site": "GitHub",
+   "read": "2026-12-24"
+  },
+  {
+   "url": "https://github.com/koneb71/pikado/blob/main/src/paint/brush-engine.js",
+   "title": "Pikado brush engine (source file)",
+   "by": "koneb71",
+   "site": "GitHub",
+   "read": "2026-12-24"
+  }
+ ],
+ "year": 2026,
+ "yearNote": "first commit July 30, 2026; version 1.0.0 released November 19, 2026",
+ "era": "browser",
+ "parents": [
+  {
+   "id": "photoshop",
+   "rel": "inspired by"
+  },
+  {
+   "name": "Photopea",
+   "rel": "inspired by"
+  }
+ ],
+ "story": "Pikado is a free image editor by koneb71 that runs in the browser, and its code was first published on July 30, 2026.[^1,3] Its README describes it as an editor in the spirit of Photopea and Photoshop.[^1] It keeps pictures in the browser and sends part of one out only if a person sets up Generative Fill with their own key.[^1] Its commits credit Claude as a co-author, starting with the first one.[^3]",
+ "cites": {
+  "year": [
+   3
+  ],
+  "maker": [
+   1
+  ],
+  "platforms": [
+   1
+  ],
+  "price": [
+   1
+  ],
+  "tech": [
+   1
+  ],
+  "traction": [
+   1
+  ],
+  "strengths": [
+   1
+  ],
+  "summary": [
+   1
+  ],
+  "parents": [
+   [
+    1
+   ],
+   [
+    1
+   ]
+  ]
+ },
+ "lastRelease": {
+  "date": "2026-11-19",
+  "what": "version 1.0.0",
+  "src": [
+   4
+  ]
+ },
+ "orgs": [
+  "koneb71"
+ ],
+ "byKind": "people",
+ "tags": {
+  "platforms": [
+   "Web",
+   "Mac",
+   "Windows",
+   "Linux"
+  ],
+  "cost": "free",
+  "open": "yes",
+  "license": "MIT",
+  "draw": true,
+  "ai": "yes",
+  "aiSrc": [
+   3
+  ]
+ },
+ "try": [
+  {
+   "url": "https://pikado.koneb.me",
+   "label": "Open Pikado",
+   "kind": "browser",
+   "platform": "Web",
+   "price": "free",
+   "checked": "2026-12-24"
+  },
+  {
+   "url": "https://github.com/koneb71/pikado/releases/latest",
+   "label": "Desktop app",
+   "kind": "download",
+   "platform": "Mac, Windows, and Linux",
+   "price": "free",
+   "checked": "2026-12-24"
+  },
+  {
+   "url": "https://github.com/koneb71/pikado",
+   "label": "Source code",
+   "kind": "source",
+   "platform": "Web",
+   "price": "free",
+   "checked": "2026-12-24"
+  }
+ ],
+ "lastChecked": "2026-12-24",
+ "features": {
+  "browser": {
+   "v": "yes",
+   "src": [
+    1
+   ]
+  },
+  "ipad": {
+   "v": "unknown"
+  },
+  "iphone": {
+   "v": "unknown"
+  },
+  "android": {
+   "v": "unknown"
+  },
+  "desktop": {
+   "v": "yes",
+   "src": [
+    1
+   ]
+  },
+  "offline": {
+   "v": "yes",
+   "src": [
+    1
+   ]
+  },
+  "gpu": {
+   "v": "partial",
+   "note": "Blend modes, effects, and filters; WebGPU or WebGL2",
+   "src": [
+    1
+   ]
+  },
+  "free": {
+   "v": "yes",
+   "src": [
+    1
+   ]
+  },
+  "once": {
+   "v": "unknown"
+  },
+  "subscription": {
+   "v": "unknown"
+  },
+  "opensource": {
+   "v": "yes",
+   "note": "MIT",
+   "src": [
+    1
+   ]
+  },
+  "noaitraining": {
+   "v": "unknown"
+  },
+  "aifeatures": {
+   "v": "partial",
+   "note": "Generative Fill with your own OpenAI or Gemini key",
+   "src": [
+    1
+   ]
+  },
+  "noaccount": {
+   "v": "yes",
+   "src": [
+    1
+   ]
+  },
+  "pigment": {
+   "v": "unknown"
+  },
+  "wetblend": {
+   "v": "partial",
+   "note": "Mixer brush",
+   "src": [
+    5
+   ]
+  },
+  "watercolor": {
+   "v": "unknown"
+  },
+  "impasto": {
+   "v": "unknown"
+  },
+  "drying": {
+   "v": "unknown"
+  },
+  "ground": {
+   "v": "unknown"
+  },
+  "palette": {
+   "v": "unknown"
+  },
+  "knife": {
+   "v": "unknown"
+  },
+  "pressure": {
+   "v": "yes",
+   "src": [
+    6
+   ]
+  },
+  "tilt": {
+   "v": "unknown"
+  },
+  "bristles": {
+   "v": "unknown"
+  },
+  "brusheditor": {
+   "v": "unknown"
+  },
+  "brushimport": {
+   "v": "unknown"
+  },
+  "smudge": {
+   "v": "yes",
+   "src": [
+    5
+   ]
+  },
+  "smoothing": {
+   "v": "yes",
+   "src": [
+    6
+   ]
+  },
+  "layers": {
+   "v": "yes",
+   "src": [
+    1
+   ]
+  },
+  "infinite": {
+   "v": "unknown"
+  },
+  "vector": {
+   "v": "yes",
+   "src": [
+    1
+   ]
+  },
+  "guides": {
+   "v": "yes",
+   "src": [
+    1,
+    5
+   ]
+  },
+  "selection": {
+   "v": "yes",
+   "src": [
+    1
+   ]
+  },
+  "animation": {
+   "v": "yes",
+   "note": "Layer visibility and opacity, not position",
+   "src": [
+    1
+   ]
+  },
+  "blendmodes": {
+   "v": "yes",
+   "src": [
+    1
+   ]
+  },
+  "layermasks": {
+   "v": "yes",
+   "src": [
+    1
+   ]
+  },
+  "symmetry": {
+   "v": "unknown"
+  },
+  "text": {
+   "v": "yes",
+   "src": [
+    1
+   ]
+  },
+  "photos": {
+   "v": "yes",
+   "src": [
+    1
+   ]
+  },
+  "filters": {
+   "v": "yes",
+   "src": [
+    1
+   ]
+  },
+  "undo": {
+   "v": "yes",
+   "src": [
+    1
+   ]
+  },
+  "timelapse": {
+   "v": "unknown"
+  },
+  "replay": {
+   "v": "unknown"
+  },
+  "deterministic": {
+   "v": "unknown"
+  },
+  "editablestrokes": {
+   "v": "unknown"
+  },
+  "psd": {
+   "v": "yes",
+   "note": "Not tested in Photoshop itself",
+   "src": [
+    1
+   ]
+  },
+  "agentapi": {
+   "v": "unknown"
+  },
+  "plugins": {
+   "v": "unknown"
+  },
+  "cloudsync": {
+   "v": "no",
+   "note": "No server",
+   "src": [
+    1
+   ]
+  },
+  "multiplayer": {
+   "v": "unknown"
+  },
+  "gallery": {
+   "v": "unknown"
+  },
+  "chat": {
+   "v": "unknown"
+  },
+  "contests": {
+   "v": "unknown"
+  },
+  "game": {
+   "v": "unknown"
+  },
+  "boardpost": {
+   "v": "unknown"
+  },
+  "tones": {
+   "v": "unknown"
+  },
+  "masks": {
+   "v": "unknown"
+  }
+ },
+ "oekaki": false,
+ "icon": {
+  "file": "icons/pikado.webp",
+  "url": "https://github.com/koneb71/pikado/blob/main/public/icon-512.png",
+  "title": "Icon",
+  "by": "koneb71",
+  "site": "GitHub",
+  "read": "2026-12-24",
+  "note": "From GitHub"
+ },
+ "signals": {
+  "stars": 18,
+  "day": "2026-12-24"
+ },
+ "shot": {
+  "file": "screens/pikado.webp",
+  "w": 1280,
+  "h": 800,
+  "alt": "The Pikado window: thick blue, orange, yellow, and green brush strokes on a white canvas, with tools at left and layers, color, and size panels at right.",
+  "by": "koneb71",
+  "url": "https://pikado.koneb.me/",
+  "site": "pikado.koneb.me",
+  "how": "captured",
+  "version": "December 24, 2026",
+  "read": "2026-12-24"
+ }
+}

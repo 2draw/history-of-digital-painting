@@ -1,0 +1,599 @@
+{
+ "id": "reveriepaint",
+ "name": "ReveriePaint",
+ "maker": "LanRhyme and contributors",
+ "kind": "app",
+ "status": "released",
+ "url": "https://reveriepaint.lanrhyme.top/",
+ "platforms": "Android",
+ "price": "Free",
+ "tech": "Kotlin and Jetpack Compose over Krita's C++ engine",
+ "summary": "A free Android painting app that runs Krita's brush engine under an interface made for touch. It is made for people who paint and make comics on an Android tablet.",
+ "strengths": "It brings Krita's brushes and layers to Android with touch controls, shared canvases, and animation.",
+ "traction": "557 GitHub stars",
+ "sources": [
+  {
+   "url": "https://github.com/LanRhyme/ReveriePaint",
+   "title": "ReveriePaint",
+   "by": "LanRhyme",
+   "site": "GitHub",
+   "read": "2026-12-24"
+  },
+  {
+   "url": "https://reveriepaint.lanrhyme.top/docs/en/",
+   "title": "ReveriePaint User Guide",
+   "by": "LanRhyme",
+   "site": "reveriepaint.lanrhyme.top",
+   "read": "2026-12-24"
+  },
+  {
+   "url": "https://github.com/LanRhyme/ReveriePaint/commit/33c675ba5e357471780af870ec79a81c2663611d",
+   "title": "ReveriePaint native Android MVP (first commit, in Chinese)",
+   "by": "LanRhyme",
+   "site": "GitHub",
+   "date": "2026-08-11",
+   "read": "2026-12-24"
+  },
+  {
+   "url": "https://github.com/LanRhyme/ReveriePaint/releases/tag/v1.0.0-Preview1",
+   "title": "ReveriePaint release v1.0.0-Preview1",
+   "by": "LanRhyme",
+   "site": "GitHub",
+   "date": "2026-08-20",
+   "read": "2026-12-24"
+  },
+  {
+   "url": "https://github.com/LanRhyme/ReveriePaint/releases/tag/v1.17.0",
+   "title": "ReveriePaint release v1.17.0",
+   "by": "LanRhyme",
+   "site": "GitHub",
+   "date": "2026-12-24",
+   "read": "2026-12-24"
+  },
+  {
+   "url": "https://github.com/LanRhyme/ReveriePaint/pull/353",
+   "title": "Studio workspace for tablets (pull request, in Chinese)",
+   "by": "LanRhyme",
+   "site": "GitHub",
+   "date": "2026-12-22",
+   "read": "2026-12-24"
+  },
+  {
+   "url": "https://github.com/LanRhyme/ReveriePaint/pull/340",
+   "title": "Pigment mixing, wet watercolor, and a floating palette (pull request, in Chinese)",
+   "by": "LanRhyme",
+   "site": "GitHub",
+   "date": "2026-12-19",
+   "read": "2026-12-24"
+  },
+  {
+   "url": "https://github.com/LanRhyme/ReveriePaint/releases/tag/v1.15.0",
+   "title": "ReveriePaint release v1.15.0",
+   "by": "LanRhyme",
+   "site": "GitHub",
+   "date": "2026-12-20",
+   "read": "2026-12-24"
+  },
+  {
+   "url": "https://github.com/LanRhyme/ReveriePaint/releases/tag/v1.16.0",
+   "title": "ReveriePaint release v1.16.0",
+   "by": "LanRhyme",
+   "site": "GitHub",
+   "date": "2026-12-22",
+   "read": "2026-12-24"
+  },
+  {
+   "url": "https://reveriepaint.lanrhyme.top/docs/en/guide/brush-studio",
+   "title": "Brush Studio, Engines & Krita Import",
+   "by": "LanRhyme",
+   "site": "reveriepaint.lanrhyme.top",
+   "read": "2026-12-24"
+  },
+  {
+   "url": "https://reveriepaint.lanrhyme.top/docs/en/guide/shapes-guides",
+   "title": "Shapes, Perspective, Text & Comic Panels",
+   "by": "LanRhyme",
+   "site": "reveriepaint.lanrhyme.top",
+   "read": "2026-12-24"
+  },
+  {
+   "url": "https://reveriepaint.lanrhyme.top/docs/en/guide/collab",
+   "title": "Multiplayer Collab (Beta)",
+   "by": "LanRhyme",
+   "site": "reveriepaint.lanrhyme.top",
+   "read": "2026-12-24"
+  },
+  {
+   "url": "https://reveriepaint.lanrhyme.top/docs/en/guide/project",
+   "title": "Projects, Gallery & WebDAV Backup",
+   "by": "LanRhyme",
+   "site": "reveriepaint.lanrhyme.top",
+   "read": "2026-12-24"
+  },
+  {
+   "url": "https://reveriepaint.lanrhyme.top/docs/en/guide/export",
+   "title": "Export & Timelapse",
+   "by": "LanRhyme",
+   "site": "reveriepaint.lanrhyme.top",
+   "read": "2026-12-24"
+  },
+  {
+   "url": "https://reveriepaint.lanrhyme.top/docs/en/guide/filters",
+   "title": "35+ Filters & Line-Art Extraction",
+   "by": "LanRhyme",
+   "site": "reveriepaint.lanrhyme.top",
+   "read": "2026-12-24"
+  },
+  {
+   "url": "https://reveriepaint.lanrhyme.top/docs/en/guide/selection-transform",
+   "title": "Marching-Ants Selection & Liquify",
+   "by": "LanRhyme",
+   "site": "reveriepaint.lanrhyme.top",
+   "read": "2026-12-24"
+  },
+  {
+   "url": "https://reveriepaint.lanrhyme.top/docs/en/guide/stylus",
+   "title": "Multi-Brand Styluses & Pressure Acoustics",
+   "by": "LanRhyme",
+   "site": "reveriepaint.lanrhyme.top",
+   "read": "2026-12-24"
+  },
+  {
+   "url": "https://reveriepaint.lanrhyme.top/docs/en/guide/gestures",
+   "title": "Touch Gestures & Shortcuts",
+   "by": "LanRhyme",
+   "site": "reveriepaint.lanrhyme.top",
+   "read": "2026-12-24"
+  }
+ ],
+ "lastChecked": "2026-12-24",
+ "features": {
+  "browser": {
+   "v": "no",
+   "note": "Android app"
+  },
+  "ipad": {
+   "v": "no",
+   "note": "Android app"
+  },
+  "iphone": {
+   "v": "no",
+   "note": "Android app"
+  },
+  "android": {
+   "v": "yes",
+   "note": "Made for tablets",
+   "src": [
+    1,
+    2
+   ]
+  },
+  "desktop": {
+   "v": "no",
+   "note": "A desktop version is planned",
+   "src": [
+    1
+   ]
+  },
+  "offline": {
+   "v": "yes",
+   "note": "No network needed",
+   "src": [
+    2
+   ]
+  },
+  "gpu": {
+   "v": "unknown"
+  },
+  "free": {
+   "v": "yes",
+   "src": [
+    1
+   ]
+  },
+  "once": {
+   "v": "unknown"
+  },
+  "subscription": {
+   "v": "unknown"
+  },
+  "opensource": {
+   "v": "yes",
+   "note": "GPL-3.0-or-later",
+   "src": [
+    1
+   ]
+  },
+  "noaitraining": {
+   "v": "unknown"
+  },
+  "aifeatures": {
+   "v": "unknown"
+  },
+  "noaccount": {
+   "v": "yes",
+   "src": [
+    2
+   ]
+  },
+  "pigment": {
+   "v": "yes",
+   "note": "Chosen for each project",
+   "src": [
+    8
+   ]
+  },
+  "wetblend": {
+   "v": "partial",
+   "note": "Smudging brushes mix with paint on the layer",
+   "src": [
+    8,
+    10
+   ]
+  },
+  "watercolor": {
+   "v": "partial",
+   "note": "Watercolor-style smudge brushes",
+   "src": [
+    2
+   ]
+  },
+  "impasto": {
+   "v": "unknown"
+  },
+  "drying": {
+   "v": "unknown"
+  },
+  "ground": {
+   "v": "yes",
+   "note": "Paper grain",
+   "src": [
+    10
+   ]
+  },
+  "palette": {
+   "v": "yes",
+   "src": [
+    8
+   ]
+  },
+  "knife": {
+   "v": "unknown"
+  },
+  "pressure": {
+   "v": "yes",
+   "src": [
+    1,
+    17
+   ]
+  },
+  "tilt": {
+   "v": "yes",
+   "note": "Also barrel rotation",
+   "src": [
+    10,
+    17
+   ]
+  },
+  "bristles": {
+   "v": "unknown"
+  },
+  "brusheditor": {
+   "v": "yes",
+   "src": [
+    10
+   ]
+  },
+  "brushimport": {
+   "v": "yes",
+   "note": "Krita, Photoshop, and MyPaint brushes",
+   "src": [
+    10
+   ]
+  },
+  "smudge": {
+   "v": "yes",
+   "src": [
+    10
+   ]
+  },
+  "smoothing": {
+   "v": "yes",
+   "src": [
+    2
+   ]
+  },
+  "layers": {
+   "v": "yes",
+   "src": [
+    1,
+    2
+   ]
+  },
+  "infinite": {
+   "v": "partial",
+   "note": "Beta",
+   "src": [
+    5
+   ]
+  },
+  "vector": {
+   "v": "yes",
+   "note": "Vector and text layers",
+   "src": [
+    9,
+    11
+   ]
+  },
+  "guides": {
+   "v": "yes",
+   "note": "Perspective and isometric",
+   "src": [
+    11
+   ]
+  },
+  "selection": {
+   "v": "yes",
+   "note": "With warp and liquify",
+   "src": [
+    16
+   ]
+  },
+  "animation": {
+   "v": "yes",
+   "note": "Frames and onion skin",
+   "src": [
+    2
+   ]
+  },
+  "blendmodes": {
+   "v": "yes",
+   "note": "25 modes",
+   "src": [
+    1
+   ]
+  },
+  "layermasks": {
+   "v": "yes",
+   "src": [
+    1,
+    2
+   ]
+  },
+  "symmetry": {
+   "v": "yes",
+   "note": "Mirror, rotation, and kaleidoscope",
+   "src": [
+    11
+   ]
+  },
+  "text": {
+   "v": "yes",
+   "src": [
+    11
+   ]
+  },
+  "photos": {
+   "v": "yes",
+   "src": [
+    13
+   ]
+  },
+  "filters": {
+   "v": "yes",
+   "note": "More than 35",
+   "src": [
+    15
+   ]
+  },
+  "undo": {
+   "v": "yes",
+   "src": [
+    18
+   ]
+  },
+  "timelapse": {
+   "v": "yes",
+   "note": "MP4 or GIF",
+   "src": [
+    14
+   ]
+  },
+  "replay": {
+   "v": "partial",
+   "note": "The README describes recorded strokes; the manual, captured frames",
+   "src": [
+    1,
+    14
+   ]
+  },
+  "deterministic": {
+   "v": "unknown"
+  },
+  "editablestrokes": {
+   "v": "partial",
+   "note": "On vector layers",
+   "src": [
+    9
+   ]
+  },
+  "psd": {
+   "v": "yes",
+   "note": "Opens and saves layers",
+   "src": [
+    2,
+    14
+   ]
+  },
+  "agentapi": {
+   "v": "partial",
+   "note": "Scripts run inside plugins",
+   "src": [
+    1
+   ]
+  },
+  "plugins": {
+   "v": "yes",
+   "src": [
+    1
+   ]
+  },
+  "cloudsync": {
+   "v": "yes",
+   "note": "To your own WebDAV server",
+   "src": [
+    2,
+    13
+   ]
+  },
+  "multiplayer": {
+   "v": "yes",
+   "note": "Beta; shared rooms",
+   "src": [
+    12
+   ]
+  },
+  "gallery": {
+   "v": "unknown"
+  },
+  "chat": {
+   "v": "yes",
+   "note": "Quick messages on the canvas",
+   "src": [
+    12
+   ]
+  },
+  "contests": {
+   "v": "unknown"
+  },
+  "game": {
+   "v": "unknown"
+  },
+  "boardpost": {
+   "v": "no"
+  },
+  "tones": {
+   "v": "partial",
+   "note": "Halftone filter",
+   "src": [
+    15
+   ]
+  },
+  "masks": {
+   "v": "unknown"
+  }
+ },
+ "year": 2026,
+ "yearNote": "first commit August 11, 2026; first preview release on August 20",
+ "era": "mobile",
+ "oekaki": false,
+ "parents": [
+  {
+   "id": "krita",
+   "rel": "built on"
+  }
+ ],
+ "story": "LanRhyme began ReveriePaint in August 2026 and released a first preview that month.[^3,4] It puts a touch interface for Android tablets over the brush and layer engine of Krita.[^1] People can paint together in shared rooms, a feature still in beta.[^12] The maker's pull requests say OpenAI's Codex built the tablet workspace, with tests and documents, and helped with the pigment mixing.[^6,7]",
+ "cites": {
+  "year": [
+   3,
+   4
+  ],
+  "maker": [
+   1
+  ],
+  "platforms": [
+   1
+  ],
+  "price": [
+   1
+  ],
+  "tech": [
+   1
+  ],
+  "traction": [
+   1
+  ],
+  "strengths": [
+   1,
+   2
+  ],
+  "summary": [
+   1,
+   2
+  ],
+  "parents": [
+   [
+    1
+   ]
+  ]
+ },
+ "icon": {
+  "url": "https://github.com/LanRhyme/ReveriePaint/blob/main/art/icon.png",
+  "title": "Icon",
+  "by": "LanRhyme",
+  "site": "GitHub",
+  "note": "From GitHub",
+  "file": "icons/reveriepaint.webp",
+  "read": "2026-12-24"
+ },
+ "signals": {
+  "stars": 557,
+  "day": "2026-12-24"
+ },
+ "lastRelease": {
+  "date": "2026-12-24",
+  "what": "version 1.17.0",
+  "src": [
+   5
+  ]
+ },
+ "orgs": [
+  "LanRhyme"
+ ],
+ "byKind": "people",
+ "shot": {
+  "file": "screens/reveriepaint.webp",
+  "w": 1024,
+  "h": 724,
+  "alt": "ReveriePaint on a tablet: a flat color drawing of two dark cartoon creatures, one with wings and one with cat ears, with brush and tool bars at left and a layer list at right.",
+  "by": "LanRhyme",
+  "url": "https://reveriepaint.lanrhyme.top/",
+  "site": "reveriepaint.lanrhyme.top",
+  "version": "2026",
+  "how": "developer",
+  "read": "2026-12-24"
+ },
+ "tags": {
+  "platforms": [
+   "Android"
+  ],
+  "cost": "free",
+  "open": "yes",
+  "license": "GPL-3.0-or-later, with a plugin exception",
+  "draw": true,
+  "ai": "yes",
+  "aiSrc": [
+   6,
+   7
+  ]
+ },
+ "try": [
+  {
+   "url": "https://github.com/LanRhyme/ReveriePaint/releases/latest",
+   "label": "Download from GitHub",
+   "kind": "download",
+   "platform": "Android",
+   "price": "free",
+   "checked": "2026-12-24"
+  },
+  {
+   "url": "https://github.com/LanRhyme/ReveriePaint",
+   "label": "Source code",
+   "kind": "source",
+   "platform": "Android",
+   "price": "free",
+   "checked": "2026-12-24"
+  }
+ ]
+}

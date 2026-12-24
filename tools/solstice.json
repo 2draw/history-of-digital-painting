@@ -1,0 +1,609 @@
+{
+ "id": "solstice",
+ "name": "Solstice",
+ "maker": "udtren (Tidalbox Studio)",
+ "kind": "app",
+ "status": "released",
+ "url": "https://solstice.tidalboxstudio.com",
+ "platforms": "Windows 11, 64-bit",
+ "price": "Free",
+ "tech": "C++ and Qt, from the Krita 6 code; optional Vulkan engine",
+ "summary": "A desktop painting program derived from Krita, with an experimental Vulkan engine and brush strokes that stay editable on vector layers.",
+ "strengths": "Strokes drawn on a vector layer can be erased, reshaped, recolored, and scaled without blur.",
+ "traction": "10 GitHub stars",
+ "sources": [
+  {
+   "url": "https://github.com/udtren/Solstice",
+   "title": "Solstice (README)",
+   "by": "udtren",
+   "site": "GitHub",
+   "read": "2026-12-24"
+  },
+  {
+   "url": "https://solstice.tidalboxstudio.com/",
+   "title": "Solstice: Free Digital Painting Software for Windows",
+   "by": "Tidalbox Studio",
+   "site": "solstice.tidalboxstudio.com",
+   "read": "2026-12-24"
+  },
+  {
+   "url": "https://github.com/udtren/Solstice/commit/f21633fd5ce7a688cc4f5c20a56e6dc4c99ad4a9",
+   "title": "Initial Solstice snapshot with independent project history (commit)",
+   "by": "udtren",
+   "site": "GitHub",
+   "date": "2026-10-03",
+   "read": "2026-12-24"
+  },
+  {
+   "url": "https://github.com/udtren/Solstice/commit/a6b5458c4d6f3c33b37476db910398b50b31ca0e",
+   "title": "Add brush strokes on vector layers and the Edit Brush Strokes Tool (commit)",
+   "by": "toma_omito",
+   "site": "GitHub",
+   "date": "2026-11-20",
+   "read": "2026-12-24"
+  },
+  {
+   "url": "https://api.github.com/repos/udtren/Solstice/commits",
+   "title": "udtren/Solstice commits",
+   "by": "GitHub",
+   "site": "GitHub API",
+   "read": "2026-12-24"
+  },
+  {
+   "url": "https://github.com/udtren/Solstice/releases/tag/v1.2.5",
+   "title": "Solstice 1.2.5 release",
+   "by": "udtren",
+   "site": "GitHub",
+   "date": "2026-12-14",
+   "read": "2026-12-24"
+  },
+  {
+   "url": "https://api.github.com/repos/udtren/Solstice",
+   "title": "udtren/Solstice (repository record)",
+   "by": "GitHub",
+   "site": "GitHub API",
+   "read": "2026-12-24"
+  },
+  {
+   "url": "https://github.com/udtren/Solstice/blob/main/docs/README.md",
+   "title": "Solstice user guides",
+   "by": "udtren",
+   "site": "GitHub",
+   "read": "2026-12-24"
+  },
+  {
+   "url": "https://github.com/udtren/Solstice/blob/main/docs/vision-ml.md",
+   "title": "Vision ML guide",
+   "by": "udtren",
+   "site": "GitHub",
+   "read": "2026-12-24"
+  },
+  {
+   "url": "https://github.com/udtren/Solstice/blob/main/docs/photoshop-brushes.md",
+   "title": "Photoshop Brushes (ABR) guide",
+   "by": "udtren",
+   "site": "GitHub",
+   "read": "2026-12-24"
+  },
+  {
+   "url": "https://github.com/udtren/Solstice/blob/main/docs/test-control.md",
+   "title": "Test control guide",
+   "by": "udtren",
+   "site": "GitHub",
+   "read": "2026-12-24"
+  },
+  {
+   "url": "https://github.com/udtren/Solstice/blob/main/docs/asset-library.md",
+   "title": "Asset Library guide",
+   "by": "udtren",
+   "site": "GitHub",
+   "read": "2026-12-24"
+  },
+  {
+   "url": "https://docs.krita.org/en/user_manual/animation.html",
+   "title": "Animation with Krita (Krita Manual)",
+   "by": "Krita",
+   "site": "docs.krita.org",
+   "read": "2026-12-24"
+  },
+  {
+   "url": "https://docs.krita.org/en/general_concepts/file_formats/file_psd.html",
+   "title": "*.psd (Krita Manual)",
+   "by": "Krita",
+   "site": "docs.krita.org",
+   "read": "2026-12-24"
+  },
+  {
+   "url": "https://docs.krita.org/en/reference_manual/brushes/brush_settings/tablet_sensors.html",
+   "title": "Sensors (Krita Manual)",
+   "by": "Krita",
+   "site": "docs.krita.org",
+   "read": "2026-12-24"
+  },
+  {
+   "url": "https://docs.krita.org/en/reference_manual/tools/text.html",
+   "title": "Text Tool (Krita Manual)",
+   "by": "Krita",
+   "site": "docs.krita.org",
+   "read": "2026-12-24"
+  },
+  {
+   "url": "https://docs.krita.org/en/reference_manual/tools/freehand_brush.html",
+   "title": "Freehand Brush Tool (Krita Manual)",
+   "by": "Krita",
+   "site": "docs.krita.org",
+   "read": "2026-12-24"
+  },
+  {
+   "url": "https://docs.krita.org/en/reference_manual/brushes/brush_engines/bristle_engine.html",
+   "title": "Bristle Brush Engine (Krita Manual)",
+   "by": "Krita",
+   "site": "docs.krita.org",
+   "read": "2026-12-24"
+  },
+  {
+   "url": "https://docs.krita.org/en/reference_manual/dockers/recorder_docker.html",
+   "title": "Recorder Docker (Krita Manual)",
+   "by": "Krita",
+   "site": "docs.krita.org",
+   "read": "2026-12-24"
+  },
+  {
+   "url": "https://docs.krita.org/en/reference_manual/layers_and_masks/fill_layer_generators/screentone.html",
+   "title": "Screentone (Krita Manual)",
+   "by": "Krita",
+   "site": "docs.krita.org",
+   "read": "2026-12-24"
+  },
+  {
+   "url": "https://docs.krita.org/en/reference_manual/brushes/brush_engines/color_smudge_engine.html",
+   "title": "Color Smudge Brush Engine (Krita Manual)",
+   "by": "Krita",
+   "site": "docs.krita.org",
+   "read": "2026-12-24"
+  }
+ ],
+ "lastChecked": "2026-12-24",
+ "features": {
+  "browser": {
+   "v": "no",
+   "note": "Desktop only",
+   "src": [
+    1
+   ]
+  },
+  "ipad": {
+   "v": "no",
+   "note": "Desktop only",
+   "src": [
+    1
+   ]
+  },
+  "iphone": {
+   "v": "no",
+   "note": "Desktop only",
+   "src": [
+    1
+   ]
+  },
+  "android": {
+   "v": "no",
+   "note": "Android support removed",
+   "src": [
+    1
+   ]
+  },
+  "desktop": {
+   "v": "yes",
+   "note": "Windows; Linux and macOS not validated",
+   "src": [
+    1,
+    2
+   ]
+  },
+  "offline": {
+   "v": "unknown"
+  },
+  "gpu": {
+   "v": "yes",
+   "note": "Vulkan; on by default only on NVIDIA Blackwell cards",
+   "src": [
+    1
+   ]
+  },
+  "free": {
+   "v": "yes",
+   "src": [
+    2
+   ]
+  },
+  "once": {
+   "v": "unknown"
+  },
+  "subscription": {
+   "v": "unknown"
+  },
+  "opensource": {
+   "v": "yes",
+   "note": "GPL v3",
+   "src": [
+    1
+   ]
+  },
+  "noaitraining": {
+   "v": "unknown"
+  },
+  "aifeatures": {
+   "v": "yes",
+   "note": "Smart Fill, AI selection, and background removal, run on your computer",
+   "src": [
+    9
+   ]
+  },
+  "noaccount": {
+   "v": "yes",
+   "src": [
+    1
+   ]
+  },
+  "pigment": {
+   "v": "unknown"
+  },
+  "wetblend": {
+   "v": "partial",
+   "note": "Color smudge brushes, as in Krita",
+   "src": [
+    8,
+    21
+   ]
+  },
+  "watercolor": {
+   "v": "unknown"
+  },
+  "impasto": {
+   "v": "unknown"
+  },
+  "drying": {
+   "v": "unknown"
+  },
+  "ground": {
+   "v": "yes",
+   "note": "Pattern textures in brushes",
+   "src": [
+    1
+   ]
+  },
+  "palette": {
+   "v": "unknown"
+  },
+  "knife": {
+   "v": "unknown"
+  },
+  "pressure": {
+   "v": "yes",
+   "src": [
+    1
+   ]
+  },
+  "tilt": {
+   "v": "yes",
+   "src": [
+    10,
+    15
+   ]
+  },
+  "bristles": {
+   "v": "yes",
+   "note": "As in Krita",
+   "src": [
+    8,
+    18
+   ]
+  },
+  "brusheditor": {
+   "v": "yes",
+   "src": [
+    1
+   ]
+  },
+  "brushimport": {
+   "v": "yes",
+   "note": "Photoshop ABR tips, patterns, and presets",
+   "src": [
+    10
+   ]
+  },
+  "smudge": {
+   "v": "yes",
+   "src": [
+    1,
+    21
+   ]
+  },
+  "smoothing": {
+   "v": "yes",
+   "note": "As in Krita",
+   "src": [
+    8,
+    17
+   ]
+  },
+  "layers": {
+   "v": "yes",
+   "src": [
+    1
+   ]
+  },
+  "infinite": {
+   "v": "unknown"
+  },
+  "vector": {
+   "v": "yes",
+   "note": "Brush strokes on vector layers stay objects",
+   "src": [
+    1
+   ]
+  },
+  "guides": {
+   "v": "yes",
+   "note": "Painting assistants",
+   "src": [
+    1
+   ]
+  },
+  "selection": {
+   "v": "yes",
+   "note": "Free Transform, Liquify, Puppet Warp",
+   "src": [
+    1
+   ]
+  },
+  "animation": {
+   "v": "yes",
+   "note": "As in Krita",
+   "src": [
+    8,
+    13
+   ]
+  },
+  "blendmodes": {
+   "v": "yes",
+   "src": [
+    1
+   ]
+  },
+  "layermasks": {
+   "v": "yes",
+   "note": "Transparency masks and clipping",
+   "src": [
+    1
+   ]
+  },
+  "symmetry": {
+   "v": "yes",
+   "note": "Canvas mirror and Multibrush",
+   "src": [
+    1
+   ]
+  },
+  "text": {
+   "v": "yes",
+   "note": "As in Krita",
+   "src": [
+    8,
+    16
+   ]
+  },
+  "photos": {
+   "v": "yes",
+   "note": "Inserts files as layers",
+   "src": [
+    12
+   ]
+  },
+  "filters": {
+   "v": "yes",
+   "src": [
+    1
+   ]
+  },
+  "undo": {
+   "v": "yes",
+   "src": [
+    1
+   ]
+  },
+  "timelapse": {
+   "v": "yes",
+   "note": "As in Krita",
+   "src": [
+    8,
+    19
+   ]
+  },
+  "replay": {
+   "v": "unknown"
+  },
+  "deterministic": {
+   "v": "unknown"
+  },
+  "editablestrokes": {
+   "v": "partial",
+   "note": "On vector and Brush Stroke layers",
+   "src": [
+    1
+   ]
+  },
+  "psd": {
+   "v": "yes",
+   "note": "As in Krita",
+   "src": [
+    8,
+    14
+   ]
+  },
+  "agentapi": {
+   "v": "partial",
+   "note": "MCP test control, off by default",
+   "src": [
+    11
+   ]
+  },
+  "plugins": {
+   "v": "unknown"
+  },
+  "cloudsync": {
+   "v": "unknown"
+  },
+  "multiplayer": {
+   "v": "unknown"
+  },
+  "gallery": {
+   "v": "unknown"
+  },
+  "chat": {
+   "v": "unknown"
+  },
+  "contests": {
+   "v": "unknown"
+  },
+  "game": {
+   "v": "unknown"
+  },
+  "boardpost": {
+   "v": "no"
+  },
+  "tones": {
+   "v": "yes",
+   "note": "As in Krita",
+   "src": [
+    8,
+    20
+   ]
+  },
+  "masks": {
+   "v": "unknown"
+  }
+ },
+ "year": 2026,
+ "yearNote": "first commit October 3, 2026; first beta release October 13, 2026",
+ "era": "studio",
+ "oekaki": false,
+ "parents": [
+  {
+   "id": "krita",
+   "rel": "fork of"
+  },
+  {
+   "id": "clipstudio",
+   "rel": "inspired by"
+  }
+ ],
+ "story": "Solstice was first published on GitHub on October 3, 2026, as a painting program derived from the Krita 6 code.[^1,3] It is maintained separately and is not affiliated with Krita or KDE.[^1] Version 1.2.0 added brush strokes that stay editable on vector layers, and an experimental Vulkan engine does part of the work on some graphics cards.[^1] By December 24, 2026, 413 of its 600 commits credited Claude as a co-author.[^4,5]",
+ "cites": {
+  "year": [
+   3
+  ],
+  "maker": [
+   1,
+   2
+  ],
+  "platforms": [
+   1,
+   2
+  ],
+  "price": [
+   2
+  ],
+  "tech": [
+   1
+  ],
+  "traction": [
+   7
+  ],
+  "strengths": [
+   1
+  ],
+  "summary": [
+   1,
+   2
+  ],
+  "parents": [
+   [
+    1,
+    2
+   ],
+   [
+    7
+   ]
+  ]
+ },
+ "icon": {
+  "file": "icons/solstice.webp",
+  "url": "https://github.com/udtren/Solstice/blob/main/krita/pics/branding/source/solstice-icon-1024.png",
+  "title": "Icon",
+  "by": "udtren",
+  "site": "GitHub",
+  "read": "2026-12-24",
+  "note": "From GitHub"
+ },
+ "signals": {
+  "stars": 10,
+  "day": "2026-12-24"
+ },
+ "lastRelease": {
+  "date": "2026-12-14",
+  "what": "version 1.2.5",
+  "src": [
+   6
+  ]
+ },
+ "orgs": [
+  "Tidalbox Studio"
+ ],
+ "byKind": "people",
+ "shot": {
+  "file": "screens/solstice.webp",
+  "w": 1280,
+  "h": 701,
+  "alt": "The Solstice window: broad gray and dark blue brush strokes with the Solstice logo on the canvas, brush presets at left, and color, quick access, and layer panels at right.",
+  "by": "Solstice",
+  "url": "https://github.com/udtren/Solstice/blob/main/docs/images/solstice-main-window.webp",
+  "site": "GitHub",
+  "how": "developer",
+  "version": "2026",
+  "read": "2026-12-24"
+ },
+ "tags": {
+  "platforms": [
+   "Windows"
+  ],
+  "cost": "free",
+  "open": "yes",
+  "license": "GPL-3.0",
+  "ai": "yes",
+  "aiSrc": [
+   4,
+   5
+  ],
+  "draw": true
+ },
+ "try": [
+  {
+   "url": "https://solstice.tidalboxstudio.com/",
+   "label": "Get it from Solstice",
+   "kind": "download",
+   "platform": "Windows",
+   "price": "free",
+   "checked": "2026-12-24"
+  },
+  {
+   "url": "https://github.com/udtren/Solstice",
+   "label": "Source code",
+   "kind": "source",
+   "platform": "Windows",
+   "price": "free",
+   "checked": "2026-12-24"
+  }
+ ]
+}

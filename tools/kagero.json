@@ -1,0 +1,441 @@
+{
+ "id": "kagero",
+ "name": "Kagero",
+ "maker": "Kagi Studio (senzukisu on GitHub)",
+ "kind": "app",
+ "status": "released",
+ "url": "https://github.com/senzukisu/kagero",
+ "platforms": "Windows 10 and 11",
+ "price": "Free",
+ "tech": "Rust and OpenGL",
+ "summary": "A small Windows editor for pixel art and frame-by-frame sprite animation. It is made for people drawing game sprites.",
+ "strengths": "It works offline with no account, and exports sprite sheets with JSON for game engines.",
+ "traction": "6 GitHub stars",
+ "sources": [
+  {
+   "url": "https://github.com/senzukisu/kagero",
+   "title": "Kagero",
+   "by": "Kagi Studio",
+   "site": "GitHub",
+   "read": "2026-12-24"
+  },
+  {
+   "url": "https://github.com/senzukisu/kagero/blob/main/docs/about/ai-assistance.md",
+   "title": "How Kagero is made (AI assistance)",
+   "by": "Kagi Studio",
+   "site": "GitHub",
+   "read": "2026-12-24"
+  },
+  {
+   "url": "https://github.com/senzukisu/kagero/commit/22fc4095c54ef239f48a7528d36fbcedbbcddc9b",
+   "title": "Initial commit",
+   "by": "senzukisu",
+   "site": "GitHub",
+   "date": "2026-10-27",
+   "read": "2026-12-24"
+  },
+  {
+   "url": "https://github.com/senzukisu/kagero/commit/0958a7b0424416478d62d6aee1867c161d3b6f0e",
+   "title": "Kagero 0.1.0 Alpha: initial release (commit)",
+   "by": "senzukisu",
+   "site": "GitHub",
+   "date": "2026-10-27",
+   "read": "2026-12-24"
+  },
+  {
+   "url": "https://github.com/senzukisu/kagero/releases/tag/v0.4.5",
+   "title": "Kagero release v0.4.5",
+   "by": "senzukisu",
+   "site": "GitHub",
+   "date": "2026-12-22",
+   "read": "2026-12-24"
+  },
+  {
+   "url": "https://github.com/senzukisu/kagero/blob/main/docs/draw/drawing-tools.md",
+   "title": "Tools & canvas",
+   "by": "Kagi Studio",
+   "site": "GitHub",
+   "read": "2026-12-24"
+  },
+  {
+   "url": "https://github.com/senzukisu/kagero/blob/main/docs/draw/layers.md",
+   "title": "Layers",
+   "by": "Kagi Studio",
+   "site": "GitHub",
+   "read": "2026-12-24"
+  },
+  {
+   "url": "https://github.com/senzukisu/kagero/blob/main/docs/draw/selection.md",
+   "title": "Selection & transforms",
+   "by": "Kagi Studio",
+   "site": "GitHub",
+   "read": "2026-12-24"
+  },
+  {
+   "url": "https://github.com/senzukisu/kagero/blob/main/docs/plugins/README.md",
+   "title": "Plugins",
+   "by": "Kagi Studio",
+   "site": "GitHub",
+   "read": "2026-12-24"
+  },
+  {
+   "url": "https://github.com/senzukisu/kagero/blob/main/docs/export/files-and-export.md",
+   "title": "Projects & import",
+   "by": "Kagi Studio",
+   "site": "GitHub",
+   "read": "2026-12-24"
+  }
+ ],
+ "lastChecked": "2026-12-24",
+ "features": {
+  "browser": {
+   "v": "no",
+   "note": "Windows program"
+  },
+  "ipad": {
+   "v": "no",
+   "note": "Windows program"
+  },
+  "iphone": {
+   "v": "no",
+   "note": "Windows program"
+  },
+  "android": {
+   "v": "no",
+   "note": "Windows program"
+  },
+  "desktop": {
+   "v": "yes",
+   "note": "Windows 10 and 11",
+   "src": [
+    1
+   ]
+  },
+  "offline": {
+   "v": "yes",
+   "src": [
+    1
+   ]
+  },
+  "gpu": {
+   "v": "unknown"
+  },
+  "free": {
+   "v": "yes",
+   "src": [
+    1
+   ]
+  },
+  "once": {
+   "v": "unknown"
+  },
+  "subscription": {
+   "v": "unknown"
+  },
+  "opensource": {
+   "v": "yes",
+   "note": "MIT",
+   "src": [
+    1
+   ]
+  },
+  "noaitraining": {
+   "v": "unknown"
+  },
+  "aifeatures": {
+   "v": "no",
+   "src": [
+    2
+   ]
+  },
+  "noaccount": {
+   "v": "yes",
+   "src": [
+    1
+   ]
+  },
+  "pigment": {
+   "v": "unknown"
+  },
+  "wetblend": {
+   "v": "unknown"
+  },
+  "watercolor": {
+   "v": "unknown"
+  },
+  "impasto": {
+   "v": "unknown"
+  },
+  "drying": {
+   "v": "unknown"
+  },
+  "ground": {
+   "v": "unknown"
+  },
+  "palette": {
+   "v": "unknown"
+  },
+  "knife": {
+   "v": "unknown"
+  },
+  "pressure": {
+   "v": "unknown"
+  },
+  "tilt": {
+   "v": "unknown"
+  },
+  "bristles": {
+   "v": "unknown"
+  },
+  "brusheditor": {
+   "v": "partial",
+   "note": "A selection can become a brush tip",
+   "src": [
+    6
+   ]
+  },
+  "brushimport": {
+   "v": "unknown"
+  },
+  "smudge": {
+   "v": "unknown"
+  },
+  "smoothing": {
+   "v": "partial",
+   "note": "Pixel-perfect pencil, experimental",
+   "src": [
+    6
+   ]
+  },
+  "layers": {
+   "v": "yes",
+   "note": "Up to 64, with opacity",
+   "src": [
+    7
+   ]
+  },
+  "infinite": {
+   "v": "no",
+   "note": "Up to 2048 x 2048 pixels",
+   "src": [
+    10
+   ]
+  },
+  "vector": {
+   "v": "unknown"
+  },
+  "guides": {
+   "v": "unknown"
+  },
+  "selection": {
+   "v": "yes",
+   "note": "Rectangle, lasso, and magic wand; move, flip, and rotate",
+   "src": [
+    8
+   ]
+  },
+  "animation": {
+   "v": "yes",
+   "note": "Timeline, frame tags, and onion skin",
+   "src": [
+    1
+   ]
+  },
+  "blendmodes": {
+   "v": "unknown"
+  },
+  "layermasks": {
+   "v": "partial",
+   "note": "Alpha lock",
+   "src": [
+    7
+   ]
+  },
+  "symmetry": {
+   "v": "yes",
+   "src": [
+    6
+   ]
+  },
+  "text": {
+   "v": "unknown"
+  },
+  "photos": {
+   "v": "partial",
+   "note": "Opens PNG files as a new picture",
+   "src": [
+    10
+   ]
+  },
+  "filters": {
+   "v": "unknown"
+  },
+  "undo": {
+   "v": "yes",
+   "src": [
+    1
+   ]
+  },
+  "timelapse": {
+   "v": "unknown"
+  },
+  "replay": {
+   "v": "unknown"
+  },
+  "deterministic": {
+   "v": "unknown"
+  },
+  "editablestrokes": {
+   "v": "unknown"
+  },
+  "psd": {
+   "v": "unknown"
+  },
+  "agentapi": {
+   "v": "partial",
+   "note": "Lua scripts change pixels on a layer",
+   "src": [
+    9
+   ]
+  },
+  "plugins": {
+   "v": "yes",
+   "note": "Lua, in a sandbox",
+   "src": [
+    9
+   ]
+  },
+  "cloudsync": {
+   "v": "unknown"
+  },
+  "multiplayer": {
+   "v": "unknown"
+  },
+  "gallery": {
+   "v": "unknown"
+  },
+  "chat": {
+   "v": "unknown"
+  },
+  "contests": {
+   "v": "unknown"
+  },
+  "game": {
+   "v": "unknown"
+  },
+  "boardpost": {
+   "v": "no"
+  },
+  "tones": {
+   "v": "partial",
+   "note": "Dither patterns for pixel art",
+   "src": [
+    6
+   ]
+  },
+  "masks": {
+   "v": "unknown"
+  }
+ },
+ "year": 2026,
+ "yearNote": "first commit and version 0.1.0 alpha, October 27, 2026",
+ "era": "studio",
+ "oekaki": false,
+ "parents": [],
+ "story": "Kagi Studio put Kagero on GitHub in October 2026.[^3,4] It is a pixel art and sprite animation editor for Windows, and it is not connected to Aseprite.[^1] Its maker says AI assistants helped with the code and the releases, though not with all of the code.[^2] Commits up to version 0.3.7 name Claude as a co-author.[^2,4]",
+ "cites": {
+  "year": [
+   3,
+   4
+  ],
+  "maker": [
+   1
+  ],
+  "platforms": [
+   1
+  ],
+  "price": [
+   1
+  ],
+  "tech": [
+   1
+  ],
+  "traction": [
+   1
+  ],
+  "strengths": [
+   1
+  ],
+  "summary": [
+   1
+  ]
+ },
+ "icon": {
+  "url": "https://github.com/senzukisu/kagero/blob/main/docs/images/logo.png",
+  "title": "Icon",
+  "by": "Kagi Studio",
+  "site": "GitHub",
+  "note": "From GitHub",
+  "file": "icons/kagero.webp",
+  "read": "2026-12-24"
+ },
+ "signals": {
+  "stars": 6,
+  "day": "2026-12-24"
+ },
+ "lastRelease": {
+  "date": "2026-12-22",
+  "what": "version 0.4.5",
+  "src": [
+   5
+  ]
+ },
+ "orgs": [
+  "Kagi Studio"
+ ],
+ "byKind": "people",
+ "shot": {
+  "file": "screens/kagero.webp",
+  "w": 1280,
+  "h": 680,
+  "alt": "The Kagero window: a pixel art flame spirit above green ground, with tools at left, a palette and layers at right, and a timeline of eight frames below.",
+  "by": "Kagi Studio",
+  "url": "https://github.com/senzukisu/kagero",
+  "site": "GitHub",
+  "version": "2026",
+  "how": "developer",
+  "read": "2026-12-24"
+ },
+ "tags": {
+  "platforms": [
+   "Windows"
+  ],
+  "cost": "free",
+  "open": "yes",
+  "license": "MIT",
+  "draw": true,
+  "ai": "yes",
+  "aiSrc": [
+   2,
+   4
+  ]
+ },
+ "try": [
+  {
+   "url": "https://github.com/senzukisu/kagero/releases/latest",
+   "label": "Download from GitHub",
+   "kind": "download",
+   "platform": "Windows",
+   "price": "free",
+   "checked": "2026-12-24"
+  },
+  {
+   "url": "https://github.com/senzukisu/kagero",
+   "label": "Source code",
+   "kind": "source",
+   "platform": "Windows",
+   "price": "free",
+   "checked": "2026-12-24"
+  }
+ ]
+}

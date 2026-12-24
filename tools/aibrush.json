@@ -1,0 +1,427 @@
+{
+ "id": "aibrush",
+ "name": "aibrush",
+ "maker": "neokrasav4ik",
+ "kind": "open-source project",
+ "status": "released",
+ "url": "https://github.com/neokrasav4ik/aibrush",
+ "platforms": "Python 3.10 or later, on any desktop computer",
+ "price": "Free",
+ "tech": "Python with NumPy and SciPy",
+ "summary": "An oil painting engine made for AI models rather than people. A model writes Python that places each stroke, then looks at the result and corrects it.",
+ "strengths": "It simulates brush hairs, a palette knife, poured paint, and canvas weave, and reports back how each stroke landed.",
+ "traction": "189 GitHub stars",
+ "sources": [
+  {
+   "url": "https://github.com/neokrasav4ik/aibrush/commit/25e4176b30b0c46381b42b4c05d2d3aa03b0402d",
+   "title": "Кисть 7e97d294b (first commit)",
+   "by": "Claude",
+   "site": "GitHub",
+   "date": "2026-11-20",
+   "read": "2026-12-24"
+  },
+  {
+   "url": "https://github.com/neokrasav4ik/aibrush",
+   "title": "aibrush (README)",
+   "by": "neokrasav4ik",
+   "site": "GitHub",
+   "read": "2026-12-24"
+  },
+  {
+   "url": "https://github.com/neokrasav4ik/aibrush/blob/main/%D0%B4%D0%B2%D0%B8%D0%B6%D0%BE%D0%BA/README_%D0%9F%D0%9E%D0%9B%D0%AC%D0%97%D0%9E%D0%92%D0%90%D0%9D%D0%98%D0%95.md",
+   "title": "«Кисть» — что умеет движок и как им работать (manual, in Russian)",
+   "by": "neokrasav4ik",
+   "site": "GitHub",
+   "read": "2026-12-24"
+  },
+  {
+   "url": "https://github.com/neokrasav4ik/aibrush/blob/main/%D0%B4%D0%B2%D0%B8%D0%B6%D0%BE%D0%BA/%D0%A1%D0%9F%D0%A0%D0%90%D0%92%D0%9E%D0%A7%D0%9D%D0%98%D0%9A.md",
+   "title": "«Кисть» — справочник (reference contents, in Russian)",
+   "by": "neokrasav4ik",
+   "site": "GitHub",
+   "read": "2026-12-24"
+  },
+  {
+   "url": "https://github.com/neokrasav4ik/aibrush/commit/a748888e4a1ba662b44c9cf3c61bdf61d5953ce9",
+   "title": "Кисть 3be3e24a3 (commit)",
+   "by": "Claude",
+   "site": "GitHub",
+   "date": "2026-12-20",
+   "read": "2026-12-24"
+  },
+  {
+   "url": "https://github.com/neokrasav4ik/aibrush/blob/main/%D0%B4%D0%B2%D0%B8%D0%B6%D0%BE%D0%BA/%D1%81%D0%BF%D1%80%D0%B0%D0%B2%D0%BE%D1%87%D0%BD%D0%B8%D0%BA/10_%D0%B7%D0%B0%D0%B4%D0%BD%D0%B8%D0%BC_%D1%87%D0%B8%D1%81%D0%BB%D0%BE%D0%BC_%D1%81%D0%BA%D0%BE%D1%82%D1%87_%D0%BF%D0%BE%D0%B4%D0%BB%D0%BE%D0%B6%D0%BA%D0%B0.md",
+   "title": "Reference, part 10: later edits, masking tape, and underlay (in Russian)",
+   "by": "neokrasav4ik",
+   "site": "GitHub",
+   "read": "2026-12-24"
+  },
+  {
+   "url": "https://github.com/neokrasav4ik/aibrush/commits/main/",
+   "title": "Commits",
+   "by": "neokrasav4ik",
+   "site": "GitHub",
+   "read": "2026-12-24"
+  }
+ ],
+ "lastChecked": "2026-12-24",
+ "features": {
+  "browser": {
+   "v": "no",
+   "note": "A Python library",
+   "src": [
+    2
+   ]
+  },
+  "ipad": {
+   "v": "no",
+   "note": "A Python library",
+   "src": [
+    2
+   ]
+  },
+  "iphone": {
+   "v": "no",
+   "note": "A Python library",
+   "src": [
+    2
+   ]
+  },
+  "android": {
+   "v": "no",
+   "note": "A Python library",
+   "src": [
+    2
+   ]
+  },
+  "desktop": {
+   "v": "partial",
+   "note": "A Python library with no window",
+   "src": [
+    2
+   ]
+  },
+  "offline": {
+   "v": "unknown"
+  },
+  "gpu": {
+   "v": "unknown"
+  },
+  "free": {
+   "v": "yes",
+   "src": [
+    2
+   ]
+  },
+  "once": {
+   "v": "no",
+   "note": "Free under the AGPL-3.0 license",
+   "src": [
+    2
+   ]
+  },
+  "subscription": {
+   "v": "no",
+   "note": "Free under the AGPL-3.0 license",
+   "src": [
+    2
+   ]
+  },
+  "opensource": {
+   "v": "yes",
+   "note": "AGPL-3.0",
+   "src": [
+    2
+   ]
+  },
+  "noaitraining": {
+   "v": "unknown"
+  },
+  "aifeatures": {
+   "v": "unknown"
+  },
+  "noaccount": {
+   "v": "unknown"
+  },
+  "pigment": {
+   "v": "yes",
+   "note": "Blue into wet yellow turns green or gray",
+   "src": [
+    3
+   ]
+  },
+  "wetblend": {
+   "v": "yes",
+   "src": [
+    3
+   ]
+  },
+  "watercolor": {
+   "v": "no",
+   "note": "Planned",
+   "src": [
+    2
+   ]
+  },
+  "impasto": {
+   "v": "yes",
+   "src": [
+    3
+   ]
+  },
+  "drying": {
+   "v": "yes",
+   "note": "By a dry step",
+   "src": [
+    3
+   ]
+  },
+  "ground": {
+   "v": "yes",
+   "note": "Linen weave",
+   "src": [
+    2,
+    3
+   ]
+  },
+  "palette": {
+   "v": "partial",
+   "note": "Named mixtures rather than a surface",
+   "src": [
+    3
+   ]
+  },
+  "knife": {
+   "v": "yes",
+   "src": [
+    2,
+    3
+   ]
+  },
+  "pressure": {
+   "v": "unknown"
+  },
+  "tilt": {
+   "v": "unknown"
+  },
+  "bristles": {
+   "v": "yes",
+   "src": [
+    2,
+    3
+   ]
+  },
+  "brusheditor": {
+   "v": "yes",
+   "note": "Nine presets, with fields that can be changed",
+   "src": [
+    3
+   ]
+  },
+  "brushimport": {
+   "v": "unknown"
+  },
+  "smudge": {
+   "v": "yes",
+   "note": "A wiped brush moves the wet paint",
+   "src": [
+    3
+   ]
+  },
+  "smoothing": {
+   "v": "unknown"
+  },
+  "layers": {
+   "v": "yes",
+   "src": [
+    3
+   ]
+  },
+  "infinite": {
+   "v": "unknown"
+  },
+  "vector": {
+   "v": "unknown"
+  },
+  "guides": {
+   "v": "unknown"
+  },
+  "selection": {
+   "v": "unknown"
+  },
+  "animation": {
+   "v": "unknown"
+  },
+  "blendmodes": {
+   "v": "unknown"
+  },
+  "layermasks": {
+   "v": "partial",
+   "note": "Masking tape that keeps paint off an area",
+   "src": [
+    6
+   ]
+  },
+  "symmetry": {
+   "v": "unknown"
+  },
+  "text": {
+   "v": "unknown"
+  },
+  "photos": {
+   "v": "yes",
+   "note": "As a dry layer under the paint",
+   "src": [
+    3,
+    6
+   ]
+  },
+  "filters": {
+   "v": "unknown"
+  },
+  "undo": {
+   "v": "yes",
+   "note": "Rolls back to a saved point",
+   "src": [
+    3
+   ]
+  },
+  "timelapse": {
+   "v": "unknown"
+  },
+  "replay": {
+   "v": "yes",
+   "note": "Repaints from its log of strokes",
+   "src": [
+    3
+   ]
+  },
+  "deterministic": {
+   "v": "yes",
+   "note": "Bit for bit",
+   "src": [
+    3
+   ]
+  },
+  "editablestrokes": {
+   "v": "yes",
+   "note": "Logged strokes can be changed later",
+   "src": [
+    3,
+    6
+   ]
+  },
+  "psd": {
+   "v": "unknown"
+  },
+  "agentapi": {
+   "v": "yes",
+   "note": "Python, written for AI models",
+   "src": [
+    2
+   ]
+  },
+  "plugins": {
+   "v": "unknown"
+  },
+  "cloudsync": {
+   "v": "unknown"
+  },
+  "multiplayer": {
+   "v": "unknown"
+  },
+  "gallery": {
+   "v": "unknown"
+  },
+  "chat": {
+   "v": "unknown"
+  },
+  "contests": {
+   "v": "unknown"
+  },
+  "game": {
+   "v": "unknown"
+  },
+  "boardpost": {
+   "v": "unknown"
+  },
+  "tones": {
+   "v": "unknown"
+  },
+  "masks": {
+   "v": "unknown"
+  }
+ },
+ "year": 2026,
+ "yearNote": "first commit November 20, 2026",
+ "era": "studio",
+ "oekaki": false,
+ "parents": [],
+ "story": "aibrush was published on GitHub in November 2026.[^1] People do not draw in it: a person hands the project to an AI model, which paints by writing Python, stroke by stroke.[^2] The commits in its repository are made in Claude's name, and its README carries painting advice signed by Claude.[^2,7] It paints in oil so far, with gouache, acrylic, and watercolor planned.[^2]",
+ "cites": {
+  "year": [
+   1
+  ],
+  "maker": [
+   2
+  ],
+  "platforms": [
+   2
+  ],
+  "price": [
+   2
+  ],
+  "tech": [
+   2
+  ],
+  "summary": [
+   2,
+   3
+  ],
+  "strengths": [
+   2,
+   3
+  ]
+ },
+ "signals": {
+  "stars": 189,
+  "day": "2026-12-24"
+ },
+ "lastRelease": {
+  "date": "2026-12-20",
+  "what": "version 3be3e24",
+  "src": [
+   5
+  ]
+ },
+ "orgs": [
+  "neokrasav4ik"
+ ],
+ "byKind": "people",
+ "tags": {
+  "platforms": [
+   "Mac",
+   "Windows",
+   "Linux"
+  ],
+  "cost": "free",
+  "open": "yes",
+  "license": "AGPL-3.0",
+  "draw": false,
+  "ai": "yes",
+  "aiSrc": [
+   5,
+   7
+  ]
+ },
+ "try": [
+  {
+   "url": "https://github.com/neokrasav4ik/aibrush",
+   "label": "Source code",
+   "kind": "source",
+   "platform": "Mac, Windows, and Linux",
+   "price": "free",
+   "checked": "2026-12-24"
+  }
+ ]
+}

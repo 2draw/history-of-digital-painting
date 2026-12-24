@@ -1,0 +1,440 @@
+{
+ "id": "inkwash",
+ "name": "Inkwash",
+ "maker": "Jonathan Whitaker (johnowhitaker)",
+ "kind": "web-app",
+ "status": "released",
+ "url": "https://johnowhitaker.github.io/inkwash/",
+ "platforms": "Any browser with WebGL2; installs as a web app",
+ "price": "Free",
+ "tech": "JavaScript and WebGL2 in one HTML file; fluid simulation",
+ "summary": "A pen-and-ink sketching page with a water brush. Ink flows and bleeds only where the paper is wet, then dries in place.",
+ "strengths": "On an iPad the Apple Pencil draws while a finger works as the water brush.",
+ "traction": "250 points on Hacker News; 97 GitHub stars",
+ "sources": [
+  {
+   "url": "https://github.com/johnowhitaker/inkwash/commit/00872316ac46bafd4e867c8123366ca0b54cf270",
+   "title": "Inkwash: fluid ink & watercolor drawing app (first commit)",
+   "by": "johnowhitaker",
+   "site": "GitHub",
+   "date": "2026-06-11",
+   "read": "2026-12-24"
+  },
+  {
+   "url": "https://github.com/johnowhitaker/inkwash",
+   "title": "inkwash (README)",
+   "by": "johnowhitaker",
+   "site": "GitHub",
+   "read": "2026-12-24"
+  },
+  {
+   "url": "https://johnowhitaker.github.io/inkwash/about",
+   "title": "inkwash · how it works",
+   "by": "johnowhitaker",
+   "site": "johnowhitaker.github.io",
+   "read": "2026-12-24"
+  },
+  {
+   "url": "https://github.com/johnowhitaker/inkwash/blob/main/prompts.md",
+   "title": "prompts.md",
+   "by": "johnowhitaker",
+   "site": "GitHub",
+   "read": "2026-12-24"
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=48523534",
+   "title": "Show HN: Inkwash, a watercolor sketching app and explanation",
+   "by": "Yenrabbit",
+   "site": "Hacker News",
+   "date": "2026-06-14",
+   "read": "2026-12-24"
+  },
+  {
+   "url": "https://github.com/johnowhitaker/inkwash/commit/1b14f89ae9a21fbe40cd6045d59d8437bd0362fd",
+   "title": "Add license file with MIT license terms (commit)",
+   "by": "johnowhitaker",
+   "site": "GitHub",
+   "date": "2026-10-07",
+   "read": "2026-12-24"
+  },
+  {
+   "url": "https://github.com/johnowhitaker/inkwash/blob/main/index.html",
+   "title": "index.html",
+   "by": "johnowhitaker",
+   "site": "GitHub",
+   "read": "2026-12-24"
+  },
+  {
+   "url": "https://github.com/johnowhitaker/inkwash/blob/main/sw.js",
+   "title": "sw.js",
+   "by": "johnowhitaker",
+   "site": "GitHub",
+   "read": "2026-12-24"
+  }
+ ],
+ "lastChecked": "2026-12-24",
+ "features": {
+  "browser": {
+   "v": "yes",
+   "src": [
+    2
+   ]
+  },
+  "ipad": {
+   "v": "yes",
+   "note": "In the browser; Pencil draws, a finger adds water",
+   "src": [
+    2
+   ]
+  },
+  "iphone": {
+   "v": "yes",
+   "note": "In the browser",
+   "src": [
+    2,
+    3
+   ]
+  },
+  "android": {
+   "v": "yes",
+   "note": "In the browser",
+   "src": [
+    2
+   ]
+  },
+  "desktop": {
+   "v": "no",
+   "note": "A web page",
+   "src": [
+    2
+   ]
+  },
+  "offline": {
+   "v": "yes",
+   "note": "Installs as a web app and keeps its files",
+   "src": [
+    8
+   ]
+  },
+  "gpu": {
+   "v": "yes",
+   "note": "WebGL2",
+   "src": [
+    3
+   ]
+  },
+  "free": {
+   "v": "yes",
+   "src": [
+    2
+   ]
+  },
+  "once": {
+   "v": "no",
+   "note": "Free under the MIT license",
+   "src": [
+    6
+   ]
+  },
+  "subscription": {
+   "v": "no",
+   "note": "Free under the MIT license",
+   "src": [
+    6
+   ]
+  },
+  "opensource": {
+   "v": "yes",
+   "note": "MIT",
+   "src": [
+    6
+   ]
+  },
+  "noaitraining": {
+   "v": "unknown"
+  },
+  "aifeatures": {
+   "v": "unknown"
+  },
+  "noaccount": {
+   "v": "yes",
+   "note": "Opens straight to a blank page",
+   "src": [
+    2
+   ]
+  },
+  "pigment": {
+   "v": "partial",
+   "note": "Ink darkens like stacked transparent washes (Beer-Lambert)",
+   "src": [
+    3
+   ]
+  },
+  "wetblend": {
+   "v": "yes",
+   "src": [
+    2,
+    3
+   ]
+  },
+  "watercolor": {
+   "v": "yes",
+   "note": "Flow, bleeding, dark edges, and granulation",
+   "src": [
+    3
+   ]
+  },
+  "impasto": {
+   "v": "unknown"
+  },
+  "drying": {
+   "v": "yes",
+   "note": "A slider sets how fast",
+   "src": [
+    2,
+    3
+   ]
+  },
+  "ground": {
+   "v": "yes",
+   "note": "Paper grain shows in the ink",
+   "src": [
+    3
+   ]
+  },
+  "palette": {
+   "v": "unknown"
+  },
+  "knife": {
+   "v": "unknown"
+  },
+  "pressure": {
+   "v": "yes",
+   "src": [
+    2,
+    3
+   ]
+  },
+  "tilt": {
+   "v": "unknown"
+  },
+  "bristles": {
+   "v": "unknown"
+  },
+  "brusheditor": {
+   "v": "unknown"
+  },
+  "brushimport": {
+   "v": "unknown"
+  },
+  "smudge": {
+   "v": "unknown"
+  },
+  "smoothing": {
+   "v": "yes",
+   "note": "The brush trails the pointer slightly",
+   "src": [
+    3
+   ]
+  },
+  "layers": {
+   "v": "unknown"
+  },
+  "infinite": {
+   "v": "unknown"
+  },
+  "vector": {
+   "v": "unknown"
+  },
+  "guides": {
+   "v": "unknown"
+  },
+  "selection": {
+   "v": "unknown"
+  },
+  "animation": {
+   "v": "unknown"
+  },
+  "blendmodes": {
+   "v": "unknown"
+  },
+  "layermasks": {
+   "v": "unknown"
+  },
+  "symmetry": {
+   "v": "unknown"
+  },
+  "text": {
+   "v": "unknown"
+  },
+  "photos": {
+   "v": "unknown"
+  },
+  "filters": {
+   "v": "unknown"
+  },
+  "undo": {
+   "v": "no",
+   "note": "Left out on purpose; plain water works as an eraser",
+   "src": [
+    4
+   ]
+  },
+  "timelapse": {
+   "v": "unknown"
+  },
+  "replay": {
+   "v": "unknown"
+  },
+  "deterministic": {
+   "v": "unknown"
+  },
+  "editablestrokes": {
+   "v": "unknown"
+  },
+  "psd": {
+   "v": "unknown"
+  },
+  "agentapi": {
+   "v": "unknown"
+  },
+  "plugins": {
+   "v": "unknown"
+  },
+  "cloudsync": {
+   "v": "unknown"
+  },
+  "multiplayer": {
+   "v": "unknown"
+  },
+  "gallery": {
+   "v": "unknown"
+  },
+  "chat": {
+   "v": "unknown"
+  },
+  "contests": {
+   "v": "unknown"
+  },
+  "game": {
+   "v": "unknown"
+  },
+  "boardpost": {
+   "v": "unknown"
+  },
+  "tones": {
+   "v": "unknown"
+  },
+  "masks": {
+   "v": "unknown"
+  }
+ },
+ "year": 2026,
+ "yearNote": "first commit June 11, 2026",
+ "era": "browser",
+ "oekaki": false,
+ "parents": [],
+ "story": "Inkwash appeared on GitHub in June 2026.[^1] It imitates its maker's own way of sketching, with a pen in one hand and a water-filled brush in the other: the pen lays ink, and the brush lays water that carries it.[^2,3] It was made with Claude Fable 5 in Claude Code, and its maker says none of the code was written or changed by hand.[^3,4] The project publishes the prompts used, along with an illustrated page that explains how the simulation works.[^3,4]",
+ "cites": {
+  "year": [
+   1
+  ],
+  "maker": [
+   2,
+   3
+  ],
+  "platforms": [
+   2,
+   3
+  ],
+  "price": [
+   2,
+   6
+  ],
+  "tech": [
+   2,
+   3
+  ],
+  "summary": [
+   2
+  ],
+  "strengths": [
+   2,
+   3
+  ],
+  "traction": [
+   5
+  ]
+ },
+ "icon": {
+  "file": "icons/inkwash.webp",
+  "url": "https://github.com/johnowhitaker/inkwash/blob/main/icon-512.png",
+  "title": "Icon",
+  "by": "johnowhitaker",
+  "site": "GitHub",
+  "read": "2026-12-24",
+  "note": "From GitHub"
+ },
+ "signals": {
+  "stars": 97,
+  "day": "2026-12-24"
+ },
+ "lastRelease": {
+  "date": "2026-10-07",
+  "what": "last change to its repository",
+  "src": [
+   6
+  ]
+ },
+ "orgs": [
+  "Jonathan Whitaker"
+ ],
+ "byKind": "people",
+ "tags": {
+  "platforms": [
+   "Web",
+   "iPad",
+   "iPhone",
+   "Android"
+  ],
+  "cost": "free",
+  "open": "yes",
+  "license": "MIT",
+  "draw": true,
+  "ai": "yes",
+  "aiSrc": [
+   3,
+   4
+  ]
+ },
+ "try": [
+  {
+   "url": "https://johnowhitaker.github.io/inkwash/",
+   "label": "Open in your browser",
+   "kind": "browser",
+   "platform": "Web",
+   "price": "free",
+   "checked": "2026-12-24"
+  },
+  {
+   "url": "https://github.com/johnowhitaker/inkwash",
+   "label": "Source code",
+   "kind": "source",
+   "platform": "Web",
+   "price": "free",
+   "checked": "2026-12-24"
+  }
+ ],
+ "shot": {
+  "file": "screens/inkwash.webp",
+  "w": 1280,
+  "h": 800,
+  "alt": "The Inkwash page: ink mountains drawn in pen, with gray washes where water has carried the ink across the paper.",
+  "by": "Jonathan Whitaker",
+  "url": "https://johnowhitaker.github.io/inkwash/",
+  "site": "johnowhitaker.github.io",
+  "how": "captured",
+  "version": "December 24, 2026",
+  "read": "2026-12-24"
+ }
+}

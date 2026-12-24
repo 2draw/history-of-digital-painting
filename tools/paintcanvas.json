@@ -1,0 +1,428 @@
+{
+ "id": "paintcanvas",
+ "name": "PaintCanvas",
+ "maker": "Matt Scheurich (lvl99)",
+ "kind": "sdk",
+ "status": "released",
+ "url": "https://lvl99.github.io/paintcanvas/app/",
+ "platforms": "Web",
+ "price": "Free",
+ "tech": "TypeScript; browser canvas, with Lit web components",
+ "summary": "An open-source painting engine for web pages, with an optional interface and a public demo that works as a drawing app.",
+ "strengths": "Developers can put a full drawing page, or only its engine, into their own site.",
+ "traction": "1 GitHub star",
+ "sources": [
+  {
+   "url": "https://github.com/lvl99/paintcanvas",
+   "title": "PaintCanvas (README)",
+   "by": "lvl99",
+   "site": "GitHub",
+   "read": "2026-12-24"
+  },
+  {
+   "url": "https://github.com/lvl99/paintcanvas/commit/205ca9d2e0f9177ab75d3f95fb5efe302711be14",
+   "title": "Imported PaintCanvas from LiveCanvas (first commit)",
+   "by": "lvl99",
+   "site": "GitHub",
+   "date": "2026-11-02",
+   "read": "2026-12-24"
+  },
+  {
+   "url": "https://api.github.com/repos/lvl99/paintcanvas/commits",
+   "title": "lvl99/paintcanvas commits",
+   "by": "GitHub",
+   "site": "GitHub API",
+   "read": "2026-12-24"
+  },
+  {
+   "url": "https://github.com/lvl99/paintcanvas/blob/main/CHANGELOG.md",
+   "title": "PaintCanvas changelog",
+   "by": "lvl99",
+   "site": "GitHub",
+   "read": "2026-12-24"
+  },
+  {
+   "url": "https://lvl99.github.io/paintcanvas/app/",
+   "title": "PaintCanvas demo",
+   "by": "lvl99",
+   "site": "lvl99.github.io",
+   "read": "2026-12-24"
+  },
+  {
+   "url": "https://github.com/lvl99/paintcanvas/blob/main/docs/docs/intro.md",
+   "title": "PaintCanvas documentation: Introduction",
+   "by": "lvl99",
+   "site": "GitHub",
+   "read": "2026-12-24"
+  },
+  {
+   "url": "https://github.com/lvl99/paintcanvas/blob/main/docs/docs/engine.md",
+   "title": "PaintCanvas documentation: Using the engine",
+   "by": "lvl99",
+   "site": "GitHub",
+   "read": "2026-12-24"
+  },
+  {
+   "url": "https://github.com/lvl99/paintcanvas/blob/main/docs/docs/messages.md",
+   "title": "PaintCanvas documentation: Messages and events",
+   "by": "lvl99",
+   "site": "GitHub",
+   "read": "2026-12-24"
+  },
+  {
+   "url": "https://api.github.com/repos/lvl99/paintcanvas",
+   "title": "lvl99/paintcanvas (repository record)",
+   "by": "GitHub",
+   "site": "GitHub API",
+   "read": "2026-12-24"
+  }
+ ],
+ "lastChecked": "2026-12-24",
+ "features": {
+  "browser": {
+   "v": "yes",
+   "src": [
+    1,
+    5
+   ]
+  },
+  "ipad": {
+   "v": "partial",
+   "note": "In the browser, with Apple Pencil",
+   "src": [
+    4
+   ]
+  },
+  "iphone": {
+   "v": "yes",
+   "note": "In the browser",
+   "src": [
+    4
+   ]
+  },
+  "android": {
+   "v": "partial",
+   "note": "In a phone browser; Android not named",
+   "src": [
+    4
+   ]
+  },
+  "desktop": {
+   "v": "no"
+  },
+  "offline": {
+   "v": "unknown"
+  },
+  "gpu": {
+   "v": "partial",
+   "note": "Optional; the CPU is the default",
+   "src": [
+    7
+   ]
+  },
+  "free": {
+   "v": "yes",
+   "src": [
+    1
+   ]
+  },
+  "once": {
+   "v": "unknown"
+  },
+  "subscription": {
+   "v": "unknown"
+  },
+  "opensource": {
+   "v": "yes",
+   "note": "Apache 2.0",
+   "src": [
+    1
+   ]
+  },
+  "noaitraining": {
+   "v": "unknown"
+  },
+  "aifeatures": {
+   "v": "unknown"
+  },
+  "noaccount": {
+   "v": "yes",
+   "note": "The demo keeps the drawing in the browser",
+   "src": [
+    1
+   ]
+  },
+  "pigment": {
+   "v": "unknown"
+  },
+  "wetblend": {
+   "v": "unknown"
+  },
+  "watercolor": {
+   "v": "unknown"
+  },
+  "impasto": {
+   "v": "unknown"
+  },
+  "drying": {
+   "v": "unknown"
+  },
+  "ground": {
+   "v": "unknown"
+  },
+  "palette": {
+   "v": "unknown"
+  },
+  "knife": {
+   "v": "unknown"
+  },
+  "pressure": {
+   "v": "yes",
+   "src": [
+    6
+   ]
+  },
+  "tilt": {
+   "v": "yes",
+   "src": [
+    6
+   ]
+  },
+  "bristles": {
+   "v": "unknown"
+  },
+  "brusheditor": {
+   "v": "yes",
+   "src": [
+    4
+   ]
+  },
+  "brushimport": {
+   "v": "unknown"
+  },
+  "smudge": {
+   "v": "unknown"
+  },
+  "smoothing": {
+   "v": "yes",
+   "src": [
+    4
+   ]
+  },
+  "layers": {
+   "v": "yes",
+   "src": [
+    6
+   ]
+  },
+  "infinite": {
+   "v": "no",
+   "note": "A set canvas size",
+   "src": [
+    1
+   ]
+  },
+  "vector": {
+   "v": "unknown"
+  },
+  "guides": {
+   "v": "unknown"
+  },
+  "selection": {
+   "v": "yes",
+   "note": "Mask, move, scale, and rotate",
+   "src": [
+    6
+   ]
+  },
+  "animation": {
+   "v": "unknown"
+  },
+  "blendmodes": {
+   "v": "yes",
+   "src": [
+    6
+   ]
+  },
+  "layermasks": {
+   "v": "partial",
+   "note": "Alpha lock only",
+   "src": [
+    6
+   ]
+  },
+  "symmetry": {
+   "v": "unknown"
+  },
+  "text": {
+   "v": "unknown"
+  },
+  "photos": {
+   "v": "yes",
+   "note": "Pastes images from other apps",
+   "src": [
+    4
+   ]
+  },
+  "filters": {
+   "v": "unknown"
+  },
+  "undo": {
+   "v": "yes",
+   "src": [
+    6
+   ]
+  },
+  "timelapse": {
+   "v": "unknown"
+  },
+  "replay": {
+   "v": "unknown"
+  },
+  "deterministic": {
+   "v": "unknown"
+  },
+  "editablestrokes": {
+   "v": "unknown"
+  },
+  "psd": {
+   "v": "unknown"
+  },
+  "agentapi": {
+   "v": "unknown"
+  },
+  "plugins": {
+   "v": "yes",
+   "note": "Made to build into other sites",
+   "src": [
+    1
+   ]
+  },
+  "cloudsync": {
+   "v": "unknown"
+  },
+  "multiplayer": {
+   "v": "partial",
+   "note": "Sends drawing messages; the site supplies the connection",
+   "src": [
+    8
+   ]
+  },
+  "gallery": {
+   "v": "unknown"
+  },
+  "chat": {
+   "v": "unknown"
+  },
+  "contests": {
+   "v": "unknown"
+  },
+  "game": {
+   "v": "unknown"
+  },
+  "boardpost": {
+   "v": "no"
+  },
+  "tones": {
+   "v": "unknown"
+  },
+  "masks": {
+   "v": "unknown"
+  }
+ },
+ "year": 2026,
+ "yearNote": "first commit November 2, 2026; first release of its own November 3, 2026",
+ "era": "browser",
+ "oekaki": false,
+ "parents": [],
+ "story": "Matt Scheurich released PaintCanvas as its own package in November 2026, separate from an earlier project called LiveCanvas.[^2,4] It is mainly a library for people who build websites, and its public demo is a working drawing app with layers, custom brushes, and pen pressure and tilt.[^1,5,6] By December 24, 2026, 202 of its 235 commits credited Claude as a co-author.[^2,3]",
+ "cites": {
+  "year": [
+   2,
+   4
+  ],
+  "maker": [
+   2,
+   1
+  ],
+  "platforms": [
+   1
+  ],
+  "price": [
+   1
+  ],
+  "tech": [
+   1,
+   7
+  ],
+  "traction": [
+   9
+  ],
+  "strengths": [
+   1
+  ],
+  "summary": [
+   1,
+   5
+  ]
+ },
+ "signals": {
+  "stars": 1,
+  "day": "2026-12-24"
+ },
+ "lastRelease": {
+  "date": "2026-11-15",
+  "what": "version 0.13.0",
+  "src": [
+   4
+  ]
+ },
+ "orgs": [
+  "Matt Scheurich"
+ ],
+ "byKind": "people",
+ "tags": {
+  "platforms": [
+   "Web"
+  ],
+  "cost": "free",
+  "open": "yes",
+  "license": "Apache-2.0",
+  "ai": "yes",
+  "aiSrc": [
+   2,
+   3
+  ],
+  "draw": true
+ },
+ "try": [
+  {
+   "url": "https://lvl99.github.io/paintcanvas/app/",
+   "label": "Draw in your browser",
+   "kind": "browser",
+   "platform": "Web",
+   "price": "free",
+   "checked": "2026-12-24"
+  },
+  {
+   "url": "https://github.com/lvl99/paintcanvas",
+   "label": "Source code",
+   "kind": "source",
+   "platform": "Web",
+   "price": "free",
+   "checked": "2026-12-24"
+  }
+ ],
+ "shot": {
+  "file": "screens/paintcanvas.webp",
+  "w": 1280,
+  "h": 800,
+  "alt": "The PaintCanvas demo: four thick black strokes on a white canvas, with tools at left and a layer panel at right.",
+  "by": "Matt Scheurich",
+  "url": "https://lvl99.github.io/paintcanvas/app/",
+  "site": "lvl99.github.io",
+  "how": "captured",
+  "version": "December 24, 2026",
+  "read": "2026-12-24"
+ }
+}

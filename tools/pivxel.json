@@ -1,0 +1,412 @@
+{
+ "id": "pivxel",
+ "name": "Pivxel",
+ "maker": "Pivxel",
+ "kind": "app",
+ "status": "released",
+ "url": "https://pivxel.github.io/PivxelPage/",
+ "platforms": "Linux and Windows",
+ "price": "Free",
+ "tech": "Rust, winit, and wgpu",
+ "summary": "A desktop pixel art and sprite animation editor where a person and Claude can draw on the same canvas. It is made for game sprites, tiles, and small animations.",
+ "strengths": "Claude draws on a real pixel grid through 79 tools and can look at its work, while a person paints in the same window.",
+ "traction": "29 GitHub stars",
+ "sources": [
+  {
+   "url": "https://github.com/Pivxel/Pivxel",
+   "title": "Pivxel",
+   "by": "Pivxel",
+   "site": "GitHub",
+   "read": "2026-12-24"
+  },
+  {
+   "url": "https://pivxel.github.io/PivxelPage/",
+   "title": "Pivxel: Animated Sprite Editor & Pixel Art Studio for Claude",
+   "by": "Pivxel",
+   "site": "pivxel.github.io",
+   "read": "2026-12-24"
+  },
+  {
+   "url": "https://github.com/Pivxel/Pivxel/commit/564c50df2861e09412d5a65f71e661ceafd8e599",
+   "title": "Pivxel: pixel-art studio with a built-in MCP server (first commit)",
+   "by": "Pivxel",
+   "site": "GitHub",
+   "date": "2026-12-04",
+   "read": "2026-12-24"
+  },
+  {
+   "url": "https://github.com/Pivxel/Pivxel/releases/tag/v1.1.1",
+   "title": "Pivxel release v1.1.1",
+   "by": "Pivxel",
+   "site": "GitHub",
+   "date": "2026-12-21",
+   "read": "2026-12-24"
+  },
+  {
+   "url": "https://github.com/Pivxel/Pivxel/commit/88bb0d83e202dd1095e57bda81b5daa113721db7",
+   "title": "Package Turbo 2 CUDA providers in 1.1.1 (commit)",
+   "by": "Pivxel",
+   "site": "GitHub",
+   "date": "2026-12-21",
+   "read": "2026-12-24"
+  }
+ ],
+ "lastChecked": "2026-12-24",
+ "features": {
+  "browser": {
+   "v": "no",
+   "note": "Desktop program"
+  },
+  "ipad": {
+   "v": "no",
+   "note": "Desktop program"
+  },
+  "iphone": {
+   "v": "no",
+   "note": "Desktop program"
+  },
+  "android": {
+   "v": "no",
+   "note": "Desktop program"
+  },
+  "desktop": {
+   "v": "yes",
+   "note": "Linux first, and Windows",
+   "src": [
+    2
+   ]
+  },
+  "offline": {
+   "v": "unknown"
+  },
+  "gpu": {
+   "v": "partial",
+   "note": "wgpu window; drawing is on a pixel grid",
+   "src": [
+    1
+   ]
+  },
+  "free": {
+   "v": "yes",
+   "src": [
+    2
+   ]
+  },
+  "once": {
+   "v": "unknown"
+  },
+  "subscription": {
+   "v": "unknown"
+  },
+  "opensource": {
+   "v": "yes",
+   "note": "MIT",
+   "src": [
+    1
+   ]
+  },
+  "noaitraining": {
+   "v": "unknown"
+  },
+  "aifeatures": {
+   "v": "yes",
+   "note": "Turbo 2 sprite generator; needs an NVIDIA GPU",
+   "src": [
+    1
+   ]
+  },
+  "noaccount": {
+   "v": "unknown"
+  },
+  "pigment": {
+   "v": "unknown"
+  },
+  "wetblend": {
+   "v": "unknown"
+  },
+  "watercolor": {
+   "v": "unknown"
+  },
+  "impasto": {
+   "v": "unknown"
+  },
+  "drying": {
+   "v": "unknown"
+  },
+  "ground": {
+   "v": "unknown"
+  },
+  "palette": {
+   "v": "unknown"
+  },
+  "knife": {
+   "v": "unknown"
+  },
+  "pressure": {
+   "v": "unknown"
+  },
+  "tilt": {
+   "v": "unknown"
+  },
+  "bristles": {
+   "v": "unknown"
+  },
+  "brusheditor": {
+   "v": "unknown"
+  },
+  "brushimport": {
+   "v": "unknown"
+  },
+  "smudge": {
+   "v": "unknown"
+  },
+  "smoothing": {
+   "v": "unknown"
+  },
+  "layers": {
+   "v": "yes",
+   "src": [
+    1
+   ]
+  },
+  "infinite": {
+   "v": "no",
+   "note": "Up to 512 x 512 pixels",
+   "src": [
+    1
+   ]
+  },
+  "vector": {
+   "v": "unknown"
+  },
+  "guides": {
+   "v": "unknown"
+  },
+  "selection": {
+   "v": "yes",
+   "note": "Marquee, ellipse, lasso, and magic wand; rotate and scale",
+   "src": [
+    1
+   ]
+  },
+  "animation": {
+   "v": "yes",
+   "note": "Frames, tags, and onion skin",
+   "src": [
+    1
+   ]
+  },
+  "blendmodes": {
+   "v": "yes",
+   "note": "14 modes",
+   "src": [
+    1
+   ]
+  },
+  "layermasks": {
+   "v": "partial",
+   "note": "Alpha lock",
+   "src": [
+    1
+   ]
+  },
+  "symmetry": {
+   "v": "yes",
+   "src": [
+    1
+   ]
+  },
+  "text": {
+   "v": "yes",
+   "note": "Pixel fonts, still editable",
+   "src": [
+    1
+   ]
+  },
+  "photos": {
+   "v": "yes",
+   "note": "PNG, as a layer or a reference",
+   "src": [
+    1
+   ]
+  },
+  "filters": {
+   "v": "partial",
+   "note": "Replace color, outline, shading, and palette remap",
+   "src": [
+    1
+   ]
+  },
+  "undo": {
+   "v": "yes",
+   "note": "Up to 100 steps",
+   "src": [
+    1
+   ]
+  },
+  "timelapse": {
+   "v": "unknown"
+  },
+  "replay": {
+   "v": "unknown"
+  },
+  "deterministic": {
+   "v": "unknown"
+  },
+  "editablestrokes": {
+   "v": "unknown"
+  },
+  "psd": {
+   "v": "unknown"
+  },
+  "agentapi": {
+   "v": "yes",
+   "note": "MCP server with 79 tools, and pivxel-cli",
+   "src": [
+    1
+   ]
+  },
+  "plugins": {
+   "v": "yes",
+   "note": "Lua mods",
+   "src": [
+    1
+   ]
+  },
+  "cloudsync": {
+   "v": "unknown"
+  },
+  "multiplayer": {
+   "v": "unknown"
+  },
+  "gallery": {
+   "v": "unknown"
+  },
+  "chat": {
+   "v": "unknown"
+  },
+  "contests": {
+   "v": "unknown"
+  },
+  "game": {
+   "v": "unknown"
+  },
+  "boardpost": {
+   "v": "no"
+  },
+  "tones": {
+   "v": "partial",
+   "note": "Dithered gradients for pixel art",
+   "src": [
+    1
+   ]
+  },
+  "masks": {
+   "v": "unknown"
+  }
+ },
+ "year": 2026,
+ "yearNote": "first commit and version 0.1.0, December 4, 2026",
+ "era": "studio",
+ "oekaki": false,
+ "parents": [],
+ "story": "Pivxel's code went up on GitHub in December 2026, and version 1.0 followed the same month.[^2,3] It is a pixel art editor for the desktop that Claude can also draw in, on the canvas a person has open.[^1] Its first commit and many later ones credit Claude as a co-author.[^3,5]",
+ "cites": {
+  "year": [
+   3,
+   2
+  ],
+  "maker": [
+   1
+  ],
+  "platforms": [
+   2
+  ],
+  "price": [
+   2
+  ],
+  "tech": [
+   1
+  ],
+  "traction": [
+   1
+  ],
+  "strengths": [
+   1,
+   2
+  ],
+  "summary": [
+   1,
+   2
+  ]
+ },
+ "icon": {
+  "url": "https://github.com/Pivxel/Pivxel/blob/main/assets/pivxel-icon.png",
+  "title": "Icon",
+  "by": "Pivxel",
+  "site": "GitHub",
+  "note": "From GitHub",
+  "file": "icons/pivxel.webp",
+  "read": "2026-12-24"
+ },
+ "signals": {
+  "stars": 29,
+  "day": "2026-12-24"
+ },
+ "lastRelease": {
+  "date": "2026-12-21",
+  "what": "version 1.1.1",
+  "src": [
+   4
+  ]
+ },
+ "orgs": [
+  "Pivxel"
+ ],
+ "byKind": "people",
+ "shot": {
+  "file": "screens/pivxel.webp",
+  "w": 1280,
+  "h": 689,
+  "alt": "The Pivxel window: a pixel art frog in a lily pad hat on a square grid, with a palette and color wheel at left and layers at right.",
+  "by": "Pivxel",
+  "url": "https://github.com/Pivxel/Pivxel",
+  "site": "GitHub",
+  "version": "2026",
+  "how": "developer",
+  "read": "2026-12-24"
+ },
+ "tags": {
+  "platforms": [
+   "Linux",
+   "Windows"
+  ],
+  "cost": "free",
+  "open": "yes",
+  "license": "MIT",
+  "draw": true,
+  "ai": "yes",
+  "aiSrc": [
+   3,
+   5
+  ]
+ },
+ "try": [
+  {
+   "url": "https://github.com/Pivxel/Pivxel/releases/latest",
+   "label": "Download from GitHub",
+   "kind": "download",
+   "platform": "Linux and Windows",
+   "price": "free",
+   "checked": "2026-12-24"
+  },
+  {
+   "url": "https://github.com/Pivxel/Pivxel",
+   "label": "Source code",
+   "kind": "source",
+   "platform": "Linux and Windows",
+   "price": "free",
+   "checked": "2026-12-24"
+  }
+ ]
+}

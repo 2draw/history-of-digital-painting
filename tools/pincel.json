@@ -1,0 +1,496 @@
+{
+ "id": "pincel",
+ "name": "Pincel",
+ "maker": "amigo-labs",
+ "kind": "web-app",
+ "status": "released",
+ "url": "https://amigo-labs.dev/pincel/",
+ "platforms": "Web, Windows, macOS, and Linux",
+ "price": "Free",
+ "tech": "Rust compiled to WebAssembly, WebGPU with a Canvas 2D fallback, and Tauri on the desktop",
+ "summary": "A pixel art editor and a layered image editor in one app, in the browser or on the desktop. It is made for game artists who use Aseprite files and for people editing pictures.",
+ "strengths": "It opens and saves Aseprite files in a browser tab, with tilemaps, slices, and animation.",
+ "traction": "7 GitHub stars",
+ "sources": [
+  {
+   "url": "https://github.com/amigo-labs/pincel",
+   "title": "Pincel",
+   "by": "amigo-labs",
+   "site": "GitHub",
+   "read": "2026-12-24"
+  },
+  {
+   "url": "https://amigo-labs.dev/pincel/",
+   "title": "Pincel: Pixel-art and image editor",
+   "by": "amigo-labs",
+   "site": "amigo-labs.dev",
+   "date": "2026-12-08",
+   "read": "2026-12-24"
+  },
+  {
+   "url": "https://amigo-labs.dev/pincel/about/",
+   "title": "About Pincel",
+   "by": "amigo-labs",
+   "site": "amigo-labs.dev",
+   "read": "2026-12-24"
+  },
+  {
+   "url": "https://github.com/amigo-labs/pincel/commit/542e4c4be6902b98dcce550c3c6470ffde8a04a3",
+   "title": "Initial commit",
+   "by": "amigo-labs",
+   "site": "GitHub",
+   "date": "2026-05-07",
+   "read": "2026-12-24"
+  },
+  {
+   "url": "https://github.com/amigo-labs/pincel/releases/tag/v0.1.0",
+   "title": "Pincel release v0.1.0",
+   "by": "amigo-labs",
+   "site": "GitHub",
+   "date": "2026-07-10",
+   "read": "2026-12-24"
+  },
+  {
+   "url": "https://github.com/amigo-labs/pincel/releases/tag/v1.21.1",
+   "title": "Pincel release v1.21.1",
+   "by": "amigo-labs",
+   "site": "GitHub",
+   "date": "2026-12-08",
+   "read": "2026-12-24"
+  },
+  {
+   "url": "https://github.com/amigo-labs/pincel/commit/91983730585ac92bc66ecbd8fd83a9c6ad254183",
+   "title": "Decision Log: group skip, separable blend modes, stroke-merge undo (commit)",
+   "by": "amigo-labs",
+   "site": "GitHub",
+   "date": "2026-07-09",
+   "read": "2026-12-24"
+  },
+  {
+   "url": "https://github.com/amigo-labs/pincel/commit/596d4dbdd795e195049c3f010cdd3a5c3b93ffa2",
+   "title": "Point the desktop updater and winget at amigo-labs/pincel (commit)",
+   "by": "amigo-labs",
+   "site": "GitHub",
+   "date": "2026-12-07",
+   "read": "2026-12-24"
+  },
+  {
+   "url": "https://amigo-labs.dev/pincel/mcp/",
+   "title": "Use Pincel from an AI agent",
+   "by": "amigo-labs",
+   "site": "amigo-labs.dev",
+   "read": "2026-12-24"
+  },
+  {
+   "url": "https://github.com/amigo-labs/pincel/releases/tag/v1.4.0",
+   "title": "Pincel release v1.4.0",
+   "by": "amigo-labs",
+   "site": "GitHub",
+   "date": "2026-10-28",
+   "read": "2026-12-24"
+  },
+  {
+   "url": "https://github.com/amigo-labs/pincel/blob/main/docs/specs/pixel-undo-history.md",
+   "title": "Pixel undo history",
+   "by": "amigo-labs",
+   "site": "GitHub",
+   "date": "2026-10-29",
+   "read": "2026-12-24"
+  }
+ ],
+ "lastChecked": "2026-12-24",
+ "features": {
+  "browser": {
+   "v": "yes",
+   "src": [
+    1,
+    2
+   ]
+  },
+  "ipad": {
+   "v": "partial",
+   "note": "In the browser",
+   "src": [
+    2
+   ]
+  },
+  "iphone": {
+   "v": "unknown"
+  },
+  "android": {
+   "v": "unknown"
+  },
+  "desktop": {
+   "v": "yes",
+   "note": "Windows, macOS, and Linux",
+   "src": [
+    1,
+    2
+   ]
+  },
+  "offline": {
+   "v": "yes",
+   "src": [
+    2
+   ]
+  },
+  "gpu": {
+   "v": "partial",
+   "note": "WebGPU draws the canvas",
+   "src": [
+    2
+   ]
+  },
+  "free": {
+   "v": "yes",
+   "src": [
+    2
+   ]
+  },
+  "once": {
+   "v": "no",
+   "src": [
+    3
+   ]
+  },
+  "subscription": {
+   "v": "no",
+   "src": [
+    3
+   ]
+  },
+  "opensource": {
+   "v": "yes",
+   "note": "MIT or Apache-2.0",
+   "src": [
+    1
+   ]
+  },
+  "noaitraining": {
+   "v": "unknown"
+  },
+  "aifeatures": {
+   "v": "yes",
+   "note": "Desktop app, through ComfyUI",
+   "src": [
+    2
+   ]
+  },
+  "noaccount": {
+   "v": "yes",
+   "src": [
+    2
+   ]
+  },
+  "pigment": {
+   "v": "unknown"
+  },
+  "wetblend": {
+   "v": "unknown"
+  },
+  "watercolor": {
+   "v": "unknown"
+  },
+  "impasto": {
+   "v": "unknown"
+  },
+  "drying": {
+   "v": "unknown"
+  },
+  "ground": {
+   "v": "unknown"
+  },
+  "palette": {
+   "v": "unknown"
+  },
+  "knife": {
+   "v": "unknown"
+  },
+  "pressure": {
+   "v": "yes",
+   "src": [
+    2
+   ]
+  },
+  "tilt": {
+   "v": "yes",
+   "note": "In image mode",
+   "src": [
+    2
+   ]
+  },
+  "bristles": {
+   "v": "unknown"
+  },
+  "brusheditor": {
+   "v": "no",
+   "note": "Custom brushes are planned",
+   "src": [
+    2
+   ]
+  },
+  "brushimport": {
+   "v": "unknown"
+  },
+  "smudge": {
+   "v": "yes",
+   "src": [
+    10
+   ]
+  },
+  "smoothing": {
+   "v": "unknown"
+  },
+  "layers": {
+   "v": "yes",
+   "src": [
+    2
+   ]
+  },
+  "infinite": {
+   "v": "unknown"
+  },
+  "vector": {
+   "v": "unknown"
+  },
+  "guides": {
+   "v": "unknown"
+  },
+  "selection": {
+   "v": "yes",
+   "note": "Rectangle, ellipse, lasso, polygon, and magic wand",
+   "src": [
+    2
+   ]
+  },
+  "animation": {
+   "v": "yes",
+   "note": "Timeline, tags, and onion skin",
+   "src": [
+    2
+   ]
+  },
+  "blendmodes": {
+   "v": "yes",
+   "src": [
+    2
+   ]
+  },
+  "layermasks": {
+   "v": "unknown"
+  },
+  "symmetry": {
+   "v": "yes",
+   "note": "In pixel mode",
+   "src": [
+    2
+   ]
+  },
+  "text": {
+   "v": "yes",
+   "src": [
+    2
+   ]
+  },
+  "photos": {
+   "v": "yes",
+   "src": [
+    2
+   ]
+  },
+  "filters": {
+   "v": "yes",
+   "note": "In image mode",
+   "src": [
+    2
+   ]
+  },
+  "undo": {
+   "v": "yes",
+   "note": "100 steps in pixel mode",
+   "src": [
+    11
+   ]
+  },
+  "timelapse": {
+   "v": "unknown"
+  },
+  "replay": {
+   "v": "unknown"
+  },
+  "deterministic": {
+   "v": "unknown"
+  },
+  "editablestrokes": {
+   "v": "unknown"
+  },
+  "psd": {
+   "v": "partial",
+   "note": "Opens PSD files only",
+   "src": [
+    2,
+    9
+   ]
+  },
+  "agentapi": {
+   "v": "yes",
+   "note": "MCP server",
+   "src": [
+    9
+   ]
+  },
+  "plugins": {
+   "v": "partial",
+   "note": "Low-level package for other apps; no scripting yet",
+   "src": [
+    2
+   ]
+  },
+  "cloudsync": {
+   "v": "unknown"
+  },
+  "multiplayer": {
+   "v": "unknown"
+  },
+  "gallery": {
+   "v": "unknown"
+  },
+  "chat": {
+   "v": "unknown"
+  },
+  "contests": {
+   "v": "unknown"
+  },
+  "game": {
+   "v": "unknown"
+  },
+  "boardpost": {
+   "v": "no"
+  },
+  "tones": {
+   "v": "partial",
+   "note": "Dithered gradient",
+   "src": [
+    2
+   ]
+  },
+  "masks": {
+   "v": "unknown"
+  }
+ },
+ "year": 2026,
+ "yearNote": "first commit May 7, 2026; version 0.1.0 on July 10",
+ "era": "browser",
+ "oekaki": false,
+ "parents": [],
+ "story": "Pincel is a pixel art and image editor from amigo-labs, who started its code in May 2026 and released version 0.1.0 in July.[^4,5] It works with Aseprite's file format but has no tie to Aseprite.[^2] Its image mode began as Fineliner, a separate editor in the style of Paint.NET.[^3] Its commits credit Claude as a co-author.[^7,8]",
+ "cites": {
+  "year": [
+   4,
+   5
+  ],
+  "maker": [
+   3
+  ],
+  "platforms": [
+   2
+  ],
+  "price": [
+   2,
+   3
+  ],
+  "tech": [
+   1,
+   2
+  ],
+  "traction": [
+   1
+  ],
+  "strengths": [
+   2
+  ],
+  "summary": [
+   1,
+   2
+  ]
+ },
+ "icon": {
+  "url": "https://github.com/amigo-labs/pincel/blob/main/assets/brand/icon-256.png",
+  "title": "Icon",
+  "by": "amigo-labs",
+  "site": "GitHub",
+  "note": "From GitHub",
+  "file": "icons/pincel.webp",
+  "read": "2026-12-24"
+ },
+ "signals": {
+  "stars": 7,
+  "day": "2026-12-24"
+ },
+ "lastRelease": {
+  "date": "2026-12-08",
+  "what": "version 1.21.1",
+  "src": [
+   6
+  ]
+ },
+ "orgs": [
+  "amigo-labs"
+ ],
+ "byKind": "people",
+ "shot": {
+  "file": "screens/pincel.webp",
+  "w": 1280,
+  "h": 800,
+  "alt": "Pincel in pixel mode: a green slime with two white eyes on a pixel grid, with tools at left, color, palette, and layers at right, and a timeline of four frames below.",
+  "by": "amigo-labs",
+  "url": "https://github.com/amigo-labs/pincel",
+  "site": "GitHub",
+  "version": "2026",
+  "how": "developer",
+  "read": "2026-12-24"
+ },
+ "tags": {
+  "platforms": [
+   "Web",
+   "Mac",
+   "Windows",
+   "Linux"
+  ],
+  "cost": "free",
+  "open": "yes",
+  "license": "MIT or Apache-2.0",
+  "draw": true,
+  "ai": "yes",
+  "aiSrc": [
+   7,
+   8
+  ]
+ },
+ "try": [
+  {
+   "url": "https://pincel.amigo-labs.dev/",
+   "label": "Open it in the browser",
+   "kind": "browser",
+   "platform": "Web",
+   "price": "free",
+   "checked": "2026-12-24"
+  },
+  {
+   "url": "https://github.com/amigo-labs/pincel/releases/latest",
+   "label": "Download from GitHub",
+   "kind": "download",
+   "platform": "Windows, Mac, and Linux",
+   "price": "free",
+   "checked": "2026-12-24"
+  },
+  {
+   "url": "https://github.com/amigo-labs/pincel",
+   "label": "Source code",
+   "kind": "source",
+   "platform": "Web, Windows, Mac, and Linux",
+   "price": "free",
+   "checked": "2026-12-24"
+  }
+ ]
+}

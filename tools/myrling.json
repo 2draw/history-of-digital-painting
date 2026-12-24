@@ -1,0 +1,391 @@
+{
+ "id": "myrling",
+ "name": "Myrling Sprite Editor",
+ "maker": "Josiah Turnquist",
+ "kind": "web-app",
+ "status": "released",
+ "url": "https://josiah-turnquist.github.io/myrling-sprite-editor/",
+ "platforms": "Web and macOS",
+ "price": "Free",
+ "tech": "One HTML file with plain JavaScript; a small Swift wrapper on the Mac",
+ "summary": "A small pixel editor for game creatures and tiles that is a single web page. It is made for people drawing sprites for their own games.",
+ "strengths": "In Chrome, Edge, and the Mac app it saves edits straight back over the original PNG files.",
+ "traction": "3 GitHub stars",
+ "sources": [
+  {
+   "url": "https://github.com/Josiah-Turnquist/myrling-sprite-editor",
+   "title": "Myrling",
+   "by": "Josiah Turnquist",
+   "site": "GitHub",
+   "read": "2026-12-24"
+  },
+  {
+   "url": "https://josiah-turnquist.github.io/myrling-sprite-editor/",
+   "title": "Myrling",
+   "by": "Josiah Turnquist",
+   "site": "github.io",
+   "read": "2026-12-24"
+  },
+  {
+   "url": "https://github.com/Josiah-Turnquist/myrling-sprite-editor/commit/9e272e74017e976a8fddfb31aa463f4bcf43e1bd",
+   "title": "Sprite editor for Eldermyr creature art (first commit)",
+   "by": "Josiah Turnquist",
+   "site": "GitHub",
+   "date": "2026-08-19",
+   "read": "2026-12-24"
+  },
+  {
+   "url": "https://github.com/Josiah-Turnquist/myrling-sprite-editor/releases/tag/v1.2",
+   "title": "Myrling release v1.2",
+   "by": "Josiah Turnquist",
+   "site": "GitHub",
+   "date": "2026-12-14",
+   "read": "2026-12-24"
+  },
+  {
+   "url": "https://github.com/Josiah-Turnquist/myrling-sprite-editor/commit/19e80165068bb4ebf93d135529a67f957e18edb6",
+   "title": "Save over the opened files, a Mac app around the page, and a face for it all (commit)",
+   "by": "Josiah Turnquist",
+   "site": "GitHub",
+   "date": "2026-08-21",
+   "read": "2026-12-24"
+  },
+  {
+   "url": "https://github.com/Josiah-Turnquist/myrling-sprite-editor/commit/864435296fe15b79af765c583676cfc62e1f2840",
+   "title": "One way for every dialog to open and shut, and no markup nothing uses (commit)",
+   "by": "Josiah Turnquist",
+   "site": "GitHub",
+   "date": "2026-12-23",
+   "read": "2026-12-24"
+  }
+ ],
+ "lastChecked": "2026-12-24",
+ "features": {
+  "browser": {
+   "v": "yes",
+   "src": [
+    1,
+    2
+   ]
+  },
+  "ipad": {
+   "v": "unknown"
+  },
+  "iphone": {
+   "v": "unknown"
+  },
+  "android": {
+   "v": "unknown"
+  },
+  "desktop": {
+   "v": "partial",
+   "note": "Mac app around the web page",
+   "src": [
+    1
+   ]
+  },
+  "offline": {
+   "v": "yes",
+   "note": "Runs from one local file",
+   "src": [
+    1
+   ]
+  },
+  "gpu": {
+   "v": "unknown"
+  },
+  "free": {
+   "v": "yes",
+   "src": [
+    2
+   ]
+  },
+  "once": {
+   "v": "unknown"
+  },
+  "subscription": {
+   "v": "unknown"
+  },
+  "opensource": {
+   "v": "yes",
+   "note": "MIT",
+   "src": [
+    1
+   ]
+  },
+  "noaitraining": {
+   "v": "unknown"
+  },
+  "aifeatures": {
+   "v": "partial",
+   "note": "PixelLab generation, with your own key",
+   "src": [
+    1
+   ]
+  },
+  "noaccount": {
+   "v": "yes",
+   "src": [
+    1
+   ]
+  },
+  "pigment": {
+   "v": "unknown"
+  },
+  "wetblend": {
+   "v": "unknown"
+  },
+  "watercolor": {
+   "v": "unknown"
+  },
+  "impasto": {
+   "v": "unknown"
+  },
+  "drying": {
+   "v": "unknown"
+  },
+  "ground": {
+   "v": "unknown"
+  },
+  "palette": {
+   "v": "unknown"
+  },
+  "knife": {
+   "v": "unknown"
+  },
+  "pressure": {
+   "v": "unknown"
+  },
+  "tilt": {
+   "v": "unknown"
+  },
+  "bristles": {
+   "v": "unknown"
+  },
+  "brusheditor": {
+   "v": "unknown"
+  },
+  "brushimport": {
+   "v": "unknown"
+  },
+  "smudge": {
+   "v": "unknown"
+  },
+  "smoothing": {
+   "v": "unknown"
+  },
+  "layers": {
+   "v": "unknown"
+  },
+  "infinite": {
+   "v": "no",
+   "note": "Pictures up to 4096 pixels a side",
+   "src": [
+    1
+   ]
+  },
+  "vector": {
+   "v": "unknown"
+  },
+  "guides": {
+   "v": "unknown"
+  },
+  "selection": {
+   "v": "partial",
+   "note": "Box select, move, flip, rotate, and scale",
+   "src": [
+    1
+   ]
+  },
+  "animation": {
+   "v": "yes",
+   "note": "Frames, onion skin, and playback",
+   "src": [
+    1
+   ]
+  },
+  "blendmodes": {
+   "v": "unknown"
+  },
+  "layermasks": {
+   "v": "unknown"
+  },
+  "symmetry": {
+   "v": "yes",
+   "note": "Left and right, top and bottom, or both",
+   "src": [
+    1
+   ]
+  },
+  "text": {
+   "v": "unknown"
+  },
+  "photos": {
+   "v": "yes",
+   "note": "PNG files; can shrink large pictures to pixel art",
+   "src": [
+    1
+   ]
+  },
+  "filters": {
+   "v": "partial",
+   "note": "Swap, tint, and shift colors",
+   "src": [
+    1
+   ]
+  },
+  "undo": {
+   "v": "yes",
+   "note": "Up to 200 steps",
+   "src": [
+    1
+   ]
+  },
+  "timelapse": {
+   "v": "unknown"
+  },
+  "replay": {
+   "v": "unknown"
+  },
+  "deterministic": {
+   "v": "unknown"
+  },
+  "editablestrokes": {
+   "v": "unknown"
+  },
+  "psd": {
+   "v": "unknown"
+  },
+  "agentapi": {
+   "v": "unknown"
+  },
+  "plugins": {
+   "v": "unknown"
+  },
+  "cloudsync": {
+   "v": "unknown"
+  },
+  "multiplayer": {
+   "v": "unknown"
+  },
+  "gallery": {
+   "v": "unknown"
+  },
+  "chat": {
+   "v": "unknown"
+  },
+  "contests": {
+   "v": "unknown"
+  },
+  "game": {
+   "v": "unknown"
+  },
+  "boardpost": {
+   "v": "no"
+  },
+  "tones": {
+   "v": "unknown"
+  },
+  "masks": {
+   "v": "unknown"
+  }
+ },
+ "year": 2026,
+ "yearNote": "first commit August 19, 2026",
+ "era": "browser",
+ "oekaki": false,
+ "parents": [],
+ "story": "Josiah Turnquist made Myrling to draw creatures for a game, Realms of Eldermyr, and its code dates from August 2026.[^1,3] The whole editor is one HTML file that runs in the browser, and a Mac app wraps the same page.[^1] It can check a sprite against the game's art rules as it is drawn.[^1] Its commits credit Claude as a co-author.[^5,6]",
+ "cites": {
+  "year": [
+   3
+  ],
+  "maker": [
+   1
+  ],
+  "platforms": [
+   1
+  ],
+  "price": [
+   2
+  ],
+  "tech": [
+   1
+  ],
+  "traction": [
+   1
+  ],
+  "strengths": [
+   1
+  ],
+  "summary": [
+   1,
+   2
+  ]
+ },
+ "icon": {
+  "url": "https://github.com/Josiah-Turnquist/myrling-sprite-editor/blob/main/docs/logo.png",
+  "title": "Logo",
+  "by": "Josiah Turnquist",
+  "site": "GitHub",
+  "note": "From GitHub",
+  "file": "icons/myrling.webp",
+  "read": "2026-12-24"
+ },
+ "signals": {
+  "stars": 3,
+  "day": "2026-12-24"
+ },
+ "lastRelease": {
+  "date": "2026-12-14",
+  "what": "version 1.2 of the Mac app",
+  "src": [
+   4
+  ]
+ },
+ "orgs": [
+  "Josiah Turnquist"
+ ],
+ "byKind": "people",
+ "tags": {
+  "platforms": [
+   "Web",
+   "Mac"
+  ],
+  "cost": "free",
+  "open": "yes",
+  "license": "MIT",
+  "draw": true,
+  "ai": "yes",
+  "aiSrc": [
+   5,
+   6
+  ]
+ },
+ "try": [
+  {
+   "url": "https://josiah-turnquist.github.io/myrling-sprite-editor/editor.html",
+   "label": "Open it in the browser",
+   "kind": "browser",
+   "platform": "Web",
+   "price": "free",
+   "checked": "2026-12-24"
+  },
+  {
+   "url": "https://github.com/Josiah-Turnquist/myrling-sprite-editor/releases/latest",
+   "label": "Download from GitHub",
+   "kind": "download",
+   "platform": "Mac",
+   "price": "free",
+   "checked": "2026-12-24"
+  },
+  {
+   "url": "https://github.com/Josiah-Turnquist/myrling-sprite-editor",
+   "label": "Source code",
+   "kind": "source",
+   "platform": "Web and Mac",
+   "price": "free",
+   "checked": "2026-12-24"
+  }
+ ]
+}

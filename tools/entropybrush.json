@@ -1,0 +1,461 @@
+{
+ "id": "entropybrush",
+ "name": "entropybrush",
+ "maker": "Dan Newcome (dnuke.art)",
+ "kind": "app",
+ "status": "released",
+ "url": "https://entropybrush.art/",
+ "platforms": "iPhone, iPad, and desktop browsers; Linux, macOS, and Windows from source",
+ "price": "Free",
+ "tech": "Dart and Flutter; the simulation runs on the CPU, the relief is shaded on the GPU",
+ "summary": "An oil painting simulator in which bristles carry a load of paint that runs out, and wet paint flows, drips, and dries into real relief.",
+ "strengths": "The painted surface can be tilted, lit, and exported as a 3D model for printing.",
+ "traction": "2 GitHub stars",
+ "sources": [
+  {
+   "url": "https://github.com/dnuke-art/entropy-brush/commit/e5301901b968af2e2022a9688418c6b2a68ffe13",
+   "title": "Initial commit: physics-based oil painting simulator",
+   "by": "dnuke-art",
+   "site": "GitHub",
+   "date": "2026-06-24",
+   "read": "2026-12-24"
+  },
+  {
+   "url": "https://github.com/dnuke-art/entropy-brush",
+   "title": "entropy-brush (README)",
+   "by": "dnuke-art",
+   "site": "GitHub",
+   "read": "2026-12-24"
+  },
+  {
+   "url": "https://entropybrush.art/",
+   "title": "entropybrush — physics-based oil painting for iPhone and iPad",
+   "by": "Dan Newcome",
+   "site": "entropybrush.art",
+   "read": "2026-12-24"
+  },
+  {
+   "url": "https://apps.apple.com/us/app/entropy-brush/id6809919642",
+   "title": "Entropy Brush",
+   "by": "Dan Newcome",
+   "site": "App Store",
+   "date": "2026-09-14",
+   "read": "2026-12-24"
+  },
+  {
+   "url": "https://itunes.apple.com/lookup?id=6809919642",
+   "title": "Entropy Brush (App Store record)",
+   "by": "Apple",
+   "site": "iTunes Search API",
+   "read": "2026-12-24"
+  },
+  {
+   "url": "https://github.com/dnuke-art/entropy-brush/blob/main/docs/simulation.md",
+   "title": "The paint simulation",
+   "by": "dnuke-art",
+   "site": "GitHub",
+   "read": "2026-12-24"
+  },
+  {
+   "url": "https://github.com/dnuke-art/entropy-brush/blob/main/ios/appstore/metadata/review_notes.txt",
+   "title": "App review notes",
+   "by": "dnuke-art",
+   "site": "GitHub",
+   "read": "2026-12-24"
+  },
+  {
+   "url": "https://entropybrush.art/support.html",
+   "title": "entropybrush — Support",
+   "by": "Dan Newcome",
+   "site": "entropybrush.art",
+   "read": "2026-12-24"
+  },
+  {
+   "url": "https://github.com/dnuke-art/entropy-brush/blob/main/lib/ui/control_panel.dart",
+   "title": "control_panel.dart",
+   "by": "dnuke-art",
+   "site": "GitHub",
+   "read": "2026-12-24"
+  }
+ ],
+ "lastChecked": "2026-12-24",
+ "features": {
+  "browser": {
+   "v": "yes",
+   "src": [
+    3,
+    8
+   ]
+  },
+  "ipad": {
+   "v": "yes",
+   "src": [
+    3,
+    4
+   ]
+  },
+  "iphone": {
+   "v": "yes",
+   "src": [
+    3,
+    4
+   ]
+  },
+  "android": {
+   "v": "unknown"
+  },
+  "desktop": {
+   "v": "partial",
+   "note": "Linux, macOS, and Windows, from source",
+   "src": [
+    2
+   ]
+  },
+  "offline": {
+   "v": "yes",
+   "src": [
+    3,
+    7
+   ]
+  },
+  "gpu": {
+   "v": "partial",
+   "note": "The GPU shades the relief; paint is simulated on the CPU",
+   "src": [
+    2,
+    6
+   ]
+  },
+  "free": {
+   "v": "yes",
+   "src": [
+    3,
+    5
+   ]
+  },
+  "once": {
+   "v": "no",
+   "note": "No paid content",
+   "src": [
+    7
+   ]
+  },
+  "subscription": {
+   "v": "no",
+   "src": [
+    7
+   ]
+  },
+  "opensource": {
+   "v": "no",
+   "note": "Source is public, but no license is stated",
+   "src": [
+    2
+   ]
+  },
+  "noaitraining": {
+   "v": "unknown"
+  },
+  "aifeatures": {
+   "v": "unknown"
+  },
+  "noaccount": {
+   "v": "yes",
+   "src": [
+    3,
+    7
+   ]
+  },
+  "pigment": {
+   "v": "yes",
+   "note": "Kubelka-Munk mixing",
+   "src": [
+    2,
+    6
+   ]
+  },
+  "wetblend": {
+   "v": "yes",
+   "src": [
+    2,
+    6
+   ]
+  },
+  "watercolor": {
+   "v": "unknown"
+  },
+  "impasto": {
+   "v": "yes",
+   "src": [
+    2,
+    3
+   ]
+  },
+  "drying": {
+   "v": "yes",
+   "note": "Dry time can be set, down to zero",
+   "src": [
+    3,
+    6
+   ]
+  },
+  "ground": {
+   "v": "yes",
+   "note": "A dry brush catches only the raised weave",
+   "src": [
+    2,
+    6
+   ]
+  },
+  "palette": {
+   "v": "yes",
+   "note": "Squeeze out paint, mix it, and load the brush",
+   "src": [
+    2,
+    3
+   ]
+  },
+  "knife": {
+   "v": "unknown"
+  },
+  "pressure": {
+   "v": "unknown",
+   "note": "A slider sets pressure; the pages do not say the pen does"
+  },
+  "tilt": {
+   "v": "unknown"
+  },
+  "bristles": {
+   "v": "yes",
+   "src": [
+    2,
+    6
+   ]
+  },
+  "brusheditor": {
+   "v": "yes",
+   "note": "Sliders for size, stiffness, splay, load, and more",
+   "src": [
+    9
+   ]
+  },
+  "brushimport": {
+   "v": "unknown"
+  },
+  "smudge": {
+   "v": "unknown"
+  },
+  "smoothing": {
+   "v": "unknown"
+  },
+  "layers": {
+   "v": "unknown"
+  },
+  "infinite": {
+   "v": "unknown"
+  },
+  "vector": {
+   "v": "unknown"
+  },
+  "guides": {
+   "v": "unknown"
+  },
+  "selection": {
+   "v": "unknown"
+  },
+  "animation": {
+   "v": "unknown"
+  },
+  "blendmodes": {
+   "v": "unknown"
+  },
+  "layermasks": {
+   "v": "unknown"
+  },
+  "symmetry": {
+   "v": "unknown"
+  },
+  "text": {
+   "v": "unknown"
+  },
+  "photos": {
+   "v": "unknown"
+  },
+  "filters": {
+   "v": "unknown"
+  },
+  "undo": {
+   "v": "unknown"
+  },
+  "timelapse": {
+   "v": "unknown"
+  },
+  "replay": {
+   "v": "yes",
+   "note": "Records a session and plays it back",
+   "src": [
+    2
+   ]
+  },
+  "deterministic": {
+   "v": "partial",
+   "note": "The recording is exact; the replay in the app is approximate",
+   "src": [
+    6
+   ]
+  },
+  "editablestrokes": {
+   "v": "unknown"
+  },
+  "psd": {
+   "v": "unknown"
+  },
+  "agentapi": {
+   "v": "unknown"
+  },
+  "plugins": {
+   "v": "unknown"
+  },
+  "cloudsync": {
+   "v": "unknown"
+  },
+  "multiplayer": {
+   "v": "unknown"
+  },
+  "gallery": {
+   "v": "unknown"
+  },
+  "chat": {
+   "v": "unknown"
+  },
+  "contests": {
+   "v": "unknown"
+  },
+  "game": {
+   "v": "unknown"
+  },
+  "boardpost": {
+   "v": "unknown"
+  },
+  "tones": {
+   "v": "unknown"
+  },
+  "masks": {
+   "v": "unknown"
+  }
+ },
+ "year": 2026,
+ "yearNote": "first commit June 24, 2026; on the App Store since September 14, 2026",
+ "era": "studio",
+ "oekaki": false,
+ "parents": [],
+ "story": "entropybrush began on GitHub in June 2026 as a desktop oil painting simulator, and reached the App Store in September.[^1,2,5] The brush is a set of springy bristles, each with its own load of paint, and the paint levels, drips, and dries into relief.[^2,6] Its README says it was built with Claude Code, and its commits credit Claude as a co-author.[^1,2] The maker's longer aim is to have a painting machine repeat a recorded session with real paint.[^2]",
+ "cites": {
+  "year": [
+   1
+  ],
+  "maker": [
+   3,
+   4
+  ],
+  "platforms": [
+   2,
+   4,
+   8
+  ],
+  "price": [
+   3,
+   5
+  ],
+  "tech": [
+   2,
+   6
+  ],
+  "summary": [
+   2,
+   3
+  ],
+  "strengths": [
+   2,
+   3
+  ]
+ },
+ "icon": {
+  "file": "icons/entropybrush.webp",
+  "url": "https://apps.apple.com/us/app/entropy-brush/id6809919642",
+  "title": "Icon",
+  "by": "Dan Newcome",
+  "site": "App Store",
+  "read": "2026-12-24",
+  "note": "From the App Store"
+ },
+ "signals": {
+  "stars": 2,
+  "day": "2026-12-24"
+ },
+ "lastRelease": {
+  "date": "2026-09-15",
+  "what": "version 1.0.14",
+  "src": [
+   5
+  ]
+ },
+ "orgs": [
+  "Dan Newcome"
+ ],
+ "byKind": "people",
+ "tags": {
+  "platforms": [
+   "iPad",
+   "iPhone",
+   "Web"
+  ],
+  "cost": "free",
+  "open": "no",
+  "license": "No license stated in the repository",
+  "draw": true,
+  "ai": "yes",
+  "aiSrc": [
+   2,
+   1
+  ]
+ },
+ "try": [
+  {
+   "url": "https://entropybrush.art/app/",
+   "label": "Open in your browser",
+   "kind": "browser",
+   "platform": "Web",
+   "price": "free",
+   "checked": "2026-12-24"
+  },
+  {
+   "url": "https://apps.apple.com/us/app/entropy-brush/id6809919642",
+   "label": "App Store",
+   "kind": "store",
+   "platform": "iPhone and iPad",
+   "price": "free",
+   "checked": "2026-12-24"
+  },
+  {
+   "url": "https://github.com/dnuke-art/entropy-brush",
+   "label": "Source code",
+   "kind": "source",
+   "platform": "Linux, Mac, and Windows",
+   "price": "free",
+   "checked": "2026-12-24"
+  }
+ ],
+ "shot": {
+  "file": "screens/entropybrush.webp",
+  "w": 1280,
+  "h": 960,
+  "alt": "entropybrush on an iPad: a tilted canvas with thick, textured red, yellow, and blue paint, and a panel of bristle and flow settings.",
+  "by": "Dan Newcome",
+  "url": "https://apps.apple.com/us/app/entropy-brush/id6809919642",
+  "site": "App Store",
+  "how": "developer",
+  "version": "version 1.0.14",
+  "read": "2026-12-24"
+ }
+}

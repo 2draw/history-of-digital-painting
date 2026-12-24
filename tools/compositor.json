@@ -1,0 +1,443 @@
+{
+ "id": "compositor",
+ "name": "Compositor",
+ "maker": "robbietilton (Wonder Assembly LLC)",
+ "kind": "app",
+ "status": "released",
+ "url": "https://robbietilton.com/compositor",
+ "platforms": "macOS 26 or later on Apple silicon",
+ "price": "Free",
+ "tech": "Swift (SwiftUI and AppKit), with some C for pixel work",
+ "summary": "A free, open-source image editor for Mac, built for compositing and finishing pictures, with brushes for painting.",
+ "strengths": "Adjustments and layer effects stay editable, and images keep their full resolution however small they are scaled.",
+ "traction": "19,410 GitHub stars",
+ "sources": [
+  {
+   "url": "https://github.com/robbietilton/Compositor",
+   "title": "Compositor (README)",
+   "by": "robbietilton",
+   "site": "GitHub",
+   "read": "2026-12-24"
+  },
+  {
+   "url": "https://robbietilton.com/compositor",
+   "title": "Compositor: The Photoshop alternative for Mac",
+   "by": "robbietilton",
+   "site": "robbietilton.com",
+   "read": "2026-12-24"
+  },
+  {
+   "url": "https://github.com/robbietilton/Compositor/commit/2dae6a2a560580ee785f82564678f8a70a571736",
+   "title": "Initial commit",
+   "by": "robbietilton",
+   "site": "GitHub",
+   "date": "2026-09-16",
+   "read": "2026-12-24"
+  },
+  {
+   "url": "https://github.com/robbietilton/Compositor/releases/tag/v1.0",
+   "title": "Compositor release v1.0",
+   "by": "robbietilton",
+   "site": "GitHub",
+   "date": "2026-09-16",
+   "read": "2026-12-24"
+  },
+  {
+   "url": "https://github.com/robbietilton/Compositor/releases/tag/v2.2",
+   "title": "Compositor release v2.2",
+   "by": "robbietilton",
+   "site": "GitHub",
+   "date": "2026-12-23",
+   "read": "2026-12-24"
+  },
+  {
+   "url": "https://github.com/robbietilton/Compositor/blob/main/docs/mcp.md",
+   "title": "Compositor MCP (docs/mcp.md)",
+   "by": "robbietilton",
+   "site": "GitHub",
+   "read": "2026-12-24"
+  },
+  {
+   "url": "https://github.com/robbietilton/Compositor/blob/main/AGENTS.md",
+   "title": "Notes for AI agents (AGENTS.md)",
+   "by": "robbietilton",
+   "site": "GitHub",
+   "read": "2026-12-24"
+  },
+  {
+   "url": "https://github.com/robbietilton/Compositor/blob/main/LICENSE",
+   "title": "MIT License",
+   "by": "Wonder Assembly LLC",
+   "site": "GitHub",
+   "read": "2026-12-24"
+  }
+ ],
+ "year": 2026,
+ "yearNote": "first commit and version 1.0 on September 16, 2026",
+ "era": "studio",
+ "parents": [],
+ "story": "Compositor is a free image editor for Mac, first released on September 16, 2026.[^4] Its maker, robbietilton, wrote that Photoshop cost too much and that tools like GIMP did not feel familiar enough.[^1] It is built around compositing photos, and it also has airbrush, pen, and pencil brushes that respond to pen pressure.[^1] Its commits credit Claude as a co-author, starting with the first one.[^3]",
+ "cites": {
+  "year": [
+   3,
+   4
+  ],
+  "maker": [
+   2,
+   8
+  ],
+  "platforms": [
+   1
+  ],
+  "price": [
+   1,
+   2
+  ],
+  "tech": [
+   7
+  ],
+  "traction": [
+   1
+  ],
+  "strengths": [
+   1
+  ],
+  "summary": [
+   1,
+   2
+  ]
+ },
+ "lastRelease": {
+  "date": "2026-12-23",
+  "what": "version 2.2",
+  "src": [
+   5
+  ]
+ },
+ "orgs": [
+  "robbietilton"
+ ],
+ "byKind": "people",
+ "tags": {
+  "platforms": [
+   "Mac"
+  ],
+  "cost": "free",
+  "open": "yes",
+  "license": "MIT",
+  "draw": true,
+  "ai": "yes",
+  "aiSrc": [
+   3
+  ]
+ },
+ "try": [
+  {
+   "url": "https://robbietilton.com/compositor",
+   "label": "Download for Mac",
+   "kind": "download",
+   "platform": "Mac",
+   "price": "free",
+   "checked": "2026-12-24"
+  },
+  {
+   "url": "https://github.com/robbietilton/Compositor",
+   "label": "Source code",
+   "kind": "source",
+   "platform": "Mac",
+   "price": "free",
+   "checked": "2026-12-24"
+  }
+ ],
+ "lastChecked": "2026-12-24",
+ "features": {
+  "browser": {
+   "v": "no",
+   "note": "macOS only",
+   "src": [
+    1
+   ]
+  },
+  "ipad": {
+   "v": "no",
+   "note": "Desktop program"
+  },
+  "iphone": {
+   "v": "no",
+   "note": "Desktop program"
+  },
+  "android": {
+   "v": "no",
+   "note": "Desktop program"
+  },
+  "desktop": {
+   "v": "yes",
+   "src": [
+    1,
+    2
+   ]
+  },
+  "offline": {
+   "v": "unknown"
+  },
+  "gpu": {
+   "v": "partial",
+   "note": "Layer effects",
+   "src": [
+    1
+   ]
+  },
+  "free": {
+   "v": "yes",
+   "src": [
+    1,
+    2
+   ]
+  },
+  "once": {
+   "v": "unknown"
+  },
+  "subscription": {
+   "v": "unknown"
+  },
+  "opensource": {
+   "v": "yes",
+   "note": "MIT",
+   "src": [
+    1,
+    8
+   ]
+  },
+  "noaitraining": {
+   "v": "unknown"
+  },
+  "aifeatures": {
+   "v": "unknown"
+  },
+  "noaccount": {
+   "v": "unknown"
+  },
+  "pigment": {
+   "v": "unknown"
+  },
+  "wetblend": {
+   "v": "unknown"
+  },
+  "watercolor": {
+   "v": "unknown"
+  },
+  "impasto": {
+   "v": "unknown"
+  },
+  "drying": {
+   "v": "unknown"
+  },
+  "ground": {
+   "v": "partial",
+   "note": "Pencil on paper grain",
+   "src": [
+    1
+   ]
+  },
+  "palette": {
+   "v": "unknown"
+  },
+  "knife": {
+   "v": "unknown"
+  },
+  "pressure": {
+   "v": "yes",
+   "src": [
+    1
+   ]
+  },
+  "tilt": {
+   "v": "unknown"
+  },
+  "bristles": {
+   "v": "unknown"
+  },
+  "brusheditor": {
+   "v": "unknown"
+  },
+  "brushimport": {
+   "v": "unknown"
+  },
+  "smudge": {
+   "v": "partial",
+   "note": "Liquify and smear",
+   "src": [
+    2
+   ]
+  },
+  "smoothing": {
+   "v": "yes",
+   "src": [
+    1
+   ]
+  },
+  "layers": {
+   "v": "yes",
+   "src": [
+    1,
+    2
+   ]
+  },
+  "infinite": {
+   "v": "unknown"
+  },
+  "vector": {
+   "v": "partial",
+   "note": "Editable shapes; no pen tool listed",
+   "src": [
+    1
+   ]
+  },
+  "guides": {
+   "v": "yes",
+   "note": "Rulers, guides, and grid",
+   "src": [
+    1
+   ]
+  },
+  "selection": {
+   "v": "yes",
+   "src": [
+    1,
+    2
+   ]
+  },
+  "animation": {
+   "v": "partial",
+   "note": "Frames of an animated GIF",
+   "src": [
+    1
+   ]
+  },
+  "blendmodes": {
+   "v": "yes",
+   "src": [
+    1,
+    2
+   ]
+  },
+  "layermasks": {
+   "v": "yes",
+   "src": [
+    1,
+    2
+   ]
+  },
+  "symmetry": {
+   "v": "unknown"
+  },
+  "text": {
+   "v": "yes",
+   "src": [
+    1
+   ]
+  },
+  "photos": {
+   "v": "yes",
+   "src": [
+    1
+   ]
+  },
+  "filters": {
+   "v": "yes",
+   "src": [
+    1,
+    2
+   ]
+  },
+  "undo": {
+   "v": "yes",
+   "src": [
+    6
+   ]
+  },
+  "timelapse": {
+   "v": "unknown"
+  },
+  "replay": {
+   "v": "unknown"
+  },
+  "deterministic": {
+   "v": "unknown"
+  },
+  "editablestrokes": {
+   "v": "unknown"
+  },
+  "psd": {
+   "v": "partial",
+   "note": "Opens PSD and PSB; no PSD export listed",
+   "src": [
+    1
+   ]
+  },
+  "agentapi": {
+   "v": "yes",
+   "note": "MCP server",
+   "src": [
+    1,
+    6
+   ]
+  },
+  "plugins": {
+   "v": "unknown"
+  },
+  "cloudsync": {
+   "v": "unknown"
+  },
+  "multiplayer": {
+   "v": "unknown"
+  },
+  "gallery": {
+   "v": "unknown"
+  },
+  "chat": {
+   "v": "unknown"
+  },
+  "contests": {
+   "v": "unknown"
+  },
+  "game": {
+   "v": "unknown"
+  },
+  "boardpost": {
+   "v": "unknown"
+  },
+  "tones": {
+   "v": "unknown"
+  },
+  "masks": {
+   "v": "unknown"
+  }
+ },
+ "oekaki": false,
+ "icon": {
+  "file": "icons/compositor.webp",
+  "url": "https://github.com/robbietilton/Compositor/blob/main/docs/images/readme-icon.png",
+  "title": "Icon",
+  "by": "robbietilton",
+  "site": "GitHub",
+  "read": "2026-12-24",
+  "note": "From GitHub"
+ },
+ "signals": {
+  "stars": 19410,
+  "day": "2026-12-24"
+ },
+ "shot": {
+  "file": "screens/compositor.webp",
+  "w": 1280,
+  "h": 763,
+  "alt": "The Compositor window: a photo of a person in a high black collar and narrow dark glasses, with tools at left and a Layers panel at right.",
+  "by": "robbietilton",
+  "url": "https://github.com/robbietilton/Compositor",
+  "site": "GitHub",
+  "version": "2026",
+  "how": "developer",
+  "read": "2026-12-24"
+ }
+}

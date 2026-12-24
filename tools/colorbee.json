@@ -1,0 +1,428 @@
+{
+ "id": "colorbee",
+ "name": "Colorbee",
+ "maker": "ohrealleah-lab",
+ "kind": "app",
+ "status": "beta",
+ "url": "https://github.com/ohrealleah-lab/Colorbee",
+ "platforms": "macOS 26 or later on Apple silicon",
+ "price": "Free",
+ "tech": "Swift 6, AppKit, and SwiftUI, with Metal for display",
+ "summary": "A Mac paint program meant to be as quick as classic MS Paint, with layers, redaction, annotation, and photo editing.",
+ "strengths": "It has nine brushes with pressure support, symmetry drawing, and tools for hiding private details in screenshots.",
+ "traction": "1 GitHub star",
+ "sources": [
+  {
+   "url": "https://github.com/ohrealleah-lab/Colorbee",
+   "title": "Colorbee (README)",
+   "by": "ohrealleah-lab",
+   "site": "GitHub",
+   "read": "2026-12-24"
+  },
+  {
+   "url": "https://github.com/ohrealleah-lab/Colorbee/commit/a98d9d7d17d517296a918d3c55e595b4cde05a2a",
+   "title": "Set up Colorbee project skeleton (first commit)",
+   "by": "ohrealleah-lab",
+   "site": "GitHub",
+   "date": "2026-09-30",
+   "read": "2026-12-24"
+  },
+  {
+   "url": "https://github.com/ohrealleah-lab/Colorbee/releases/tag/v0.9.0-beta.2",
+   "title": "Colorbee release v0.9.0-beta.2",
+   "by": "ohrealleah-lab",
+   "site": "GitHub",
+   "date": "2026-10-06",
+   "read": "2026-12-24"
+  },
+  {
+   "url": "https://github.com/ohrealleah-lab/Colorbee/releases/tag/v0.9.0-beta.9",
+   "title": "Colorbee release v0.9.0-beta.9",
+   "by": "ohrealleah-lab",
+   "site": "GitHub",
+   "date": "2026-12-04",
+   "read": "2026-12-24"
+  },
+  {
+   "url": "https://github.com/ohrealleah-lab/Colorbee/blob/main/Docs/FRD.md",
+   "title": "Colorbee: Functional Requirements Document",
+   "by": "ohrealleah-lab",
+   "site": "GitHub",
+   "read": "2026-12-24"
+  }
+ ],
+ "year": 2026,
+ "yearNote": "first commit September 30, 2026; oldest listed release, a beta, October 6, 2026",
+ "era": "studio",
+ "parents": [],
+ "story": "Colorbee is a paint program for Mac whose first listed release, a beta, came out on October 6, 2026.[^3] Its maker, ohrealleah-lab, wanted the quickness of classic MS Paint along with redaction, annotation, layers, and photo editing.[^1] The README says that the maker wrote the requirements, directed the design, and tested each stage by hand, and that Claude Code did the engineering.[^1]",
+ "cites": {
+  "year": [
+   2,
+   3
+  ],
+  "maker": [
+   1
+  ],
+  "platforms": [
+   1
+  ],
+  "price": [
+   1
+  ],
+  "tech": [
+   1
+  ],
+  "traction": [
+   1
+  ],
+  "strengths": [
+   1
+  ],
+  "summary": [
+   1
+  ]
+ },
+ "lastRelease": {
+  "date": "2026-12-04",
+  "what": "version 0.9.0 beta 9",
+  "src": [
+   4
+  ]
+ },
+ "orgs": [
+  "ohrealleah-lab"
+ ],
+ "byKind": "people",
+ "tags": {
+  "platforms": [
+   "Mac"
+  ],
+  "cost": "free",
+  "open": "no",
+  "license": "PolyForm Noncommercial 1.0.0",
+  "draw": true,
+  "ai": "yes",
+  "aiSrc": [
+   1
+  ]
+ },
+ "try": [
+  {
+   "url": "https://github.com/ohrealleah-lab/Colorbee/releases/latest",
+   "label": "Download the beta",
+   "kind": "download",
+   "platform": "Mac",
+   "price": "free",
+   "checked": "2026-12-24"
+  },
+  {
+   "url": "https://github.com/ohrealleah-lab/Colorbee",
+   "label": "Source code",
+   "kind": "source",
+   "platform": "Mac",
+   "price": "free",
+   "checked": "2026-12-24"
+  }
+ ],
+ "lastChecked": "2026-12-24",
+ "features": {
+  "browser": {
+   "v": "no",
+   "note": "Mac program"
+  },
+  "ipad": {
+   "v": "no",
+   "note": "Desktop program"
+  },
+  "iphone": {
+   "v": "no",
+   "note": "Desktop program"
+  },
+  "android": {
+   "v": "no",
+   "note": "Desktop program"
+  },
+  "desktop": {
+   "v": "yes",
+   "src": [
+    1
+   ]
+  },
+  "offline": {
+   "v": "yes",
+   "note": "No networking at all",
+   "src": [
+    1
+   ]
+  },
+  "gpu": {
+   "v": "no",
+   "note": "Metal for display only",
+   "src": [
+    1
+   ]
+  },
+  "free": {
+   "v": "yes",
+   "src": [
+    1
+   ]
+  },
+  "once": {
+   "v": "unknown"
+  },
+  "subscription": {
+   "v": "unknown"
+  },
+  "opensource": {
+   "v": "no",
+   "note": "Source available, noncommercial use only",
+   "src": [
+    1
+   ]
+  },
+  "noaitraining": {
+   "v": "unknown"
+  },
+  "aifeatures": {
+   "v": "unknown"
+  },
+  "noaccount": {
+   "v": "yes",
+   "note": "No networking at all",
+   "src": [
+    1
+   ]
+  },
+  "pigment": {
+   "v": "unknown"
+  },
+  "wetblend": {
+   "v": "unknown"
+  },
+  "watercolor": {
+   "v": "partial",
+   "note": "Watercolor brush with darker edges",
+   "src": [
+    5
+   ]
+  },
+  "impasto": {
+   "v": "unknown"
+  },
+  "drying": {
+   "v": "unknown"
+  },
+  "ground": {
+   "v": "unknown"
+  },
+  "palette": {
+   "v": "unknown"
+  },
+  "knife": {
+   "v": "unknown"
+  },
+  "pressure": {
+   "v": "yes",
+   "src": [
+    1,
+    5
+   ]
+  },
+  "tilt": {
+   "v": "unknown"
+  },
+  "bristles": {
+   "v": "partial",
+   "note": "Oil brush with bristle texture",
+   "src": [
+    5
+   ]
+  },
+  "brusheditor": {
+   "v": "unknown"
+  },
+  "brushimport": {
+   "v": "unknown"
+  },
+  "smudge": {
+   "v": "yes",
+   "src": [
+    5
+   ]
+  },
+  "smoothing": {
+   "v": "yes",
+   "note": "Pulled string",
+   "src": [
+    5
+   ]
+  },
+  "layers": {
+   "v": "yes",
+   "src": [
+    1
+   ]
+  },
+  "infinite": {
+   "v": "unknown"
+  },
+  "vector": {
+   "v": "unknown"
+  },
+  "guides": {
+   "v": "partial",
+   "note": "Rulers and symmetry",
+   "src": [
+    5
+   ]
+  },
+  "selection": {
+   "v": "yes",
+   "src": [
+    1
+   ]
+  },
+  "animation": {
+   "v": "unknown"
+  },
+  "blendmodes": {
+   "v": "yes",
+   "src": [
+    1
+   ]
+  },
+  "layermasks": {
+   "v": "yes",
+   "src": [
+    1
+   ]
+  },
+  "symmetry": {
+   "v": "yes",
+   "src": [
+    1,
+    5
+   ]
+  },
+  "text": {
+   "v": "yes",
+   "src": [
+    1
+   ]
+  },
+  "photos": {
+   "v": "yes",
+   "src": [
+    1
+   ]
+  },
+  "filters": {
+   "v": "yes",
+   "src": [
+    1
+   ]
+  },
+  "undo": {
+   "v": "yes",
+   "src": [
+    1
+   ]
+  },
+  "timelapse": {
+   "v": "unknown"
+  },
+  "replay": {
+   "v": "unknown"
+  },
+  "deterministic": {
+   "v": "unknown"
+  },
+  "editablestrokes": {
+   "v": "unknown"
+  },
+  "psd": {
+   "v": "unknown"
+  },
+  "agentapi": {
+   "v": "unknown"
+  },
+  "plugins": {
+   "v": "unknown"
+  },
+  "cloudsync": {
+   "v": "no",
+   "note": "No networking",
+   "src": [
+    1
+   ]
+  },
+  "multiplayer": {
+   "v": "no",
+   "note": "No networking",
+   "src": [
+    1
+   ]
+  },
+  "gallery": {
+   "v": "no",
+   "note": "No networking",
+   "src": [
+    1
+   ]
+  },
+  "chat": {
+   "v": "no",
+   "note": "No networking",
+   "src": [
+    1
+   ]
+  },
+  "contests": {
+   "v": "unknown"
+  },
+  "game": {
+   "v": "unknown"
+  },
+  "boardpost": {
+   "v": "no",
+   "note": "No networking",
+   "src": [
+    1
+   ]
+  },
+  "tones": {
+   "v": "unknown"
+  },
+  "masks": {
+   "v": "unknown"
+  }
+ },
+ "oekaki": false,
+ "icon": {
+  "file": "icons/colorbee.webp",
+  "url": "https://github.com/ohrealleah-lab/Colorbee/blob/main/Docs/Design/App%20Icon%20(as%20macOS%20shows%20it).png",
+  "title": "Icon",
+  "by": "ohrealleah-lab",
+  "site": "GitHub",
+  "read": "2026-12-24",
+  "note": "From GitHub"
+ },
+ "signals": {
+  "stars": 1,
+  "day": "2026-12-24"
+ },
+ "shot": {
+  "file": "screens/colorbee.webp",
+  "w": 1280,
+  "h": 875,
+  "alt": "The Colorbee window: a photo of a red car on a gray street, with a row of tools and color swatches at the top and layer and adjustment panels at right.",
+  "by": "ohrealleah-lab",
+  "url": "https://github.com/ohrealleah-lab/Colorbee",
+  "site": "GitHub",
+  "version": "2026",
+  "how": "developer",
+  "read": "2026-12-24"
+ }
+}

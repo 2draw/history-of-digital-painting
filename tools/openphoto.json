@@ -1,0 +1,428 @@
+{
+ "id": "openphoto",
+ "name": "OpenPhoto",
+ "maker": "yuanzhixiang",
+ "kind": "app",
+ "status": "beta",
+ "url": "https://openphoto.si/",
+ "platforms": "macOS 11 or later",
+ "price": "Free",
+ "tech": "Rust, with an egui interface and a wgpu canvas",
+ "summary": "A free, open-source photo editor for Mac that copies the layout, menus, shortcuts, and dialogs of Photoshop 2026. It is in early development.",
+ "strengths": "Its filters and adjustments are tested against results saved from Photoshop.",
+ "traction": "27 GitHub stars",
+ "sources": [
+  {
+   "url": "https://github.com/yuanzhixiang/openphoto",
+   "title": "OpenPhoto (README)",
+   "by": "yuanzhixiang",
+   "site": "GitHub",
+   "read": "2026-12-24"
+  },
+  {
+   "url": "https://openphoto.si/",
+   "title": "OpenPhoto: Free, Open-Source Photoshop Alternative for Mac",
+   "by": "OpenPhoto",
+   "site": "openphoto.si",
+   "read": "2026-12-24"
+  },
+  {
+   "url": "https://github.com/yuanzhixiang/openphoto/commit/24995e4ee21dee93b01d7224515d7b1872bb9c5b",
+   "title": "Scaffold OpenPhoto workspace with undo history (first commit)",
+   "by": "yuanzhixiang",
+   "site": "GitHub",
+   "date": "2026-10-06",
+   "read": "2026-12-24"
+  },
+  {
+   "url": "https://github.com/yuanzhixiang/openphoto/releases/tag/v0.1.0",
+   "title": "OpenPhoto release v0.1.0",
+   "by": "yuanzhixiang",
+   "site": "GitHub",
+   "date": "2026-10-07",
+   "read": "2026-12-24"
+  },
+  {
+   "url": "https://github.com/yuanzhixiang/openphoto/releases/tag/v0.2.2",
+   "title": "OpenPhoto release v0.2.2",
+   "by": "yuanzhixiang",
+   "site": "GitHub",
+   "date": "2026-10-07",
+   "read": "2026-12-24"
+  },
+  {
+   "url": "https://github.com/yuanzhixiang/openphoto/commit/11796143ae31d876c6006243433e0e23704eaabb",
+   "title": "Brushes: General Brushes presets, elliptical tips, pen pressure and Smoothing (commit)",
+   "by": "yuanzhixiang",
+   "site": "GitHub",
+   "date": "2026-10-07",
+   "read": "2026-12-24"
+  }
+ ],
+ "year": 2026,
+ "yearNote": "first commit October 6, 2026; version 0.1.0 released October 7, 2026",
+ "era": "studio",
+ "parents": [
+  {
+   "id": "photoshop",
+   "rel": "remake of"
+  }
+ ],
+ "story": "OpenPhoto is a free photo editor for Mac by yuanzhixiang, first released in October 2026.[^1,4] It recreates the interface of Photoshop 2026, and the project treats any difference from Photoshop as a bug.[^1] It has brushes, layers, and PSD files, while layer styles, adjustment layers, and editable type were still on its roadmap.[^1] Its commits credit Claude as a co-author.[^3]",
+ "cites": {
+  "year": [
+   3,
+   4
+  ],
+  "maker": [
+   1
+  ],
+  "platforms": [
+   1,
+   2
+  ],
+  "price": [
+   1,
+   2
+  ],
+  "tech": [
+   1
+  ],
+  "traction": [
+   1
+  ],
+  "strengths": [
+   1
+  ],
+  "summary": [
+   1
+  ],
+  "parents": [
+   [
+    1
+   ]
+  ]
+ },
+ "lastRelease": {
+  "date": "2026-10-07",
+  "what": "version 0.2.2",
+  "src": [
+   5
+  ]
+ },
+ "orgs": [
+  "yuanzhixiang"
+ ],
+ "byKind": "people",
+ "tags": {
+  "platforms": [
+   "Mac"
+  ],
+  "cost": "free",
+  "open": "yes",
+  "license": "MIT or Apache 2.0",
+  "draw": true,
+  "ai": "yes",
+  "aiSrc": [
+   3,
+   6
+  ]
+ },
+ "try": [
+  {
+   "url": "https://openphoto.si/",
+   "label": "Download for Mac",
+   "kind": "download",
+   "platform": "Mac",
+   "price": "free",
+   "checked": "2026-12-24"
+  },
+  {
+   "url": "https://github.com/yuanzhixiang/openphoto",
+   "label": "Source code",
+   "kind": "source",
+   "platform": "Mac",
+   "price": "free",
+   "checked": "2026-12-24"
+  }
+ ],
+ "lastChecked": "2026-12-24",
+ "features": {
+  "browser": {
+   "v": "no",
+   "note": "Mac program"
+  },
+  "ipad": {
+   "v": "no",
+   "note": "Desktop program"
+  },
+  "iphone": {
+   "v": "no",
+   "note": "Desktop program"
+  },
+  "android": {
+   "v": "no",
+   "note": "Desktop program"
+  },
+  "desktop": {
+   "v": "yes",
+   "src": [
+    1,
+    2
+   ]
+  },
+  "offline": {
+   "v": "unknown"
+  },
+  "gpu": {
+   "v": "partial",
+   "note": "Canvas drawn with wgpu",
+   "src": [
+    1
+   ]
+  },
+  "free": {
+   "v": "yes",
+   "src": [
+    1,
+    2
+   ]
+  },
+  "once": {
+   "v": "unknown"
+  },
+  "subscription": {
+   "v": "no",
+   "src": [
+    2
+   ]
+  },
+  "opensource": {
+   "v": "yes",
+   "note": "MIT or Apache 2.0",
+   "src": [
+    1
+   ]
+  },
+  "noaitraining": {
+   "v": "unknown"
+  },
+  "aifeatures": {
+   "v": "unknown"
+  },
+  "noaccount": {
+   "v": "unknown"
+  },
+  "pigment": {
+   "v": "unknown"
+  },
+  "wetblend": {
+   "v": "unknown"
+  },
+  "watercolor": {
+   "v": "unknown"
+  },
+  "impasto": {
+   "v": "unknown"
+  },
+  "drying": {
+   "v": "unknown"
+  },
+  "ground": {
+   "v": "unknown"
+  },
+  "palette": {
+   "v": "unknown"
+  },
+  "knife": {
+   "v": "unknown"
+  },
+  "pressure": {
+   "v": "yes",
+   "src": [
+    6
+   ]
+  },
+  "tilt": {
+   "v": "unknown"
+  },
+  "bristles": {
+   "v": "unknown"
+  },
+  "brusheditor": {
+   "v": "unknown"
+  },
+  "brushimport": {
+   "v": "unknown"
+  },
+  "smudge": {
+   "v": "yes",
+   "src": [
+    2
+   ]
+  },
+  "smoothing": {
+   "v": "yes",
+   "src": [
+    6
+   ]
+  },
+  "layers": {
+   "v": "yes",
+   "src": [
+    1,
+    2
+   ]
+  },
+  "infinite": {
+   "v": "unknown"
+  },
+  "vector": {
+   "v": "no",
+   "note": "Editable shapes are on the roadmap",
+   "src": [
+    1
+   ]
+  },
+  "guides": {
+   "v": "unknown"
+  },
+  "selection": {
+   "v": "yes",
+   "src": [
+    1,
+    2
+   ]
+  },
+  "animation": {
+   "v": "unknown"
+  },
+  "blendmodes": {
+   "v": "yes",
+   "src": [
+    1,
+    2
+   ]
+  },
+  "layermasks": {
+   "v": "yes",
+   "src": [
+    1
+   ]
+  },
+  "symmetry": {
+   "v": "unknown"
+  },
+  "text": {
+   "v": "partial",
+   "note": "Not editable after typing yet",
+   "src": [
+    1
+   ]
+  },
+  "photos": {
+   "v": "yes",
+   "src": [
+    1,
+    2
+   ]
+  },
+  "filters": {
+   "v": "yes",
+   "src": [
+    1,
+    2
+   ]
+  },
+  "undo": {
+   "v": "yes",
+   "note": "Unlimited",
+   "src": [
+    1
+   ]
+  },
+  "timelapse": {
+   "v": "unknown"
+  },
+  "replay": {
+   "v": "unknown"
+  },
+  "deterministic": {
+   "v": "unknown"
+  },
+  "editablestrokes": {
+   "v": "unknown"
+  },
+  "psd": {
+   "v": "yes",
+   "src": [
+    1,
+    2
+   ]
+  },
+  "agentapi": {
+   "v": "yes",
+   "note": "MCP server",
+   "src": [
+    1,
+    2
+   ]
+  },
+  "plugins": {
+   "v": "unknown"
+  },
+  "cloudsync": {
+   "v": "unknown"
+  },
+  "multiplayer": {
+   "v": "unknown"
+  },
+  "gallery": {
+   "v": "unknown"
+  },
+  "chat": {
+   "v": "unknown"
+  },
+  "contests": {
+   "v": "unknown"
+  },
+  "game": {
+   "v": "unknown"
+  },
+  "boardpost": {
+   "v": "unknown"
+  },
+  "tones": {
+   "v": "unknown"
+  },
+  "masks": {
+   "v": "unknown"
+  }
+ },
+ "oekaki": false,
+ "icon": {
+  "file": "icons/openphoto.webp",
+  "url": "https://github.com/yuanzhixiang/openphoto/blob/main/crates/op-ui/assets/app-icon.png",
+  "title": "Icon",
+  "by": "yuanzhixiang",
+  "site": "GitHub",
+  "read": "2026-12-24",
+  "note": "From GitHub"
+ },
+ "signals": {
+  "stars": 27,
+  "day": "2026-12-24"
+ },
+ "shot": {
+  "file": "screens/openphoto.webp",
+  "w": 1280,
+  "h": 759,
+  "alt": "The OpenPhoto window: a picture of purple mountains mirrored in a lake at dusk, with the brush selected at left and color, canvas, and layer panels at right.",
+  "by": "yuanzhixiang",
+  "url": "https://github.com/yuanzhixiang/openphoto",
+  "site": "GitHub",
+  "version": "2026",
+  "how": "developer",
+  "read": "2026-12-24"
+ }
+}

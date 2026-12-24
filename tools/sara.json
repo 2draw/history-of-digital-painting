@@ -1,0 +1,517 @@
+{
+ "id": "sara",
+ "name": "Sara",
+ "maker": "Matěj Zeman",
+ "kind": "app",
+ "status": "beta",
+ "url": "https://github.com/MatejZeman02/sara",
+ "platforms": "Windows, Linux, and Android tablets (early test build)",
+ "price": "Free",
+ "tech": "Godot; Vulkan compute shaders",
+ "summary": "An alpha-stage painting program that paints on the graphics card and keeps colors brighter than white and darker than black.",
+ "strengths": "Colors beyond white and black survive painting, layering, and export, and every tool and filter can be switched off.",
+ "traction": "4 GitHub stars",
+ "sources": [
+  {
+   "url": "https://github.com/MatejZeman02/sara",
+   "title": "Sara (README)",
+   "by": "Matěj Zeman",
+   "site": "GitHub",
+   "read": "2026-12-24"
+  },
+  {
+   "url": "https://github.com/MatejZeman02/sara/commit/51f5b164265b896d16d52b16bf8b1ca29e1ba94a",
+   "title": "Sara's public home (first commit)",
+   "by": "MatejZeman02",
+   "site": "GitHub",
+   "date": "2026-11-11",
+   "read": "2026-12-24"
+  },
+  {
+   "url": "https://github.com/MatejZeman02/sara/releases/tag/v1.0.0-alpha.1",
+   "title": "Sara 1.0.0-alpha.1 release",
+   "by": "MatejZeman02",
+   "site": "GitHub",
+   "date": "2026-11-12",
+   "read": "2026-12-24"
+  },
+  {
+   "url": "https://api.github.com/repos/MatejZeman02/sara",
+   "title": "MatejZeman02/sara (repository record)",
+   "by": "GitHub",
+   "site": "GitHub API",
+   "read": "2026-12-24"
+  },
+  {
+   "url": "https://github.com/MatejZeman02/sara/blob/main/sara-godot/manual/01-the-window.md",
+   "title": "Sara manual: The window",
+   "by": "Matěj Zeman",
+   "site": "GitHub",
+   "read": "2026-12-24"
+  },
+  {
+   "url": "https://github.com/MatejZeman02/sara/blob/main/sara-godot/manual/02-painting.md",
+   "title": "Sara manual: Painting",
+   "by": "Matěj Zeman",
+   "site": "GitHub",
+   "read": "2026-12-24"
+  },
+  {
+   "url": "https://github.com/MatejZeman02/sara/blob/main/sara-godot/manual/05-layers.md",
+   "title": "Sara manual: Layers",
+   "by": "Matěj Zeman",
+   "site": "GitHub",
+   "read": "2026-12-24"
+  },
+  {
+   "url": "https://github.com/MatejZeman02/sara/blob/main/sara-godot/manual/06-selections-and-the-transform-tool.md",
+   "title": "Sara manual: Selections and the transform tool",
+   "by": "Matěj Zeman",
+   "site": "GitHub",
+   "read": "2026-12-24"
+  },
+  {
+   "url": "https://github.com/MatejZeman02/sara/blob/main/sara-godot/manual/08-the-tablet.md",
+   "title": "Sara manual: The tablet",
+   "by": "Matěj Zeman",
+   "site": "GitHub",
+   "read": "2026-12-24"
+  },
+  {
+   "url": "https://github.com/MatejZeman02/sara/blob/main/sara-godot/manual/09-saving-and-exporting.md",
+   "title": "Sara manual: Saving and exporting",
+   "by": "Matěj Zeman",
+   "site": "GitHub",
+   "read": "2026-12-24"
+  },
+  {
+   "url": "https://github.com/MatejZeman02/sara/blob/main/sara-godot/manual/10-shortcuts-and-preferences.md",
+   "title": "Sara manual: Shortcuts and Preferences",
+   "by": "Matěj Zeman",
+   "site": "GitHub",
+   "read": "2026-12-24"
+  },
+  {
+   "url": "https://github.com/MatejZeman02/sara/blob/main/packaging/agent-guide.md",
+   "title": "Driving Sara from a coding agent",
+   "by": "Matěj Zeman",
+   "site": "GitHub",
+   "read": "2026-12-24"
+  }
+ ],
+ "lastChecked": "2026-12-24",
+ "features": {
+  "browser": {
+   "v": "no"
+  },
+  "ipad": {
+   "v": "no",
+   "note": "Planned",
+   "src": [
+    1
+   ]
+  },
+  "iphone": {
+   "v": "no"
+  },
+  "android": {
+   "v": "partial",
+   "note": "Early test build for tablets",
+   "src": [
+    1
+   ]
+  },
+  "desktop": {
+   "v": "yes",
+   "note": "Windows and Linux; macOS untested",
+   "src": [
+    1
+   ]
+  },
+  "offline": {
+   "v": "unknown"
+  },
+  "gpu": {
+   "v": "yes",
+   "note": "Vulkan",
+   "src": [
+    1
+   ]
+  },
+  "free": {
+   "v": "yes",
+   "src": [
+    1
+   ]
+  },
+  "once": {
+   "v": "unknown"
+  },
+  "subscription": {
+   "v": "unknown"
+  },
+  "opensource": {
+   "v": "yes",
+   "note": "GPL v3",
+   "src": [
+    1
+   ]
+  },
+  "noaitraining": {
+   "v": "unknown"
+  },
+  "aifeatures": {
+   "v": "unknown"
+  },
+  "noaccount": {
+   "v": "yes",
+   "src": [
+    1
+   ]
+  },
+  "pigment": {
+   "v": "no",
+   "note": "Planned",
+   "src": [
+    1
+   ]
+  },
+  "wetblend": {
+   "v": "partial",
+   "note": "Smudging drags paint",
+   "src": [
+    6
+   ]
+  },
+  "watercolor": {
+   "v": "unknown"
+  },
+  "impasto": {
+   "v": "yes",
+   "note": "Paint height, lit live on the canvas",
+   "src": [
+    1
+   ]
+  },
+  "drying": {
+   "v": "unknown"
+  },
+  "ground": {
+   "v": "yes",
+   "note": "Paper texture in the noise brush",
+   "src": [
+    1
+   ]
+  },
+  "palette": {
+   "v": "unknown"
+  },
+  "knife": {
+   "v": "unknown"
+  },
+  "pressure": {
+   "v": "yes",
+   "src": [
+    9
+   ]
+  },
+  "tilt": {
+   "v": "yes",
+   "note": "Tilt, but not pen rotation",
+   "src": [
+    9
+   ]
+  },
+  "bristles": {
+   "v": "unknown"
+  },
+  "brusheditor": {
+   "v": "yes",
+   "src": [
+    6
+   ]
+  },
+  "brushimport": {
+   "v": "yes",
+   "note": "Krita presets and bundles",
+   "src": [
+    1
+   ]
+  },
+  "smudge": {
+   "v": "yes",
+   "src": [
+    6
+   ]
+  },
+  "smoothing": {
+   "v": "yes",
+   "note": "Stabilizer",
+   "src": [
+    5
+   ]
+  },
+  "layers": {
+   "v": "yes",
+   "src": [
+    7
+   ]
+  },
+  "infinite": {
+   "v": "partial",
+   "note": "Strokes run past the edge; export covers the document",
+   "src": [
+    1
+   ]
+  },
+  "vector": {
+   "v": "no",
+   "note": "Planned",
+   "src": [
+    1
+   ]
+  },
+  "guides": {
+   "v": "yes",
+   "note": "Ruler, vanishing point, parallel ruler, ellipse",
+   "src": [
+    1
+   ]
+  },
+  "selection": {
+   "v": "yes",
+   "note": "Also Liquify",
+   "src": [
+    8
+   ]
+  },
+  "animation": {
+   "v": "no",
+   "note": "Planned",
+   "src": [
+    1
+   ]
+  },
+  "blendmodes": {
+   "v": "yes",
+   "src": [
+    7
+   ]
+  },
+  "layermasks": {
+   "v": "yes",
+   "src": [
+    7
+   ]
+  },
+  "symmetry": {
+   "v": "yes",
+   "note": "Mirror and radial",
+   "src": [
+    5
+   ]
+  },
+  "text": {
+   "v": "partial",
+   "note": "One font, size, and color per text",
+   "src": [
+    1
+   ]
+  },
+  "photos": {
+   "v": "yes",
+   "src": [
+    10
+   ]
+  },
+  "filters": {
+   "v": "yes",
+   "src": [
+    1
+   ]
+  },
+  "undo": {
+   "v": "yes",
+   "src": [
+    6
+   ]
+  },
+  "timelapse": {
+   "v": "partial",
+   "note": "A recorder writes timelapse frames",
+   "src": [
+    11
+   ]
+  },
+  "replay": {
+   "v": "unknown"
+  },
+  "deterministic": {
+   "v": "unknown"
+  },
+  "editablestrokes": {
+   "v": "unknown"
+  },
+  "psd": {
+   "v": "no",
+   "note": "Planned",
+   "src": [
+    1
+   ]
+  },
+  "agentapi": {
+   "v": "yes",
+   "note": "Local HTTP door; Python client",
+   "src": [
+    12,
+    1
+   ]
+  },
+  "plugins": {
+   "v": "yes",
+   "note": "Tools and filters are modules",
+   "src": [
+    1
+   ]
+  },
+  "cloudsync": {
+   "v": "unknown"
+  },
+  "multiplayer": {
+   "v": "unknown"
+  },
+  "gallery": {
+   "v": "unknown"
+  },
+  "chat": {
+   "v": "unknown"
+  },
+  "contests": {
+   "v": "unknown"
+  },
+  "game": {
+   "v": "unknown"
+  },
+  "boardpost": {
+   "v": "no"
+  },
+  "tones": {
+   "v": "unknown"
+  },
+  "masks": {
+   "v": "unknown"
+  }
+ },
+ "year": 2026,
+ "yearNote": "first public commit November 11, 2026; first alpha release November 12, 2026",
+ "era": "studio",
+ "oekaki": false,
+ "parents": [
+  {
+   "id": "krita",
+   "rel": "inspired by"
+  }
+ ],
+ "story": "Matěj Zeman published Sara on GitHub in November 2026, with a first alpha for Windows, Linux, and Android tablets.[^2,3] It is made with Godot, paints on the graphics card, and gives paint a height that is lit live on the canvas.[^1] Its stamp brush follows the Krita pixel brush engine, and it imports Krita presets.[^1] Its README says it was written with the help of AI coding agents.[^1]",
+ "cites": {
+  "year": [
+   2
+  ],
+  "maker": [
+   1
+  ],
+  "platforms": [
+   1,
+   3
+  ],
+  "price": [
+   1
+  ],
+  "tech": [
+   1
+  ],
+  "traction": [
+   4
+  ],
+  "strengths": [
+   1
+  ],
+  "summary": [
+   1
+  ],
+  "parents": [
+   [
+    1
+   ]
+  ]
+ },
+ "icon": {
+  "file": "icons/sara.webp",
+  "url": "https://github.com/MatejZeman02/sara/blob/main/sara-godot/ui/icon.png",
+  "title": "Icon",
+  "by": "MatejZeman02",
+  "site": "GitHub",
+  "read": "2026-12-24",
+  "note": "From GitHub"
+ },
+ "signals": {
+  "stars": 4,
+  "day": "2026-12-24"
+ },
+ "lastRelease": {
+  "date": "2026-11-12",
+  "what": "version 1.0.0-alpha.1",
+  "src": [
+   3
+  ]
+ },
+ "orgs": [
+  "Matěj Zeman"
+ ],
+ "byKind": "people",
+ "shot": {
+  "file": "screens/sara.webp",
+  "w": 1280,
+  "h": 800,
+  "alt": "The Sara window: a painted summer landscape with a painter at an easel above a lake, tools at left, and a small map, color wheel, and layer list at right.",
+  "by": "Sara",
+  "url": "https://github.com/MatejZeman02/sara/blob/main/pictures/hero.webp",
+  "site": "GitHub",
+  "how": "developer",
+  "version": "1.0.0-alpha.1",
+  "read": "2026-12-24"
+ },
+ "tags": {
+  "platforms": [
+   "Windows",
+   "Linux",
+   "Android"
+  ],
+  "cost": "free",
+  "open": "yes",
+  "license": "GPL-3.0",
+  "ai": "yes",
+  "aiSrc": [
+   1
+  ],
+  "draw": true
+ },
+ "try": [
+  {
+   "url": "https://github.com/MatejZeman02/sara/releases",
+   "label": "Get it from GitHub",
+   "kind": "download",
+   "platform": "Windows, Linux, and Android",
+   "price": "free",
+   "checked": "2026-12-24"
+  },
+  {
+   "url": "https://github.com/MatejZeman02/sara",
+   "label": "Source code",
+   "kind": "source",
+   "platform": "Windows, Linux, and Android",
+   "price": "free",
+   "checked": "2026-12-24"
+  }
+ ]
+}

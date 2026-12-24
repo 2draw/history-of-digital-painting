@@ -1,0 +1,545 @@
+{
+ "id": "photocraft",
+ "name": "PhotoCraft",
+ "maker": "Brandon Thomas and contributors (ArtCraft)",
+ "kind": "open-source project",
+ "status": "beta",
+ "url": "https://getartcraft.com/apps/photocraft",
+ "platforms": "macOS, Windows, Linux, and FreeBSD; a web build to host yourself",
+ "price": "Free",
+ "tech": "Rust; canvas drawn on the GPU with wgpu",
+ "summary": "An open-source photo editor and paint program that reimplements Adobe Photoshop in Rust. It is an early alpha.",
+ "strengths": "It opens and saves layered Photoshop files, with menus, tools, and shortcuts laid out as in Photoshop.",
+ "traction": "85,822 GitHub stars",
+ "sources": [
+  {
+   "url": "https://github.com/storytold/photocraft",
+   "title": "PhotoCraft (README)",
+   "by": "ArtCraft",
+   "site": "GitHub",
+   "read": "2026-12-24"
+  },
+  {
+   "url": "https://getartcraft.com/apps/photocraft",
+   "title": "PhotoCraft: The image editor you already know how to use.",
+   "by": "ArtCraft",
+   "site": "getartcraft.com",
+   "read": "2026-12-24"
+  },
+  {
+   "url": "https://gizmodo.com/someone-vibe-coded-a-free-knockoff-of-adobe-creative-suite-2000823322",
+   "title": "Someone Vibe Coded a Free Knockoff of Adobe Creative Suite",
+   "by": "Mike Pearl",
+   "site": "Gizmodo",
+   "date": "2026-10-07",
+   "read": "2026-12-24"
+  },
+  {
+   "url": "https://digitaltrends.com/computing/artcraft-free-adobe-clones-have-promise-but-are-they-ready/",
+   "title": "The Adobe clones are real, but so is the work left to finish them",
+   "by": "Paulo Vargas",
+   "site": "Digital Trends",
+   "date": "2026-10-10",
+   "read": "2026-12-24"
+  },
+  {
+   "url": "https://www.aljazeera.com/amp/news/2026/10/14/how-ai-apps-are-offering-free-substitutes-for-big-tech-software",
+   "title": "How AI apps are offering free substitutes for Big Tech software",
+   "by": "Edna Mohamed",
+   "site": "Al Jazeera",
+   "date": "2026-10-14",
+   "read": "2026-12-24"
+  },
+  {
+   "url": "https://latent.space/p/artcraft/",
+   "title": "AI Ambition: ArtCraft Cloned Photoshop and Now Wants to Rebuild Everything",
+   "by": "Richard MacManus",
+   "site": "Latent Space",
+   "date": "2026-11-12",
+   "read": "2026-12-24"
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=49959605",
+   "title": "Comment by the maker on the Crafting Apps",
+   "by": "echelon",
+   "site": "Hacker News",
+   "date": "2026-10-05",
+   "read": "2026-12-24"
+  },
+  {
+   "url": "https://github.com/storytold/photocraft/commit/386b0566d308185669a9024307c413e7d8884bf9",
+   "title": "init repo (first commit)",
+   "by": "storytold/photocraft",
+   "site": "GitHub",
+   "date": "2026-09-30",
+   "read": "2026-12-24"
+  },
+  {
+   "url": "https://github.com/storytold/photocraft/releases/tag/v0.1.0",
+   "title": "PhotoCraft release v0.1.0",
+   "by": "ArtCraft",
+   "site": "GitHub",
+   "date": "2026-10-02",
+   "read": "2026-12-24"
+  },
+  {
+   "url": "https://github.com/storytold/photocraft/releases/tag/v0.24.6",
+   "title": "PhotoCraft release v0.24.6",
+   "by": "ArtCraft",
+   "site": "GitHub",
+   "date": "2026-12-10",
+   "read": "2026-12-24"
+  },
+  {
+   "url": "https://github.com/storytold/photocraft/commit/6f5aba08d3b102d50a7e718ab85e42212d8527e1",
+   "title": "Photomerge, Merge to HDR Pro, Lens Correction, Adaptive Wide Angle, Camera Raw, Vanishing Point (commit)",
+   "by": "Brandon Thomas",
+   "site": "GitHub",
+   "date": "2026-10-01",
+   "read": "2026-12-24"
+  },
+  {
+   "url": "https://github.com/storytold/photocraft/blob/main/docs/target-app-parity.md",
+   "title": "PhotoCraft vs Adobe Photoshop: target-app parity",
+   "by": "ArtCraft",
+   "site": "GitHub",
+   "read": "2026-12-24"
+  },
+  {
+   "url": "https://github.com/storytold/photocraft/blob/main/docs/brush-parity.md",
+   "title": "PhotoCraft brush parity (docs/brush-parity.md)",
+   "by": "ArtCraft",
+   "site": "GitHub",
+   "read": "2026-12-24"
+  }
+ ],
+ "year": 2026,
+ "yearNote": "first commit September 30, 2026; version 0.1.0 released October 2, 2026",
+ "era": "studio",
+ "parents": [
+  {
+   "id": "photoshop",
+   "rel": "remake of"
+  }
+ ],
+ "story": "PhotoCraft is an open-source reimplementation of Adobe Photoshop in Rust, first released by ArtCraft in October 2026.[^1,9] Its maker, Brandon Thomas, said that AI was used to recreate Photoshop and six other Adobe programs, and named the model as Claude Opus 5.5; Al Jazeera noted that there was little information about how much of the code it wrote.[^3,4,5] Gizmodo and Digital Trends found the layout familiar and simple edits workable, with bugs and unfinished tools.[^3,4] The project calls itself an early alpha and says it is not yet a replacement for Photoshop in daily professional work.[^1,7]",
+ "cites": {
+  "year": [
+   8,
+   9
+  ],
+  "maker": [
+   3,
+   6
+  ],
+  "platforms": [
+   1,
+   2
+  ],
+  "price": [
+   2,
+   4
+  ],
+  "tech": [
+   1
+  ],
+  "traction": [
+   1
+  ],
+  "strengths": [
+   1
+  ],
+  "summary": [
+   1
+  ],
+  "parents": [
+   [
+    1
+   ]
+  ]
+ },
+ "lastRelease": {
+  "date": "2026-12-10",
+  "what": "version 0.24.6",
+  "src": [
+   10
+  ]
+ },
+ "orgs": [
+  "ArtCraft"
+ ],
+ "byKind": "company",
+ "tags": {
+  "platforms": [
+   "Mac",
+   "Windows",
+   "Linux"
+  ],
+  "cost": "free",
+  "open": "yes",
+  "license": "MIT or Apache 2.0",
+  "draw": true,
+  "ai": "yes",
+  "aiSrc": [
+   3,
+   4,
+   6,
+   11
+  ]
+ },
+ "try": [
+  {
+   "url": "https://getartcraft.com/apps/photocraft",
+   "label": "Download from ArtCraft",
+   "kind": "download",
+   "platform": "Mac, Windows, and Linux",
+   "price": "free",
+   "checked": "2026-12-24"
+  },
+  {
+   "url": "https://github.com/storytold/photocraft",
+   "label": "Source code",
+   "kind": "source",
+   "platform": "Mac, Windows, and Linux",
+   "price": "free",
+   "checked": "2026-12-24"
+  }
+ ],
+ "lastChecked": "2026-12-24",
+ "features": {
+  "browser": {
+   "v": "partial",
+   "note": "Web build to host yourself",
+   "src": [
+    1,
+    2
+   ]
+  },
+  "ipad": {
+   "v": "unknown"
+  },
+  "iphone": {
+   "v": "unknown"
+  },
+  "android": {
+   "v": "unknown"
+  },
+  "desktop": {
+   "v": "yes",
+   "src": [
+    1,
+    2
+   ]
+  },
+  "offline": {
+   "v": "yes",
+   "src": [
+    1,
+    2
+   ]
+  },
+  "gpu": {
+   "v": "partial",
+   "note": "Canvas drawn with wgpu",
+   "src": [
+    1,
+    2
+   ]
+  },
+  "free": {
+   "v": "yes",
+   "src": [
+    2,
+    4
+   ]
+  },
+  "once": {
+   "v": "unknown"
+  },
+  "subscription": {
+   "v": "no",
+   "note": "No subscription needed",
+   "src": [
+    4
+   ]
+  },
+  "opensource": {
+   "v": "yes",
+   "note": "MIT or Apache 2.0",
+   "src": [
+    1
+   ]
+  },
+  "noaitraining": {
+   "v": "unknown"
+  },
+  "aifeatures": {
+   "v": "no",
+   "note": "Listed as a gap",
+   "src": [
+    1,
+    12
+   ]
+  },
+  "noaccount": {
+   "v": "unknown"
+  },
+  "pigment": {
+   "v": "unknown"
+  },
+  "wetblend": {
+   "v": "partial",
+   "note": "Mixer Brush; no live preview yet",
+   "src": [
+    13
+   ]
+  },
+  "watercolor": {
+   "v": "unknown"
+  },
+  "impasto": {
+   "v": "unknown"
+  },
+  "drying": {
+   "v": "unknown"
+  },
+  "ground": {
+   "v": "partial",
+   "note": "Texture patterns in brushes",
+   "src": [
+    1,
+    13
+   ]
+  },
+  "palette": {
+   "v": "unknown"
+  },
+  "knife": {
+   "v": "unknown"
+  },
+  "pressure": {
+   "v": "yes",
+   "note": "Uneven on Windows",
+   "src": [
+    1,
+    13
+   ]
+  },
+  "tilt": {
+   "v": "partial",
+   "note": "macOS, X11, and web; not Windows",
+   "src": [
+    13
+   ]
+  },
+  "bristles": {
+   "v": "partial",
+   "note": "Bristle tips, not finished",
+   "src": [
+    13
+   ]
+  },
+  "brusheditor": {
+   "v": "yes",
+   "src": [
+    1,
+    13
+   ]
+  },
+  "brushimport": {
+   "v": "yes",
+   "note": "Photoshop .abr",
+   "src": [
+    13
+   ]
+  },
+  "smudge": {
+   "v": "yes",
+   "src": [
+    1
+   ]
+  },
+  "smoothing": {
+   "v": "yes",
+   "note": "Includes Pulled String",
+   "src": [
+    1,
+    13
+   ]
+  },
+  "layers": {
+   "v": "yes",
+   "src": [
+    1,
+    2
+   ]
+  },
+  "infinite": {
+   "v": "unknown"
+  },
+  "vector": {
+   "v": "yes",
+   "note": "Pen tools and shape layers",
+   "src": [
+    1
+   ]
+  },
+  "guides": {
+   "v": "yes",
+   "note": "Guides, rulers, and grid",
+   "src": [
+    1
+   ]
+  },
+  "selection": {
+   "v": "yes",
+   "src": [
+    1,
+    2
+   ]
+  },
+  "animation": {
+   "v": "partial",
+   "note": "Timeline partly built",
+   "src": [
+    12
+   ]
+  },
+  "blendmodes": {
+   "v": "yes",
+   "src": [
+    1
+   ]
+  },
+  "layermasks": {
+   "v": "yes",
+   "src": [
+    1
+   ]
+  },
+  "symmetry": {
+   "v": "partial",
+   "note": "Mirror modes; no radial or mandala",
+   "src": [
+    13
+   ]
+  },
+  "text": {
+   "v": "yes",
+   "src": [
+    1,
+    2
+   ]
+  },
+  "photos": {
+   "v": "yes",
+   "src": [
+    1
+   ]
+  },
+  "filters": {
+   "v": "yes",
+   "src": [
+    1,
+    2
+   ]
+  },
+  "undo": {
+   "v": "yes",
+   "src": [
+    1
+   ]
+  },
+  "timelapse": {
+   "v": "unknown"
+  },
+  "replay": {
+   "v": "partial",
+   "note": "Actions record and replay",
+   "src": [
+    1
+   ]
+  },
+  "deterministic": {
+   "v": "unknown"
+  },
+  "editablestrokes": {
+   "v": "unknown"
+  },
+  "psd": {
+   "v": "yes",
+   "note": "PSD and PSB",
+   "src": [
+    1,
+    2
+   ]
+  },
+  "agentapi": {
+   "v": "yes",
+   "note": "Command line and MCP server",
+   "src": [
+    1
+   ]
+  },
+  "plugins": {
+   "v": "partial",
+   "note": "WebAssembly plug-ins; no Photoshop ones",
+   "src": [
+    12
+   ]
+  },
+  "cloudsync": {
+   "v": "unknown"
+  },
+  "multiplayer": {
+   "v": "unknown"
+  },
+  "gallery": {
+   "v": "unknown"
+  },
+  "chat": {
+   "v": "unknown"
+  },
+  "contests": {
+   "v": "unknown"
+  },
+  "game": {
+   "v": "unknown"
+  },
+  "boardpost": {
+   "v": "unknown"
+  },
+  "tones": {
+   "v": "unknown"
+  },
+  "masks": {
+   "v": "unknown"
+  }
+ },
+ "oekaki": false,
+ "icon": {
+  "file": "icons/photocraft.webp",
+  "url": "https://github.com/storytold/photocraft/blob/main/assets/app-icon/hicolor/256x256/apps/ai.storyteller.photocraft.png",
+  "title": "Icon",
+  "by": "ArtCraft",
+  "site": "GitHub",
+  "read": "2026-12-24",
+  "note": "From GitHub"
+ },
+ "signals": {
+  "stars": 85822,
+  "day": "2026-12-24"
+ },
+ "shot": {
+  "file": "screens/photocraft.webp",
+  "w": 1280,
+  "h": 800,
+  "alt": "The PhotoCraft window: Hokusai's The Great Wave with a caption card over it, tools at left, and a Curves graph and the Layers panel at right.",
+  "by": "ArtCraft",
+  "url": "https://github.com/storytold/photocraft",
+  "site": "GitHub",
+  "version": "2026",
+  "how": "developer",
+  "read": "2026-12-24"
+ }
+}

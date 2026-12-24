@@ -1,0 +1,578 @@
+{
+ "id": "darkly",
+ "name": "Darkly",
+ "maker": "TheTechromancer and Darkly contributors",
+ "kind": "app",
+ "status": "beta",
+ "url": "https://darkly.art/",
+ "platforms": "Web, Windows, macOS, and Linux",
+ "price": "Free",
+ "tech": "Rust and WebGPU (wgpu), compiled to WebAssembly, with a Svelte interface; Electron on the desktop",
+ "summary": "A free paint program for artists who want an uncluttered place to play, in the browser or as a desktop app. It has a brush engine built from nodes, and shader layers that change how the canvas looks while you paint.",
+ "strengths": "Brushes are graphs of nodes that a painter can rewire, and all painting runs on the GPU.",
+ "traction": "431 GitHub stars; about 570 downloads a month on Flathub",
+ "sources": [
+  {
+   "url": "https://github.com/darkly-art/darkly",
+   "title": "Darkly",
+   "by": "Darkly",
+   "site": "GitHub",
+   "read": "2026-12-24"
+  },
+  {
+   "url": "https://darkly.art/",
+   "title": "Darkly: Forbidden Editor for Artists",
+   "by": "Darkly",
+   "site": "darkly.art",
+   "read": "2026-12-24"
+  },
+  {
+   "url": "https://github.com/darkly-art/darkly/commit/b61cd8771287d253b2bf8ab57c75aa4233c72652",
+   "title": "let there be darkly (first commit)",
+   "by": "TheTechromancer",
+   "site": "GitHub",
+   "date": "2026-02-21",
+   "read": "2026-12-24"
+  },
+  {
+   "url": "https://github.com/darkly-art/darkly/releases/tag/v0.1.0",
+   "title": "Darkly release v0.1.0",
+   "by": "Darkly",
+   "site": "GitHub",
+   "date": "2026-06-03",
+   "read": "2026-12-24"
+  },
+  {
+   "url": "https://github.com/darkly-art/darkly/releases/tag/v0.12.0",
+   "title": "Darkly release v0.12.0",
+   "by": "Darkly",
+   "site": "GitHub",
+   "date": "2026-12-16",
+   "read": "2026-12-24"
+  },
+  {
+   "url": "https://darklyart.itch.io/darkly",
+   "title": "Darkly by Darkly",
+   "by": "Darkly",
+   "site": "itch.io",
+   "read": "2026-12-24"
+  },
+  {
+   "url": "https://github.com/darkly-art/darkly/blob/dev/CONTRIBUTING.md",
+   "title": "Contributing to Darkly",
+   "by": "Darkly",
+   "site": "GitHub",
+   "read": "2026-12-24"
+  },
+  {
+   "url": "https://darkly.art/docs/reference/brushes/brushes/",
+   "title": "Brushes",
+   "by": "Darkly",
+   "site": "darkly.art",
+   "read": "2026-12-24"
+  },
+  {
+   "url": "https://darkly.art/docs/reference/brushes/brush-nodes/",
+   "title": "Brush Nodes",
+   "by": "Darkly",
+   "site": "darkly.art",
+   "read": "2026-12-24"
+  },
+  {
+   "url": "https://darkly.art/docs/reference/actions/",
+   "title": "Actions & hotkeys",
+   "by": "Darkly",
+   "site": "darkly.art",
+   "read": "2026-12-24"
+  },
+  {
+   "url": "https://darkly.art/docs/reference/tools/",
+   "title": "Tools",
+   "by": "Darkly",
+   "site": "darkly.art",
+   "read": "2026-12-24"
+  },
+  {
+   "url": "https://github.com/darkly-art/darkly/blob/dev/docs/brush/README.md",
+   "title": "Brush System Documentation",
+   "by": "Darkly",
+   "site": "GitHub",
+   "read": "2026-12-24"
+  },
+  {
+   "url": "https://github.com/darkly-art/darkly/blob/dev/LICENSE",
+   "title": "License",
+   "by": "Darkly",
+   "site": "GitHub",
+   "read": "2026-12-24"
+  },
+  {
+   "url": "https://flathub.org/en/apps/art.darkly.Darkly",
+   "title": "Install Darkly on Linux",
+   "by": "Flathub",
+   "site": "Flathub",
+   "read": "2026-12-24"
+  }
+ ],
+ "lastChecked": "2026-12-24",
+ "features": {
+  "browser": {
+   "v": "yes",
+   "src": [
+    1,
+    2
+   ]
+  },
+  "ipad": {
+   "v": "unknown"
+  },
+  "iphone": {
+   "v": "unknown"
+  },
+  "android": {
+   "v": "unknown"
+  },
+  "desktop": {
+   "v": "yes",
+   "note": "Windows, macOS, and Linux",
+   "src": [
+    2,
+    6
+   ]
+  },
+  "offline": {
+   "v": "yes",
+   "src": [
+    1,
+    2
+   ]
+  },
+  "gpu": {
+   "v": "yes",
+   "note": "WebGPU",
+   "src": [
+    1,
+    7
+   ]
+  },
+  "free": {
+   "v": "yes",
+   "src": [
+    1,
+    2
+   ]
+  },
+  "once": {
+   "v": "no",
+   "src": [
+    1
+   ]
+  },
+  "subscription": {
+   "v": "no",
+   "src": [
+    1
+   ]
+  },
+  "opensource": {
+   "v": "yes",
+   "note": "AGPL-3.0-or-later",
+   "src": [
+    13
+   ]
+  },
+  "noaitraining": {
+   "v": "partial",
+   "note": "Pledges never to steal or license your art",
+   "src": [
+    1,
+    2
+   ]
+  },
+  "aifeatures": {
+   "v": "no",
+   "src": [
+    1,
+    2
+   ]
+  },
+  "noaccount": {
+   "v": "yes",
+   "src": [
+    1,
+    2
+   ]
+  },
+  "pigment": {
+   "v": "unknown"
+  },
+  "wetblend": {
+   "v": "yes",
+   "note": "Watercolor brushes",
+   "src": [
+    8,
+    9
+   ]
+  },
+  "watercolor": {
+   "v": "yes",
+   "note": "Bleeds, pools, and darkens at the edges",
+   "src": [
+    8,
+    9
+   ]
+  },
+  "impasto": {
+   "v": "no",
+   "note": "Planned",
+   "src": [
+    1
+   ]
+  },
+  "drying": {
+   "v": "unknown"
+  },
+  "ground": {
+   "v": "partial",
+   "note": "Charcoal and pencil show paper grain",
+   "src": [
+    8
+   ]
+  },
+  "palette": {
+   "v": "unknown"
+  },
+  "knife": {
+   "v": "unknown"
+  },
+  "pressure": {
+   "v": "yes",
+   "src": [
+    1,
+    9
+   ]
+  },
+  "tilt": {
+   "v": "yes",
+   "src": [
+    1,
+    9
+   ]
+  },
+  "bristles": {
+   "v": "partial",
+   "note": "Hair brush draws separate strands",
+   "src": [
+    8
+   ]
+  },
+  "brusheditor": {
+   "v": "yes",
+   "note": "Built from nodes",
+   "src": [
+    1,
+    9
+   ]
+  },
+  "brushimport": {
+   "v": "no",
+   "note": "Its own brush packs only",
+   "src": [
+    12,
+    10
+   ]
+  },
+  "smudge": {
+   "v": "yes",
+   "src": [
+    8
+   ]
+  },
+  "smoothing": {
+   "v": "yes",
+   "src": [
+    1,
+    2
+   ]
+  },
+  "layers": {
+   "v": "yes",
+   "src": [
+    1
+   ]
+  },
+  "infinite": {
+   "v": "unknown"
+  },
+  "vector": {
+   "v": "yes",
+   "note": "Shapes",
+   "src": [
+    1
+   ]
+  },
+  "guides": {
+   "v": "unknown"
+  },
+  "selection": {
+   "v": "yes",
+   "note": "With perspective transform and liquify",
+   "src": [
+    11,
+    8
+   ]
+  },
+  "animation": {
+   "v": "unknown"
+  },
+  "blendmodes": {
+   "v": "yes",
+   "note": "16 modes",
+   "src": [
+    1
+   ]
+  },
+  "layermasks": {
+   "v": "yes",
+   "note": "No clipping yet",
+   "src": [
+    1,
+    10
+   ]
+  },
+  "symmetry": {
+   "v": "no",
+   "note": "Planned",
+   "src": [
+    1
+   ]
+  },
+  "text": {
+   "v": "yes",
+   "src": [
+    11
+   ]
+  },
+  "photos": {
+   "v": "yes",
+   "src": [
+    10
+   ]
+  },
+  "filters": {
+   "v": "yes",
+   "note": "As filter layers",
+   "src": [
+    1
+   ]
+  },
+  "undo": {
+   "v": "yes",
+   "src": [
+    1
+   ]
+  },
+  "timelapse": {
+   "v": "yes",
+   "note": "MP4 or GIF",
+   "src": [
+    10
+   ]
+  },
+  "replay": {
+   "v": "unknown"
+  },
+  "deterministic": {
+   "v": "unknown"
+  },
+  "editablestrokes": {
+   "v": "unknown"
+  },
+  "psd": {
+   "v": "no",
+   "note": "Planned",
+   "src": [
+    1
+   ]
+  },
+  "agentapi": {
+   "v": "unknown"
+  },
+  "plugins": {
+   "v": "partial",
+   "note": "The engine is a Rust crate other apps can use",
+   "src": [
+    1
+   ]
+  },
+  "cloudsync": {
+   "v": "unknown"
+  },
+  "multiplayer": {
+   "v": "unknown"
+  },
+  "gallery": {
+   "v": "unknown"
+  },
+  "chat": {
+   "v": "unknown"
+  },
+  "contests": {
+   "v": "unknown"
+  },
+  "game": {
+   "v": "unknown"
+  },
+  "boardpost": {
+   "v": "no"
+  },
+  "tones": {
+   "v": "unknown"
+  },
+  "masks": {
+   "v": "unknown"
+  }
+ },
+ "year": 2026,
+ "yearNote": "first commit February 21, 2026; version 0.1.0 on June 3",
+ "era": "browser",
+ "oekaki": false,
+ "parents": [
+  {
+   "id": "gimp",
+   "rel": "inspired by"
+  },
+  {
+   "id": "krita",
+   "rel": "inspired by"
+  }
+ ],
+ "story": "TheTechromancer began Darkly in February 2026 because Krita and Photoshop felt like work, and version 0.1.0 came out in June.[^1,3,4] Its veils are shader layers that blur or distort the view without changing the painting beneath.[^1] The README names GIMP, Krita, and Graphite as influences.[^1] The project allows AI for writing code if a person first understands every change, bans careless use, and is unlikely to accept generative AI features.[^1] Its itch.io page says AI helped in development, mainly with compositing and shaders.[^6]",
+ "cites": {
+  "year": [
+   3,
+   4
+  ],
+  "maker": [
+   1,
+   3
+  ],
+  "platforms": [
+   1,
+   2
+  ],
+  "price": [
+   1,
+   2
+  ],
+  "tech": [
+   1,
+   7
+  ],
+  "traction": [
+   1,
+   14
+  ],
+  "strengths": [
+   1,
+   2
+  ],
+  "summary": [
+   1
+  ],
+  "parents": [
+   [
+    1
+   ],
+   [
+    1
+   ]
+  ]
+ },
+ "icon": {
+  "url": "https://github.com/darkly-art/darkly/blob/dev/packaging/icon.png",
+  "title": "Icon",
+  "by": "Darkly",
+  "site": "GitHub",
+  "note": "From GitHub",
+  "file": "icons/darkly.webp",
+  "read": "2026-12-24"
+ },
+ "signals": {
+  "stars": 431,
+  "day": "2026-12-24"
+ },
+ "lastRelease": {
+  "date": "2026-12-16",
+  "what": "version 0.12.0",
+  "src": [
+   5
+  ]
+ },
+ "orgs": [
+  "TheTechromancer"
+ ],
+ "byKind": "people",
+ "shot": {
+  "file": "screens/darkly.webp",
+  "w": 1280,
+  "h": 649,
+  "alt": "Darkly with a dark fantasy scene open: two tiny figures on a thin bridge between black, broken hulks in front of a huge pale moon, with layers at right and brush settings along the bottom.",
+  "by": "Darkly",
+  "url": "https://flathub.org/en/apps/art.darkly.Darkly",
+  "site": "Flathub",
+  "version": "2026",
+  "how": "developer",
+  "read": "2026-12-24"
+ },
+ "tags": {
+  "platforms": [
+   "Web",
+   "Mac",
+   "Windows",
+   "Linux"
+  ],
+  "cost": "free",
+  "open": "yes",
+  "license": "AGPL-3.0-or-later",
+  "draw": true,
+  "ai": "yes",
+  "aiSrc": [
+   6
+  ]
+ },
+ "try": [
+  {
+   "url": "https://app.darkly.art/",
+   "label": "Open it in the browser",
+   "kind": "browser",
+   "platform": "Web",
+   "price": "free",
+   "checked": "2026-12-24"
+  },
+  {
+   "url": "https://darklyart.itch.io/darkly",
+   "label": "itch.io",
+   "kind": "store",
+   "platform": "Windows, Mac, and Linux",
+   "price": "free",
+   "checked": "2026-12-24"
+  },
+  {
+   "url": "https://flathub.org/en/apps/art.darkly.Darkly",
+   "label": "Flathub",
+   "kind": "store",
+   "platform": "Linux",
+   "price": "free",
+   "checked": "2026-12-24"
+  },
+  {
+   "url": "https://github.com/darkly-art/darkly",
+   "label": "Source code",
+   "kind": "source",
+   "platform": "Web, Windows, Mac, and Linux",
+   "price": "free",
+   "checked": "2026-12-24"
+  }
+ ]
+}

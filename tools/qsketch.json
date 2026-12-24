@@ -1,0 +1,476 @@
+{
+ "id": "qsketch",
+ "name": "qsketch",
+ "maker": "Cabbit Labs (mayathegreat)",
+ "kind": "app",
+ "status": "released",
+ "url": "https://github.com/Cabbit-Labs/qsketch",
+ "platforms": "Windows and Linux",
+ "price": "Free",
+ "tech": "Rust; egui and wgpu",
+ "summary": "A desktop program for sketching, painting, pixel art, and animation.",
+ "strengths": "It opens and saves Photoshop and Aseprite files and imports Photoshop and GIMP brush tips.",
+ "traction": "1 GitHub star",
+ "sources": [
+  {
+   "url": "https://github.com/Cabbit-Labs/qsketch",
+   "title": "qsketch (README)",
+   "by": "Cabbit Labs",
+   "site": "GitHub",
+   "read": "2026-12-24"
+  },
+  {
+   "url": "https://github.com/Cabbit-Labs/qsketch/commit/54eda1d1f329d15f9e5b6e087d297f17d728979b",
+   "title": "qsketch 0.10.1 (first commit)",
+   "by": "mayathegreat",
+   "site": "GitHub",
+   "date": "2026-09-10",
+   "read": "2026-12-24"
+  },
+  {
+   "url": "https://api.github.com/repos/Cabbit-Labs/qsketch/commits",
+   "title": "Cabbit-Labs/qsketch commits",
+   "by": "GitHub",
+   "site": "GitHub API",
+   "read": "2026-12-24"
+  },
+  {
+   "url": "https://github.com/Cabbit-Labs/qsketch/releases/tag/v0.77.0",
+   "title": "qsketch 0.77.0 release",
+   "by": "Cabbit Labs",
+   "site": "GitHub",
+   "date": "2026-12-11",
+   "read": "2026-12-24"
+  },
+  {
+   "url": "https://github.com/Cabbit-Labs/qsketch/blob/main/CHANGELOG.md",
+   "title": "qsketch changelog",
+   "by": "Cabbit Labs",
+   "site": "GitHub",
+   "read": "2026-12-24"
+  },
+  {
+   "url": "https://github.com/Cabbit-Labs/qsketch/blob/main/docs/SHARING.md",
+   "title": "Drawing together over Leyline",
+   "by": "Cabbit Labs",
+   "site": "GitHub",
+   "read": "2026-12-24"
+  },
+  {
+   "url": "https://github.com/Cabbit-Labs/qsketch/blob/main/docs/ROADMAP.md",
+   "title": "qsketch roadmap",
+   "by": "Cabbit Labs",
+   "site": "GitHub",
+   "read": "2026-12-24"
+  },
+  {
+   "url": "https://api.github.com/repos/Cabbit-Labs/qsketch",
+   "title": "Cabbit-Labs/qsketch (repository record)",
+   "by": "GitHub",
+   "site": "GitHub API",
+   "read": "2026-12-24"
+  },
+  {
+   "url": "https://github.com/Cabbit-Labs/qsketch/commit/b9f1a5fe5b27638fe11854f5e49250fffb89ad34",
+   "title": "Rig: mixing (commit)",
+   "by": "mayathegreat",
+   "site": "GitHub",
+   "date": "2026-11-16",
+   "read": "2026-12-24"
+  }
+ ],
+ "lastChecked": "2026-12-24",
+ "features": {
+  "browser": {
+   "v": "no"
+  },
+  "ipad": {
+   "v": "no"
+  },
+  "iphone": {
+   "v": "no"
+  },
+  "android": {
+   "v": "no"
+  },
+  "desktop": {
+   "v": "yes",
+   "note": "Windows and Linux; no Mac release yet",
+   "src": [
+    1
+   ]
+  },
+  "offline": {
+   "v": "unknown"
+  },
+  "gpu": {
+   "v": "partial",
+   "note": "The canvas is shown through wgpu",
+   "src": [
+    5
+   ]
+  },
+  "free": {
+   "v": "yes",
+   "src": [
+    1
+   ]
+  },
+  "once": {
+   "v": "unknown"
+  },
+  "subscription": {
+   "v": "unknown"
+  },
+  "opensource": {
+   "v": "yes",
+   "note": "MIT or Apache 2.0",
+   "src": [
+    1
+   ]
+  },
+  "noaitraining": {
+   "v": "unknown"
+  },
+  "aifeatures": {
+   "v": "unknown"
+  },
+  "noaccount": {
+   "v": "yes",
+   "src": [
+    1
+   ]
+  },
+  "pigment": {
+   "v": "unknown"
+  },
+  "wetblend": {
+   "v": "partial",
+   "note": "Smudge drags paint already there",
+   "src": [
+    5
+   ]
+  },
+  "watercolor": {
+   "v": "unknown"
+  },
+  "impasto": {
+   "v": "unknown"
+  },
+  "drying": {
+   "v": "unknown"
+  },
+  "ground": {
+   "v": "yes",
+   "note": "Paper grain textures in brushes",
+   "src": [
+    5
+   ]
+  },
+  "palette": {
+   "v": "unknown"
+  },
+  "knife": {
+   "v": "unknown"
+  },
+  "pressure": {
+   "v": "yes",
+   "src": [
+    1
+   ]
+  },
+  "tilt": {
+   "v": "partial",
+   "note": "With an optional tablet backend",
+   "src": [
+    1
+   ]
+  },
+  "bristles": {
+   "v": "unknown"
+  },
+  "brusheditor": {
+   "v": "yes",
+   "src": [
+    5
+   ]
+  },
+  "brushimport": {
+   "v": "yes",
+   "note": "GIMP and Photoshop tips",
+   "src": [
+    1
+   ]
+  },
+  "smudge": {
+   "v": "yes",
+   "src": [
+    1
+   ]
+  },
+  "smoothing": {
+   "v": "yes",
+   "src": [
+    1
+   ]
+  },
+  "layers": {
+   "v": "yes",
+   "src": [
+    1
+   ]
+  },
+  "infinite": {
+   "v": "unknown"
+  },
+  "vector": {
+   "v": "partial",
+   "note": "Shape layers; Trace to Vector with SVG export",
+   "src": [
+    1
+   ]
+  },
+  "guides": {
+   "v": "yes",
+   "src": [
+    1,
+    5
+   ]
+  },
+  "selection": {
+   "v": "yes",
+   "note": "Also deform, warp, and Liquify",
+   "src": [
+    1
+   ]
+  },
+  "animation": {
+   "v": "yes",
+   "note": "Frames, onion skins, and bones",
+   "src": [
+    1
+   ]
+  },
+  "blendmodes": {
+   "v": "yes",
+   "note": "20",
+   "src": [
+    1
+   ]
+  },
+  "layermasks": {
+   "v": "yes",
+   "src": [
+    1
+   ]
+  },
+  "symmetry": {
+   "v": "yes",
+   "note": "Mirror and radial",
+   "src": [
+    1
+   ]
+  },
+  "text": {
+   "v": "yes",
+   "src": [
+    1
+   ]
+  },
+  "photos": {
+   "v": "yes",
+   "note": "Pastes and opens pictures",
+   "src": [
+    5
+   ]
+  },
+  "filters": {
+   "v": "yes",
+   "note": "43",
+   "src": [
+    1
+   ]
+  },
+  "undo": {
+   "v": "yes",
+   "src": [
+    1,
+    5
+   ]
+  },
+  "timelapse": {
+   "v": "yes",
+   "note": "Animated GIF or PNG frames",
+   "src": [
+    5
+   ]
+  },
+  "replay": {
+   "v": "unknown"
+  },
+  "deterministic": {
+   "v": "unknown"
+  },
+  "editablestrokes": {
+   "v": "unknown"
+  },
+  "psd": {
+   "v": "yes",
+   "note": "Opens and saves",
+   "src": [
+    1
+   ]
+  },
+  "agentapi": {
+   "v": "yes",
+   "note": "MCP server; not in a release as of 0.77.0",
+   "src": [
+    1
+   ]
+  },
+  "plugins": {
+   "v": "no",
+   "src": [
+    7
+   ]
+  },
+  "cloudsync": {
+   "v": "unknown"
+  },
+  "multiplayer": {
+   "v": "yes",
+   "note": "Through the separate Leyline program",
+   "src": [
+    6
+   ]
+  },
+  "gallery": {
+   "v": "unknown"
+  },
+  "chat": {
+   "v": "unknown"
+  },
+  "contests": {
+   "v": "unknown"
+  },
+  "game": {
+   "v": "unknown"
+  },
+  "boardpost": {
+   "v": "no"
+  },
+  "tones": {
+   "v": "partial",
+   "note": "Halftone textures and a Color Halftone filter",
+   "src": [
+    5
+   ]
+  },
+  "masks": {
+   "v": "unknown"
+  }
+ },
+ "year": 2026,
+ "yearNote": "first public commit September 10, 2026, at version 0.10.1",
+ "era": "studio",
+ "oekaki": false,
+ "parents": [],
+ "story": "qsketch appeared on GitHub on September 10, 2026, already at version 0.10.1.[^2] It is a small project written from scratch in Rust, for sketching, painting, pixel art, and animation on Windows and Linux.[^1] People can draw on one canvas together through a separate program, Leyline.[^6] By December 24, 2026, 246 of its 388 commits credited Claude as a co-author.[^2,3]",
+ "cites": {
+  "year": [
+   2
+  ],
+  "maker": [
+   1,
+   2
+  ],
+  "platforms": [
+   1
+  ],
+  "price": [
+   1
+  ],
+  "tech": [
+   1
+  ],
+  "traction": [
+   8
+  ],
+  "strengths": [
+   1
+  ],
+  "summary": [
+   1
+  ]
+ },
+ "icon": {
+  "file": "icons/qsketch.webp",
+  "url": "https://github.com/Cabbit-Labs/qsketch/blob/main/assets/icon/icon-512.png",
+  "title": "Icon",
+  "by": "Cabbit Labs",
+  "site": "GitHub",
+  "read": "2026-12-24",
+  "note": "From GitHub"
+ },
+ "signals": {
+  "stars": 1,
+  "day": "2026-12-24"
+ },
+ "lastRelease": {
+  "date": "2026-12-11",
+  "what": "version 0.77.0",
+  "src": [
+   4
+  ]
+ },
+ "orgs": [
+  "Cabbit Labs"
+ ],
+ "byKind": "people",
+ "shot": {
+  "file": "screens/qsketch.webp",
+  "w": 1280,
+  "h": 688,
+  "alt": "The qsketch window: a drawing of a broken blue wall opening onto an orange city at night, with tools at left and history, layer, and navigator panels at right.",
+  "by": "qsketch",
+  "url": "https://github.com/Cabbit-Labs/qsketch/blob/main/docs/screenshot-main.png",
+  "site": "GitHub",
+  "how": "developer",
+  "version": "0.46.0",
+  "read": "2026-12-24"
+ },
+ "tags": {
+  "platforms": [
+   "Windows",
+   "Linux"
+  ],
+  "cost": "free",
+  "open": "yes",
+  "license": "MIT or Apache-2.0",
+  "ai": "yes",
+  "aiSrc": [
+   2,
+   9,
+   3
+  ],
+  "draw": true
+ },
+ "try": [
+  {
+   "url": "https://github.com/Cabbit-Labs/qsketch/releases",
+   "label": "Get it from GitHub",
+   "kind": "download",
+   "platform": "Windows and Linux",
+   "price": "free",
+   "checked": "2026-12-24"
+  },
+  {
+   "url": "https://github.com/Cabbit-Labs/qsketch",
+   "label": "Source code",
+   "kind": "source",
+   "platform": "Windows and Linux",
+   "price": "free",
+   "checked": "2026-12-24"
+  }
+ ]
+}

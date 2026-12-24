@@ -1,0 +1,442 @@
+{
+ "id": "mobicat-paint",
+ "name": "Mobicat Paint",
+ "maker": "shaarmander",
+ "kind": "open-source project",
+ "status": "prototype",
+ "url": "https://github.com/shaarmander/mobicat-paint",
+ "platforms": "Linux, with a local studio that opens in the browser",
+ "price": "Free",
+ "tech": "C++17 and Python; runs on the CPU, with experimental GPU kernels",
+ "summary": "A painting engine that simulates each hair of a brush in oil, acrylic, gouache, or watercolor. A person can paint in its local studio, and scripts or AI agents can paint through its commands.",
+ "strengths": "Ten brush heads, six kinds of hair, a knife, a sponge, and a rag all work on the same simulated paint.",
+ "traction": "7 GitHub stars",
+ "sources": [
+  {
+   "url": "https://github.com/shaarmander/mobicat-paint/commit/2d35c1e67ff22a9c4e22270de41b95b055c24a8b",
+   "title": "Initial commit",
+   "by": "shaarmander",
+   "site": "GitHub",
+   "date": "2026-12-14",
+   "read": "2026-12-24"
+  },
+  {
+   "url": "https://github.com/shaarmander/mobicat-paint",
+   "title": "mobicat-paint (README)",
+   "by": "shaarmander",
+   "site": "GitHub",
+   "read": "2026-12-24"
+  },
+  {
+   "url": "https://github.com/shaarmander/mobicat-paint/blob/main/ARTIST.md",
+   "title": "Painting with an agent (ARTIST.md)",
+   "by": "shaarmander",
+   "site": "GitHub",
+   "read": "2026-12-24"
+  },
+  {
+   "url": "https://github.com/shaarmander/mobicat-paint/blob/main/TOOLKIT.md",
+   "title": "Physical toolkit (TOOLKIT.md)",
+   "by": "shaarmander",
+   "site": "GitHub",
+   "read": "2026-12-24"
+  },
+  {
+   "url": "https://github.com/shaarmander/mobicat-paint/blob/main/PHYSICAL.md",
+   "title": "Painting with a sketchbook and a physical brush (PHYSICAL.md)",
+   "by": "shaarmander",
+   "site": "GitHub",
+   "read": "2026-12-24"
+  },
+  {
+   "url": "https://github.com/shaarmander/mobicat-paint/commit/5fe95bcbe29ff2210bfe6db1a13d08c421b69011",
+   "title": "Release Atelier Paint with C++ bristle simulation (commit)",
+   "by": "shaarmander",
+   "site": "GitHub",
+   "date": "2026-12-14",
+   "read": "2026-12-24"
+  },
+  {
+   "url": "https://github.com/shaarmander/mobicat-paint/commit/40bebed1cb22bed7563278c84198a0af0b279a6e",
+   "title": "Prepare the 276-fiber dry brush for RTX 5080 validation (commit)",
+   "by": "shaarmander",
+   "site": "GitHub",
+   "date": "2026-12-22",
+   "read": "2026-12-24"
+  },
+  {
+   "url": "https://github.com/shaarmander/mobicat-paint/blob/main/desk.html",
+   "title": "desk.html",
+   "by": "shaarmander",
+   "site": "GitHub",
+   "read": "2026-12-24"
+  }
+ ],
+ "lastChecked": "2026-12-24",
+ "features": {
+  "browser": {
+   "v": "partial",
+   "note": "The studio opens in a browser but needs a local program",
+   "src": [
+    2
+   ]
+  },
+  "ipad": {
+   "v": "no",
+   "note": "Runs on one local computer",
+   "src": [
+    2
+   ]
+  },
+  "iphone": {
+   "v": "no",
+   "note": "Runs on one local computer",
+   "src": [
+    2
+   ]
+  },
+  "android": {
+   "v": "no",
+   "note": "Runs on one local computer",
+   "src": [
+    2
+   ]
+  },
+  "desktop": {
+   "v": "yes",
+   "note": "Linux, built from source",
+   "src": [
+    2
+   ]
+  },
+  "offline": {
+   "v": "yes",
+   "note": "Everything runs locally",
+   "src": [
+    2,
+    3
+   ]
+  },
+  "gpu": {
+   "v": "partial",
+   "note": "Experimental kernels for one graphics card; painting runs on the CPU",
+   "src": [
+    2
+   ]
+  },
+  "free": {
+   "v": "yes",
+   "src": [
+    2
+   ]
+  },
+  "once": {
+   "v": "no",
+   "note": "Free under the MIT license",
+   "src": [
+    2
+   ]
+  },
+  "subscription": {
+   "v": "no",
+   "note": "Free under the MIT license",
+   "src": [
+    2
+   ]
+  },
+  "opensource": {
+   "v": "yes",
+   "note": "MIT",
+   "src": [
+    2
+   ]
+  },
+  "noaitraining": {
+   "v": "unknown"
+  },
+  "aifeatures": {
+   "v": "no",
+   "note": "Agents choose the strokes; no model is included",
+   "src": [
+    3
+   ]
+  },
+  "noaccount": {
+   "v": "unknown"
+  },
+  "pigment": {
+   "v": "yes",
+   "note": "Absorption and scattering in three bands, or nine in oil",
+   "src": [
+    2,
+    5
+   ]
+  },
+  "wetblend": {
+   "v": "yes",
+   "src": [
+    2,
+    5
+   ]
+  },
+  "watercolor": {
+   "v": "yes",
+   "note": "Washes, paper grain, staining, and lifting",
+   "src": [
+    2
+   ]
+  },
+  "impasto": {
+   "v": "yes",
+   "note": "Oil builds relief",
+   "src": [
+    2
+   ]
+  },
+  "drying": {
+   "v": "yes",
+   "note": "By a dry step or rests in the script",
+   "src": [
+    2
+   ]
+  },
+  "ground": {
+   "v": "yes",
+   "note": "Canvas tooth and paper grain",
+   "src": [
+    2
+   ]
+  },
+  "palette": {
+   "v": "unknown"
+  },
+  "knife": {
+   "v": "yes",
+   "src": [
+    4
+   ]
+  },
+  "pressure": {
+   "v": "partial",
+   "note": "Read where available; not tested with a real stylus",
+   "src": [
+    2
+   ]
+  },
+  "tilt": {
+   "v": "unknown"
+  },
+  "bristles": {
+   "v": "yes",
+   "src": [
+    2
+   ]
+  },
+  "brusheditor": {
+   "v": "yes",
+   "note": "Head, hair, wear, width, and stroke settings",
+   "src": [
+    4,
+    8
+   ]
+  },
+  "brushimport": {
+   "v": "unknown"
+  },
+  "smudge": {
+   "v": "yes",
+   "note": "A clean brush moves the wet paint",
+   "src": [
+    2
+   ]
+  },
+  "smoothing": {
+   "v": "unknown"
+  },
+  "layers": {
+   "v": "unknown"
+  },
+  "infinite": {
+   "v": "unknown"
+  },
+  "vector": {
+   "v": "unknown"
+  },
+  "guides": {
+   "v": "unknown"
+  },
+  "selection": {
+   "v": "unknown"
+  },
+  "animation": {
+   "v": "unknown"
+  },
+  "blendmodes": {
+   "v": "unknown"
+  },
+  "layermasks": {
+   "v": "unknown"
+  },
+  "symmetry": {
+   "v": "unknown"
+  },
+  "text": {
+   "v": "unknown"
+  },
+  "photos": {
+   "v": "no",
+   "note": "No photo or guide image enters the painting",
+   "src": [
+    2
+   ]
+  },
+  "filters": {
+   "v": "unknown"
+  },
+  "undo": {
+   "v": "yes",
+   "note": "Repaints the earlier strokes",
+   "src": [
+    2
+   ]
+  },
+  "timelapse": {
+   "v": "yes",
+   "src": [
+    2,
+    3
+   ]
+  },
+  "replay": {
+   "v": "yes",
+   "src": [
+    2,
+    3
+   ]
+  },
+  "deterministic": {
+   "v": "partial",
+   "note": "Oil studies are repainted and compared by checksum",
+   "src": [
+    5
+   ]
+  },
+  "editablestrokes": {
+   "v": "yes",
+   "note": "Paintings are lists of strokes that can be edited and rerun",
+   "src": [
+    2,
+    5
+   ]
+  },
+  "psd": {
+   "v": "unknown"
+  },
+  "agentapi": {
+   "v": "yes",
+   "note": "MCP server and Python",
+   "src": [
+    3
+   ]
+  },
+  "plugins": {
+   "v": "unknown"
+  },
+  "cloudsync": {
+   "v": "unknown"
+  },
+  "multiplayer": {
+   "v": "unknown"
+  },
+  "gallery": {
+   "v": "unknown"
+  },
+  "chat": {
+   "v": "unknown"
+  },
+  "contests": {
+   "v": "unknown"
+  },
+  "game": {
+   "v": "unknown"
+  },
+  "boardpost": {
+   "v": "unknown"
+  },
+  "tones": {
+   "v": "unknown"
+  },
+  "masks": {
+   "v": "unknown"
+  }
+ },
+ "year": 2026,
+ "yearNote": "first commit December 14, 2026",
+ "era": "studio",
+ "oekaki": false,
+ "parents": [],
+ "story": "Mobicat Paint was released on GitHub in December 2026, at first under the name Atelier Paint.[^1,6] Its brushes are bundles of jointed fibers that bend against the canvas and carry their own paint.[^2] Its README says it was developed with help from ChatGPT and Codex.[^2] People paint in a studio that runs on their own computer, while scripts and AI agents send it strokes to paint.[^2,3]",
+ "cites": {
+  "year": [
+   1
+  ],
+  "maker": [
+   2
+  ],
+  "platforms": [
+   2
+  ],
+  "price": [
+   2
+  ],
+  "tech": [
+   2,
+   3
+  ],
+  "summary": [
+   2,
+   3
+  ],
+  "strengths": [
+   4
+  ]
+ },
+ "signals": {
+  "stars": 7,
+  "day": "2026-12-24"
+ },
+ "lastRelease": {
+  "date": "2026-12-22",
+  "what": "last change to its code",
+  "src": [
+   7
+  ]
+ },
+ "orgs": [
+  "shaarmander"
+ ],
+ "byKind": "people",
+ "tags": {
+  "platforms": [
+   "Linux"
+  ],
+  "cost": "free",
+  "open": "yes",
+  "license": "MIT",
+  "draw": true,
+  "ai": "yes",
+  "aiSrc": [
+   2
+  ]
+ },
+ "try": [
+  {
+   "url": "https://github.com/shaarmander/mobicat-paint",
+   "label": "Source code",
+   "kind": "source",
+   "platform": "Linux",
+   "price": "free",
+   "checked": "2026-12-24"
+  }
+ ]
+}

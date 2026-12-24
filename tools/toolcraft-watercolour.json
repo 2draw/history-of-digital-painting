@@ -1,0 +1,402 @@
+{
+ "id": "toolcraft-watercolour",
+ "name": "Watercolour (Tool Craft)",
+ "maker": "NSDesign",
+ "kind": "web-app",
+ "status": "prototype",
+ "url": "https://nsdesign.github.io/Watercolour/",
+ "platforms": "Browsers with WebGL2",
+ "price": "Free",
+ "tech": "TypeScript and WebGL2; panels from the Toolcraft library",
+ "summary": "A watercolor simulator in the browser with eight pigments, clear water, three kinds of paper, and sliders for how the paint spreads and dries.",
+ "strengths": "Water and pigment are absorbed by the paper separately, each with its own slider.",
+ "traction": "1 GitHub stars",
+ "sources": [
+  {
+   "url": "https://github.com/NSDesign/Watercolour/commit/3e67499066edb575d3441d485b479ae010edf83b",
+   "title": "Initial commit",
+   "by": "NSDesign",
+   "site": "GitHub",
+   "date": "2026-07-04",
+   "read": "2026-12-24"
+  },
+  {
+   "url": "https://github.com/NSDesign/Watercolour",
+   "title": "Watercolour (README)",
+   "by": "NSDesign",
+   "site": "GitHub",
+   "read": "2026-12-24"
+  },
+  {
+   "url": "https://github.com/NSDesign/Watercolour/blob/main/docs/watercolour-renderer-plan.md",
+   "title": "Watercolour Renderer Plan",
+   "by": "NSDesign",
+   "site": "GitHub",
+   "read": "2026-12-24"
+  },
+  {
+   "url": "https://github.com/NSDesign/Watercolour/blob/main/src/app/app-schema.ts",
+   "title": "app-schema.ts",
+   "by": "NSDesign",
+   "site": "GitHub",
+   "read": "2026-12-24"
+  },
+  {
+   "url": "https://github.com/NSDesign/Watercolour/commit/cd0540b53a",
+   "title": "Build watercolour painting app (commit)",
+   "by": "Claude",
+   "site": "GitHub",
+   "date": "2026-07-05",
+   "read": "2026-12-24"
+  },
+  {
+   "url": "https://github.com/NSDesign/Watercolour/commit/6ed9447c6048b891274ac8fc0ba41d9a07dfa4fc",
+   "title": "Fix pigment mixing: Beer-Lambert composite + tinting white (commit)",
+   "by": "Claude",
+   "site": "GitHub",
+   "date": "2026-07-09",
+   "read": "2026-12-24"
+  },
+  {
+   "url": "https://github.com/NSDesign/Watercolour/blob/main/LICENSE",
+   "title": "LICENSE (MIT)",
+   "by": "NSDesign",
+   "site": "GitHub",
+   "read": "2026-12-24"
+  },
+  {
+   "url": "https://github.com/NSDesign/Watercolour/blob/main/NOTICE.md",
+   "title": "Toolcraft Notice",
+   "by": "Pixel Point",
+   "site": "GitHub",
+   "read": "2026-12-24"
+  },
+  {
+   "url": "https://nsdesign.github.io/Watercolour/",
+   "title": "Tool Craft",
+   "by": "NSDesign",
+   "site": "nsdesign.github.io",
+   "read": "2026-12-24"
+  }
+ ],
+ "lastChecked": "2026-12-24",
+ "features": {
+  "browser": {
+   "v": "yes",
+   "src": [
+    9
+   ]
+  },
+  "ipad": {
+   "v": "unknown"
+  },
+  "iphone": {
+   "v": "unknown"
+  },
+  "android": {
+   "v": "unknown"
+  },
+  "desktop": {
+   "v": "no",
+   "note": "A web page",
+   "src": [
+    3
+   ]
+  },
+  "offline": {
+   "v": "unknown"
+  },
+  "gpu": {
+   "v": "yes",
+   "note": "WebGL2",
+   "src": [
+    3
+   ]
+  },
+  "free": {
+   "v": "yes",
+   "note": "MIT license on the app",
+   "src": [
+    7
+   ]
+  },
+  "once": {
+   "v": "unknown"
+  },
+  "subscription": {
+   "v": "unknown"
+  },
+  "opensource": {
+   "v": "partial",
+   "note": "App code is MIT; the Toolcraft code inside has its own license",
+   "src": [
+    7,
+    8
+   ]
+  },
+  "noaitraining": {
+   "v": "unknown"
+  },
+  "aifeatures": {
+   "v": "unknown"
+  },
+  "noaccount": {
+   "v": "unknown"
+  },
+  "pigment": {
+   "v": "partial",
+   "note": "Colors darken like stacked transparent washes (Beer-Lambert)",
+   "src": [
+    3
+   ]
+  },
+  "wetblend": {
+   "v": "yes",
+   "note": "A stroke into a wet area blooms",
+   "src": [
+    3
+   ]
+  },
+  "watercolor": {
+   "v": "yes",
+   "note": "Flow, edge darkening, and granulation",
+   "src": [
+    3,
+    4
+   ]
+  },
+  "impasto": {
+   "v": "unknown"
+  },
+  "drying": {
+   "v": "yes",
+   "note": "Sliders for drying and absorption",
+   "src": [
+    3,
+    4
+   ]
+  },
+  "ground": {
+   "v": "yes",
+   "note": "Hot press, cold press, or rough paper",
+   "src": [
+    4
+   ]
+  },
+  "palette": {
+   "v": "unknown"
+  },
+  "knife": {
+   "v": "unknown"
+  },
+  "pressure": {
+   "v": "unknown"
+  },
+  "tilt": {
+   "v": "unknown"
+  },
+  "bristles": {
+   "v": "partial",
+   "note": "Hog hair gives a rougher stroke",
+   "src": [
+    4
+   ]
+  },
+  "brusheditor": {
+   "v": "partial",
+   "note": "Hair, shape, size, spacing, and fade",
+   "src": [
+    4
+   ]
+  },
+  "brushimport": {
+   "v": "unknown"
+  },
+  "smudge": {
+   "v": "unknown"
+  },
+  "smoothing": {
+   "v": "unknown"
+  },
+  "layers": {
+   "v": "unknown"
+  },
+  "infinite": {
+   "v": "unknown"
+  },
+  "vector": {
+   "v": "unknown"
+  },
+  "guides": {
+   "v": "unknown"
+  },
+  "selection": {
+   "v": "unknown"
+  },
+  "animation": {
+   "v": "unknown"
+  },
+  "blendmodes": {
+   "v": "unknown"
+  },
+  "layermasks": {
+   "v": "unknown"
+  },
+  "symmetry": {
+   "v": "unknown"
+  },
+  "text": {
+   "v": "unknown"
+  },
+  "photos": {
+   "v": "unknown"
+  },
+  "filters": {
+   "v": "unknown"
+  },
+  "undo": {
+   "v": "unknown",
+   "note": "The toolbar has undo; the pages do not say it covers paint"
+  },
+  "timelapse": {
+   "v": "unknown"
+  },
+  "replay": {
+   "v": "unknown"
+  },
+  "deterministic": {
+   "v": "unknown"
+  },
+  "editablestrokes": {
+   "v": "unknown"
+  },
+  "psd": {
+   "v": "unknown"
+  },
+  "agentapi": {
+   "v": "unknown"
+  },
+  "plugins": {
+   "v": "unknown"
+  },
+  "cloudsync": {
+   "v": "unknown"
+  },
+  "multiplayer": {
+   "v": "unknown"
+  },
+  "gallery": {
+   "v": "unknown"
+  },
+  "chat": {
+   "v": "unknown"
+  },
+  "contests": {
+   "v": "unknown"
+  },
+  "game": {
+   "v": "unknown"
+  },
+  "boardpost": {
+   "v": "unknown"
+  },
+  "tones": {
+   "v": "unknown"
+  },
+  "masks": {
+   "v": "unknown"
+  }
+ },
+ "year": 2026,
+ "yearNote": "first commit July 4, 2026",
+ "era": "browser",
+ "oekaki": false,
+ "parents": [],
+ "story": "NSDesign put this watercolor simulator on GitHub in July 2026.[^1,2] It was built with Claude as a trial of Toolcraft, a library of ready-made panels and controls.[^2,8] The simulation follows a published model of paper fibers by David Small of the MIT Media Lab, with separate layers for paint on the surface and paint soaked in.[^3]",
+ "cites": {
+  "year": [
+   1
+  ],
+  "maker": [
+   2
+  ],
+  "platforms": [
+   3,
+   9
+  ],
+  "price": [
+   7,
+   9
+  ],
+  "tech": [
+   3,
+   8
+  ],
+  "summary": [
+   4
+  ],
+  "strengths": [
+   3,
+   4
+  ]
+ },
+ "signals": {
+  "stars": 1,
+  "day": "2026-12-24"
+ },
+ "lastRelease": {
+  "date": "2026-07-09",
+  "what": "last change to its code",
+  "src": [
+   6
+  ]
+ },
+ "orgs": [
+  "NSDesign"
+ ],
+ "byKind": "people",
+ "tags": {
+  "platforms": [
+   "Web"
+  ],
+  "cost": "free",
+  "open": "no",
+  "license": "MIT for the app; the Toolcraft code inside it has its own, more limited license",
+  "draw": true,
+  "ai": "yes",
+  "aiSrc": [
+   2,
+   5
+  ]
+ },
+ "try": [
+  {
+   "url": "https://nsdesign.github.io/Watercolour/",
+   "label": "Open in your browser",
+   "kind": "browser",
+   "platform": "Web",
+   "price": "free",
+   "checked": "2026-12-24"
+  },
+  {
+   "url": "https://github.com/NSDesign/Watercolour",
+   "label": "Source code",
+   "kind": "source",
+   "platform": "Web",
+   "price": "free",
+   "checked": "2026-12-24"
+  }
+ ],
+ "shot": {
+  "file": "screens/toolcraft-watercolour.webp",
+  "w": 1280,
+  "h": 800,
+  "alt": "The Watercolour simulator: soft bands of watercolor on paper, with brush, pigment, and paper controls at the side.",
+  "by": "NSDesign",
+  "url": "https://nsdesign.github.io/Watercolour/",
+  "site": "nsdesign.github.io",
+  "how": "captured",
+  "version": "December 24, 2026",
+  "read": "2026-12-24"
+ }
+}

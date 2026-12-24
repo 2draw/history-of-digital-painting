@@ -1,0 +1,616 @@
+{
+ "id": "capycanvas",
+ "name": "Capy Canvas",
+ "maker": "Capy Atelier",
+ "kind": "app",
+ "status": "released",
+ "url": "https://capycanvas.art/",
+ "platforms": "Linux, Windows, macOS, iPad, iPhone, Android, and the web",
+ "price": "Free",
+ "tech": "Rust and wgpu",
+ "summary": "A free painting and photo editing app whose brushes imitate pencil, ink, watercolor, and oil. It is made for illustrators and photographers on tablets, phones, and computers.",
+ "strengths": "The same GPU paint engine runs on every platform, with wet watercolor, oils that mix like pigment, and paper grain.",
+ "traction": "92 GitHub stars",
+ "sources": [
+  {
+   "url": "https://github.com/capyatelier/capycanvas",
+   "title": "Capy Canvas",
+   "by": "Capy Atelier",
+   "site": "GitHub",
+   "read": "2026-12-24"
+  },
+  {
+   "url": "https://capycanvas.art/",
+   "title": "Capy Canvas: Free Digital Painting Photo Editing",
+   "by": "Capy Atelier",
+   "site": "capycanvas.art",
+   "read": "2026-12-24"
+  },
+  {
+   "url": "https://github.com/capyatelier/capycanvas/commit/374491af9699a3994d01d1c77172ac8b8e98db84",
+   "title": "Initial Capy Canvas source (commit)",
+   "by": "Capy Atelier",
+   "site": "GitHub",
+   "date": "2026-09-07",
+   "read": "2026-12-24"
+  },
+  {
+   "url": "https://github.com/capyatelier/capycanvas/releases/tag/v1.1.3",
+   "title": "Capy Canvas release v1.1.3",
+   "by": "Capy Atelier",
+   "site": "GitHub",
+   "date": "2026-11-28",
+   "read": "2026-12-24"
+  },
+  {
+   "url": "https://github.com/capyatelier/capycanvas/releases/tag/v1.1.0",
+   "title": "Capy Canvas release v1.1.0",
+   "by": "Capy Atelier",
+   "site": "GitHub",
+   "date": "2026-11-27",
+   "read": "2026-12-24"
+  },
+  {
+   "url": "https://github.com/capyatelier/capycanvas/issues/28",
+   "title": "Custom Brush Creation, Saving, Resetting and Brush Studio (issue, with replies from the developer)",
+   "by": "babymastodon and others",
+   "site": "GitHub",
+   "date": "2026-11-02",
+   "read": "2026-12-24"
+  },
+  {
+   "url": "https://github.com/capyatelier/capycanvas/issues/24",
+   "title": "Importing image as a new layer (issue, with replies from the developer)",
+   "by": "babymastodon and others",
+   "site": "GitHub",
+   "read": "2026-12-24"
+  },
+  {
+   "url": "https://github.com/capyatelier/capycanvas/issues/7",
+   "title": "Physical Media Modelling (issue, with replies from the developer)",
+   "by": "babymastodon and others",
+   "site": "GitHub",
+   "read": "2026-12-24"
+  },
+  {
+   "url": "https://capycanvas.art/docs/brushes/wet-media/",
+   "title": "Mixing, bleed and bristles",
+   "by": "Capy Atelier",
+   "site": "capycanvas.art",
+   "read": "2026-12-24"
+  },
+  {
+   "url": "https://capycanvas.art/docs/drawing/blend-liquify/",
+   "title": "Blend and Liquify",
+   "by": "Capy Atelier",
+   "site": "capycanvas.art",
+   "read": "2026-12-24"
+  },
+  {
+   "url": "https://capycanvas.art/docs/brushes/tip-texture/",
+   "title": "Tip and texture",
+   "by": "Capy Atelier",
+   "site": "capycanvas.art",
+   "read": "2026-12-24"
+  },
+  {
+   "url": "https://capycanvas.art/docs/brushes/reset/",
+   "title": "Saving and resetting brushes",
+   "by": "Capy Atelier",
+   "site": "capycanvas.art",
+   "read": "2026-12-24"
+  },
+  {
+   "url": "https://capycanvas.art/docs/brushes/smoothing/",
+   "title": "Smoothing",
+   "by": "Capy Atelier",
+   "site": "capycanvas.art",
+   "read": "2026-12-24"
+  },
+  {
+   "url": "https://capycanvas.art/docs/input/pen-tilt/",
+   "title": "Pen tilt",
+   "by": "Capy Atelier",
+   "site": "capycanvas.art",
+   "read": "2026-12-24"
+  },
+  {
+   "url": "https://capycanvas.art/docs/drawing/ruler/",
+   "title": "Rulers and guides",
+   "by": "Capy Atelier",
+   "site": "capycanvas.art",
+   "read": "2026-12-24"
+  },
+  {
+   "url": "https://capycanvas.art/docs/layers/types/",
+   "title": "Layer types",
+   "by": "Capy Atelier",
+   "site": "capycanvas.art",
+   "read": "2026-12-24"
+  },
+  {
+   "url": "https://capycanvas.art/docs/layers/masks/",
+   "title": "Masks",
+   "by": "Capy Atelier",
+   "site": "capycanvas.art",
+   "read": "2026-12-24"
+  },
+  {
+   "url": "https://capycanvas.art/docs/start/undo/",
+   "title": "Undo and redo",
+   "by": "Capy Atelier",
+   "site": "capycanvas.art",
+   "read": "2026-12-24"
+  },
+  {
+   "url": "https://capycanvas.art/docs/files/open-save/",
+   "title": "Opening and saving",
+   "by": "Capy Atelier",
+   "site": "capycanvas.art",
+   "read": "2026-12-24"
+  },
+  {
+   "url": "https://apps.apple.com/app/id6819141246",
+   "title": "Capy Canvas App",
+   "by": "Apple",
+   "site": "App Store",
+   "read": "2026-12-24"
+  },
+  {
+   "url": "https://github.com/capyatelier/capycanvas/commit/a242805617a1757ee7ed84aac53c77eeae27affb",
+   "title": "Reject AI agent coauthor trailers before commits and pushes (commit)",
+   "by": "Capy Atelier",
+   "site": "GitHub",
+   "date": "2026-09-25",
+   "read": "2026-12-24"
+  }
+ ],
+ "lastChecked": "2026-12-24",
+ "features": {
+  "browser": {
+   "v": "yes",
+   "src": [
+    1,
+    2
+   ]
+  },
+  "ipad": {
+   "v": "yes",
+   "src": [
+    1,
+    20
+   ]
+  },
+  "iphone": {
+   "v": "yes",
+   "src": [
+    5,
+    20
+   ]
+  },
+  "android": {
+   "v": "yes",
+   "src": [
+    1,
+    5
+   ]
+  },
+  "desktop": {
+   "v": "yes",
+   "note": "Linux, Windows, and macOS",
+   "src": [
+    1
+   ]
+  },
+  "offline": {
+   "v": "unknown"
+  },
+  "gpu": {
+   "v": "yes",
+   "note": "wgpu",
+   "src": [
+    1
+   ]
+  },
+  "free": {
+   "v": "yes",
+   "src": [
+    1,
+    2
+   ]
+  },
+  "once": {
+   "v": "no",
+   "src": [
+    1
+   ]
+  },
+  "subscription": {
+   "v": "no",
+   "src": [
+    1
+   ]
+  },
+  "opensource": {
+   "v": "yes",
+   "note": "MIT or Apache-2.0",
+   "src": [
+    1
+   ]
+  },
+  "noaitraining": {
+   "v": "unknown"
+  },
+  "aifeatures": {
+   "v": "unknown"
+  },
+  "noaccount": {
+   "v": "unknown"
+  },
+  "pigment": {
+   "v": "yes",
+   "note": "Spectral mixing in oil paint",
+   "src": [
+    1,
+    2
+   ]
+  },
+  "wetblend": {
+   "v": "yes",
+   "src": [
+    1,
+    9
+   ]
+  },
+  "watercolor": {
+   "v": "yes",
+   "note": "Bleed, edge darkening, and lifting",
+   "src": [
+    1,
+    2
+   ]
+  },
+  "impasto": {
+   "v": "unknown"
+  },
+  "drying": {
+   "v": "unknown"
+  },
+  "ground": {
+   "v": "yes",
+   "note": "38 papers",
+   "src": [
+    1,
+    11
+   ]
+  },
+  "palette": {
+   "v": "unknown"
+  },
+  "knife": {
+   "v": "yes",
+   "note": "Painting and palette knife brushes",
+   "src": [
+    2,
+    11
+   ]
+  },
+  "pressure": {
+   "v": "yes",
+   "src": [
+    20
+   ]
+  },
+  "tilt": {
+   "v": "yes",
+   "src": [
+    14,
+    20
+   ]
+  },
+  "bristles": {
+   "v": "partial",
+   "note": "Bristle Blender streaks the paint",
+   "src": [
+    10
+   ]
+  },
+  "brusheditor": {
+   "v": "partial",
+   "note": "Settings can be changed; making brushes is in the beta",
+   "src": [
+    12,
+    6
+   ]
+  },
+  "brushimport": {
+   "v": "partial",
+   "note": "In the beta; Photoshop, Clip Studio, and Procreate brushes",
+   "src": [
+    1,
+    6
+   ]
+  },
+  "smudge": {
+   "v": "yes",
+   "src": [
+    10
+   ]
+  },
+  "smoothing": {
+   "v": "yes",
+   "src": [
+    13
+   ]
+  },
+  "layers": {
+   "v": "yes",
+   "src": [
+    1
+   ]
+  },
+  "infinite": {
+   "v": "unknown"
+  },
+  "vector": {
+   "v": "yes",
+   "src": [
+    1,
+    16
+   ]
+  },
+  "guides": {
+   "v": "yes",
+   "note": "Straight, parallel, and radial",
+   "src": [
+    15
+   ]
+  },
+  "selection": {
+   "v": "yes",
+   "note": "With liquify",
+   "src": [
+    1,
+    10
+   ]
+  },
+  "animation": {
+   "v": "unknown"
+  },
+  "blendmodes": {
+   "v": "yes",
+   "src": [
+    1
+   ]
+  },
+  "layermasks": {
+   "v": "yes",
+   "src": [
+    17,
+    1
+   ]
+  },
+  "symmetry": {
+   "v": "unknown"
+  },
+  "text": {
+   "v": "no",
+   "note": "The maker lists it as still missing",
+   "src": [
+    2
+   ]
+  },
+  "photos": {
+   "v": "yes",
+   "src": [
+    19
+   ]
+  },
+  "filters": {
+   "v": "yes",
+   "note": "57 effects",
+   "src": [
+    1
+   ]
+  },
+  "undo": {
+   "v": "yes",
+   "note": "Up to 256 steps",
+   "src": [
+    18
+   ]
+  },
+  "timelapse": {
+   "v": "unknown"
+  },
+  "replay": {
+   "v": "unknown"
+  },
+  "deterministic": {
+   "v": "unknown"
+  },
+  "editablestrokes": {
+   "v": "partial",
+   "note": "On vector layers",
+   "src": [
+    16
+   ]
+  },
+  "psd": {
+   "v": "yes",
+   "note": "Opens and saves PSD",
+   "src": [
+    1,
+    19
+   ]
+  },
+  "agentapi": {
+   "v": "unknown"
+  },
+  "plugins": {
+   "v": "unknown"
+  },
+  "cloudsync": {
+   "v": "partial",
+   "note": "Through iCloud Drive or any synced folder",
+   "src": [
+    2
+   ]
+  },
+  "multiplayer": {
+   "v": "unknown"
+  },
+  "gallery": {
+   "v": "unknown"
+  },
+  "chat": {
+   "v": "unknown"
+  },
+  "contests": {
+   "v": "unknown"
+  },
+  "game": {
+   "v": "unknown"
+  },
+  "boardpost": {
+   "v": "no"
+  },
+  "tones": {
+   "v": "partial",
+   "note": "Halftone filter",
+   "src": [
+    1
+   ]
+  },
+  "masks": {
+   "v": "unknown"
+  }
+ },
+ "year": 2026,
+ "yearNote": "first commit September 7, 2026",
+ "era": "studio",
+ "oekaki": false,
+ "parents": [],
+ "story": "Capy Atelier published the code for Capy Canvas in September 2026.[^3] It began with the idea of using a graphics card to imitate pencil on paper and ink soaking into a page.[^1] Version 1.1 brought it to phones in November.[^5] In GitHub issues, its main developer describes giving the work to coding agents, such as the brush editor and a rewrite of its memory use, and names Claude and Codex.[^6,7,8] The project turns away commits that list an AI agent as a co-author.[^21]",
+ "cites": {
+  "year": [
+   3
+  ],
+  "maker": [
+   2
+  ],
+  "platforms": [
+   1,
+   5
+  ],
+  "price": [
+   1,
+   2
+  ],
+  "tech": [
+   1
+  ],
+  "traction": [
+   1
+  ],
+  "strengths": [
+   1,
+   2
+  ],
+  "summary": [
+   1,
+   2
+  ]
+ },
+ "icon": {
+  "url": "https://github.com/capyatelier/capycanvas/blob/main/docs/assets/capy-profile.png",
+  "title": "Capybara logo",
+  "by": "Capy Atelier",
+  "site": "GitHub",
+  "note": "From GitHub",
+  "file": "icons/capycanvas.webp",
+  "read": "2026-12-24"
+ },
+ "signals": {
+  "stars": 92,
+  "day": "2026-12-24"
+ },
+ "lastRelease": {
+  "date": "2026-11-28",
+  "what": "version 1.1.3",
+  "src": [
+   4
+  ]
+ },
+ "orgs": [
+  "Capy Atelier"
+ ],
+ "byKind": "people",
+ "shot": {
+  "file": "screens/capycanvas.webp",
+  "w": 1280,
+  "h": 720,
+  "alt": "Capy Canvas in its Paint workspace: an oil painting of a small house by the sea under a pink and blue sky, with oil brushes and a color wheel at left and layers at right.",
+  "by": "Capy Atelier",
+  "url": "https://capycanvas.art/",
+  "site": "capycanvas.art",
+  "version": "2026",
+  "how": "developer",
+  "read": "2026-12-24"
+ },
+ "tags": {
+  "platforms": [
+   "Web",
+   "iPad",
+   "iPhone",
+   "Android",
+   "Mac",
+   "Windows",
+   "Linux"
+  ],
+  "cost": "free",
+  "open": "yes",
+  "license": "MIT or Apache-2.0",
+  "draw": true,
+  "ai": "yes",
+  "aiSrc": [
+   6,
+   7,
+   8
+  ]
+ },
+ "try": [
+  {
+   "url": "https://editor.capycanvas.art/",
+   "label": "Open it in the browser",
+   "kind": "browser",
+   "platform": "Web",
+   "price": "free",
+   "checked": "2026-12-24"
+  },
+  {
+   "url": "https://apps.apple.com/app/id6819141246",
+   "label": "App Store",
+   "kind": "store",
+   "platform": "iPhone, iPad, and Mac",
+   "price": "free",
+   "checked": "2026-12-24"
+  },
+  {
+   "url": "https://play.google.com/store/apps/details?id=art.capycanvas.editor",
+   "label": "Google Play",
+   "kind": "store",
+   "platform": "Android",
+   "price": "free",
+   "checked": "2026-12-24"
+  },
+  {
+   "url": "https://capycanvas.art/download/",
+   "label": "Download from Capy Canvas",
+   "kind": "download",
+   "platform": "Linux, Windows, Mac, and Android",
+   "price": "free",
+   "checked": "2026-12-24"
+  }
+ ]
+}
