@@ -49,7 +49,7 @@
  "origin": null,
  "parents": [
   {
-   "name": "OekakiPoteto",
+   "id": "oekakipoteto",
    "rel": "fork of"
   }
  ],

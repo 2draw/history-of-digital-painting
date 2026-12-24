@@ -1,0 +1,325 @@
+{
+ "id": "oekakipoteto",
+ "name": "OekakiPoteto",
+ "maker": "Theo Chakkapark and Marcello Bastéa-Forte",
+ "kind": "board software",
+ "status": "abandoned",
+ "url": "https://web.archive.org/web/20030220193118/http://www.suteki.nu/",
+ "platforms": "Self-hosted PHP board; draws in the browser",
+ "price": "Free",
+ "tech": "PHP, hosting the Japanese Java applets OekakiBBS and PaintBBS",
+ "summary": "English-language software for running your own oekaki board, built around the Japanese drawing applets.",
+ "strengths": "It gave English-speaking communities one package with the applets, a gallery, comments, member accounts, and chat.",
+ "traction": "Unknown",
+ "lastChecked": "2026-12-24",
+ "sources": [
+  {
+   "url": "https://10eastern.com/oekaki-history",
+   "title": "Oekaki history",
+   "site": "10eastern",
+   "read": "2026-12-24"
+  },
+  {
+   "url": "https://www.ninechime.com/products/Wacintaki_Poteto/readme.html",
+   "title": "Wacintaki Poteto 1.6.x Readme",
+   "by": "Marc A. Leveille",
+   "site": "NineChime",
+   "date": "2022-03-07",
+   "read": "2026-12-24"
+  },
+  {
+   "url": "https://web.archive.org/web/20020930055001/http://www.suteki.nu/",
+   "title": "Suteki.nu, September 2002",
+   "by": "Suteki.nu, the home of OekakiPoteto",
+   "site": "suteki.nu",
+   "date": "2002-09-18",
+   "read": "2026-12-24"
+  },
+  {
+   "url": "https://web.archive.org/web/20030220193118/http://www.suteki.nu/",
+   "title": "Suteki.nu, February 2003",
+   "by": "Suteki.nu, the home of OekakiPoteto",
+   "site": "suteki.nu",
+   "read": "2026-12-24"
+  },
+  {
+   "url": "https://web.archive.org/web/20021001150145/http://www.suteki.nu:80/oekaki/",
+   "title": "Suteki * da * yo, an OekakiPoteto board",
+   "site": "suteki.nu",
+   "date": "2002-10-01",
+   "read": "2026-12-24"
+  },
+  {
+   "url": "https://web.archive.org/web/20020401183157/http://www.suteki.nu/",
+   "title": "Suteki.nu, April 2002",
+   "by": "Suteki.nu, the home of OekakiPoteto",
+   "site": "suteki.nu",
+   "read": "2026-12-24"
+  },
+  {
+   "url": "https://web.archive.org/web/20051023050235/http://www.ninechime.com/coonikaki/",
+   "title": "Coonikaki, a Wacintaki board",
+   "site": "NineChime",
+   "date": "2005-10",
+   "read": "2026-12-24"
+  },
+  {
+   "title": "Per the author of 2draw.net, Lascaux, and JTablet",
+   "by": "Marcello Bastéa-Forte"
+  }
+ ],
+ "year": 2001,
+ "yearNote": "from its 2001 to 2003 copyright line; version 3.5.1a was out by April 2002",
+ "ended": null,
+ "era": "applet",
+ "oekaki": true,
+ "origin": null,
+ "parents": [],
+ "story": "OekakiPoteto let people run an oekaki board in English, with the Japanese applets OekakiBBS and PaintBBS doing the drawing.[^1] Its 5.x versions are copyrighted 2001 to 2003 by Theo Chakkapark and Marcello Bastéa-Forte,[^2] and boards credited them to “RanmaGuy and Marcello”.[^7] Lessons from building 2draw.net went into it.[^8] Version 3.5.1a was current in April 2002,[^6] 5.0.0 came out on September 14, 2002,[^3] and 5.1.0 on December 31.[^4] Version 5.1.5 followed in 2005 with security work by Waccoon of NineChime,[^1] whose Wacintaki Poteto is built on its code.[^2]",
+ "features": {
+  "browser": {
+   "v": "yes",
+   "note": "Drawing needs a Java applet",
+   "src": [
+    1,
+    5
+   ]
+  },
+  "ipad": {
+   "v": "unknown"
+  },
+  "iphone": {
+   "v": "unknown"
+  },
+  "android": {
+   "v": "unknown"
+  },
+  "desktop": {
+   "v": "unknown"
+  },
+  "offline": {
+   "v": "unknown"
+  },
+  "gpu": {
+   "v": "unknown"
+  },
+  "free": {
+   "v": "yes",
+   "note": "The author asked for donations",
+   "src": [
+    3
+   ]
+  },
+  "once": {
+   "v": "unknown"
+  },
+  "subscription": {
+   "v": "unknown"
+  },
+  "opensource": {
+   "v": "unknown"
+  },
+  "noaitraining": {
+   "v": "unknown"
+  },
+  "aifeatures": {
+   "v": "unknown"
+  },
+  "noaccount": {
+   "v": "unknown"
+  },
+  "pigment": {
+   "v": "unknown"
+  },
+  "wetblend": {
+   "v": "unknown"
+  },
+  "watercolor": {
+   "v": "unknown"
+  },
+  "impasto": {
+   "v": "unknown"
+  },
+  "drying": {
+   "v": "unknown"
+  },
+  "ground": {
+   "v": "unknown"
+  },
+  "palette": {
+   "v": "unknown"
+  },
+  "knife": {
+   "v": "unknown"
+  },
+  "pressure": {
+   "v": "unknown"
+  },
+  "tilt": {
+   "v": "unknown"
+  },
+  "bristles": {
+   "v": "unknown"
+  },
+  "brusheditor": {
+   "v": "unknown"
+  },
+  "brushimport": {
+   "v": "unknown"
+  },
+  "smudge": {
+   "v": "unknown"
+  },
+  "smoothing": {
+   "v": "unknown"
+  },
+  "layers": {
+   "v": "unknown"
+  },
+  "infinite": {
+   "v": "unknown"
+  },
+  "vector": {
+   "v": "unknown"
+  },
+  "guides": {
+   "v": "unknown"
+  },
+  "selection": {
+   "v": "unknown"
+  },
+  "animation": {
+   "v": "unknown"
+  },
+  "blendmodes": {
+   "v": "unknown"
+  },
+  "layermasks": {
+   "v": "unknown"
+  },
+  "symmetry": {
+   "v": "unknown"
+  },
+  "text": {
+   "v": "unknown"
+  },
+  "photos": {
+   "v": "unknown"
+  },
+  "filters": {
+   "v": "unknown"
+  },
+  "undo": {
+   "v": "unknown"
+  },
+  "timelapse": {
+   "v": "unknown"
+  },
+  "replay": {
+   "v": "yes",
+   "note": "Drawings made in its applets could be played back",
+   "src": [
+    5
+   ]
+  },
+  "deterministic": {
+   "v": "unknown"
+  },
+  "editablestrokes": {
+   "v": "unknown"
+  },
+  "psd": {
+   "v": "unknown"
+  },
+  "agentapi": {
+   "v": "unknown"
+  },
+  "plugins": {
+   "v": "unknown"
+  },
+  "cloudsync": {
+   "v": "unknown"
+  },
+  "multiplayer": {
+   "v": "unknown"
+  },
+  "gallery": {
+   "v": "yes",
+   "src": [
+    5
+   ]
+  },
+  "chat": {
+   "v": "yes",
+   "note": "A text chat room on the board",
+   "src": [
+    5
+   ]
+  },
+  "contests": {
+   "v": "unknown"
+  },
+  "game": {
+   "v": "unknown"
+  },
+  "boardpost": {
+   "v": "yes",
+   "src": [
+    5
+   ]
+  },
+  "tones": {
+   "v": "unknown"
+  },
+  "masks": {
+   "v": "unknown"
+  }
+ },
+ "cites": {
+  "year": [
+   2,
+   6
+  ],
+  "maker": [
+   2
+  ],
+  "platforms": [
+   1
+  ],
+  "tech": [
+   1
+  ],
+  "price": [
+   3
+  ],
+  "summary": [
+   1
+  ],
+  "strengths": [
+   5
+  ]
+ },
+ "lastRelease": {
+  "date": "2005",
+  "what": "version 5.1.5",
+  "src": [
+   1
+  ]
+ },
+ "orgs": [
+  "Theo Chakkapark"
+ ],
+ "byKind": "people",
+ "tags": {
+  "platforms": [
+   "Web"
+  ],
+  "cost": "free",
+  "open": "unknown",
+  "draw": true,
+  "ai": "no"
+ },
+ "approx": [
+  "year"
+ ]
+}
