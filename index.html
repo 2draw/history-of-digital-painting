@@ -640,7 +640,7 @@ function draw(){
   $('tn').textContent=n<all?n+' of '+tools.length+' tools and sites':drawers().length+' tools, '+(tools.length-drawers().length)+' art websites';
   $('fnow').textContent=[cat?CATS[cat][0]:on.length?'':'Everything',...on,GROUPS[group]].filter(Boolean).join(', ');$('fnow').classList.toggle('on',!!on.length||!!cat);$('tclr').hidden=!on.length&&!cat;
   {const u=tools.filter(t=>!t.year).length;$('undli').hidden=!u;$('undated').textContent=u?u+(u>1?' tools':' tool')+' with no known start date '+(u>1?'are':'is')+' only in the table.':''}
-  press();view==='list'?list():map();
+  press();view==='list'?list():map();barsSoon();
 }
 function setView(v){view=v;draw()}
 press();
@@ -874,7 +874,7 @@ const history_=()=>{for(const f of [sources,controls,draw,reach,ranks,milestones
 // The purple bands' names follow a sideways scroll, so a band is never blank.
 function stay(){const b=$('mapbox'),on=b.scrollWidth>b.clientWidth+1;for(const x of document.querySelectorAll('#map .ch'))for(const e of [x,x.nextElementSibling])e.setAttribute('transform',`translate(${on?b.scrollLeft+12-x.getAttribute('x'):0} 0)`)}
 $('mapbox').addEventListener('scroll',stay,{passive:true});
-const ro=new ResizeObserver(()=>{if(view==='map')map();reach();usage()});ro.observe($('mapbox'));ro.observe($('us'));
+const ro=new ResizeObserver(()=>{if(view==='map')map();reach();usage();barsSoon()});ro.observe($('mapbox'));ro.observe($('us'));
 for(const ev of ['pointerover','pointerleave','focusin','focusout'])$('map').addEventListener(ev,mpick);
 for(const id of ['map','rc']){$(id).addEventListener('click',e=>{if(e.target.closest('a'))return;const r=e.target.closest('[data-tool]');if(r)openTool(r.dataset.tool)});$(id).addEventListener('keydown',e=>{const r=e.target.closest('[data-tool]');if(r&&(e.key==='Enter'||e.key===' ')){e.preventDefault();openTool(r.dataset.tool)}})}
 for(const ev of ['pointerover','pointerleave','focusin','focusout','click'])$('us').addEventListener(ev,tip);
@@ -917,7 +917,9 @@ function subNow(){for(const y of document.querySelectorAll('.sb')){if(!y._)conti
   const {box,rows}=y._,line=b.bottom+Math.min(120,innerHeight*.18),t=rows.map(r=>r.e.getBoundingClientRect().top);t.push(box.getBoundingClientRect().bottom);let i=0;rows.forEach((r,k)=>{if(t[k]<=line)i=k});
   const name=rows[i].n.join(', ');if(y.firstChild.textContent!==name){y.firstChild.textContent=name;y.children[1].textContent=i+1+' of '+rows.length}
   [...y.lastChild.children].forEach((x,k)=>x.style.setProperty('--f',Math.round(Math.min(1,Math.max(0,(line-t[k])/(t[k+1]-t[k]||1)))*100)+'%'))}}
-{let due=0;const o=new ResizeObserver(()=>{if(!due)due=requestAnimationFrame(()=>{due=0;yearBars();subBars()})});for(const k of ['ev','gal','tlist','mapbox','map','reach','fam'])o.observe($(k))}
+// The map and the counts are redrawn while sizes are being watched, so they ask for new bars themselves.
+var due=0;function barsSoon(){if(!due)due=requestAnimationFrame(()=>{due=0;yearBars();subBars()})}
+{const o=new ResizeObserver(barsSoon);for(const k of ['ev','gal','tlist','fam'])o.observe($(k))}addEventListener('toggle',barsSoon,true);
 let wait=0;addEventListener('scroll',()=>{if(!wait)wait=requestAnimationFrame(()=>{wait=0;where();yearNow();subNow()})},{passive:true,capture:true});where();
 addEventListener('scroll',unpick,{passive:true,capture:true});
 const setShare=v=>{share=v;$('uc').setAttribute('aria-pressed',!v);$('up').setAttribute('aria-pressed',v);usage()};
