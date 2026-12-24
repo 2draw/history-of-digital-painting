@@ -7,22 +7,31 @@
  "url": "https://webpaint.ing/",
  "platforms": "Browser",
  "price": "Free, by its own title",
- "tech": "Not checked: the site did not answer",
- "summary": "A free drawing and painting app in the browser, by its own title. The site did not answer when we checked, so the rest is unverified.",
- "strengths": "Unknown.",
+ "tech": "Needs a browser with WebGPU, by its own description",
+ "summary": "A free drawing and painting app in the browser, described as a paint, comic, and animation studio.",
+ "strengths": "By its own description, it has pressure brushes, watercolor, pixel art, layers, animation, and drawing together.",
  "traction": "Unknown",
  "sources": [
   {
    "url": "https://webpaint.ing/",
    "title": "webpaint.ing: free drawing and painting app in the browser",
-   "site": "webpaint.ing (title as a search engine lists it; the page did not answer)",
-   "read": "2026-12-23"
+   "site": "webpaint.ing (as a search engine lists and describes it; the page did not answer)",
+   "read": "2026-12-24"
+  },
+  {
+   "url": "https://pubapi.registry.google/rdap/domain/webpaint.ing",
+   "title": "Registration record of webpaint.ing",
+   "by": "Google Registry",
+   "site": "registry.google",
+   "date": "2025-02-27",
+   "read": "2026-12-24"
   }
  ],
- "lastChecked": "2026-12-23",
+ "lastChecked": "2026-12-24",
  "features": {
   "browser": {
    "v": "yes",
+   "note": "Needs WebGPU",
    "src": [
     1
    ]
@@ -40,7 +49,11 @@
    "v": "unknown"
   },
   "offline": {
-   "v": "unknown"
+   "v": "yes",
+   "note": "Saves on the device",
+   "src": [
+    1
+   ]
   },
   "gpu": {
    "v": "unknown"
@@ -67,7 +80,11 @@
    "v": "unknown"
   },
   "noaccount": {
-   "v": "unknown"
+   "v": "no",
+   "note": "Needs a webpost.ing account",
+   "src": [
+    1
+   ]
   },
   "pigment": {
    "v": "unknown"
@@ -76,7 +93,10 @@
    "v": "unknown"
   },
   "watercolor": {
-   "v": "unknown"
+   "v": "yes",
+   "src": [
+    1
+   ]
   },
   "impasto": {
    "v": "unknown"
@@ -94,7 +114,10 @@
    "v": "unknown"
   },
   "pressure": {
-   "v": "unknown"
+   "v": "yes",
+   "src": [
+    1
+   ]
   },
   "tilt": {
    "v": "unknown"
@@ -115,7 +138,10 @@
    "v": "unknown"
   },
   "layers": {
-   "v": "unknown"
+   "v": "yes",
+   "src": [
+    1
+   ]
   },
   "infinite": {
    "v": "unknown"
@@ -127,10 +153,16 @@
    "v": "unknown"
   },
   "selection": {
-   "v": "unknown"
+   "v": "yes",
+   "src": [
+    1
+   ]
   },
   "animation": {
-   "v": "unknown"
+   "v": "yes",
+   "src": [
+    1
+   ]
   },
   "blendmodes": {
    "v": "unknown"
@@ -178,7 +210,10 @@
    "v": "unknown"
   },
   "multiplayer": {
-   "v": "unknown"
+   "v": "yes",
+   "src": [
+    1
+   ]
   },
   "gallery": {
    "v": "unknown"
@@ -202,17 +237,26 @@
    "v": "unknown"
   }
  },
- "year": null,
- "yearNote": "no date found; the site did not answer",
+ "year": 2025,
+ "yearNote": "its address was registered on February 27, 2025; no launch date found",
  "era": "browser",
  "oekaki": false,
  "parents": [],
- "story": "A search engine lists webpaint.ing as a free drawing and painting app in the browser, but the site did not answer when we checked.[^1]",
+ "story": "A search engine describes webpaint.ing as a paint, comic, and animation studio that opens in the browser, for people signed in with a webpost.ing account.[^1] Its address was registered on February 27, 2025.[^2] The site did not answer when we checked in December 2026, so its maker is not known and we could not try it.",
  "cites": {
   "price": [
    1
   ],
   "summary": [
+   1
+  ],
+  "year": [
+   2
+  ],
+  "strengths": [
+   1
+  ],
+  "tech": [
    1
   ]
  },
@@ -230,5 +274,8 @@
  "signals": {
   "hn": 0,
   "day": "2026-12-23"
- }
+ },
+ "approx": [
+  "year"
+ ]
 }
