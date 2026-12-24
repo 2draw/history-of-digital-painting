@@ -1,0 +1,403 @@
+{
+ "id": "instagram",
+ "name": "Instagram",
+ "kind": "art site",
+ "era": "share",
+ "maker": "Kevin Systrom and Mike Krieger",
+ "orgs": [
+  "Instagram",
+  "Meta"
+ ],
+ "byKind": "company",
+ "url": "https://www.instagram.com/",
+ "status": "released",
+ "origin": "United States",
+ "year": 2010,
+ "yearNote": "October 6, 2010",
+ "ended": null,
+ "summary": "A phone photo-sharing app that many illustrators and painters came to use as a portfolio, shop window, and way to find clients.",
+ "story": "Kevin Systrom and Mike Krieger launched Instagram in 2010 for sharing phone photos.[^1,2] Artists used it to reach buyers and clients, and one full-time painter credited it with nearly all of the name they had built.[^3] After ranked feeds and a push toward video, some illustrators reported losing reach.[^3,4] In 2024, after Meta confirmed it trained AI on public posts, many artists objected and joined Cara, though some expected to stay because their audience was there.[^3,5] Instagram remains in service.[^6]",
+ "reach": [
+  {
+   "n": 1000000,
+   "unit": "users",
+   "year": 2010,
+   "text": "1 million accounts by December 2010 across the whole app, by the maker's count",
+   "src": [
+    7
+   ]
+  },
+  {
+   "n": 1000000,
+   "unit": "works",
+   "year": 2015,
+   "text": "over 1 million posts tagged for the Inktober drawing challenge",
+   "src": [
+    8
+   ]
+  },
+  {
+   "n": 1000000000,
+   "unit": "active",
+   "year": 2018,
+   "text": "1 billion monthly users across the whole app, by the maker's count",
+   "src": [
+    7
+   ]
+  }
+ ],
+ "versions": [
+  {
+   "year": 2015,
+   "name": "Any shape",
+   "what": "Allowed pictures that were not square.",
+   "src": [
+    7
+   ]
+  },
+  {
+   "year": 2016,
+   "name": "Ranked feed",
+   "what": "Began ordering the feed by what it expected each person to care about.",
+   "src": [
+    7
+   ]
+  },
+  {
+   "year": 2022,
+   "name": "Video push",
+   "what": "Put short videos ahead of still pictures, by one illustrator's account, and that illustrator's likes and comments dwindled.",
+   "src": [
+    4
+   ]
+  },
+  {
+   "year": 2024,
+   "name": "AI training",
+   "what": "Meta confirmed it trained its image generator on public Instagram pictures.",
+   "src": [
+    5
+   ]
+  },
+  {
+   "year": 2026,
+   "name": "Terms paused",
+   "what": "Meta paused planned terms on automated scraping, which some artists had protested or left over.",
+   "src": [
+    6
+   ]
+  }
+ ],
+ "parents": [],
+ "features": {
+  "browser": {
+   "v": "unknown"
+  },
+  "ipad": {
+   "v": "unknown"
+  },
+  "iphone": {
+   "v": "unknown"
+  },
+  "android": {
+   "v": "unknown"
+  },
+  "desktop": {
+   "v": "unknown"
+  },
+  "offline": {
+   "v": "unknown"
+  },
+  "gpu": {
+   "v": "unknown"
+  },
+  "free": {
+   "v": "unknown"
+  },
+  "once": {
+   "v": "unknown"
+  },
+  "subscription": {
+   "v": "unknown"
+  },
+  "opensource": {
+   "v": "unknown"
+  },
+  "noaitraining": {
+   "v": "unknown"
+  },
+  "aifeatures": {
+   "v": "unknown"
+  },
+  "noaccount": {
+   "v": "unknown"
+  },
+  "pigment": {
+   "v": "unknown"
+  },
+  "wetblend": {
+   "v": "unknown"
+  },
+  "watercolor": {
+   "v": "unknown"
+  },
+  "impasto": {
+   "v": "unknown"
+  },
+  "drying": {
+   "v": "unknown"
+  },
+  "ground": {
+   "v": "unknown"
+  },
+  "palette": {
+   "v": "unknown"
+  },
+  "knife": {
+   "v": "unknown"
+  },
+  "pressure": {
+   "v": "unknown"
+  },
+  "tilt": {
+   "v": "unknown"
+  },
+  "bristles": {
+   "v": "unknown"
+  },
+  "brusheditor": {
+   "v": "unknown"
+  },
+  "brushimport": {
+   "v": "unknown"
+  },
+  "smudge": {
+   "v": "unknown"
+  },
+  "smoothing": {
+   "v": "unknown"
+  },
+  "layers": {
+   "v": "unknown"
+  },
+  "infinite": {
+   "v": "unknown"
+  },
+  "vector": {
+   "v": "unknown"
+  },
+  "guides": {
+   "v": "unknown"
+  },
+  "selection": {
+   "v": "unknown"
+  },
+  "animation": {
+   "v": "unknown"
+  },
+  "blendmodes": {
+   "v": "unknown"
+  },
+  "layermasks": {
+   "v": "unknown"
+  },
+  "symmetry": {
+   "v": "unknown"
+  },
+  "text": {
+   "v": "unknown"
+  },
+  "photos": {
+   "v": "unknown"
+  },
+  "filters": {
+   "v": "unknown"
+  },
+  "undo": {
+   "v": "unknown"
+  },
+  "timelapse": {
+   "v": "unknown"
+  },
+  "replay": {
+   "v": "unknown"
+  },
+  "deterministic": {
+   "v": "unknown"
+  },
+  "editablestrokes": {
+   "v": "unknown"
+  },
+  "psd": {
+   "v": "unknown"
+  },
+  "agentapi": {
+   "v": "unknown"
+  },
+  "plugins": {
+   "v": "unknown"
+  },
+  "cloudsync": {
+   "v": "unknown"
+  },
+  "multiplayer": {
+   "v": "unknown"
+  },
+  "gallery": {
+   "v": "unknown"
+  },
+  "chat": {
+   "v": "unknown"
+  },
+  "contests": {
+   "v": "unknown"
+  },
+  "game": {
+   "v": "unknown"
+  },
+  "boardpost": {
+   "v": "unknown"
+  },
+  "tones": {
+   "v": "unknown"
+  },
+  "masks": {
+   "v": "unknown"
+  }
+ },
+ "sources": [
+  {
+   "read": "2026-12-23",
+   "title": "Instagram Launches With The Hope Of Igniting Communication Through Images",
+   "by": "MG Siegler",
+   "site": "TechCrunch",
+   "date": "2010-10-06",
+   "url": "https://techcrunch.com/2010/10/06/instagram-launch/"
+  },
+  {
+   "read": "2026-12-23",
+   "title": "Instagram",
+   "by": "Wikipedia contributors",
+   "site": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Instagram"
+  },
+  {
+   "read": "2026-12-23",
+   "title": "Fear of AI is driving artists to Cara, but is it enough to make them quit Instagram?",
+   "by": "Leah Collins",
+   "site": "CBC Arts",
+   "date": "2024-06-19",
+   "url": "https://www.cbc.ca/arts/fear-of-ai-is-driving-artists-to-cara-but-is-it-enough-to-make-them-quit-instagram-1.7239798"
+  },
+  {
+   "read": "2026-12-23",
+   "title": "Artist vs. Algorithm: Can illustrators survive on video-hungry platforms?",
+   "by": "Jim Stoten",
+   "site": "WePresent",
+   "date": "2023-02-23",
+   "url": "https://wepresent.wetransfer.com/stories/jim-stoten-on-illustration-and-instagram-algorithm"
+  },
+  {
+   "read": "2026-12-23",
+   "title": "Artists threaten to leave Instagram in droves over AI art training",
+   "by": "Joe Foley",
+   "site": "Creative Bloq",
+   "date": "2024-06-03",
+   "url": "https://www.creativebloq.com/news/instagram-ai-training"
+  },
+  {
+   "read": "2026-12-23",
+   "title": "Artists are quitting Instagram and Facebook over fears AI will steal their work",
+   "by": "Linda Gaudino, CNN",
+   "site": "KEYT",
+   "date": "2026-11-26",
+   "url": "https://keyt.com/news/money-and-business/cnn-business-consumer/2026/11/26/artists-are-quitting-instagram-and-facebook-over-fears-ai-will-steal-their-work/"
+  },
+  {
+   "read": "2026-12-23",
+   "title": "Instagram 10 Year Anniversary: Milestones",
+   "by": "Instagram",
+   "site": "About Instagram",
+   "url": "https://about.instagram.com/about-us/instagram-product-evolution"
+  },
+  {
+   "read": "2026-12-23",
+   "title": "Inktober",
+   "by": "Adam and LiterallyAustin",
+   "site": "Know Your Meme",
+   "date": "2025-01-29",
+   "url": "https://knowyourmeme.com/memes/events/inktober"
+  }
+ ],
+ "cites": {
+  "year": [
+   1,
+   7
+  ],
+  "maker": [
+   1,
+   2
+  ],
+  "summary": [
+   1,
+   3,
+   4
+  ],
+  "origin": [
+   2
+  ],
+  "parents": []
+ },
+ "lastChecked": "2026-12-23",
+ "icon": {
+  "file": "icons/instagram.webp",
+  "url": "https://apps.apple.com/us/app/instagram/id389801252",
+  "title": "App icon",
+  "by": "Instagram, Inc.",
+  "site": "App Store",
+  "read": "2026-12-23",
+  "note": "From the App Store"
+ },
+ "signals": {
+  "ios": 29836614,
+  "hn": 7019,
+  "wiki": 12081065,
+  "day": "2026-12-23"
+ },
+ "shot": {
+  "file": "screens/instagram.webp",
+  "w": 1200,
+  "h": 900,
+  "alt": "Instagram grid of Procreate's posts: a painted horse and rider, a dragon, a tiger sketch, and other drawings.",
+  "url": "https://www.instagram.com/procreate/",
+  "site": "instagram.com",
+  "how": "captured",
+  "version": "the Procreate account in December 2026",
+  "read": "2026-12-23"
+ },
+ "try": [
+  {
+   "url": "https://www.instagram.com/",
+   "label": "Open in the browser",
+   "kind": "browser",
+   "price": "free",
+   "checked": "2026-12-23"
+  },
+  {
+   "url": "https://apps.apple.com/us/app/instagram/id389801252",
+   "label": "App Store",
+   "kind": "store",
+   "platform": "iPhone, iPad",
+   "price": "free",
+   "checked": "2026-12-23"
+  },
+  {
+   "url": "https://play.google.com/store/apps/details?id=com.instagram.android",
+   "label": "Google Play",
+   "kind": "store",
+   "platform": "Android",
+   "price": "free",
+   "checked": "2026-12-23"
+  }
+ ]
+}

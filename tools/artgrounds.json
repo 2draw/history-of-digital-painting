@@ -1,0 +1,528 @@
+{
+ "id": "artgrounds",
+ "name": "ArtGrounds Sketcher",
+ "maker": "Thor Harald Johansen (Thor); later Tenament Games, Inc., then Jotun Technologies Inc.",
+ "kind": "web-app",
+ "status": "abandoned",
+ "url": "https://web.archive.org/web/20111228100816/http://www.artgrounds.com/sketcher",
+ "platforms": "Web browser with the Java plug-in",
+ "price": "Free public rooms; private rooms from $9.95 a week or $24.95 a month (2011)",
+ "tech": "Java applet, with a Java server",
+ "summary": "A paint chat where people drew on one shared, layered canvas and talked beside it, on the ArtGrounds art community and in rented rooms.",
+ "strengths": "Shared layers, pen pressure, and PSD saving in a room many people could draw in at once.",
+ "traction": "4,867 registered users and 11,164 gallery images in December 2006 (its own count; the gallery took any art)",
+ "lastChecked": "2026-12-23",
+ "sources": [
+  {
+   "url": "https://web.archive.org/web/20041103011442/http://sourceforge.net/projects/sketcher/",
+   "title": "Project Info - Sketcher",
+   "by": "thorhj",
+   "site": "SourceForge",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://web.archive.org/web/20050305185021/http://sketcher.sourceforge.net/",
+   "title": "Sketcher multiuser realtime paint/chat system",
+   "by": "Thor Harald Johansen",
+   "site": "sketcher.sourceforge.net",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://web.archive.org/web/20040523014955/http://thj.no/",
+   "title": "The website of ThJ - Thor Harald Johansen",
+   "by": "Thor Harald Johansen",
+   "site": "thj.no",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://web.archive.org/web/20050307162943/http://www.artgrounds.com/",
+   "title": "Art Grounds",
+   "by": "Thor Harald Johansen",
+   "site": "artgrounds.com",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://web.archive.org/web/20061209044311/http://artgrounds.com/",
+   "title": "Artgrounds.com",
+   "by": "ArtGrounds",
+   "site": "artgrounds.com",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://web.archive.org/web/20070118184954/http://sketcher.artgrounds.com/",
+   "title": "Sketcher - Home",
+   "by": "Thor Harald Johansen",
+   "site": "sketcher.artgrounds.com",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://web.archive.org/web/20170714152003/http://sketcher.sourceforge.net/",
+   "title": "Sketcher multiuser realtime paint/chat system (later text)",
+   "by": "Thor Harald Johansen",
+   "site": "sketcher.sourceforge.net",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://web.archive.org/web/20081210030657/http://www.artgrounds.com/",
+   "title": "ArtGrounds.com",
+   "by": "Tenament Games, Inc.",
+   "site": "artgrounds.com",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://web.archive.org/web/20110128071114/http://www.jotuntech.com/",
+   "title": "Jotun Technologies Inc — Sketcher, Collaborative Art Software",
+   "by": "Jotun Technologies Inc.",
+   "site": "jotuntech.com",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://web.archive.org/web/20100814154235/http://blog.artgrounds.com/",
+   "title": "ArtGrounds blog, August 2010",
+   "by": "Thor",
+   "site": "blog.artgrounds.com",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://web.archive.org/web/20101213024609/http://www.artgrounds.com/sketcher/",
+   "title": "ArtGrounds - Sketcher",
+   "by": "Jotun Technologies Inc.",
+   "site": "artgrounds.com",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://web.archive.org/web/20101219160944/http://www.artgrounds.com/",
+   "title": "ArtGrounds - Home",
+   "by": "Jotun Technologies Inc.",
+   "site": "artgrounds.com",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://web.archive.org/web/20111029062925/http://blog.artgrounds.com/",
+   "title": "ArtGrounds blog, 2011",
+   "by": "Jotun Technologies Inc.",
+   "site": "blog.artgrounds.com",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://web.archive.org/web/20111228100816/http://www.artgrounds.com/sketcher",
+   "title": "ArtGrounds - Sketcher",
+   "by": "Jotun Technologies Inc.",
+   "site": "artgrounds.com",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://web.archive.org/web/20111231000803/http://sketcher.artgrounds.com/",
+   "title": "Sketcher",
+   "by": "Jotun Technologies Inc.",
+   "site": "sketcher.artgrounds.com",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://web.archive.org/web/20141208064744/http://www.artgrounds.com/",
+   "title": "ArtGrounds - Home",
+   "by": "Jotun Technologies Inc.",
+   "site": "artgrounds.com",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://web.archive.org/web/20160504095051/http://www.artgrounds.com/",
+   "title": "ArtGrounds - Home",
+   "by": "Jotun Technologies Inc.",
+   "site": "artgrounds.com",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://web.archive.org/web/20160505055711/http://www.artgrounds.com/sketcher/",
+   "title": "ArtGrounds - Sketcher",
+   "by": "Jotun Technologies Inc.",
+   "site": "artgrounds.com",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://forums.polycount.com/discussion/72610/artgrounds-sketcher",
+   "title": "ArtGrounds Sketcher",
+   "by": "willy-wilson",
+   "site": "Polycount forum",
+   "date": "2010-05-07",
+   "read": "2026-12-23"
+  }
+ ],
+ "year": 2004,
+ "yearNote": "first files released October 29, 2004; on ArtGrounds from January 2005",
+ "ended": 2016,
+ "endedNote": "last working capture, May 2016; no shutdown notice found",
+ "era": "social",
+ "oekaki": false,
+ "origin": "Norway",
+ "parents": [],
+ "story": "Sketcher was a Java paint chat by Thor Harald Johansen (Thor), first released as open source on October 29, 2004,[^1] and working on Thor's new art site, ArtGrounds, by January 14, 2005.[^4] By December 2006 the site had 4,867 registered users and public rooms for 12 people each,[^5] and by January 2007 Sketcher was a commercial product too, with rooms for rent and licenses to run your own.[^6] Jotun Technologies released a complete rewrite, Sketcher 2, on March 8, 2010, with a larger canvas, no limit on people per room, and PSD saving.[^9] In May 2013 the team called version 3.0 of the site 75% done;[^16] by May 2016, the last working capture, the front page said the team wanted to reinvent both ArtGrounds and Sketcher.[^17]",
+ "reach": [
+  {
+   "n": 4867,
+   "unit": "users",
+   "year": 2006,
+   "text": "4,867 registered users of ArtGrounds in December 2006, by its own count",
+   "src": [
+    5
+   ]
+  }
+ ],
+ "features": {
+  "browser": {
+   "v": "yes",
+   "note": "Java applet; needed the Java plug-in",
+   "src": [
+    2,
+    11
+   ]
+  },
+  "ipad": {
+   "v": "no",
+   "note": "Java applets don't run there"
+  },
+  "iphone": {
+   "v": "no",
+   "note": "Java applets don't run there"
+  },
+  "android": {
+   "v": "no",
+   "note": "Java applets don't run there"
+  },
+  "desktop": {
+   "v": "unknown"
+  },
+  "offline": {
+   "v": "unknown"
+  },
+  "gpu": {
+   "v": "unknown"
+  },
+  "free": {
+   "v": "yes",
+   "note": "Public rooms; new accounts kept to one room for 7 days",
+   "src": [
+    14,
+    11,
+    19
+   ]
+  },
+  "once": {
+   "v": "no"
+  },
+  "subscription": {
+   "v": "yes",
+   "note": "Private rooms: $24.95 a month or $284.95 a year in 2011",
+   "src": [
+    15
+   ]
+  },
+  "opensource": {
+   "v": "partial",
+   "note": "Early versions were GPL; later ones were closed",
+   "src": [
+    1,
+    7
+   ]
+  },
+  "noaitraining": {
+   "v": "unknown"
+  },
+  "aifeatures": {
+   "v": "unknown"
+  },
+  "noaccount": {
+   "v": "no",
+   "note": "Without an account, people could only watch",
+   "src": [
+    14
+   ]
+  },
+  "pigment": {
+   "v": "unknown"
+  },
+  "wetblend": {
+   "v": "unknown"
+  },
+  "watercolor": {
+   "v": "unknown"
+  },
+  "impasto": {
+   "v": "unknown"
+  },
+  "drying": {
+   "v": "unknown"
+  },
+  "ground": {
+   "v": "unknown"
+  },
+  "palette": {
+   "v": "unknown"
+  },
+  "knife": {
+   "v": "unknown"
+  },
+  "pressure": {
+   "v": "yes",
+   "note": "With the JTablet plug-in",
+   "src": [
+    2,
+    11
+   ]
+  },
+  "tilt": {
+   "v": "unknown"
+  },
+  "bristles": {
+   "v": "unknown"
+  },
+  "brusheditor": {
+   "v": "partial",
+   "note": "Adjustable brushes, kept between visits",
+   "src": [
+    6,
+    10
+   ]
+  },
+  "brushimport": {
+   "v": "unknown"
+  },
+  "smudge": {
+   "v": "unknown"
+  },
+  "smoothing": {
+   "v": "yes",
+   "note": "Cursor Trailing slider",
+   "src": [
+    14
+   ]
+  },
+  "layers": {
+   "v": "yes",
+   "note": "Shared by the whole room; layer blending from Sketcher 2",
+   "src": [
+    2,
+    9
+   ]
+  },
+  "infinite": {
+   "v": "unknown"
+  },
+  "vector": {
+   "v": "unknown"
+  },
+  "guides": {
+   "v": "unknown"
+  },
+  "selection": {
+   "v": "partial",
+   "note": "Select, delete, save, or duplicate an area, from July 2011",
+   "src": [
+    13
+   ]
+  },
+  "animation": {
+   "v": "unknown"
+  },
+  "blendmodes": {
+   "v": "yes",
+   "note": "Since Sketcher 2 (2010)",
+   "src": [
+    9
+   ]
+  },
+  "layermasks": {
+   "v": "partial",
+   "note": "Transparency lock",
+   "src": [
+    14
+   ]
+  },
+  "symmetry": {
+   "v": "unknown"
+  },
+  "text": {
+   "v": "unknown"
+  },
+  "photos": {
+   "v": "unknown"
+  },
+  "filters": {
+   "v": "unknown"
+  },
+  "undo": {
+   "v": "unknown",
+   "note": "Planned in October 2010; the blog lists a February 2011 post titled Undo",
+   "src": [
+    12,
+    13
+   ]
+  },
+  "timelapse": {
+   "v": "unknown"
+  },
+  "replay": {
+   "v": "unknown"
+  },
+  "deterministic": {
+   "v": "unknown"
+  },
+  "editablestrokes": {
+   "v": "unknown"
+  },
+  "psd": {
+   "v": "yes",
+   "note": "Saves the canvas as PSD, from Sketcher 2",
+   "src": [
+    9
+   ]
+  },
+  "agentapi": {
+   "v": "unknown"
+  },
+  "plugins": {
+   "v": "partial",
+   "note": "API to put rooms on other sites",
+   "src": [
+    9,
+    14
+   ]
+  },
+  "cloudsync": {
+   "v": "unknown"
+  },
+  "multiplayer": {
+   "v": "yes",
+   "note": "12 people per room in 2006; no limit from Sketcher 2",
+   "src": [
+    1,
+    5,
+    9
+   ]
+  },
+  "gallery": {
+   "v": "yes",
+   "src": [
+    5
+   ]
+  },
+  "chat": {
+   "v": "yes",
+   "note": "Text; voice chat from 2010",
+   "src": [
+    14
+   ]
+  },
+  "contests": {
+   "v": "yes",
+   "note": "Collaboration contest and monthly themes",
+   "src": [
+    13,
+    16
+   ]
+  },
+  "game": {
+   "v": "unknown"
+  },
+  "boardpost": {
+   "v": "yes",
+   "note": "Saved straight to the ArtGrounds gallery from July 2011",
+   "src": [
+    13
+   ]
+  },
+  "tones": {
+   "v": "unknown"
+  },
+  "masks": {
+   "v": "unknown"
+  }
+ },
+ "cites": {
+  "year": [
+   1
+  ],
+  "ended": [
+   17,
+   18
+  ],
+  "maker": [
+   1,
+   4,
+   8,
+   9
+  ],
+  "origin": [
+   3
+  ],
+  "platforms": [
+   2,
+   11
+  ],
+  "price": [
+   14,
+   15
+  ],
+  "tech": [
+   2
+  ],
+  "summary": [
+   2,
+   6,
+   5
+  ],
+  "strengths": [
+   2,
+   9,
+   19
+  ],
+  "traction": [
+   5
+  ]
+ },
+ "orgs": [
+  "Thor Harald Johansen",
+  "Tenament Games",
+  "Jotun Technologies"
+ ],
+ "byKind": "people",
+ "shot": {
+  "file": "screens/artgrounds.webp",
+  "w": 577,
+  "h": 498,
+  "alt": "Sketcher applet with a cartoon woman on a shared canvas, a chat log, a user list, and pencil, pen, and eraser buttons.",
+  "by": "Thor Harald Johansen, sketcher.sourceforge.net",
+  "url": "https://web.archive.org/web/20050305185021/http://sketcher.sourceforge.net/",
+  "site": "web.archive.org",
+  "how": "archive",
+  "version": "2005",
+  "read": "2026-12-23"
+ },
+ "tags": {
+  "platforms": [
+   "Web"
+  ],
+  "cost": "free with paid extras",
+  "open": "no",
+  "license": "Early versions GPL; later versions closed",
+  "draw": true,
+  "ai": "no"
+ },
+ "icon": {
+  "file": "icons/artgrounds.webp",
+  "url": "https://web.archive.org/web/20111224184050/http://www.artgrounds.com/about/",
+  "title": "ArtGrounds.com banner",
+  "by": "ArtGrounds",
+  "site": "web.archive.org",
+  "date": "2011",
+  "read": "2026-12-23",
+  "note": "The A of its 2011 site banner"
+ },
+ "signals": {
+  "hn": 0,
+  "day": "2026-12-23"
+ },
+ "approx": [
+  "ended"
+ ]
+}

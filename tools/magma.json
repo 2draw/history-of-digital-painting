@@ -1,0 +1,526 @@
+{
+ "id": "magma",
+ "name": "Magma",
+ "maker": "Magma team, with Code Charm",
+ "kind": "web-app",
+ "status": "released",
+ "url": "https://magma.com/",
+ "platforms": "Web browser",
+ "price": "Free tier; Ember $2.99/month, Blaze $9.99/month",
+ "tech": "Cloud-synced multiplayer raster engine in the browser",
+ "summary": "A browser platform for drawing together on a shared canvas, for art jams, communities, and studios.",
+ "strengths": "Many artists on one layered canvas with chat, comments, and calls.",
+ "traction": "Over 5 million artists, by its own count",
+ "lastChecked": "2026-12-23",
+ "sources": [
+  {
+   "url": "https://80.lv/articles/the-story-and-development-of-magma-a-collaborative-art-platform/",
+   "title": "The Story and Development of Magma, a Collaborative Art Platform",
+   "by": "Arti Sergeev; interview with the Magma Team",
+   "site": "80 Level",
+   "date": "2023-04-13",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://comiccrusaders.com/editorial/announcing-magma-studio-the-ultimate-collaborative-browser-based-drawing-application/?amp=1",
+   "title": "Announcing Magma Studio, the Ultimate Collaborative Browser-Based Drawing Application",
+   "by": "Al Mega",
+   "site": "Comic Crusaders",
+   "date": "2020-09-10",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://blog.artbase.au/blog/aggie-io-magma-draw-with-friends-online/",
+   "title": "aggie.io Is Now Magma: Where to Draw With Friends Online in 2026",
+   "by": "artbase",
+   "site": "artbase Blog",
+   "date": "2026-10-23",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://magma.com/",
+   "title": "Magma: Multiplayer art platform for Art Jams and creative workflows",
+   "by": "Magma",
+   "site": "Magma",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://magma.com/pricing",
+   "title": "Pricing: Spark, Ember and Blaze Plans",
+   "by": "Magma",
+   "site": "Magma",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://magma.com/aimanifesto",
+   "title": "AI Art Manifesto",
+   "by": "The Magma Team",
+   "site": "Magma",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://codecharm.notion.site/Aggie-Transition-to-Magma-b79792a674284d4b856b92e4f1d88351",
+   "title": "Aggie Transition to Magma",
+   "by": "Magma team",
+   "site": "Notion",
+   "read": "2026-12-23"
+  },
+  {
+   "read": "2026-12-23",
+   "url": "https://web.archive.org/web/20200911135714/https://magmastudio.io/",
+   "site": "magmastudio.io",
+   "title": "Magma Studio: the collaborative online painting & drawing tool",
+   "by": "Magma"
+  },
+  {
+   "url": "https://magma.com/echa",
+   "title": "E-cha (絵チャ) & Oekaki: Drawing Chat Guide",
+   "site": "Magma",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://www.builtinaustin.com/articles/magma-raises-5m-seed-funding-20231212",
+   "title": "Magma Secures $5M to Enhance Its Cloud-Based Collaboration Platform",
+   "by": "Built In Staff",
+   "site": "Built In Austin",
+   "date": "2023-12-12",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://magma.com/blog/magma-wrapped-plans-gifting-december-2026",
+   "title": "Magma Wrapped & Plans gifting - December 2026",
+   "by": "Magma",
+   "site": "Magma’s Blog",
+   "date": "2026-12-18",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://help.magma.com/en/articles/6383695-what-are-the-minimum-requirements",
+   "title": "What are the minimum requirements?",
+   "site": "Magma help center",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://magma.com/blog/introducing-the-magma-blend-tool",
+   "title": "Introducing the Magma Blend Tool!",
+   "by": "Ryan Allan",
+   "site": "Magma",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://magma.com/blog/magma-october-2023-release",
+   "title": "Magma October 2023 Release",
+   "by": "Magma",
+   "site": "Magma",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://magma.com/blog/new-to-magma-some-questions-answered",
+   "title": "New to Magma? Some tips and questions answered",
+   "by": "Ryan Allan",
+   "site": "Magma",
+   "read": "2026-12-23"
+  }
+ ],
+ "year": 2020,
+ "yearNote": "as Magma Studio, announced September 2020",
+ "ended": null,
+ "era": "social",
+ "oekaki": false,
+ "origin": null,
+ "parents": [
+  {
+   "id": "aggie",
+   "rel": "built on"
+  }
+ ],
+ "story": "The team behind Aggie.io committed to Magma full time in 2020, first as Magma Studio with the creators of LightBox Expo.[^1,2] It added artspaces, comments, and calls around the shared canvas.[^1] In 2024 Aggie.io moved into it.[^3,7]",
+ "features": {
+  "browser": {
+   "v": "yes",
+   "src": [
+    6
+   ]
+  },
+  "ipad": {
+   "v": "unknown"
+  },
+  "iphone": {
+   "v": "partial",
+   "note": "Runs in Safari, but the maker says the screen is too small",
+   "src": [
+    12
+   ]
+  },
+  "android": {
+   "v": "partial",
+   "note": "Runs in the browser, but the maker says the screen is too small",
+   "src": [
+    12
+   ]
+  },
+  "desktop": {
+   "v": "unknown"
+  },
+  "offline": {
+   "v": "unknown"
+  },
+  "gpu": {
+   "v": "unknown"
+  },
+  "free": {
+   "v": "yes",
+   "src": [
+    6
+   ]
+  },
+  "once": {
+   "v": "no"
+  },
+  "subscription": {
+   "v": "yes",
+   "note": "Ember $2.99/month, Blaze $9.99/month",
+   "src": [
+    5
+   ]
+  },
+  "opensource": {
+   "v": "unknown"
+  },
+  "noaitraining": {
+   "v": "partial",
+   "note": "Terms bar training on artwork unless the artist's license allows it",
+   "src": [
+    6
+   ]
+  },
+  "aifeatures": {
+   "v": "no",
+   "note": "Says it has no generative AI tools; AI tools reported in 2023",
+   "src": [
+    6,
+    1
+   ]
+  },
+  "noaccount": {
+   "v": "no",
+   "note": "Its predecessor Aggie.io needed none",
+   "src": [
+    9
+   ]
+  },
+  "pigment": {
+   "v": "unknown"
+  },
+  "wetblend": {
+   "v": "unknown"
+  },
+  "watercolor": {
+   "v": "unknown"
+  },
+  "impasto": {
+   "v": "unknown"
+  },
+  "drying": {
+   "v": "unknown"
+  },
+  "ground": {
+   "v": "unknown"
+  },
+  "palette": {
+   "v": "unknown"
+  },
+  "knife": {
+   "v": "unknown"
+  },
+  "pressure": {
+   "v": "unknown"
+  },
+  "tilt": {
+   "v": "unknown"
+  },
+  "bristles": {
+   "v": "unknown"
+  },
+  "brusheditor": {
+   "v": "unknown"
+  },
+  "brushimport": {
+   "v": "unknown"
+  },
+  "smudge": {
+   "v": "yes",
+   "note": "Blend tool since January 2025",
+   "src": [
+    13
+   ]
+  },
+  "smoothing": {
+   "v": "yes",
+   "src": [
+    6
+   ]
+  },
+  "layers": {
+   "v": "yes",
+   "note": "100 or 200 on paid plans",
+   "src": [
+    5,
+    6
+   ]
+  },
+  "infinite": {
+   "v": "unknown"
+  },
+  "vector": {
+   "v": "partial",
+   "note": "Shape tools",
+   "src": [
+    1
+   ]
+  },
+  "guides": {
+   "v": "unknown"
+  },
+  "selection": {
+   "v": "yes",
+   "src": [
+    1
+   ]
+  },
+  "animation": {
+   "v": "unknown"
+  },
+  "blendmodes": {
+   "v": "yes",
+   "src": [
+    1
+   ]
+  },
+  "layermasks": {
+   "v": "yes",
+   "note": "Layer clipping",
+   "src": [
+    1
+   ]
+  },
+  "symmetry": {
+   "v": "unknown"
+  },
+  "text": {
+   "v": "yes",
+   "note": "Since October 2023",
+   "src": [
+    14
+   ]
+  },
+  "photos": {
+   "v": "yes",
+   "src": [
+    15
+   ]
+  },
+  "filters": {
+   "v": "yes",
+   "src": [
+    1
+   ]
+  },
+  "undo": {
+   "v": "partial",
+   "note": "15 or 30 steps on paid plans",
+   "src": [
+    5
+   ]
+  },
+  "timelapse": {
+   "v": "unknown"
+  },
+  "replay": {
+   "v": "unknown"
+  },
+  "deterministic": {
+   "v": "unknown"
+  },
+  "editablestrokes": {
+   "v": "unknown"
+  },
+  "psd": {
+   "v": "yes",
+   "src": [
+    6
+   ]
+  },
+  "agentapi": {
+   "v": "unknown"
+  },
+  "plugins": {
+   "v": "unknown"
+  },
+  "cloudsync": {
+   "v": "yes",
+   "src": [
+    1
+   ]
+  },
+  "multiplayer": {
+   "v": "yes",
+   "src": [
+    6,
+    1
+   ]
+  },
+  "gallery": {
+   "v": "yes",
+   "src": [
+    6
+   ]
+  },
+  "chat": {
+   "v": "yes",
+   "note": "Text and voice",
+   "src": [
+    9
+   ]
+  },
+  "contests": {
+   "v": "yes",
+   "src": [
+    6
+   ]
+  },
+  "game": {
+   "v": "unknown"
+  },
+  "boardpost": {
+   "v": "unknown"
+  },
+  "tones": {
+   "v": "unknown"
+  },
+  "masks": {
+   "v": "unknown"
+  }
+ },
+ "cites": {
+  "year": [
+   1,
+   8
+  ],
+  "maker": [
+   1,
+   2
+  ],
+  "platforms": [
+   6
+  ],
+  "price": [
+   5,
+   6
+  ],
+  "tech": [
+   1
+  ],
+  "strengths": [
+   1
+  ],
+  "summary": [
+   4,
+   6
+  ],
+  "parents": [
+   [
+    1,
+    7
+   ]
+  ],
+  "traction": [
+   6
+  ]
+ },
+ "icon": {
+  "file": "icons/magma.webp",
+  "url": "https://magma.com/assets/brand/magma/seo/favicon-512x512.0477b763.png",
+  "title": "Icon",
+  "by": "Magma",
+  "site": "magma.com",
+  "read": "2026-12-23",
+  "note": "From magma.com"
+ },
+ "reach": [
+  {
+   "n": 5000000,
+   "unit": "users",
+   "year": 2026,
+   "text": "more than 5 million artists have joined, by the maker's count",
+   "src": [
+    9
+   ]
+  },
+  {
+   "n": 2000000,
+   "unit": "users",
+   "year": 2023,
+   "text": "2 million users across 100 countries",
+   "src": [
+    10
+   ]
+  },
+  {
+   "n": 20000000,
+   "unit": "works",
+   "year": 2023,
+   "text": "more than 20 million artworks created",
+   "src": [
+    10
+   ]
+  }
+ ],
+ "lastRelease": {
+  "date": "2026-12-18",
+  "what": "plan gifting and Magma Wrapped 2026",
+  "src": [
+   11
+  ]
+ },
+ "orgs": [
+  "Code Charm",
+  "Magma"
+ ],
+ "byKind": "company",
+ "shot": {
+  "file": "screens/magma.webp",
+  "w": 1280,
+  "h": 800,
+  "alt": "Magma's drawing board with a painted house, tree, and sun, tools on the left, and a color wheel.",
+  "url": "https://magma.com/",
+  "site": "magma.com",
+  "how": "captured",
+  "version": "December 23, 2026",
+  "read": "2026-12-23"
+ },
+ "tags": {
+  "platforms": [
+   "Web",
+   "Mac",
+   "Windows"
+  ],
+  "cost": "free with paid extras",
+  "open": "no",
+  "draw": true,
+  "ai": "no"
+ },
+ "signals": {
+  "hn": 1,
+  "day": "2026-12-23"
+ },
+ "try": [
+  {
+   "url": "https://magma.com/",
+   "label": "Draw in the browser",
+   "kind": "browser",
+   "price": "free",
+   "checked": "2026-12-23"
+  }
+ ]
+}

@@ -1,0 +1,354 @@
+{
+ "id": "cgtalk",
+ "name": "CGTalk / CGSociety",
+ "kind": "art site",
+ "era": "share",
+ "maker": "CGNetworks, later Ballistic Media",
+ "orgs": [
+  "CGNetworks",
+  "Ballistic Media",
+  "The Art Society"
+ ],
+ "byKind": "company",
+ "url": "https://web.archive.org/web/20140117035730/http://forums.cgsociety.org/",
+ "status": "abandoned",
+ "year": 2001,
+ "ended": 2024,
+ "endedNote": "closed January 8, 2024",
+ "summary": "A forum for computer graphics artists, mostly 3D, with critique boards for 2D art and help with Photoshop and other tools.",
+ "story": "CGTalk began in 2001 as a forum for 3D artists.[^1] By January 2002 it also had a 2D critique board, art challenges, job listings, and a Photoshop forum.[^2] In 2005 CGNetworks launched CGSociety, a paid membership for digital artists that proved controversial on the forum.[^3,4] Ballistic Media, an art book publisher, managed it.[^5] The forum counted 539,617 members in January 2014.[^6] By May 2015 The Art Society owned it.[^7] It closed on January 8, 2024, after asking members to save their work.[^8,9]",
+ "reach": [
+  {
+   "n": 1078,
+   "unit": "users",
+   "year": 2002,
+   "text": "1,078 forum members in January 2002",
+   "src": [
+    2
+   ]
+  },
+  {
+   "n": 539617,
+   "unit": "users",
+   "year": 2014,
+   "text": "539,617 forum members in January 2014",
+   "src": [
+    6
+   ]
+  }
+ ],
+ "versions": [
+  {
+   "year": 2005,
+   "name": "CGSociety",
+   "what": "Added a paid membership with private forums and discounts on books and workshops",
+   "src": [
+    3,
+    4
+   ]
+  },
+  {
+   "year": 2015,
+   "name": "Redesign",
+   "what": "Rebuilt the main site with faster galleries and a choice of picture or news view",
+   "src": [
+    7
+   ]
+  }
+ ],
+ "parents": [],
+ "features": {
+  "browser": {
+   "v": "unknown"
+  },
+  "ipad": {
+   "v": "unknown"
+  },
+  "iphone": {
+   "v": "unknown"
+  },
+  "android": {
+   "v": "unknown"
+  },
+  "desktop": {
+   "v": "unknown"
+  },
+  "offline": {
+   "v": "unknown"
+  },
+  "gpu": {
+   "v": "unknown"
+  },
+  "free": {
+   "v": "unknown"
+  },
+  "once": {
+   "v": "unknown"
+  },
+  "subscription": {
+   "v": "unknown"
+  },
+  "opensource": {
+   "v": "unknown"
+  },
+  "noaitraining": {
+   "v": "unknown"
+  },
+  "aifeatures": {
+   "v": "unknown"
+  },
+  "noaccount": {
+   "v": "unknown"
+  },
+  "pigment": {
+   "v": "unknown"
+  },
+  "wetblend": {
+   "v": "unknown"
+  },
+  "watercolor": {
+   "v": "unknown"
+  },
+  "impasto": {
+   "v": "unknown"
+  },
+  "drying": {
+   "v": "unknown"
+  },
+  "ground": {
+   "v": "unknown"
+  },
+  "palette": {
+   "v": "unknown"
+  },
+  "knife": {
+   "v": "unknown"
+  },
+  "pressure": {
+   "v": "unknown"
+  },
+  "tilt": {
+   "v": "unknown"
+  },
+  "bristles": {
+   "v": "unknown"
+  },
+  "brusheditor": {
+   "v": "unknown"
+  },
+  "brushimport": {
+   "v": "unknown"
+  },
+  "smudge": {
+   "v": "unknown"
+  },
+  "smoothing": {
+   "v": "unknown"
+  },
+  "layers": {
+   "v": "unknown"
+  },
+  "infinite": {
+   "v": "unknown"
+  },
+  "vector": {
+   "v": "unknown"
+  },
+  "guides": {
+   "v": "unknown"
+  },
+  "selection": {
+   "v": "unknown"
+  },
+  "animation": {
+   "v": "unknown"
+  },
+  "blendmodes": {
+   "v": "unknown"
+  },
+  "layermasks": {
+   "v": "unknown"
+  },
+  "symmetry": {
+   "v": "unknown"
+  },
+  "text": {
+   "v": "unknown"
+  },
+  "photos": {
+   "v": "unknown"
+  },
+  "filters": {
+   "v": "unknown"
+  },
+  "undo": {
+   "v": "unknown"
+  },
+  "timelapse": {
+   "v": "unknown"
+  },
+  "replay": {
+   "v": "unknown"
+  },
+  "deterministic": {
+   "v": "unknown"
+  },
+  "editablestrokes": {
+   "v": "unknown"
+  },
+  "psd": {
+   "v": "unknown"
+  },
+  "agentapi": {
+   "v": "unknown"
+  },
+  "plugins": {
+   "v": "unknown"
+  },
+  "cloudsync": {
+   "v": "unknown"
+  },
+  "multiplayer": {
+   "v": "unknown"
+  },
+  "gallery": {
+   "v": "unknown"
+  },
+  "chat": {
+   "v": "unknown"
+  },
+  "contests": {
+   "v": "unknown"
+  },
+  "game": {
+   "v": "unknown"
+  },
+  "boardpost": {
+   "v": "unknown"
+  },
+  "tones": {
+   "v": "unknown"
+  },
+  "masks": {
+   "v": "unknown"
+  }
+ },
+ "sources": [
+  {
+   "read": "2026-12-23",
+   "title": "CGSociety turns ten",
+   "by": "Jim Thacker",
+   "site": "CG Channel",
+   "date": "2011-12-12",
+   "url": "https://www.cgchannel.com/2011/12/cgsociety-turns-10/"
+  },
+  {
+   "read": "2026-12-23",
+   "title": "CG Talk Community",
+   "by": "CGTalk",
+   "site": "cgtalk.com",
+   "date": "2002-01-20",
+   "url": "https://web.archive.org/web/20020120202620/http://www.cgtalk.com/"
+  },
+  {
+   "read": "2026-12-23",
+   "title": "CGNetworks expands, introduces CGSociety",
+   "by": "CGP Staff",
+   "site": "CGPress",
+   "date": "2005-04-26",
+   "url": "https://cgpress.org/archives/cgnetworks_expands_introduces_cgsociety.html"
+  },
+  {
+   "read": "2026-12-23",
+   "title": "Welcome to CGSociety",
+   "by": "The CGSociety",
+   "site": "cgsociety.org",
+   "date": "2005-07-07",
+   "url": "https://web.archive.org/web/20050707023539/http://cgsociety.org/"
+  },
+  {
+   "read": "2026-12-23",
+   "title": "Ballistic Media Pty. Ltd.",
+   "site": "ACM SIGGRAPH History Archives",
+   "url": "https://history.siggraph.org/exhibitor/ballistic-media-pty-ltd/"
+  },
+  {
+   "read": "2026-12-23",
+   "title": "CGSociety forums",
+   "by": "The CGSociety",
+   "site": "cgsociety.org",
+   "date": "2014-01-17",
+   "url": "https://web.archive.org/web/20140117035730/http://forums.cgsociety.org/"
+  },
+  {
+   "read": "2026-12-23",
+   "title": "CGSociety Unveils New and Improved Website",
+   "by": "Darryn King",
+   "site": "Cartoon Brew",
+   "date": "2015-05-06",
+   "url": "https://www.cartoonbrew.com/internet-blogs/cgsociety-unveils-new-and-improved-website-112761.html"
+  },
+  {
+   "read": "2026-12-23",
+   "title": "CGSociety to shut down in January 2024",
+   "by": "Paul Roberts",
+   "site": "CGPress",
+   "date": "2023-12-11",
+   "url": "https://cgpress.org/archives/cgsociety-to-shut-down-in-january-2024.html"
+  },
+  {
+   "read": "2026-12-23",
+   "title": "The End of an Era: CGSociety.org Shuts Down For Good",
+   "by": "Ion Hatzithomas",
+   "site": "RenderHub",
+   "date": "2024-01-12",
+   "url": "https://www.renderhub.com/blog/the-end-of-an-era-cgsociety-org-shuts-down-for-good"
+  }
+ ],
+ "cites": {
+  "year": [
+   1,
+   9
+  ],
+  "ended": [
+   8,
+   9
+  ],
+  "maker": [
+   3,
+   5
+  ],
+  "summary": [
+   1,
+   2
+  ],
+  "parents": []
+ },
+ "lastChecked": "2026-12-23",
+ "icon": {
+  "file": "icons/cgtalk.webp",
+  "url": "https://www.renderhub.com/blog/the-end-of-an-era-cgsociety-org-shuts-down-for-good",
+  "title": "The end of an era: CGSociety.org shuts down for good",
+  "by": "CGSociety",
+  "site": "renderhub.com",
+  "date": "2024",
+  "read": "2026-12-23",
+  "note": "CGSociety's emblem, from an article on its closing"
+ },
+ "signals": {
+  "hn": 2,
+  "day": "2026-12-23"
+ },
+ "shot": {
+  "file": "screens/cgtalk.webp",
+  "w": 1100,
+  "h": 900,
+  "alt": "CGTalk forum front page: a strip of digital artworks and a book banner above the list of forums.",
+  "by": "CGSociety, via the Internet Archive",
+  "url": "https://web.archive.org/web/20060528102416/http://forums.cgsociety.org/",
+  "site": "web.archive.org",
+  "how": "archive",
+  "version": "its forum front page in May 2006",
+  "read": "2026-12-23"
+ }
+}

@@ -1,0 +1,512 @@
+{
+ "id": "chickenpaint",
+ "name": "ChickenPaint",
+ "maker": "Nicholas Sherlock (thenickdude), from ChibiPaint by Marc Schefer",
+ "kind": "open-source project",
+ "status": "released",
+ "url": "https://github.com/thenickdude/chickenpaint",
+ "platforms": "Browser (desktop and tablet; basic use on phones)",
+ "price": "Free",
+ "tech": "JavaScript, HTML canvas; .chi layer files",
+ "summary": "An HTML5 port of the ChibiPaint applet with layers, groups, masks, transform, and pen pressure, made for Chicken Smoothie and usable on other boards.",
+ "strengths": "Keeps the ChibiPaint feel with modern layer features and no plug-in.",
+ "traction": "150 GitHub stars",
+ "lastChecked": "2026-12-23",
+ "sources": [
+  {
+   "url": "https://github.com/thenickdude/chickenpaint/commit/c7fb02e2ad2af600da8ae767ce9c354442cc3c24",
+   "title": "Starting",
+   "by": "Nicholas Sherlock",
+   "site": "GitHub (thenickdude/chickenpaint)",
+   "date": "2016-02-23",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://github.com/thenickdude/chickenpaint",
+   "title": "chickenpaint",
+   "by": "thenickdude",
+   "site": "GitHub",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://2draw.net/view/128661/",
+   "title": "Three new drawing apps!",
+   "by": "Marcello Bastéa-Forte",
+   "site": "2draw.net forums",
+   "date": "2021-02-07",
+   "read": "2026-12-23"
+  },
+  {
+   "title": "2draw.net tool registry (worker/src/lib/applet.ts)",
+   "by": "2draw.net",
+   "site": "2draw.net source code, not public",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://github.com/marcello3d/chickenpaint/blob/2draw/README-2draw.md",
+   "title": "ChickenPaint for 2draw.net",
+   "by": "marcello3d",
+   "site": "GitHub (marcello3d/chickenpaint)",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://2draw.net/apps/chickenpaint/",
+   "title": "Chicken Paint",
+   "by": "2draw.net",
+   "site": "2draw.net",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://github.com/thenickdude/chickenpaint/blob/master/js/engine/CPArtwork.js",
+   "title": "CPArtwork.js",
+   "by": "Nicholas Sherlock",
+   "site": "GitHub (thenickdude/chickenpaint)",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://github.com/marcello3d/chickenpaint/tree/2draw",
+   "title": "chickenpaint (2draw branch)",
+   "by": "marcello3d",
+   "site": "GitHub",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://github.com/thenickdude/chickenpaint/commits",
+   "title": "thenickdude/chickenpaint commits",
+   "by": "thenickdude",
+   "site": "GitHub",
+   "read": "2026-12-23"
+  },
+  {
+   "title": "chickenpaint: changes from v0.3.1 to v0.4.0",
+   "url": "https://github.com/thenickdude/chickenpaint/compare/v0.3.1...v0.4.0"
+  },
+  {
+   "title": "chickenpaint commit: Version bump to 2.1",
+   "url": "https://github.com/thenickdude/chickenpaint/commit/c76fa76d399b8c7346549b7bef7f75ac6eed09bd"
+  },
+  {
+   "url": "https://github.com/thenickdude/chickenpaint/blob/master/js/gui/CPBrushPalette.js",
+   "title": "chickenpaint/js/gui/CPBrushPalette.js",
+   "by": "Nicholas Sherlock",
+   "site": "GitHub",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://github.com/thenickdude/chickenpaint/blob/master/js/gui/CPMainMenu.js",
+   "title": "chickenpaint/js/gui/CPMainMenu.js",
+   "by": "Nicholas Sherlock",
+   "site": "GitHub",
+   "read": "2026-12-23"
+  }
+ ],
+ "year": 2016,
+ "yearNote": "first repository commit, February 2016",
+ "ended": null,
+ "era": "browser",
+ "oekaki": true,
+ "origin": null,
+ "parents": [
+  {
+   "id": "chibipaint",
+   "rel": "port of"
+  }
+ ],
+ "story": "Nicholas Sherlock started ChickenPaint in 2016 to carry ChibiPaint into the browser as Java applet support disappeared, and it became the default painting tool on the Chicken Smoothie oekaki forum.[^1,2] 2draw.net moved from ChibiPaint to it in 2021 and runs a fork that records drawing timelapses.[^3,4,5]",
+ "on2draw": {
+  "from": "2021-01",
+  "to": null,
+  "note": "successor to ChibiPaint (on 2draw.net from 2009-01); 2draw.net fork adds recording"
+ },
+ "features": {
+  "browser": {
+   "v": "yes",
+   "src": [
+    2
+   ]
+  },
+  "ipad": {
+   "v": "partial",
+   "src": [
+    6
+   ]
+  },
+  "iphone": {
+   "v": "partial",
+   "note": "In the browser, with the desktop layout",
+   "src": [
+    6
+   ]
+  },
+  "android": {
+   "v": "partial",
+   "note": "In the browser, with the desktop layout",
+   "src": [
+    6
+   ]
+  },
+  "desktop": {
+   "v": "no"
+  },
+  "offline": {
+   "v": "unknown"
+  },
+  "gpu": {
+   "v": "no"
+  },
+  "free": {
+   "v": "yes",
+   "src": [
+    2
+   ]
+  },
+  "once": {
+   "v": "no"
+  },
+  "subscription": {
+   "v": "no"
+  },
+  "opensource": {
+   "v": "yes",
+   "note": "GPL-3.0",
+   "src": [
+    2
+   ]
+  },
+  "noaitraining": {
+   "v": "unknown"
+  },
+  "aifeatures": {
+   "v": "no"
+  },
+  "noaccount": {
+   "v": "yes",
+   "note": "Demo page; boards may ask for an account",
+   "src": [
+    2
+   ]
+  },
+  "pigment": {
+   "v": "no"
+  },
+  "wetblend": {
+   "v": "no"
+  },
+  "watercolor": {
+   "v": "no"
+  },
+  "impasto": {
+   "v": "no"
+  },
+  "drying": {
+   "v": "no"
+  },
+  "ground": {
+   "v": "partial",
+   "note": "brush textures",
+   "src": [
+    6
+   ]
+  },
+  "palette": {
+   "v": "no"
+  },
+  "knife": {
+   "v": "no"
+  },
+  "pressure": {
+   "v": "yes",
+   "src": [
+    2
+   ]
+  },
+  "tilt": {
+   "v": "no"
+  },
+  "bristles": {
+   "v": "no"
+  },
+  "brusheditor": {
+   "v": "partial",
+   "src": [
+    2
+   ]
+  },
+  "brushimport": {
+   "v": "no"
+  },
+  "smudge": {
+   "v": "yes",
+   "note": "Smudge and blender tools",
+   "src": [
+    6
+   ]
+  },
+  "smoothing": {
+   "v": "yes",
+   "src": [
+    12
+   ]
+  },
+  "layers": {
+   "v": "yes",
+   "note": "15 blend modes, groups, clipping and layer masks",
+   "src": [
+    2
+   ]
+  },
+  "infinite": {
+   "v": "no"
+  },
+  "vector": {
+   "v": "no"
+  },
+  "guides": {
+   "v": "partial",
+   "note": "grid overlay; canvas rotation",
+   "src": [
+    2
+   ]
+  },
+  "selection": {
+   "v": "yes",
+   "note": "rectangle selection and free transform",
+   "src": [
+    2
+   ]
+  },
+  "animation": {
+   "v": "no"
+  },
+  "blendmodes": {
+   "v": "yes",
+   "src": [
+    2
+   ]
+  },
+  "layermasks": {
+   "v": "yes",
+   "note": "Masks, clipping, and alpha lock",
+   "src": [
+    2
+   ]
+  },
+  "symmetry": {
+   "v": "no"
+  },
+  "text": {
+   "v": "no"
+  },
+  "photos": {
+   "v": "partial",
+   "note": "Only a picture the host site loads"
+  },
+  "filters": {
+   "v": "yes",
+   "note": "Blur, invert, and noise",
+   "src": [
+    13
+   ]
+  },
+  "undo": {
+   "v": "partial",
+   "note": "30 steps",
+   "src": [
+    7
+   ]
+  },
+  "timelapse": {
+   "v": "no",
+   "note": "not upstream; see the 2draw.net fork",
+   "src": [
+    5
+   ]
+  },
+  "replay": {
+   "v": "no",
+   "note": "not upstream; the 2draw.net fork records a timelapse",
+   "src": [
+    5,
+    6
+   ]
+  },
+  "deterministic": {
+   "v": "no"
+  },
+  "editablestrokes": {
+   "v": "no"
+  },
+  "psd": {
+   "v": "no"
+  },
+  "agentapi": {
+   "v": "no"
+  },
+  "plugins": {
+   "v": "no"
+  },
+  "cloudsync": {
+   "v": "no"
+  },
+  "multiplayer": {
+   "v": "no"
+  },
+  "gallery": {
+   "v": "no"
+  },
+  "chat": {
+   "v": "unknown"
+  },
+  "contests": {
+   "v": "unknown"
+  },
+  "game": {
+   "v": "unknown"
+  },
+  "boardpost": {
+   "v": "yes",
+   "note": "posts to the host site",
+   "src": [
+    6
+   ]
+  },
+  "tones": {
+   "v": "unknown"
+  },
+  "masks": {
+   "v": "no",
+   "note": "layer masks, not color masks",
+   "src": [
+    2
+   ]
+  }
+ },
+ "cites": {
+  "year": [
+   1
+  ],
+  "maker": [
+   2,
+   6
+  ],
+  "platforms": [
+   2,
+   6
+  ],
+  "price": [
+   2
+  ],
+  "tech": [
+   2
+  ],
+  "traction": [
+   2
+  ],
+  "strengths": [
+   2
+  ],
+  "summary": [
+   2
+  ],
+  "parents": [
+   [
+    2
+   ]
+  ],
+  "on2draw": [
+   6,
+   3,
+   4,
+   5
+  ]
+ },
+ "icon": {
+  "file": "icons/chibipaint.png",
+  "url": "https://2draw.net/apps/",
+  "title": "2draw.net’s tool icons",
+  "by": "2draw.net",
+  "site": "2draw.net",
+  "read": "2026-12-23",
+  "note": "2draw.net’s icon for it; the original had none that we found"
+ },
+ "signals": {
+  "stars": 150,
+  "day": "2026-12-23",
+  "hn": 0
+ },
+ "lastRelease": {
+  "date": "2026-12-02",
+  "what": "last change to its code",
+  "src": [
+   9
+  ]
+ },
+ "reach": [
+  {
+   "n": 5365,
+   "unit": "works",
+   "year": 2026,
+   "text": "5,365 drawings by 759 artists on 2draw.net alone, since 2009, those made in ChibiPaint before it included",
+   "src": [
+    6
+   ]
+  }
+ ],
+ "versions": [
+  {
+   "year": 2022,
+   "name": "0.4",
+   "what": "new toolbar icons, unsaved-changes hint",
+   "src": [
+    10
+   ]
+  },
+  {
+   "year": 2026,
+   "name": "2.1",
+   "what": "new version number in About box",
+   "src": [
+    11
+   ]
+  }
+ ],
+ "orgs": [
+  "Nicholas Sherlock"
+ ],
+ "byKind": "people",
+ "tags": {
+  "platforms": [
+   "Web"
+  ],
+  "cost": "free",
+  "open": "yes",
+  "license": "GPL-3.0",
+  "draw": true,
+  "ai": "no"
+ },
+ "try": [
+  {
+   "url": "https://thenickdude.github.io/chickenpaint-example/",
+   "label": "Try it in the browser",
+   "kind": "browser",
+   "platform": "Browser",
+   "price": "free",
+   "checked": "2026-12-23"
+  },
+  {
+   "url": "https://2draw.net/draw/guest/?tool=chibipaint",
+   "label": "On 2draw.net",
+   "kind": "browser",
+   "platform": "Browser",
+   "price": "free",
+   "checked": "2026-12-23"
+  },
+  {
+   "url": "https://github.com/thenickdude/chickenpaint",
+   "label": "Source code",
+   "kind": "source",
+   "price": "free",
+   "checked": "2026-12-23"
+  }
+ ]
+}

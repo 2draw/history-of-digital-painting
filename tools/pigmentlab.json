@@ -1,0 +1,463 @@
+{
+ "id": "pigmentlab",
+ "name": "PigmentLab",
+ "maker": "wieslawsoltes (GitHub user)",
+ "kind": "open-source project",
+ "status": "prototype",
+ "url": "https://github.com/wieslawsoltes/PigmentLab",
+ "platforms": "Browser (WebGPU, CPU fallback), touch",
+ "price": "Free",
+ "tech": "JavaScript ESM packages, WebGPU WGSL compute, CPU fallback",
+ "summary": "Editable natural-media painting studio with wet-pigment simulation, watercolor, ink, oil/acrylic and knife, 23 brush presets, layers and a lossless .pigment project format.",
+ "strengths": "Wide natural-media feature set in a dependency-free browser app.",
+ "traction": "3 stars",
+ "sources": [
+  {
+   "url": "https://github.com/wieslawsoltes/PigmentLab",
+   "title": "PigmentLab",
+   "by": "wieslawsoltes",
+   "site": "GitHub",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://github.com/wieslawsoltes/PigmentLab/blob/main/docs/FEATURES.md",
+   "title": "PigmentLab/docs/FEATURES.md",
+   "by": "wieslawsoltes",
+   "site": "GitHub",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://github.com/lukaszkujawa/pigmentlab",
+   "title": "pigmentlab",
+   "by": "lukaszkujawa",
+   "site": "GitHub",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://api.github.com/repos/wieslawsoltes/PigmentLab",
+   "title": "wieslawsoltes/PigmentLab (repository API)",
+   "by": "wieslawsoltes",
+   "site": "GitHub",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://github.com/wieslawsoltes/PigmentLab/commits",
+   "title": "wieslawsoltes/PigmentLab commits",
+   "by": "wieslawsoltes",
+   "site": "GitHub",
+   "read": "2026-12-23"
+  }
+ ],
+ "lastChecked": "2026-12-23",
+ "features": {
+  "browser": {
+   "v": "yes",
+   "src": [
+    1
+   ]
+  },
+  "ipad": {
+   "v": "unknown"
+  },
+  "iphone": {
+   "v": "partial",
+   "note": "Has a phone layout; no phone named as tested",
+   "src": [
+    2
+   ]
+  },
+  "android": {
+   "v": "partial",
+   "note": "Has a phone layout; no phone named as tested",
+   "src": [
+    2
+   ]
+  },
+  "desktop": {
+   "v": "unknown"
+  },
+  "offline": {
+   "v": "yes",
+   "note": "standalone HTML, IndexedDB autosave",
+   "src": [
+    1,
+    2
+   ]
+  },
+  "gpu": {
+   "v": "yes",
+   "note": "WebGPU compute, CPU fallback",
+   "src": [
+    1,
+    2
+   ]
+  },
+  "free": {
+   "v": "yes"
+  },
+  "once": {
+   "v": "unknown"
+  },
+  "subscription": {
+   "v": "unknown"
+  },
+  "opensource": {
+   "v": "yes",
+   "note": "MIT",
+   "src": [
+    1
+   ]
+  },
+  "noaitraining": {
+   "v": "unknown"
+  },
+  "aifeatures": {
+   "v": "unknown"
+  },
+  "noaccount": {
+   "v": "yes"
+  },
+  "pigment": {
+   "v": "partial",
+   "note": "three-band K/S-inspired",
+   "src": [
+    1,
+    2
+   ]
+  },
+  "wetblend": {
+   "v": "yes",
+   "src": [
+    2
+   ]
+  },
+  "watercolor": {
+   "v": "yes",
+   "src": [
+    1,
+    2
+   ]
+  },
+  "impasto": {
+   "v": "yes",
+   "note": "oil/acrylic and knife height field",
+   "src": [
+    1,
+    2
+   ]
+  },
+  "drying": {
+   "v": "yes",
+   "src": [
+    1,
+    2
+   ]
+  },
+  "ground": {
+   "v": "yes",
+   "note": "six procedural papers",
+   "src": [
+    1,
+    2
+   ]
+  },
+  "palette": {
+   "v": "unknown"
+  },
+  "knife": {
+   "v": "yes",
+   "src": [
+    1,
+    2
+   ]
+  },
+  "pressure": {
+   "v": "yes",
+   "src": [
+    1,
+    2
+   ]
+  },
+  "tilt": {
+   "v": "yes",
+   "src": [
+    1,
+    2
+   ]
+  },
+  "bristles": {
+   "v": "unknown"
+  },
+  "brusheditor": {
+   "v": "partial",
+   "note": "custom preset JSON import/export",
+   "src": [
+    2
+   ]
+  },
+  "brushimport": {
+   "v": "no",
+   "src": [
+    2
+   ]
+  },
+  "smudge": {
+   "v": "yes",
+   "note": "Smudge, blend, and palette knife",
+   "src": [
+    2
+   ]
+  },
+  "smoothing": {
+   "v": "yes",
+   "src": [
+    2
+   ]
+  },
+  "layers": {
+   "v": "yes",
+   "note": "up to 12, six blend modes",
+   "src": [
+    2
+   ]
+  },
+  "infinite": {
+   "v": "unknown"
+  },
+  "vector": {
+   "v": "unknown"
+  },
+  "guides": {
+   "v": "partial",
+   "note": "symmetry, no rulers found",
+   "src": [
+    2
+   ]
+  },
+  "selection": {
+   "v": "partial",
+   "note": "rect/ellipse/polygon, transforms",
+   "src": [
+    2
+   ]
+  },
+  "animation": {
+   "v": "no",
+   "src": [
+    2
+   ]
+  },
+  "blendmodes": {
+   "v": "yes",
+   "src": [
+    2
+   ]
+  },
+  "layermasks": {
+   "v": "yes",
+   "note": "Alpha lock and masking fluid; no clipping",
+   "src": [
+    2
+   ]
+  },
+  "symmetry": {
+   "v": "yes",
+   "src": [
+    2
+   ]
+  },
+  "text": {
+   "v": "no"
+  },
+  "photos": {
+   "v": "yes",
+   "src": [
+    2
+   ]
+  },
+  "filters": {
+   "v": "partial",
+   "note": "Grayscale only",
+   "src": [
+    2
+   ]
+  },
+  "undo": {
+   "v": "yes",
+   "note": "whole-document snapshots"
+  },
+  "timelapse": {
+   "v": "partial",
+   "note": "real-time MediaRecorder video",
+   "src": [
+    2
+   ]
+  },
+  "replay": {
+   "v": "no",
+   "src": [
+    2
+   ]
+  },
+  "deterministic": {
+   "v": "no"
+  },
+  "editablestrokes": {
+   "v": "no"
+  },
+  "psd": {
+   "v": "no",
+   "src": [
+    2
+   ]
+  },
+  "agentapi": {
+   "v": "unknown"
+  },
+  "plugins": {
+   "v": "partial",
+   "note": "nine ESM packages, no plugin ABI",
+   "src": [
+    2
+   ]
+  },
+  "cloudsync": {
+   "v": "no",
+   "src": [
+    2
+   ]
+  },
+  "multiplayer": {
+   "v": "no",
+   "src": [
+    2
+   ]
+  },
+  "gallery": {
+   "v": "unknown"
+  },
+  "chat": {
+   "v": "unknown"
+  },
+  "contests": {
+   "v": "unknown"
+  },
+  "game": {
+   "v": "unknown"
+  },
+  "boardpost": {
+   "v": "no"
+  },
+  "tones": {
+   "v": "unknown"
+  },
+  "masks": {
+   "v": "unknown"
+  }
+ },
+ "year": 2026,
+ "yearNote": "first commit September 20, 2026",
+ "era": "browser",
+ "oekaki": false,
+ "parents": [
+  {
+   "id": "rebelle",
+   "rel": "inspired by",
+   "text": "its readme names Rebelle as the reference for what to cover"
+  }
+ ],
+ "story": "A GitHub user, wieslawsoltes, published PigmentLab in September 2026.[^4] It is a WebGPU natural-media painting studio with wet pigment simulation and layers, described by its README as an independent implementation.[^1]",
+ "cites": {
+  "year": [
+   4
+  ],
+  "maker": [
+   1
+  ],
+  "platforms": [
+   2
+  ],
+  "tech": [
+   1,
+   2
+  ],
+  "traction": [
+   1
+  ],
+  "strengths": [
+   1,
+   2
+  ],
+  "summary": [
+   1,
+   2,
+   3
+  ],
+  "parents": [
+   [
+    1
+   ]
+  ]
+ },
+ "icon": {
+  "file": "icons/pigmentlab.webp",
+  "url": "https://wieslawsoltes.github.io/PigmentLab/",
+  "title": "Icon",
+  "by": "wieslawsoltes",
+  "site": "PigmentLab site",
+  "read": "2026-12-23",
+  "note": "From PigmentLab site"
+ },
+ "signals": {
+  "stars": 3,
+  "day": "2026-12-23"
+ },
+ "lastRelease": {
+  "date": "2026-09-20",
+  "what": "last change to its code",
+  "src": [
+   5
+  ]
+ },
+ "orgs": [
+  "wieslawsoltes"
+ ],
+ "byKind": "people",
+ "shot": {
+  "file": "screens/pigmentlab.webp",
+  "w": 1280,
+  "h": 800,
+  "alt": "PigmentLab with a watercolor of mountains, pines, and a lake, surrounded by brush, pigment, water, and layer panels.",
+  "url": "https://wieslawsoltes.github.io/PigmentLab/PigmentLab.html",
+  "site": "wieslawsoltes.github.io",
+  "how": "captured",
+  "version": "December 23, 2026",
+  "read": "2026-12-23"
+ },
+ "tags": {
+  "platforms": [
+   "Web"
+  ],
+  "cost": "free",
+  "open": "yes",
+  "license": "MIT",
+  "draw": true,
+  "ai": "unknown"
+ },
+ "try": [
+  {
+   "url": "https://wieslawsoltes.github.io/PigmentLab/",
+   "label": "Draw in the browser",
+   "kind": "browser",
+   "price": "free",
+   "checked": "2026-12-23"
+  },
+  {
+   "url": "https://github.com/wieslawsoltes/PigmentLab",
+   "label": "Source code",
+   "kind": "source",
+   "price": "free",
+   "checked": "2026-12-23"
+  }
+ ]
+}

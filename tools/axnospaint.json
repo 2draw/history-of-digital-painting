@@ -1,0 +1,382 @@
+{
+ "id": "axnospaint",
+ "name": "AXNOS Paint (アクノスペイント)",
+ "maker": "axnospaint",
+ "kind": "open-source project",
+ "status": "released",
+ "url": "https://github.com/axnospaint/axnospaint-lib",
+ "platforms": "Current desktop browsers; phones unsupported",
+ "price": "Free",
+ "tech": "Vanilla JavaScript library, HTML canvas",
+ "summary": "A deliberately basic paint tool that board operators embed on their oekaki sites.",
+ "strengths": "Embeds as one script, with automatic backup and a posting form built in.",
+ "traction": "unknown",
+ "lastChecked": "2026-12-23",
+ "sources": [
+  {
+   "url": "https://github.com/axnospaint/axnospaint-lib",
+   "title": "axnospaint-lib: お絵かき掲示板向けペイントツール",
+   "by": "axnospaint",
+   "site": "GitHub",
+   "read": "2026-12-23",
+   "titleEn": "axnospaint-lib: a paint tool for oekaki boards"
+  },
+  {
+   "url": "https://github.com/axnospaint/axnospaint-lib/releases",
+   "title": "Releases · axnospaint/axnospaint-lib",
+   "by": "axnospaint",
+   "site": "GitHub",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://ja.wikipedia.org/wiki/お絵かき掲示板",
+   "title": "お絵かき掲示板",
+   "by": "Wikipedia contributors",
+   "site": "Wikipedia (Japanese)",
+   "read": "2026-12-23",
+   "titleEn": "Oekaki boards"
+  },
+  {
+   "read": "2026-12-23",
+   "url": "https://web.archive.org/web/20220318101311/https://dic.nicovideo.jp/a/axnos%20paint",
+   "site": "ニコニコ大百科",
+   "title": "AXNOS Paintとは",
+   "by": "Niconico Pedia contributors",
+   "titleEn": "What is AXNOS Paint?",
+   "siteEn": "Niconico Pedia"
+  },
+  {
+   "url": "https://github.com/axnospaint/axnospaint-lib/releases/tag/v2.4.0",
+   "title": "axnospaint/axnospaint-lib release v2.4.0",
+   "by": "axnospaint",
+   "site": "GitHub",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://github.com/axnospaint/axnospaint-lib/blob/main/src/text/ja.json",
+   "title": "axnospaint-lib/src/text/ja.json",
+   "by": "axnospaint",
+   "site": "GitHub",
+   "read": "2026-12-23"
+  }
+ ],
+ "features": {
+  "browser": {
+   "v": "yes",
+   "src": [
+    1
+   ]
+  },
+  "ipad": {
+   "v": "unknown"
+  },
+  "iphone": {
+   "v": "no",
+   "note": "Maker says phones are not supported",
+   "src": [
+    1
+   ]
+  },
+  "android": {
+   "v": "no",
+   "note": "Maker says phones are not supported",
+   "src": [
+    1
+   ]
+  },
+  "desktop": {
+   "v": "no"
+  },
+  "offline": {
+   "v": "partial",
+   "note": "README says it can be used locally",
+   "src": [
+    1
+   ]
+  },
+  "gpu": {
+   "v": "unknown"
+  },
+  "free": {
+   "v": "yes"
+  },
+  "once": {
+   "v": "no"
+  },
+  "subscription": {
+   "v": "no"
+  },
+  "opensource": {
+   "v": "yes",
+   "note": "MPL-2.0",
+   "src": [
+    1
+   ]
+  },
+  "noaitraining": {
+   "v": "unknown"
+  },
+  "aifeatures": {
+   "v": "unknown"
+  },
+  "noaccount": {
+   "v": "yes",
+   "note": "Public demo page; boards set their own rules",
+   "src": [
+    1
+   ]
+  },
+  "pigment": {
+   "v": "unknown"
+  },
+  "wetblend": {
+   "v": "unknown"
+  },
+  "watercolor": {
+   "v": "unknown"
+  },
+  "impasto": {
+   "v": "unknown"
+  },
+  "drying": {
+   "v": "unknown"
+  },
+  "ground": {
+   "v": "unknown"
+  },
+  "palette": {
+   "v": "unknown"
+  },
+  "knife": {
+   "v": "unknown"
+  },
+  "pressure": {
+   "v": "unknown"
+  },
+  "tilt": {
+   "v": "unknown"
+  },
+  "bristles": {
+   "v": "unknown"
+  },
+  "brusheditor": {
+   "v": "unknown"
+  },
+  "brushimport": {
+   "v": "unknown"
+  },
+  "smudge": {
+   "v": "no"
+  },
+  "smoothing": {
+   "v": "yes",
+   "src": [
+    6
+   ]
+  },
+  "layers": {
+   "v": "yes",
+   "src": [
+    1
+   ]
+  },
+  "infinite": {
+   "v": "unknown"
+  },
+  "vector": {
+   "v": "unknown"
+  },
+  "guides": {
+   "v": "unknown"
+  },
+  "selection": {
+   "v": "unknown"
+  },
+  "animation": {
+   "v": "unknown"
+  },
+  "blendmodes": {
+   "v": "yes",
+   "src": [
+    6
+   ]
+  },
+  "layermasks": {
+   "v": "yes",
+   "note": "Clipping, and a lock on transparent areas",
+   "src": [
+    6
+   ]
+  },
+  "symmetry": {
+   "v": "no"
+  },
+  "text": {
+   "v": "no"
+  },
+  "photos": {
+   "v": "no",
+   "note": "Left out on purpose; boards can supply a base picture",
+   "src": [
+    1
+   ]
+  },
+  "filters": {
+   "v": "no"
+  },
+  "undo": {
+   "v": "unknown"
+  },
+  "timelapse": {
+   "v": "unknown"
+  },
+  "replay": {
+   "v": "unknown"
+  },
+  "deterministic": {
+   "v": "unknown"
+  },
+  "editablestrokes": {
+   "v": "unknown"
+  },
+  "psd": {
+   "v": "unknown"
+  },
+  "agentapi": {
+   "v": "unknown"
+  },
+  "plugins": {
+   "v": "yes",
+   "note": "embeddable library with extension tab and user dictionary",
+   "src": [
+    1
+   ]
+  },
+  "cloudsync": {
+   "v": "no"
+  },
+  "multiplayer": {
+   "v": "no"
+  },
+  "gallery": {
+   "v": "unknown"
+  },
+  "chat": {
+   "v": "unknown"
+  },
+  "contests": {
+   "v": "unknown"
+  },
+  "game": {
+   "v": "unknown"
+  },
+  "boardpost": {
+   "v": "yes",
+   "note": "host page supplies the upload code",
+   "src": [
+    1
+   ]
+  },
+  "tones": {
+   "v": "unknown"
+  },
+  "masks": {
+   "v": "unknown"
+  }
+ },
+ "year": 2022,
+ "yearNote": "in use by March 2022, open source since May 2024",
+ "ended": null,
+ "era": "browser",
+ "oekaki": true,
+ "origin": null,
+ "parents": [],
+ "story": "AXNOS Paint was made unofficially by artists who draw on Niconico Pedia, to fix what they missed in its own drawing tool, such as layers.[^4] It was already in use by March 2022.[^4] Its open-source version 2.0.0, a JavaScript library for oekaki board operators, was published in May 2024 under MPL-2.0.[^1,2] In August 2024 development moved fully to GitHub as the Niconico Community service ended,[^2] and board scripts such as POTI-board’s successor offer it as one of their tools.[^3]",
+ "cites": {
+  "year": [
+   4,
+   2
+  ],
+  "maker": [
+   1,
+   4
+  ],
+  "platforms": [
+   1
+  ],
+  "tech": [
+   1
+  ],
+  "strengths": [
+   1
+  ],
+  "summary": [
+   1
+  ]
+ },
+ "signals": {
+  "stars": 13,
+  "day": "2026-12-23"
+ },
+ "lastRelease": {
+  "date": "2024-12-08",
+  "what": "release v2.4.0",
+  "src": [
+   5
+  ]
+ },
+ "orgs": [
+  "axnospaint"
+ ],
+ "byKind": "people",
+ "shot": {
+  "file": "screens/axnospaint.webp",
+  "w": 1280,
+  "h": 800,
+  "alt": "AXNOS Paint with a simple house, tree, and sun, surrounded by dark pen, layer, color, and palette panels.",
+  "url": "https://axnospaint.github.io/axnospaint-lib/demo-2.3.0/index.html",
+  "site": "axnospaint.github.io",
+  "how": "captured",
+  "version": "December 23, 2026",
+  "read": "2026-12-23"
+ },
+ "tags": {
+  "platforms": [
+   "Web"
+  ],
+  "cost": "free",
+  "open": "yes",
+  "license": "MPL-2.0",
+  "draw": true,
+  "ai": "no"
+ },
+ "icon": {
+  "file": "icons/axnospaint.webp",
+  "url": "https://github.com/axnospaint/axnospaint-lib/blob/HEAD/extensions/mascot/axptan_01_01.png",
+  "title": "Mascot picture in the AXNOS Paint repository",
+  "by": "axnospaint",
+  "site": "github.com",
+  "read": "2026-12-23",
+  "note": "Its mascot, from its GitHub repository; not a logo"
+ },
+ "try": [
+  {
+   "url": "https://axnospaint.github.io/axnospaint-lib/",
+   "label": "Demo in the browser",
+   "kind": "browser",
+   "platform": "Computers only",
+   "price": "free",
+   "checked": "2026-12-23"
+  },
+  {
+   "url": "https://github.com/axnospaint/axnospaint-lib",
+   "label": "Source code",
+   "kind": "source",
+   "price": "free",
+   "checked": "2026-12-23"
+  }
+ ],
+ "approx": [
+  "year"
+ ]
+}

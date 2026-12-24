@@ -1,0 +1,545 @@
+{
+ "id": "paintnet",
+ "name": "Paint.NET",
+ "maker": "Rick Brewster (dotPDN LLC)",
+ "kind": "app",
+ "status": "released",
+ "url": "https://paint.net/",
+ "platforms": "Windows",
+ "price": "Free; the Microsoft Store edition is $14.99",
+ "tech": ".NET, with Direct2D drawing on the graphics card",
+ "summary": "Free Windows photo and image editor, first meant to replace Microsoft Paint. It has layers, effects, and a large plug-in community.",
+ "strengths": "Fast, simple, and free, with layers, unlimited undo, and plug-ins.",
+ "traction": "2.9 million downloads of one installer in 2026; at least 2 million in all by May 2006",
+ "sources": [
+  {
+   "url": "https://paint.net/",
+   "title": "Paint.NET - Free Software for Digital Photo Editing",
+   "by": "dotPDN LLC and Rick Brewster",
+   "site": "Paint.NET",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://paint.net/features.html",
+   "title": "Paint.NET - Features",
+   "by": "dotPDN LLC and Rick Brewster",
+   "site": "Paint.NET",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://paint.net/roadmap.html",
+   "title": "Paint.NET - Roadmap and Change Log",
+   "by": "dotPDN LLC and Rick Brewster",
+   "site": "Paint.NET",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Paint.NET",
+   "title": "Paint.NET",
+   "by": "Wikipedia contributors",
+   "site": "Wikipedia",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://apps.microsoft.com/detail/9nbhcs1lx4r0",
+   "title": "Paint.NET",
+   "by": "dotPDN LLC",
+   "site": "Microsoft Store",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://api.github.com/repos/paintdotnet/release/releases",
+   "title": "Paint.NET releases, with GitHub's download counts",
+   "by": "Paint.NET",
+   "site": "GitHub",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://www.xda-developers.com/after-22-years-paintnet-downloadable-from-url-paintnet/",
+   "title": "After 22 years, you can finally download Paint.net from the URL Paint.net",
+   "by": "XDA",
+   "site": "XDA",
+   "date": "2026",
+   "read": "2026-12-23"
+  },
+  {
+   "title": "Paint.net - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Paint.net"
+  },
+  {
+   "url": "https://github.com/0xC0000054/pdn-smudge",
+   "title": "GitHub - 0xC0000054/pdn-smudge: Smudge is a Paint.NET plugin for smudging an image",
+   "by": "0xC0000054",
+   "site": "GitHub",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://www.getpaint.net/doc/latest/LayersMenu.html",
+   "title": "Layers Menu",
+   "by": "dotPDN",
+   "site": "Paint.NET documentation",
+   "read": "2026-12-23"
+  }
+ ],
+ "lastChecked": "2026-12-23",
+ "features": {
+  "browser": {
+   "v": "no"
+  },
+  "ipad": {
+   "v": "no"
+  },
+  "iphone": {
+   "v": "no"
+  },
+  "android": {
+   "v": "no"
+  },
+  "desktop": {
+   "v": "yes",
+   "note": "Windows",
+   "src": [
+    1
+   ]
+  },
+  "offline": {
+   "v": "yes"
+  },
+  "gpu": {
+   "v": "yes",
+   "note": "Direct2D",
+   "src": [
+    4,
+    2
+   ]
+  },
+  "free": {
+   "v": "yes",
+   "note": "Classic edition",
+   "src": [
+    1,
+    4
+   ]
+  },
+  "once": {
+   "v": "yes",
+   "note": "$14.99 in the Microsoft Store",
+   "src": [
+    5
+   ]
+  },
+  "subscription": {
+   "v": "no"
+  },
+  "opensource": {
+   "v": "no",
+   "note": "Its code was open until 2009",
+   "src": [
+    4
+   ]
+  },
+  "noaitraining": {
+   "v": "unknown"
+  },
+  "aifeatures": {
+   "v": "unknown"
+  },
+  "noaccount": {
+   "v": "yes"
+  },
+  "pigment": {
+   "v": "no"
+  },
+  "wetblend": {
+   "v": "no"
+  },
+  "watercolor": {
+   "v": "no"
+  },
+  "impasto": {
+   "v": "no"
+  },
+  "drying": {
+   "v": "no"
+  },
+  "ground": {
+   "v": "no"
+  },
+  "palette": {
+   "v": "no"
+  },
+  "knife": {
+   "v": "no"
+  },
+  "pressure": {
+   "v": "yes",
+   "note": "Since version 5.0",
+   "src": [
+    2
+   ]
+  },
+  "tilt": {
+   "v": "unknown"
+  },
+  "bristles": {
+   "v": "no"
+  },
+  "brusheditor": {
+   "v": "unknown"
+  },
+  "brushimport": {
+   "v": "unknown"
+  },
+  "smudge": {
+   "v": "partial",
+   "note": "Through a plug-in",
+   "src": [
+    9
+   ]
+  },
+  "smoothing": {
+   "v": "yes",
+   "src": [
+    3
+   ]
+  },
+  "layers": {
+   "v": "yes",
+   "src": [
+    2,
+    4
+   ]
+  },
+  "infinite": {
+   "v": "no"
+  },
+  "vector": {
+   "v": "no"
+  },
+  "guides": {
+   "v": "unknown"
+  },
+  "selection": {
+   "v": "yes",
+   "src": [
+    2
+   ]
+  },
+  "animation": {
+   "v": "no"
+  },
+  "blendmodes": {
+   "v": "yes",
+   "src": [
+    4
+   ]
+  },
+  "layermasks": {
+   "v": "partial",
+   "note": "Through plug-ins",
+   "src": [
+    3
+   ]
+  },
+  "symmetry": {
+   "v": "no"
+  },
+  "text": {
+   "v": "yes",
+   "src": [
+    4
+   ]
+  },
+  "photos": {
+   "v": "yes",
+   "src": [
+    10
+   ]
+  },
+  "filters": {
+   "v": "yes",
+   "src": [
+    2
+   ]
+  },
+  "undo": {
+   "v": "yes",
+   "note": "Limited only by disk space",
+   "src": [
+    2
+   ]
+  },
+  "timelapse": {
+   "v": "unknown"
+  },
+  "replay": {
+   "v": "no"
+  },
+  "deterministic": {
+   "v": "no"
+  },
+  "editablestrokes": {
+   "v": "no"
+  },
+  "psd": {
+   "v": "unknown"
+  },
+  "agentapi": {
+   "v": "unknown"
+  },
+  "plugins": {
+   "v": "yes",
+   "note": "Effects and file types",
+   "src": [
+    2
+   ]
+  },
+  "cloudsync": {
+   "v": "no"
+  },
+  "multiplayer": {
+   "v": "no"
+  },
+  "gallery": {
+   "v": "no"
+  },
+  "chat": {
+   "v": "unknown"
+  },
+  "contests": {
+   "v": "unknown"
+  },
+  "game": {
+   "v": "unknown"
+  },
+  "boardpost": {
+   "v": "no"
+  },
+  "tones": {
+   "v": "unknown"
+  },
+  "masks": {
+   "v": "unknown"
+  }
+ },
+ "year": 2004,
+ "lastRelease": {
+  "date": "2026-12-08",
+  "what": "version 5.2.1",
+  "src": [
+   1,
+   3
+  ]
+ },
+ "era": "studio",
+ "oekaki": false,
+ "origin": "United States",
+ "parents": [],
+ "story": "Rick Brewster began Paint.NET in spring 2004 as a senior design project at Washington State University, mentored by Microsoft and meant as a free replacement for Microsoft Paint.[^4,1] Its code was open at first, but after others passed copies off as their own it was closed step by step, and it became proprietary in 2009.[^4] Pen pressure came with version 5.0 in 2023.[^4,2] In 2026, after 22 years of trying, Brewster obtained the address paint.net.[^7,4]",
+ "cites": {
+  "year": [
+   4
+  ],
+  "origin": [
+   4
+  ],
+  "maker": [
+   1,
+   5
+  ],
+  "platforms": [
+   1
+  ],
+  "price": [
+   1,
+   5
+  ],
+  "tech": [
+   4
+  ],
+  "traction": [
+   6,
+   4
+  ],
+  "strengths": [
+   2,
+   1
+  ],
+  "summary": [
+   1
+  ],
+  "parents": []
+ },
+ "reach": [
+  {
+   "n": 2946641,
+   "unit": "downloads",
+   "year": 2026,
+   "text": "2.9 million downloads of a single installer, version 5.1.12 for 64-bit Windows, on GitHub since March 2026",
+   "src": [
+    6
+   ]
+  },
+  {
+   "n": 2000000,
+   "unit": "downloads",
+   "year": 2006,
+   "text": "at least 2 million downloads by May 2006, at about 180,000 a month",
+   "src": [
+    4
+   ]
+  }
+ ],
+ "versions": [
+  {
+   "year": 2007,
+   "name": "3.0",
+   "what": "several images in tabs",
+   "src": [
+    8
+   ],
+   "shot": {
+    "file": "screens/paintnet-3_0-2007.webp",
+    "w": 1183,
+    "h": 875,
+    "alt": "Paint.NET 3.0 on Windows Vista with a car show photo of a black Camaro fading from sepia to color, a strip of open images at the top, and floating tool, history, color, and layer windows.",
+    "by": "dotPDN LLC and Rick Brewster, paint.net",
+    "url": "https://paint.net/screenshots.html",
+    "site": "paint.net",
+    "how": "press",
+    "version": "version 3.0 Beta 1, 2006",
+    "read": "2026-12-23"
+   }
+  },
+  {
+   "year": 2009,
+   "name": "3.5",
+   "what": "interface updated for Windows Vista",
+   "src": [
+    8
+   ],
+   "shot": {
+    "file": "screens/paintnet-3_5-2009.webp",
+    "w": 1280,
+    "h": 852,
+    "alt": "Paint.NET 3.5 with a high-contrast waterfront photo of downtown Kirkland, a strip of open images in the glass title bar, and floating tool windows.",
+    "by": "dotPDN LLC and Rick Brewster, paint.net",
+    "url": "https://paint.net/screenshots.html",
+    "site": "paint.net",
+    "how": "press",
+    "version": "version 3.5, 2009",
+    "read": "2026-12-23"
+   }
+  },
+  {
+   "year": 2014,
+   "name": "4.0",
+   "what": "new multithreaded rendering engine",
+   "src": [
+    8
+   ],
+   "shot": {
+    "file": "screens/paintnet-4_0-2014.webp",
+    "w": 1280,
+    "h": 837,
+    "alt": "Paint.NET 4.0 on Windows 8 with the same Kirkland waterfront photo, now with flat white toolbars and new blue icons.",
+    "by": "dotPDN LLC and Rick Brewster, paint.net",
+    "url": "https://blog.paint.net/2014/06/24/paint-net-4-0-is-now-available/",
+    "site": "blog.paint.net",
+    "how": "press",
+    "version": "version 4.0, 2014",
+    "read": "2026-12-23"
+   }
+  },
+  {
+   "year": 2023,
+   "name": "5.0",
+   "what": "pen pressure, GPU effects, 64-bit only",
+   "src": [
+    8
+   ],
+   "shot": {
+    "file": "screens/paintnet-5_0-2023.webp",
+    "w": 1280,
+    "h": 993,
+    "alt": "Paint.NET 5.0 in its dark theme with 'Welcome to paint.net 5.0!' written by hand on the canvas and the About window open below it.",
+    "by": "dotPDN LLC and Rick Brewster, paint.net",
+    "url": "https://blog.paint.net/2023/01/10/paint-net-5-0-is-now-available/",
+    "site": "blog.paint.net",
+    "how": "press",
+    "version": "version 5.0, 2023",
+    "read": "2026-12-23"
+   }
+  }
+ ],
+ "icon": {
+  "file": "icons/paintnet.webp",
+  "url": "https://apps.microsoft.com/detail/9nbhcs1lx4r0",
+  "title": "App icon",
+  "site": "Microsoft Store",
+  "read": "2026-12-23",
+  "note": "From the Microsoft Store"
+ },
+ "orgs": [
+  "dotPDN"
+ ],
+ "byKind": "people",
+ "shot": {
+  "file": "screens/paintnet-3_0-2007.webp",
+  "w": 1183,
+  "h": 875,
+  "alt": "Paint.NET 3.0 on Windows Vista with a car show photo of a black Camaro fading from sepia to color, a strip of open images at the top, and floating tool, history, color, and layer windows.",
+  "by": "dotPDN LLC and Rick Brewster, paint.net",
+  "url": "https://paint.net/screenshots.html",
+  "site": "paint.net",
+  "how": "press",
+  "version": "version 3.0 Beta 1, 2006",
+  "read": "2026-12-23"
+ },
+ "tags": {
+  "platforms": [
+   "Windows"
+  ],
+  "cost": "free",
+  "open": "no",
+  "license": "Proprietary freeware; source was open until 2009",
+  "draw": true,
+  "ai": "no"
+ },
+ "signals": {
+  "stars": 1952,
+  "hn": 27,
+  "wiki": 48109,
+  "day": "2026-12-23"
+ },
+ "now": {
+  "file": "screens/paintnet.webp",
+  "w": 1280,
+  "h": 757,
+  "alt": "Paint.NET 5.1.3 with a Webb telescope image open and its Colors, History, and Layers windows.",
+  "by": "dotPDN LLC, paint.net",
+  "url": "https://paint.net/",
+  "site": "paint.net",
+  "how": "developer",
+  "version": "5.1.3",
+  "read": "2026-12-23"
+ },
+ "try": [
+  {
+   "url": "https://apps.microsoft.com/detail/9nbhcs1lx4r0",
+   "label": "Microsoft Store",
+   "kind": "store",
+   "platform": "Windows",
+   "price": "paid",
+   "checked": "2026-12-23"
+  },
+  {
+   "url": "https://paint.net/download.html",
+   "label": "Free download",
+   "kind": "download",
+   "platform": "Windows",
+   "price": "free",
+   "checked": "2026-12-23"
+  }
+ ]
+}

@@ -1,0 +1,500 @@
+{
+ "id": "flash",
+ "name": "Adobe Flash (now Animate)",
+ "maker": "FutureWave Software; Macromedia from December 1996; Adobe from 2005",
+ "kind": "app",
+ "status": "released",
+ "url": "https://www.adobe.com/products/animate.html",
+ "platforms": "Windows and Mac",
+ "price": "Subscription",
+ "tech": "Vector drawing with a timeline",
+ "summary": "A vector drawing and animation program whose files played in web browsers through Flash Player.",
+ "strengths": "It let people send drawings and animation over the early web.",
+ "traction": "More than 1 million developers in 2002, by Macromedia's count",
+ "lastChecked": "2026-12-23",
+ "sources": [
+  {
+   "url": "https://web.archive.org/web/20150320140721/http://www.adobe.com/macromedia/events/john_gay/page04.html",
+   "title": "The Dawn of Web Animation",
+   "by": "Jonathan Gay",
+   "site": "Macromedia (Adobe)",
+   "date": "2001",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://web.archive.org/web/20150101204138/https://www.adobe.com/macromedia/events/john_gay/page03.html",
+   "title": "History of Flash",
+   "by": "Jonathan Gay",
+   "site": "Macromedia (Adobe)",
+   "date": "2001",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Adobe_Animate",
+   "title": "Adobe Animate",
+   "site": "Wikipedia",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://techcrunch.com/2026/02/04/after-backlash-adobe-cancels-adobe-animate-shutdown-and-puts-app-on-maintenance-mode/",
+   "title": "After backlash, Adobe cancels Adobe Animate shutdown and puts app on 'maintenance mode'",
+   "by": "Sarah Perez",
+   "site": "TechCrunch",
+   "date": "2026-02-04",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://community.adobe.com/announcements-539/adobe-animate-27-0-is-here-explore-new-angles-greater-transparency-and-a-smoother-workflow-1654976",
+   "title": "Adobe Animate 27.0 is here",
+   "by": "Harshika Verma",
+   "site": "Adobe Community",
+   "date": "2026-11-10",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://news.microsoft.com/source/2002/02/05/microsoft-and-macromedia-to-extend-macromedia-flash-support-for-itv-developers/",
+   "title": "Microsoft and Macromedia to Extend Macromedia Flash Support For iTV Developers",
+   "site": "Microsoft",
+   "date": "2002-02-05",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Adobe_Flash",
+   "title": "Adobe Flash",
+   "site": "Wikipedia",
+   "read": "2026-12-23"
+  },
+  {
+   "title": "Adobe Launches Animate CC - TechCrunch",
+   "url": "https://techcrunch.com/2016/02/08/adobe-launches-animate-cc-previously-known-as-flash-professional/"
+  }
+ ],
+ "year": 1996,
+ "yearNote": "May 1996, as FutureSplash Animator; its base, the drawing program SmartSketch, was ready to ship in January 1994",
+ "ended": null,
+ "lastRelease": {
+  "date": "2026-11",
+  "what": "Animate 27.0",
+  "src": [
+   5,
+   3
+  ]
+ },
+ "era": "vector",
+ "oekaki": false,
+ "origin": null,
+ "parents": [
+  {
+   "name": "SmartSketch",
+   "rel": "built on"
+  }
+ ],
+ "story": "Jonathan Gay and Robert Tatsumi wrote SmartSketch at FutureWave for drawing on pen computers, and lost that market in January 1994.[^2] They added animation and shipped it as FutureSplash Animator in May 1996.[^1] Macromedia bought FutureWave that December and renamed the program Flash.[^1] Adobe renamed it Animate in February 2016,[^3] and in February 2026 announced its end, then kept it in maintenance mode after a backlash.[^4]",
+ "features": {
+  "browser": {
+   "v": "no"
+  },
+  "ipad": {
+   "v": "no"
+  },
+  "iphone": {
+   "v": "no",
+   "note": "The authoring program is desktop only"
+  },
+  "android": {
+   "v": "no",
+   "note": "The authoring program is desktop only"
+  },
+  "desktop": {
+   "v": "yes",
+   "src": [
+    3
+   ]
+  },
+  "offline": {
+   "v": "yes"
+  },
+  "gpu": {
+   "v": "unknown"
+  },
+  "free": {
+   "v": "no"
+  },
+  "once": {
+   "v": "unknown"
+  },
+  "subscription": {
+   "v": "yes"
+  },
+  "opensource": {
+   "v": "no"
+  },
+  "noaitraining": {
+   "v": "unknown"
+  },
+  "aifeatures": {
+   "v": "yes",
+   "note": "Turntable, in version 27.0",
+   "src": [
+    3
+   ]
+  },
+  "noaccount": {
+   "v": "partial",
+   "note": "Needs an Adobe account since 2013"
+  },
+  "pigment": {
+   "v": "unknown"
+  },
+  "wetblend": {
+   "v": "unknown"
+  },
+  "watercolor": {
+   "v": "unknown"
+  },
+  "impasto": {
+   "v": "unknown"
+  },
+  "drying": {
+   "v": "unknown"
+  },
+  "ground": {
+   "v": "unknown"
+  },
+  "palette": {
+   "v": "unknown"
+  },
+  "knife": {
+   "v": "unknown"
+  },
+  "pressure": {
+   "v": "yes"
+  },
+  "tilt": {
+   "v": "unknown"
+  },
+  "bristles": {
+   "v": "unknown"
+  },
+  "brusheditor": {
+   "v": "yes"
+  },
+  "brushimport": {
+   "v": "unknown"
+  },
+  "smudge": {
+   "v": "unknown"
+  },
+  "smoothing": {
+   "v": "yes",
+   "note": "Pencil and brush smoothing"
+  },
+  "layers": {
+   "v": "yes"
+  },
+  "infinite": {
+   "v": "unknown"
+  },
+  "vector": {
+   "v": "yes",
+   "src": [
+    7
+   ]
+  },
+  "guides": {
+   "v": "unknown"
+  },
+  "selection": {
+   "v": "yes"
+  },
+  "animation": {
+   "v": "yes",
+   "src": [
+    1
+   ]
+  },
+  "blendmodes": {
+   "v": "yes",
+   "note": "Since Flash 8 (2005)",
+   "src": [
+    7
+   ]
+  },
+  "layermasks": {
+   "v": "yes",
+   "note": "Mask layers"
+  },
+  "symmetry": {
+   "v": "unknown"
+  },
+  "text": {
+   "v": "yes"
+  },
+  "photos": {
+   "v": "yes"
+  },
+  "filters": {
+   "v": "yes",
+   "note": "Since Flash 8 (2005)",
+   "src": [
+    7
+   ]
+  },
+  "undo": {
+   "v": "yes"
+  },
+  "timelapse": {
+   "v": "unknown"
+  },
+  "replay": {
+   "v": "unknown"
+  },
+  "deterministic": {
+   "v": "unknown"
+  },
+  "editablestrokes": {
+   "v": "unknown"
+  },
+  "psd": {
+   "v": "unknown"
+  },
+  "agentapi": {
+   "v": "yes",
+   "note": "JSFL scripts"
+  },
+  "plugins": {
+   "v": "yes"
+  },
+  "cloudsync": {
+   "v": "unknown"
+  },
+  "multiplayer": {
+   "v": "no"
+  },
+  "gallery": {
+   "v": "unknown"
+  },
+  "chat": {
+   "v": "unknown"
+  },
+  "contests": {
+   "v": "unknown"
+  },
+  "game": {
+   "v": "unknown"
+  },
+  "boardpost": {
+   "v": "unknown"
+  },
+  "tones": {
+   "v": "unknown"
+  },
+  "masks": {
+   "v": "unknown"
+  }
+ },
+ "cites": {
+  "year": [
+   1
+  ],
+  "maker": [
+   1,
+   3
+  ],
+  "platforms": [
+   3
+  ],
+  "tech": [
+   7,
+   1
+  ],
+  "traction": [
+   6
+  ],
+  "summary": [
+   7,
+   1
+  ],
+  "strengths": [
+   1
+  ],
+  "parents": [
+   [
+    1
+   ]
+  ]
+ },
+ "reach": [
+  {
+   "n": 1000000,
+   "unit": "users",
+   "year": 2002,
+   "text": "more than 1 million developers skilled in Flash, by Macromedia's count",
+   "src": [
+    6
+   ]
+  },
+  {
+   "n": 500000,
+   "unit": "users",
+   "year": 2001,
+   "text": "500,000 developers, by Macromedia's count",
+   "src": [
+    1
+   ]
+  }
+ ],
+ "versions": [
+  {
+   "year": 1998,
+   "name": "3",
+   "what": "shape tweening, movie clips, transparency",
+   "src": [
+    7
+   ]
+  },
+  {
+   "year": 2000,
+   "name": "5",
+   "what": "pen tool, ActionScript",
+   "src": [
+    7
+   ],
+   "shot": {
+    "file": "screens/flash.webp",
+    "w": 640,
+    "h": 480,
+    "alt": "Macromedia Flash 5 on Windows with drawing tools, timeline, a sample lesson on the stage, and the color mixer.",
+    "by": "Screenshot from WinWorld; software by Macromedia",
+    "url": "https://winworldpc.com/product/macromedia-flash/5x",
+    "site": "winworldpc.com",
+    "how": "other",
+    "version": "Macromedia Flash 5 (2000)",
+    "read": "2026-12-23"
+   }
+  },
+  {
+   "year": 2005,
+   "name": "8",
+   "what": "filters, blend modes, object drawing",
+   "src": [
+    7
+   ]
+  },
+  {
+   "year": 2007,
+   "name": "CS3",
+   "what": "first version under Adobe",
+   "src": [
+    7
+   ]
+  },
+  {
+   "year": 2008,
+   "name": "CS4",
+   "what": "bones, new motion tweens, Deco brush",
+   "src": [
+    7
+   ],
+   "shot": {
+    "file": "screens/flash-cs4-2008.webp",
+    "w": 800,
+    "h": 600,
+    "alt": "Adobe Flash CS4 on a Mac with a pink jointed arm posed by orange bones, a faded copy of its earlier position, and the timeline below.",
+    "by": "TechRadar; software by Adobe",
+    "url": "https://www.techradar.com/reviews/pc-mac/software/graphics-and-media-software/desktop-publishing-dtp-software/adobe-flash-cs4-professional-477311/review",
+    "site": "techradar.com",
+    "how": "press",
+    "version": "Adobe Flash (now Animate) CS4, 2008",
+    "read": "2026-12-23"
+   }
+  },
+  {
+   "year": 2013,
+   "name": "CC",
+   "what": "part of Creative Cloud, 64-bit",
+   "src": [
+    7
+   ]
+  },
+  {
+   "year": 2016,
+   "name": "Animate",
+   "what": "renamed Adobe Animate",
+   "src": [
+    8
+   ],
+   "shot": {
+    "file": "screens/flash-animate-2016.webp",
+    "w": 1280,
+    "h": 720,
+    "alt": "Adobe Animate CC in its dark interface with a cartoon koala holding a sword on a grassy ledge, a grid of head poses to pick from, and a layered timeline.",
+    "by": "Digital Production; software by Adobe",
+    "url": "https://digitalproduction.com/2016/07/25/animate-cc-15-2/",
+    "site": "digitalproduction.com",
+    "how": "press",
+    "version": "Adobe Flash (now Animate) Animate, 2016",
+    "read": "2026-12-23"
+   }
+  }
+ ],
+ "icon": {
+  "file": "icons/flash.webp",
+  "url": "https://commons.wikimedia.org/wiki/File:Adobe_Animate_CC_2027_logo.svg",
+  "title": "App icon",
+  "site": "Wikimedia Commons",
+  "read": "2026-12-23",
+  "note": "From Wikimedia Commons"
+ },
+ "orgs": [
+  "FutureWave",
+  "Macromedia",
+  "Adobe"
+ ],
+ "byKind": "company",
+ "shot": {
+  "file": "screens/flash.webp",
+  "w": 640,
+  "h": 480,
+  "alt": "Macromedia Flash 5 on Windows with drawing tools, timeline, a sample lesson on the stage, and the color mixer.",
+  "by": "Screenshot from WinWorld; software by Macromedia",
+  "url": "https://winworldpc.com/product/macromedia-flash/5x",
+  "site": "winworldpc.com",
+  "how": "other",
+  "version": "Macromedia Flash 5 (2000)",
+  "read": "2026-12-23"
+ },
+ "vector": true,
+ "tags": {
+  "platforms": [
+   "Mac",
+   "Windows"
+  ],
+  "cost": "paid",
+  "open": "no",
+  "draw": true,
+  "ai": "no"
+ },
+ "signals": {
+  "hn": 14,
+  "wiki": 122644,
+  "day": "2026-12-23"
+ },
+ "try": [
+  {
+   "url": "https://archive.org/details/macromedia-flash-2",
+   "label": "Flash 2, Internet Archive",
+   "kind": "emulation",
+   "price": "free",
+   "checked": "2026-12-23"
+  },
+  {
+   "url": "https://www.adobe.com/products/animate.html",
+   "label": "Adobe Animate, its successor",
+   "kind": "store",
+   "platform": "Windows, Mac",
+   "price": "free trial",
+   "checked": "2026-12-23"
+  }
+ ]
+}

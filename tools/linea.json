@@ -1,0 +1,409 @@
+{
+ "id": "linea",
+ "name": "Linea Sketch",
+ "maker": "The Iconfactory",
+ "status": "released",
+ "url": "https://linea-app.com",
+ "platforms": "iPad and iPhone",
+ "price": "Free; $1.99 a month, $19.99 a year, or $59.99 once in the US; $9.99 at launch",
+ "tech": "Native iOS app",
+ "summary": "Digital sketchbook for iPad with a few pencils and pens, five layers, and templates for designers.",
+ "strengths": "Tools and colors stay on screen and out of the way, with grids and templates ready to use.",
+ "traction": "unknown",
+ "year": 2017,
+ "yearNote": "released as Linea on January 31, 2017",
+ "origin": "United States",
+ "lastRelease": {
+  "date": "2026-11-02",
+  "what": "version 4.5 on the App Store",
+  "src": [
+   4
+  ]
+ },
+ "sources": [
+  {
+   "url": "https://9to5mac.com/2017/01/31/the-iconfactory-releases-linea-for-ipad-a-streamlined-digital-sketchbook-app-designed-for-apple-pencil-users/",
+   "title": "The Iconfactory releases ‘Linea’ for iPad",
+   "by": "Benjamin Mayo",
+   "site": "9to5Mac",
+   "date": "2017-01-31",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://www.macstories.net/reviews/linea-an-elegant-sketching-app-for-the-ipad-from-the-iconfactory/",
+   "title": "Linea: An Elegant Sketching App for the iPad from The Iconfactory",
+   "by": "John Voorhees",
+   "site": "MacStories",
+   "date": "2017-01-31",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://www.macstories.net/reviews/linea-sketch-20-elegant-approachable-sketching-for-the-ipad/",
+   "title": "Linea Sketch 2.0: Elegant, Approachable Sketching for the iPad",
+   "by": "John Voorhees",
+   "site": "MacStories",
+   "date": "2018-03-20",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://apps.apple.com/us/app/id1094770251",
+   "title": "Linea Sketch",
+   "by": "The Iconfactory",
+   "site": "App Store",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://itunes.apple.com/lookup?id=1094770251",
+   "title": "Linea Sketch (App Store listing, iTunes lookup)",
+   "by": "Apple",
+   "site": "iTunes Search API",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Iconfactory",
+   "title": "The Iconfactory",
+   "by": "Wikipedia contributors",
+   "site": "Wikipedia",
+   "read": "2026-12-23"
+  }
+ ],
+ "lastChecked": "2026-12-23",
+ "features": {
+  "browser": {
+   "v": "no"
+  },
+  "ipad": {
+   "v": "yes",
+   "src": [
+    1
+   ]
+  },
+  "iphone": {
+   "v": "yes",
+   "src": [
+    4
+   ]
+  },
+  "android": {
+   "v": "no",
+   "note": "iPhone and iPad only"
+  },
+  "desktop": {
+   "v": "unknown"
+  },
+  "offline": {
+   "v": "unknown"
+  },
+  "gpu": {
+   "v": "unknown"
+  },
+  "free": {
+   "v": "partial",
+   "src": [
+    4
+   ]
+  },
+  "once": {
+   "v": "yes",
+   "note": "$59.99 in the US",
+   "src": [
+    4
+   ]
+  },
+  "subscription": {
+   "v": "yes",
+   "note": "$1.99 a month in the US",
+   "src": [
+    4
+   ]
+  },
+  "opensource": {
+   "v": "no"
+  },
+  "noaitraining": {
+   "v": "unknown"
+  },
+  "aifeatures": {
+   "v": "unknown"
+  },
+  "noaccount": {
+   "v": "unknown"
+  },
+  "pigment": {
+   "v": "unknown"
+  },
+  "wetblend": {
+   "v": "unknown"
+  },
+  "watercolor": {
+   "v": "partial",
+   "note": "A watercolor brush",
+   "src": [
+    5
+   ]
+  },
+  "impasto": {
+   "v": "unknown"
+  },
+  "drying": {
+   "v": "unknown"
+  },
+  "ground": {
+   "v": "yes",
+   "note": "Paper textures",
+   "src": [
+    5
+   ]
+  },
+  "palette": {
+   "v": "unknown"
+  },
+  "knife": {
+   "v": "unknown"
+  },
+  "pressure": {
+   "v": "yes",
+   "note": "Apple Pencil",
+   "src": [
+    4
+   ]
+  },
+  "tilt": {
+   "v": "yes",
+   "note": "Apple Pencil",
+   "src": [
+    5
+   ]
+  },
+  "bristles": {
+   "v": "unknown"
+  },
+  "brusheditor": {
+   "v": "unknown"
+  },
+  "brushimport": {
+   "v": "unknown"
+  },
+  "smudge": {
+   "v": "yes",
+   "note": "The Blend tool",
+   "src": [
+    5
+   ]
+  },
+  "smoothing": {
+   "v": "partial",
+   "note": "Holding still straightens a line or shape",
+   "src": [
+    5
+   ]
+  },
+  "layers": {
+   "v": "yes",
+   "note": "Five",
+   "src": [
+    5
+   ]
+  },
+  "infinite": {
+   "v": "unknown"
+  },
+  "vector": {
+   "v": "unknown"
+  },
+  "guides": {
+   "v": "yes",
+   "note": "Grids and shape snapping",
+   "src": [
+    5
+   ]
+  },
+  "selection": {
+   "v": "yes",
+   "note": "Lasso and transform",
+   "src": [
+    5
+   ]
+  },
+  "animation": {
+   "v": "unknown"
+  },
+  "blendmodes": {
+   "v": "unknown"
+  },
+  "layermasks": {
+   "v": "unknown"
+  },
+  "symmetry": {
+   "v": "unknown"
+  },
+  "text": {
+   "v": "yes",
+   "src": [
+    5
+   ]
+  },
+  "photos": {
+   "v": "yes",
+   "src": [
+    5
+   ]
+  },
+  "filters": {
+   "v": "unknown"
+  },
+  "undo": {
+   "v": "yes",
+   "src": [
+    2
+   ]
+  },
+  "timelapse": {
+   "v": "yes",
+   "src": [
+    5
+   ]
+  },
+  "replay": {
+   "v": "unknown"
+  },
+  "deterministic": {
+   "v": "unknown"
+  },
+  "editablestrokes": {
+   "v": "unknown"
+  },
+  "psd": {
+   "v": "yes",
+   "src": [
+    4,
+    5
+   ]
+  },
+  "agentapi": {
+   "v": "unknown"
+  },
+  "plugins": {
+   "v": "unknown"
+  },
+  "cloudsync": {
+   "v": "yes",
+   "note": "iCloud",
+   "src": [
+    5
+   ]
+  },
+  "multiplayer": {
+   "v": "unknown"
+  },
+  "gallery": {
+   "v": "unknown"
+  },
+  "chat": {
+   "v": "unknown"
+  },
+  "contests": {
+   "v": "unknown"
+  },
+  "game": {
+   "v": "unknown"
+  },
+  "boardpost": {
+   "v": "unknown"
+  },
+  "tones": {
+   "v": "unknown"
+  },
+  "masks": {
+   "v": "unknown"
+  }
+ },
+ "story": "The Iconfactory, a design studio founded in 1996,[^6] released Linea for iPad on January 31, 2017, for $9.99, with four brushes and at most five layers.[^1] Version 2.0, in March 2018, renamed it Linea Sketch.[^3] It now runs on iPhone too, and is free with a subscription or a one-time purchase.[^4]",
+ "cites": {
+  "year": [
+   1
+  ],
+  "maker": [
+   1
+  ],
+  "platforms": [
+   4
+  ],
+  "price": [
+   1,
+   4
+  ],
+  "tech": [
+   4
+  ],
+  "summary": [
+   1,
+   2,
+   5
+  ],
+  "strengths": [
+   2,
+   5
+  ],
+  "origin": [
+   6
+  ],
+  "lastRelease": [
+   4
+  ]
+ },
+ "era": "mobile",
+ "kind": "app",
+ "oekaki": false,
+ "parents": [],
+ "icon": {
+  "file": "icons/linea.webp",
+  "url": "https://apps.apple.com/us/app/linea-sketch/id1094770251",
+  "title": "App icon",
+  "by": "The Iconfactory",
+  "site": "App Store",
+  "read": "2026-12-23",
+  "note": "From the App Store"
+ },
+ "orgs": [
+  "The Iconfactory"
+ ],
+ "byKind": "company",
+ "shot": {
+  "file": "screens/linea.webp",
+  "w": 1280,
+  "h": 960,
+  "alt": "Linea Sketch on an iPad with a painted portrait, color swatches at left, and layers and drawing tools at right.",
+  "by": "The Iconfactory, App Store listing",
+  "url": "https://apps.apple.com/us/app/linea-sketch/id1094770251",
+  "site": "apps.apple.com",
+  "how": "store",
+  "version": "version 4.5, 2026",
+  "read": "2026-12-23"
+ },
+ "tags": {
+  "platforms": [
+   "iPad",
+   "iPhone"
+  ],
+  "cost": "free with paid extras",
+  "open": "no",
+  "draw": true,
+  "ai": "no"
+ },
+ "signals": {
+  "ios": 806,
+  "hn": 1,
+  "day": "2026-12-23"
+ },
+ "try": [
+  {
+   "url": "https://apps.apple.com/us/app/linea-sketch/id1094770251",
+   "label": "App Store",
+   "kind": "store",
+   "platform": "iPad, iPhone",
+   "price": "free",
+   "checked": "2026-12-23"
+  }
+ ]
+}

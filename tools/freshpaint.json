@@ -1,0 +1,418 @@
+{
+ "id": "freshpaint",
+ "name": "Fresh Paint",
+ "maker": "Microsoft",
+ "kind": "app",
+ "status": "released",
+ "url": "https://apps.microsoft.com/detail/9wzdncrfjb13",
+ "platforms": "Windows 8 and later; Windows Phone 8 (2013)",
+ "price": "Free",
+ "tech": "Windows Store app with a physics model of oil and watercolor",
+ "summary": "Free Windows painting app where wet oil paint smears and mixes under a finger or pen. Made for all ages, and it turns photos into paint.",
+ "strengths": "Oil paint that behaves like oil, for free, with nothing to learn.",
+ "traction": "Over 1 million downloads by February 2013, according to Microsoft; 10,428 ratings in the Microsoft Store",
+ "sources": [
+  {
+   "url": "https://apps.microsoft.com/detail/9wzdncrfjb13",
+   "title": "Fresh Paint",
+   "by": "Microsoft",
+   "site": "Microsoft Store",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://blogs.windows.com/windowsexperience/2013/02/19/creativity-in-windows-8-with-fresh-paint/",
+   "title": "Creativity in Windows 8 with Fresh Paint",
+   "by": "Aaron Coldiron",
+   "site": "Windows Experience Blog",
+   "date": "2013-02-19",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://blogs.windows.com/windowsexperience/2013/07/25/the-new-fresh-paint-comes-to-windows-8-1-and-windows-phone/",
+   "title": "The new Fresh Paint comes to Windows 8.1 and Windows Phone",
+   "by": "Ira Snyder",
+   "site": "Windows Experience Blog",
+   "date": "2013-07-25",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://blogs.windows.com/windowsexperience/2013/10/10/coming-october-18-the-new-fresh-paint/",
+   "title": "Coming October 18 - The New Fresh Paint!",
+   "by": "Ira Snyder",
+   "site": "Windows Experience Blog",
+   "date": "2013-10-10",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://blogs.windows.com/latam/2012/08/28/microsoft-reimagina-paint/",
+   "title": "Microsoft reimagina Paint",
+   "by": "Microsoft",
+   "site": "Windows blog for Latin America",
+   "date": "2012-08-28",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://www.microsoft.com/en-us/research/project/project-gustav-immersive-digital-painting/",
+   "title": "Project Gustav: Immersive Digital Painting",
+   "by": "Microsoft Research",
+   "site": "Microsoft Research",
+   "date": "2010-02-25",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Microsoft_Fresh_Paint",
+   "title": "Microsoft Fresh Paint",
+   "by": "Wikipedia contributors",
+   "site": "Wikipedia",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Fresh_Paint",
+   "title": "Microsoft Fresh Paint",
+   "by": "Wikipedia contributors",
+   "site": "Wikipedia",
+   "read": "2026-12-23"
+  }
+ ],
+ "lastChecked": "2026-12-23",
+ "features": {
+  "browser": {
+   "v": "no"
+  },
+  "ipad": {
+   "v": "no"
+  },
+  "iphone": {
+   "v": "no",
+   "note": "Windows and Windows Phone only"
+  },
+  "android": {
+   "v": "no",
+   "note": "Windows and Windows Phone only"
+  },
+  "desktop": {
+   "v": "yes",
+   "note": "Windows",
+   "src": [
+    1
+   ]
+  },
+  "offline": {
+   "v": "unknown"
+  },
+  "gpu": {
+   "v": "unknown"
+  },
+  "free": {
+   "v": "yes",
+   "src": [
+    1
+   ]
+  },
+  "once": {
+   "v": "no"
+  },
+  "subscription": {
+   "v": "no"
+  },
+  "opensource": {
+   "v": "no"
+  },
+  "noaitraining": {
+   "v": "unknown"
+  },
+  "aifeatures": {
+   "v": "unknown"
+  },
+  "noaccount": {
+   "v": "unknown"
+  },
+  "pigment": {
+   "v": "unknown"
+  },
+  "wetblend": {
+   "v": "yes",
+   "note": "Photos can turn into wet paint too",
+   "src": [
+    2,
+    5
+   ]
+  },
+  "watercolor": {
+   "v": "yes",
+   "note": "Models water, pigment, and bleeding",
+   "src": [
+    3
+   ]
+  },
+  "impasto": {
+   "v": "unknown"
+  },
+  "drying": {
+   "v": "unknown"
+  },
+  "ground": {
+   "v": "partial",
+   "note": "Paper and canvas affect the paint",
+   "src": [
+    3,
+    7
+   ]
+  },
+  "palette": {
+   "v": "partial",
+   "note": "Palette in the Windows Phone version",
+   "src": [
+    3
+   ]
+  },
+  "knife": {
+   "v": "unknown"
+  },
+  "pressure": {
+   "v": "yes",
+   "src": [
+    4
+   ]
+  },
+  "tilt": {
+   "v": "unknown"
+  },
+  "bristles": {
+   "v": "unknown"
+  },
+  "brusheditor": {
+   "v": "unknown"
+  },
+  "brushimport": {
+   "v": "no"
+  },
+  "smudge": {
+   "v": "yes",
+   "src": [
+    2
+   ]
+  },
+  "smoothing": {
+   "v": "unknown"
+  },
+  "layers": {
+   "v": "unknown"
+  },
+  "infinite": {
+   "v": "no"
+  },
+  "vector": {
+   "v": "no"
+  },
+  "guides": {
+   "v": "no"
+  },
+  "selection": {
+   "v": "unknown"
+  },
+  "animation": {
+   "v": "no"
+  },
+  "blendmodes": {
+   "v": "unknown"
+  },
+  "layermasks": {
+   "v": "unknown"
+  },
+  "symmetry": {
+   "v": "unknown"
+  },
+  "text": {
+   "v": "unknown"
+  },
+  "photos": {
+   "v": "yes",
+   "src": [
+    2
+   ]
+  },
+  "filters": {
+   "v": "partial",
+   "note": "Turns imported photos into paint",
+   "src": [
+    4
+   ]
+  },
+  "undo": {
+   "v": "yes",
+   "note": "Undo and redo",
+   "src": [
+    3
+   ]
+  },
+  "timelapse": {
+   "v": "unknown"
+  },
+  "replay": {
+   "v": "no"
+  },
+  "deterministic": {
+   "v": "no"
+  },
+  "editablestrokes": {
+   "v": "no"
+  },
+  "psd": {
+   "v": "no"
+  },
+  "agentapi": {
+   "v": "no"
+  },
+  "plugins": {
+   "v": "no"
+  },
+  "cloudsync": {
+   "v": "unknown"
+  },
+  "multiplayer": {
+   "v": "no"
+  },
+  "gallery": {
+   "v": "unknown"
+  },
+  "chat": {
+   "v": "unknown"
+  },
+  "contests": {
+   "v": "unknown"
+  },
+  "game": {
+   "v": "unknown"
+  },
+  "boardpost": {
+   "v": "no"
+  },
+  "tones": {
+   "v": "unknown"
+  },
+  "masks": {
+   "v": "unknown"
+  }
+ },
+ "year": 2012,
+ "yearNote": "May 25, 2012",
+ "lastRelease": {
+  "date": "2026-06-09",
+  "what": "Microsoft Store entry last updated; the app itself may be older",
+  "src": [
+   1
+  ]
+ },
+ "era": "studio",
+ "oekaki": false,
+ "origin": null,
+ "parents": [
+  {
+   "name": "Project Gustav (Microsoft Research)",
+   "rel": "built on"
+  }
+ ],
+ "story": "Fresh Paint grew out of Project Gustav, a Microsoft Research prototype that simulated real brushes and paint.[^7,6] A prototype ran at the Museum of Modern Art in New York, where more than 56,000 people had used it by August 2012 and over 100,000 by July 2013.[^5,3] Microsoft released the app for Windows 8 on May 25, 2012, and it passed 1 million downloads by February 2013.[^7,1,2] Watercolor, colored pencils, and a Windows Phone version came in 2013.[^3,4]",
+ "cites": {
+  "year": [
+   1,
+   7
+  ],
+  "maker": [
+   1
+  ],
+  "platforms": [
+   7,
+   1,
+   3
+  ],
+  "price": [
+   1
+  ],
+  "tech": [
+   3,
+   7
+  ],
+  "traction": [
+   2,
+   1
+  ],
+  "strengths": [
+   2,
+   5
+  ],
+  "summary": [
+   1,
+   2
+  ],
+  "parents": [
+   [
+    7,
+    6
+   ]
+  ]
+ },
+ "reach": [
+  {
+   "n": 1000000,
+   "unit": "downloads",
+   "year": 2013,
+   "text": "over 1 million downloads by February 2013, according to Microsoft",
+   "src": [
+    2
+   ]
+  }
+ ],
+ "icon": {
+  "file": "icons/freshpaint.webp",
+  "url": "https://apps.microsoft.com/detail/9wzdncrfjb13",
+  "title": "App icon",
+  "site": "Microsoft Store",
+  "read": "2026-12-23",
+  "note": "From the Microsoft Store"
+ },
+ "orgs": [
+  "Microsoft"
+ ],
+ "byKind": "company",
+ "shot": {
+  "file": "screens/freshpaint.webp",
+  "w": 1024,
+  "h": 576,
+  "alt": "Fresh Paint with brushes and a round palette above a half-painted blue hummingbird.",
+  "by": "Microsoft, Windows Experience Blog",
+  "url": "https://blogs.windows.com/windowsexperience/2013/10/10/coming-october-18-the-new-fresh-paint/",
+  "site": "blogs.windows.com",
+  "how": "developer",
+  "version": "2013, Windows 8.1 version",
+  "read": "2026-12-23"
+ },
+ "tags": {
+  "platforms": [
+   "Windows",
+   "Other"
+  ],
+  "cost": "free with paid extras",
+  "open": "no",
+  "draw": true,
+  "ai": "no",
+  "systems": [
+   "Windows Phone"
+  ]
+ },
+ "signals": {
+  "wiki": 2577,
+  "day": "2026-12-23"
+ },
+ "try": [
+  {
+   "url": "https://apps.microsoft.com/detail/9wzdncrfjb13",
+   "label": "Microsoft Store",
+   "kind": "store",
+   "platform": "Windows",
+   "price": "free",
+   "checked": "2026-12-23"
+  }
+ ]
+}

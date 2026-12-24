@@ -1,0 +1,358 @@
+{
+ "id": "superpaint",
+ "name": "SuperPaint",
+ "maker": "Xerox PARC (Richard Shoup)",
+ "kind": "app",
+ "status": "abandoned",
+ "url": "https://web.archive.org/web/20020110013554/http://www.rgshoup.com/prof/SuperPaint/",
+ "platforms": "One custom system: a Data General Nova 800 minicomputer with a frame buffer built at Xerox PARC",
+ "price": "A research system, not for sale",
+ "tech": "640 by 486 pixels at 8 bits; software in BCPL and assembly code",
+ "summary": "One of the first pixel painting systems, built at Xerox PARC and used for television graphics.",
+ "strengths": "Painting on live video with brushes, fills, text, and color table animation.",
+ "traction": "A single research system; its animations of two Pioneer missions were seen on nearly every major television network",
+ "sources": [
+  {
+   "url": "https://web.archive.org/web/20040612215245/http://accad.osu.edu/~waynec/history/PDFs/Annals_final.pdf",
+   "title": "SuperPaint: An Early Frame Buffer Graphics System",
+   "by": "Richard Shoup",
+   "site": "IEEE Annals of the History of Computing (copy at Ohio State University)",
+   "date": "2001-04",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://web.archive.org/web/20020110013554/http://www.rgshoup.com/prof/SuperPaint/",
+   "title": "The SuperPaint System (1973-1979)",
+   "by": "Richard Shoup",
+   "site": "rgshoup.com",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/SuperPaint",
+   "title": "SuperPaint",
+   "by": "Wikipedia contributors",
+   "site": "Wikipedia",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://www.computerhistory.org/collections/catalog/102737950",
+   "title": "Recollections of Early Paint Systems",
+   "by": "Computer History Museum",
+   "site": "Computer History Museum",
+   "date": "2000-01-13",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://web.archive.org/web/20060321195440/http://accad.osu.edu/~waynec/history/PDFs/paint.pdf",
+   "title": "Digital Paint Systems: An Anecdotal and Historical Overview",
+   "by": "Alvy Ray Smith",
+   "site": "IEEE Annals of the History of Computing (copy at Ohio State University)",
+   "date": "2001-04",
+   "read": "2026-12-23"
+  }
+ ],
+ "lastChecked": "2026-12-23",
+ "features": {
+  "browser": {
+   "v": "no"
+  },
+  "ipad": {
+   "v": "no"
+  },
+  "iphone": {
+   "v": "no",
+   "note": "A 1970s research system"
+  },
+  "android": {
+   "v": "no",
+   "note": "A 1970s research system"
+  },
+  "desktop": {
+   "v": "no",
+   "note": "A rack of custom hardware"
+  },
+  "offline": {
+   "v": "yes",
+   "note": "No network needed"
+  },
+  "gpu": {
+   "v": "no"
+  },
+  "free": {
+   "v": "no",
+   "note": "A single research system",
+   "src": [
+    1
+   ]
+  },
+  "once": {
+   "v": "no"
+  },
+  "subscription": {
+   "v": "no"
+  },
+  "opensource": {
+   "v": "unknown"
+  },
+  "noaitraining": {
+   "v": "unknown"
+  },
+  "aifeatures": {
+   "v": "no"
+  },
+  "noaccount": {
+   "v": "unknown"
+  },
+  "pigment": {
+   "v": "no"
+  },
+  "wetblend": {
+   "v": "unknown"
+  },
+  "watercolor": {
+   "v": "no"
+  },
+  "impasto": {
+   "v": "no"
+  },
+  "drying": {
+   "v": "no"
+  },
+  "ground": {
+   "v": "unknown"
+  },
+  "palette": {
+   "v": "partial",
+   "note": "A color palette to pick from, not a surface to mix on",
+   "src": [
+    5,
+    1
+   ]
+  },
+  "knife": {
+   "v": "unknown"
+  },
+  "pressure": {
+   "v": "unknown"
+  },
+  "tilt": {
+   "v": "unknown"
+  },
+  "bristles": {
+   "v": "unknown"
+  },
+  "brusheditor": {
+   "v": "yes",
+   "note": "Make Brush in the menu",
+   "src": [
+    1
+   ]
+  },
+  "brushimport": {
+   "v": "unknown"
+  },
+  "smudge": {
+   "v": "unknown"
+  },
+  "smoothing": {
+   "v": "unknown"
+  },
+  "layers": {
+   "v": "unknown"
+  },
+  "infinite": {
+   "v": "unknown"
+  },
+  "vector": {
+   "v": "no",
+   "note": "Pixels only",
+   "src": [
+    1
+   ]
+  },
+  "guides": {
+   "v": "partial",
+   "note": "Gridding",
+   "src": [
+    1
+   ]
+  },
+  "selection": {
+   "v": "partial",
+   "note": "Move, copy, shrink, and expand a rectangle",
+   "src": [
+    1
+   ]
+  },
+  "animation": {
+   "v": "yes",
+   "note": "Color table animation; full animation frame by frame onto a video disk",
+   "src": [
+    1
+   ]
+  },
+  "blendmodes": {
+   "v": "unknown"
+  },
+  "layermasks": {
+   "v": "unknown"
+  },
+  "symmetry": {
+   "v": "unknown"
+  },
+  "text": {
+   "v": "yes",
+   "src": [
+    2
+   ]
+  },
+  "photos": {
+   "v": "partial",
+   "note": "Captured frames from video",
+   "src": [
+    3
+   ]
+  },
+  "filters": {
+   "v": "unknown"
+  },
+  "undo": {
+   "v": "unknown"
+  },
+  "timelapse": {
+   "v": "unknown"
+  },
+  "replay": {
+   "v": "unknown"
+  },
+  "deterministic": {
+   "v": "unknown"
+  },
+  "editablestrokes": {
+   "v": "unknown"
+  },
+  "psd": {
+   "v": "no"
+  },
+  "agentapi": {
+   "v": "unknown"
+  },
+  "plugins": {
+   "v": "unknown"
+  },
+  "cloudsync": {
+   "v": "no"
+  },
+  "multiplayer": {
+   "v": "no"
+  },
+  "gallery": {
+   "v": "no"
+  },
+  "chat": {
+   "v": "unknown"
+  },
+  "contests": {
+   "v": "unknown"
+  },
+  "game": {
+   "v": "unknown"
+  },
+  "boardpost": {
+   "v": "no"
+  },
+  "tones": {
+   "v": "unknown"
+  },
+  "masks": {
+   "v": "unknown"
+  }
+ },
+ "year": 1973,
+ "yearNote": "first picture, April 1973",
+ "ended": 1979,
+ "endedNote": "the years Richard Shoup gives for the system are 1973 to 1979",
+ "era": "studio",
+ "oekaki": false,
+ "origin": "United States",
+ "parents": [],
+ "story": "Richard Shoup began the project at Xerox PARC in 1972, designed most of the hardware, built it with help from others in the lab, and got a first picture on screen in early April 1973.[^1] Alvy Ray Smith, Bob Flegal, and Patrick Baudelaire also wrote parts of it.[^1,2] Damon Rarey used it for the PBS series Over Easy in the late 1970s, and for live NASA graphics of the Pioneer missions to Venus in 1978 and Saturn in 1979.[^1] Shoup and Rarey left Xerox in late 1979 to found Aurora Systems, and the machine is now in the Computer History Museum.[^1,3]",
+ "cites": {
+  "origin": [
+   1
+  ],
+  "year": [
+   1,
+   2,
+   4
+  ],
+  "ended": [
+   2,
+   1
+  ],
+  "maker": [
+   1,
+   2
+  ],
+  "platforms": [
+   1
+  ],
+  "price": [
+   1
+  ],
+  "tech": [
+   1
+  ],
+  "summary": [
+   1,
+   5
+  ],
+  "strengths": [
+   1
+  ],
+  "traction": [
+   1
+  ]
+ },
+ "orgs": [
+  "Xerox"
+ ],
+ "byKind": "company",
+ "shot": {
+  "file": "screens/superpaint.webp",
+  "w": 640,
+  "h": 480,
+  "alt": "SuperPaint's menu screen with hue, saturation, and brightness sliders, a grid of tool icons, and a row of paint colors.",
+  "by": "Richard Shoup, from his SuperPaint page, via the Internet Archive",
+  "url": "https://web.archive.org/web/20020110013554/http://www.rgshoup.com/prof/SuperPaint/",
+  "site": "web.archive.org",
+  "how": "archive",
+  "version": "SuperPaint system, 1973-1979",
+  "read": "2026-12-23"
+ },
+ "tags": {
+  "platforms": [
+   "Other"
+  ],
+  "cost": "unknown",
+  "open": "no",
+  "draw": true,
+  "ai": "no",
+  "systems": [
+   "Lab computer"
+  ]
+ },
+ "icon": {
+  "file": "icons/superpaint.webp",
+  "url": "https://web.archive.org/web/20020110013554/http://www.rgshoup.com/prof/SuperPaint/",
+  "title": "SuperPaint menu screen",
+  "by": "Richard Shoup",
+  "site": "web.archive.org",
+  "read": "2026-12-23",
+  "note": "The S of the title on its own menu screen"
+ },
+ "signals": {
+  "wiki": 3126,
+  "day": "2026-12-23"
+ }
+}

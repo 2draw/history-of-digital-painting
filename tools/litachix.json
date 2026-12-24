@@ -1,0 +1,437 @@
+{
+ "id": "litachix",
+ "name": "litaChix",
+ "maker": "satopian (さとぴあ)",
+ "kind": "open-source project",
+ "status": "released",
+ "url": "https://github.com/satopian/ChickenPaint_Be",
+ "platforms": "Web; bundled with the Petit Note board script",
+ "price": "Free",
+ "tech": "JavaScript fork of ChickenPaint",
+ "summary": "A modified ChickenPaint for Japanese oekaki boards, with updated interface code, Japanese text and new touch controls.",
+ "strengths": "Keeps a full layered painter working on current phones, tablets and pen displays.",
+ "traction": "unknown",
+ "lastChecked": "2026-12-23",
+ "sources": [
+  {
+   "url": "https://github.com/satopian/ChickenPaint_Be",
+   "title": "ChickenPaint_Be",
+   "by": "satopian",
+   "site": "GitHub",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://note.com/satopian/n/ne3958c47464d",
+   "title": "ChickenPaintを改良したlitaChix(リタチックス)の新機能",
+   "by": "さとぴあ (satopian)",
+   "site": "note",
+   "date": "2024-01-26",
+   "read": "2026-12-23",
+   "titleEn": "New features in litaChix, an improved ChickenPaint"
+  },
+  {
+   "url": "https://note.com/satopian/n/n45a6309b1918",
+   "title": "｢お絵描き掲示板の歴史と今｣に資料を提供しました",
+   "by": "さとぴあ (satopian)",
+   "site": "note",
+   "date": "2022-10-30",
+   "read": "2026-12-23",
+   "titleEn": "I provided material for “Oekaki boards, past and present”"
+  },
+  {
+   "url": "https://note.com/satopian/n/n3c91b1b1dda6",
+   "title": "表示の左右反転!お絵かき掲示板のペイントツールlitaChix(リタチックス)の大進化",
+   "by": "さとぴあ (satopian)",
+   "site": "note",
+   "date": "2025-08-29",
+   "read": "2026-12-23",
+   "titleEn": "Flip the view horizontally! A big step forward for litaChix, the oekaki board paint tool"
+  },
+  {
+   "url": "https://github.com/satopian/ChickenPaint_Be/commit/583d3b816ce9fdb2bf409a77d442907688e4fef9",
+   "title": "最初のコミット。",
+   "by": "satopian",
+   "site": "GitHub (satopian/ChickenPaint_Be)",
+   "date": "2023-12-30",
+   "read": "2026-12-23",
+   "titleEn": "First commit."
+  },
+  {
+   "url": "https://note.com/satopian/n/n18590c3fbef1",
+   "title": "お絵かき掲示板のペイントツールlitaChix(リタチックス)の進化",
+   "by": "さとぴあ (satopian)",
+   "site": "note",
+   "date": "2025-01-17",
+   "read": "2026-12-23",
+   "titleEn": "The evolution of litaChix, the oekaki board paint tool"
+  },
+  {
+   "url": "https://github.com/thenickdude/chickenpaint",
+   "title": "chickenpaint",
+   "by": "thenickdude",
+   "site": "GitHub",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://github.com/satopian/ChickenPaint_Be/commits",
+   "title": "satopian/ChickenPaint_Be commits",
+   "by": "satopian",
+   "site": "GitHub",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://github.com/satopian/ChickenPaint_Be/blob/master/js/gui/CPBrushPalette.js",
+   "title": "ChickenPaint_Be/js/gui/CPBrushPalette.js",
+   "by": "satopian",
+   "site": "GitHub",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://github.com/satopian/ChickenPaint_Be/blob/master/js/gui/CPMainMenu.js",
+   "title": "ChickenPaint_Be/js/gui/CPMainMenu.js",
+   "by": "satopian",
+   "site": "GitHub",
+   "read": "2026-12-23"
+  }
+ ],
+ "features": {
+  "browser": {
+   "v": "yes",
+   "src": [
+    1
+   ]
+  },
+  "ipad": {
+   "v": "yes",
+   "src": [
+    1,
+    4
+   ]
+  },
+  "iphone": {
+   "v": "yes",
+   "note": "In the browser; phones and pinch zoom supported",
+   "src": [
+    1,
+    4
+   ]
+  },
+  "android": {
+   "v": "yes",
+   "note": "In the browser; phones and pinch zoom supported",
+   "src": [
+    1,
+    4
+   ]
+  },
+  "desktop": {
+   "v": "no"
+  },
+  "offline": {
+   "v": "unknown"
+  },
+  "gpu": {
+   "v": "no"
+  },
+  "free": {
+   "v": "yes",
+   "src": [
+    1
+   ]
+  },
+  "once": {
+   "v": "no"
+  },
+  "subscription": {
+   "v": "no"
+  },
+  "opensource": {
+   "v": "yes",
+   "note": "GPL-3.0",
+   "src": [
+    1
+   ]
+  },
+  "noaitraining": {
+   "v": "unknown"
+  },
+  "aifeatures": {
+   "v": "no"
+  },
+  "noaccount": {
+   "v": "yes",
+   "note": "Demo page; boards may ask for an account",
+   "src": [
+    5
+   ]
+  },
+  "pigment": {
+   "v": "no"
+  },
+  "wetblend": {
+   "v": "no"
+  },
+  "watercolor": {
+   "v": "no"
+  },
+  "impasto": {
+   "v": "no"
+  },
+  "drying": {
+   "v": "no"
+  },
+  "ground": {
+   "v": "yes",
+   "note": "noise textures for paper feel",
+   "src": [
+    6
+   ]
+  },
+  "palette": {
+   "v": "no"
+  },
+  "knife": {
+   "v": "no"
+  },
+  "pressure": {
+   "v": "yes",
+   "src": [
+    7
+   ]
+  },
+  "tilt": {
+   "v": "no"
+  },
+  "bristles": {
+   "v": "no"
+  },
+  "brusheditor": {
+   "v": "partial"
+  },
+  "brushimport": {
+   "v": "no"
+  },
+  "smudge": {
+   "v": "yes",
+   "src": [
+    1
+   ]
+  },
+  "smoothing": {
+   "v": "yes",
+   "src": [
+    9
+   ]
+  },
+  "layers": {
+   "v": "yes",
+   "src": [
+    1,
+    7
+   ]
+  },
+  "infinite": {
+   "v": "no"
+  },
+  "vector": {
+   "v": "no"
+  },
+  "guides": {
+   "v": "partial"
+  },
+  "selection": {
+   "v": "yes",
+   "src": [
+    1
+   ]
+  },
+  "animation": {
+   "v": "no"
+  },
+  "blendmodes": {
+   "v": "yes",
+   "src": [
+    5
+   ]
+  },
+  "layermasks": {
+   "v": "yes",
+   "note": "Masks and clipping",
+   "src": [
+    5
+   ]
+  },
+  "symmetry": {
+   "v": "no",
+   "note": "Can mirror the view, not the strokes"
+  },
+  "text": {
+   "v": "no"
+  },
+  "photos": {
+   "v": "unknown"
+  },
+  "filters": {
+   "v": "yes",
+   "note": "Blur, mosaic, halftone, and more",
+   "src": [
+    10
+   ]
+  },
+  "undo": {
+   "v": "partial"
+  },
+  "timelapse": {
+   "v": "unknown"
+  },
+  "replay": {
+   "v": "unknown"
+  },
+  "deterministic": {
+   "v": "no"
+  },
+  "editablestrokes": {
+   "v": "no"
+  },
+  "psd": {
+   "v": "no"
+  },
+  "agentapi": {
+   "v": "no"
+  },
+  "plugins": {
+   "v": "no"
+  },
+  "cloudsync": {
+   "v": "no"
+  },
+  "multiplayer": {
+   "v": "no"
+  },
+  "gallery": {
+   "v": "no"
+  },
+  "chat": {
+   "v": "unknown"
+  },
+  "contests": {
+   "v": "unknown"
+  },
+  "game": {
+   "v": "unknown"
+  },
+  "boardpost": {
+   "v": "yes",
+   "src": [
+    1
+   ]
+  },
+  "tones": {
+   "v": "yes",
+   "note": "screentone textures",
+   "src": [
+    1
+   ]
+  },
+  "masks": {
+   "v": "no"
+  }
+ },
+ "year": 2023,
+ "yearNote": "repository created December 30, 2023; announced January 2024",
+ "ended": null,
+ "era": "browser",
+ "oekaki": true,
+ "origin": null,
+ "parents": [
+  {
+   "id": "chickenpaint",
+   "rel": "fork of"
+  }
+ ],
+ "story": "satopian, a developer of oekaki board scripts, forked ChickenPaint to move it off the unsupported Bootstrap 4.[^1,2,3] The repository is still named ChickenPaint_Be, but the tool was renamed litaChix.[^1] Updates in 2025 added pinch zoom and a mirrored view.[^4]",
+ "cites": {
+  "year": [
+   5,
+   2
+  ],
+  "maker": [
+   1
+  ],
+  "platforms": [
+   1
+  ],
+  "price": [
+   1
+  ],
+  "tech": [
+   1
+  ],
+  "strengths": [
+   1,
+   4
+  ],
+  "summary": [
+   1,
+   2
+  ],
+  "parents": [
+   [
+    1
+   ]
+  ]
+ },
+ "signals": {
+  "stars": 8,
+  "day": "2026-12-23"
+ },
+ "lastRelease": {
+  "date": "2026-12-21",
+  "what": "last change to its code",
+  "src": [
+   8
+  ]
+ },
+ "orgs": [
+  "satopian"
+ ],
+ "byKind": "people",
+ "shot": {
+  "file": "screens/litachix.webp",
+  "w": 1280,
+  "h": 800,
+  "alt": "litaChix in a browser: a simple house, tree, and sun on the canvas, with tools, color, brush options, and layers.",
+  "url": "https://paintbbs.sakura.ne.jp/localPaintBBS/chickenpaint/",
+  "site": "paintbbs.sakura.ne.jp",
+  "how": "captured",
+  "license": "GPL (repository)",
+  "version": "December 23, 2026",
+  "read": "2026-12-23"
+ },
+ "tags": {
+  "platforms": [
+   "Web"
+  ],
+  "cost": "free",
+  "open": "yes",
+  "license": "GPL-3.0",
+  "draw": true,
+  "ai": "unknown"
+ },
+ "try": [
+  {
+   "url": "https://paintbbs.sakura.ne.jp/localPaintBBS/chickenpaint/",
+   "label": "Paint in the browser",
+   "kind": "browser",
+   "price": "free",
+   "checked": "2026-12-23"
+  },
+  {
+   "url": "https://github.com/satopian/ChickenPaint_Be",
+   "label": "Source code",
+   "kind": "source",
+   "price": "free",
+   "checked": "2026-12-23"
+  }
+ ]
+}

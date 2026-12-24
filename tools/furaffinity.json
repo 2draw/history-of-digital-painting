@@ -1,0 +1,372 @@
+{
+ "id": "furaffinity",
+ "name": "Fur Affinity",
+ "kind": "art site",
+ "era": "share",
+ "maker": "Alkora",
+ "orgs": [
+  "Ferrox Art",
+  "IMVU",
+  "Frost Dragon Art"
+ ],
+ "byKind": "company",
+ "url": "https://www.furaffinity.net/",
+ "status": "released",
+ "year": 2005,
+ "yearNote": "its address was registered on January 15, 2005; Wikipedia says it relaunched on December 10, 2005, but gives no source",
+ "ended": null,
+ "summary": "An online gallery for furry art, where members post drawings of animal characters along with stories, photographs, and audio.",
+ "story": "Fur Affinity was online by 2005 as a furry art community;[^1] Wikipedia credits a user called Alkora with starting it.[^2] Sean Piché, known as Dragoneer, ran it from 2007.[^2] The virtual world company IMVU bought it in 2015,[^9] and members worried about the security of their content.[^3] Dragoneer took it independent again in 2021.[^4] In September 2022, it banned AI-generated art, saying its goal was to support artists.[^5,6] Dragoneer died in August 2024,[^7] and the site carries on under a new owner.[^2]",
+ "reach": [
+  {
+   "n": 20000000,
+   "unit": "active",
+   "year": 2024,
+   "text": "an estimated 20 million visitors a month, per The Express Tribune",
+   "src": [
+    7
+   ]
+  }
+ ],
+ "versions": [
+  {
+   "year": 2015,
+   "name": "IMVU",
+   "what": "IMVU's purchase, made in January, was announced on March 19 and set off a backlash among members.",
+   "src": [
+    9,
+    3
+   ]
+  },
+  {
+   "year": 2021,
+   "name": "Independent again",
+   "what": "Dragoneer became sole owner through Frost Dragon Art, and the site began adding the Ruffle emulator to keep 15 years of Flash work playable.",
+   "src": [
+    4
+   ]
+  },
+  {
+   "year": 2022,
+   "name": "AI ban",
+   "what": "AI-generated submissions were added to the work the site does not accept.",
+   "src": [
+    5,
+    6
+   ]
+  },
+  {
+   "year": 2024,
+   "name": "Domain hijack",
+   "what": "Attackers took over the site's web address on August 20 and sent visitors to scam pages. The site said user data was safe.",
+   "src": [
+    8
+   ]
+  }
+ ],
+ "parents": [],
+ "features": {
+  "browser": {
+   "v": "unknown"
+  },
+  "ipad": {
+   "v": "unknown"
+  },
+  "iphone": {
+   "v": "unknown"
+  },
+  "android": {
+   "v": "unknown"
+  },
+  "desktop": {
+   "v": "unknown"
+  },
+  "offline": {
+   "v": "unknown"
+  },
+  "gpu": {
+   "v": "unknown"
+  },
+  "free": {
+   "v": "unknown"
+  },
+  "once": {
+   "v": "unknown"
+  },
+  "subscription": {
+   "v": "unknown"
+  },
+  "opensource": {
+   "v": "unknown"
+  },
+  "noaitraining": {
+   "v": "unknown"
+  },
+  "aifeatures": {
+   "v": "unknown"
+  },
+  "noaccount": {
+   "v": "unknown"
+  },
+  "pigment": {
+   "v": "unknown"
+  },
+  "wetblend": {
+   "v": "unknown"
+  },
+  "watercolor": {
+   "v": "unknown"
+  },
+  "impasto": {
+   "v": "unknown"
+  },
+  "drying": {
+   "v": "unknown"
+  },
+  "ground": {
+   "v": "unknown"
+  },
+  "palette": {
+   "v": "unknown"
+  },
+  "knife": {
+   "v": "unknown"
+  },
+  "pressure": {
+   "v": "unknown"
+  },
+  "tilt": {
+   "v": "unknown"
+  },
+  "bristles": {
+   "v": "unknown"
+  },
+  "brusheditor": {
+   "v": "unknown"
+  },
+  "brushimport": {
+   "v": "unknown"
+  },
+  "smudge": {
+   "v": "unknown"
+  },
+  "smoothing": {
+   "v": "unknown"
+  },
+  "layers": {
+   "v": "unknown"
+  },
+  "infinite": {
+   "v": "unknown"
+  },
+  "vector": {
+   "v": "unknown"
+  },
+  "guides": {
+   "v": "unknown"
+  },
+  "selection": {
+   "v": "unknown"
+  },
+  "animation": {
+   "v": "unknown"
+  },
+  "blendmodes": {
+   "v": "unknown"
+  },
+  "layermasks": {
+   "v": "unknown"
+  },
+  "symmetry": {
+   "v": "unknown"
+  },
+  "text": {
+   "v": "unknown"
+  },
+  "photos": {
+   "v": "unknown"
+  },
+  "filters": {
+   "v": "unknown"
+  },
+  "undo": {
+   "v": "unknown"
+  },
+  "timelapse": {
+   "v": "unknown"
+  },
+  "replay": {
+   "v": "unknown"
+  },
+  "deterministic": {
+   "v": "unknown"
+  },
+  "editablestrokes": {
+   "v": "unknown"
+  },
+  "psd": {
+   "v": "unknown"
+  },
+  "agentapi": {
+   "v": "unknown"
+  },
+  "plugins": {
+   "v": "unknown"
+  },
+  "cloudsync": {
+   "v": "unknown"
+  },
+  "multiplayer": {
+   "v": "unknown"
+  },
+  "gallery": {
+   "v": "unknown"
+  },
+  "chat": {
+   "v": "unknown"
+  },
+  "contests": {
+   "v": "unknown"
+  },
+  "game": {
+   "v": "unknown"
+  },
+  "boardpost": {
+   "v": "unknown"
+  },
+  "tones": {
+   "v": "unknown"
+  },
+  "masks": {
+   "v": "unknown"
+  }
+ },
+ "sources": [
+  {
+   "read": "2026-12-23",
+   "title": "Fur Affinity [dot] net (Index)",
+   "by": "Fur Affinity",
+   "site": "furaffinity.net",
+   "date": "2005-12-30",
+   "url": "https://web.archive.org/web/20051230171742/http://www.furaffinity.net/"
+  },
+  {
+   "read": "2026-12-23",
+   "title": "Fur Affinity",
+   "by": "Wikipedia contributors",
+   "site": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Fur_Affinity"
+  },
+  {
+   "read": "2026-12-23",
+   "title": "Oddities Involved with IMVU's Purchase of FurAffinity",
+   "by": "David Piner",
+   "site": "Ten Ton Hammer",
+   "date": "2015-03-21",
+   "url": "https://www.tentonhammer.com/columns/oddities-involved-with-imvu-s-purchase-of-furaffinity"
+  },
+  {
+   "read": "2026-12-23",
+   "title": "Feb 1, 2021 - New Ownership, Updated Logo, & More",
+   "by": "Fender",
+   "site": "Fur Affinity",
+   "date": "2021-02-01",
+   "url": "https://www.furaffinity.net/journal/9761295/"
+  },
+  {
+   "read": "2026-12-23",
+   "title": "Online Art Communities Begin Banning AI-Generated Images",
+   "by": "Andy Baio",
+   "site": "Waxy.org",
+   "date": "2022-09-09",
+   "url": "https://waxy.org/2022/09/online-art-communities-begin-banning-ai-generated-images/"
+  },
+  {
+   "read": "2026-12-23",
+   "title": "Furry Fandom Site Bans All AI Art",
+   "by": "Samantha Cole",
+   "site": "Vice",
+   "date": "2022-09-13",
+   "url": "https://www.vice.com/en/article/furry-fandom-site-fur-affinity-banned-ai-art"
+  },
+  {
+   "read": "2026-12-23",
+   "title": "Death of Fur Affinity founder Dragoneer ignites US healthcare debate",
+   "site": "The Express Tribune",
+   "date": "2024-08-07",
+   "url": "https://tribune.com.pk/story/2486294/death-of-fur-affinity-founder-dragoneer-ignites-us-healthcare-debate"
+  },
+  {
+   "read": "2026-12-23",
+   "title": "Fur Affinity Website Hacked in DNS Hijacking Attack",
+   "by": "Waqas",
+   "site": "Hackread",
+   "date": "2024-08-22",
+   "url": "https://hackread.com/fur-affinity-website-hacked-dns-hijacking-attack/"
+  },
+  {
+   "read": "2026-12-23",
+   "title": "Mar 19, 2015 - FA Joins the IMVU Family [UPDATE 2]",
+   "by": "Fender",
+   "site": "Fur Affinity",
+   "date": "2015-03-19",
+   "url": "https://www.furaffinity.net/journal/6588324/"
+  },
+  {
+   "url": "https://rdap.verisign.com/net/v1/domain/furaffinity.net",
+   "title": "Domain record: furaffinity.net, registered January 15, 2005",
+   "by": "Verisign",
+   "site": "rdap.verisign.com",
+   "read": "2026-12-23"
+  }
+ ],
+ "cites": {
+  "year": [
+   1,
+   2,
+   10
+  ],
+  "maker": [
+   2
+  ],
+  "summary": [
+   1,
+   2
+  ],
+  "parents": []
+ },
+ "lastChecked": "2026-12-23",
+ "icon": {
+  "file": "icons/furaffinity.webp",
+  "url": "https://www.furaffinity.net/themes/beta/img/favicon.ico",
+  "title": "Site icon",
+  "site": "furaffinity.net",
+  "read": "2026-12-23",
+  "note": "From its site"
+ },
+ "signals": {
+  "hn": 5,
+  "wiki": 63197,
+  "day": "2026-12-23"
+ },
+ "shot": {
+  "file": "screens/furaffinity.webp",
+  "w": 1200,
+  "h": 364,
+  "alt": "Fur Affinity front page: a winter banner of cartoon animals around a toy train.",
+  "url": "https://www.furaffinity.net/",
+  "site": "furaffinity.net",
+  "how": "captured",
+  "version": "its front page in December 2026, banner by Himmis",
+  "read": "2026-12-23"
+ },
+ "try": [
+  {
+   "url": "https://www.furaffinity.net/",
+   "label": "The site itself",
+   "kind": "browser",
+   "price": "unknown",
+   "checked": "2026-12-23"
+  }
+ ]
+}

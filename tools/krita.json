@@ -1,0 +1,826 @@
+{
+ "id": "krita",
+ "name": "Krita",
+ "maker": "KDE / Krita Foundation",
+ "kind": "open-source project",
+ "status": "released",
+ "url": "https://krita.org",
+ "platforms": "Windows, macOS, Linux, Android and ChromeOS tablets (limited)",
+ "price": "Free; optional paid builds on app stores and Steam to support development",
+ "tech": "C++/Qt, OpenGL; Python scripting",
+ "summary": "Free open-source painting and animation app for illustrators, concept artists, and comic makers.",
+ "strengths": "Full-featured, free, and highly scriptable.",
+ "traction": "Unknown",
+ "sources": [
+  {
+   "url": "https://krita.org/en/about/history/",
+   "title": "History",
+   "by": "KDE",
+   "site": "Krita",
+   "date": "2026-02-23",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Krita",
+   "title": "Krita",
+   "by": "Wikipedia contributors",
+   "site": "Wikipedia",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://dot.kde.org/2005/06/22/koffice-14-released/",
+   "title": "KOffice 1.4 Released",
+   "site": "KDE.News",
+   "date": "2005-06-22",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://krita.org/en/",
+   "title": "Krita | Digital Painting. Creative Freedom.",
+   "by": "KDE",
+   "site": "Krita",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://krita.org/en/features/",
+   "title": "Features",
+   "by": "KDE",
+   "site": "Krita",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://docs.krita.org/en/reference_manual/brushes/brush_settings/tablet_sensors.html",
+   "title": "Tablet Sensors",
+   "by": "KDE",
+   "site": "Krita Manual",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://docs.krita.org/en/reference_manual/brushes/brush_engines.html",
+   "title": "Brush Engines",
+   "by": "KDE",
+   "site": "Krita Manual",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://docs.krita.org/en/reference_manual/resource_management/resource_brushtips.html",
+   "title": "Brush Tips",
+   "by": "KDE",
+   "site": "Krita Manual",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://docs.krita.org/en/reference_manual/dockers/recorder_docker.html",
+   "title": "Recorder Docker",
+   "by": "KDE",
+   "site": "Krita Manual",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://docs.krita.org/en/reference_manual/filters/artistic.html",
+   "title": "Artistic",
+   "by": "KDE",
+   "site": "Krita Manual",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://docs.krita.org/en/reference_manual/layers_and_masks/fill_layer_generators/screentone.html",
+   "title": "Screentone",
+   "by": "KDE",
+   "site": "Krita Manual",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://krita-artists.org/t/change-in-policy-for-topics-related-to-generative-ai-tools-on-krita-artists/75230",
+   "title": "Change in policy for topics related to generative AI tools on Krita-artists",
+   "by": "raghukamath",
+   "site": "Krita Artists",
+   "date": "2023-10-02",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://krita-artists.org/t/plugins-and-tools-with-integrated-ai-ai-dependencies-or-vibed-ai-generated-code-are-no-longer-tolerated-on-the-forum/179552",
+   "title": "Plugins and Tools with integrated AI, AI dependencies or vibed (AI generated) code are no longer tolerated on the forum",
+   "site": "Krita Artists",
+   "read": "2026-12-23"
+  },
+  {
+   "read": "2026-12-23",
+   "url": "https://web.archive.org/web/20050622232503/http://www.koffice.org/releases/1.4-release.php",
+   "site": "koffice.org",
+   "title": "KOffice 1.4 Release Notes",
+   "by": "The KOffice Project"
+  },
+  {
+   "url": "https://github.com/KDE/krita/commits",
+   "title": "KDE/krita commits",
+   "by": "KDE",
+   "site": "GitHub",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://krita-artists.org/t/krita-usage-statistics/29184",
+   "title": "Krita usage statistics",
+   "by": "halla",
+   "site": "Krita Artists",
+   "date": "2021-09-17",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://krita.org/en/posts/2022/krita-in-2021-and-2022/",
+   "title": "Krita in 2021 and 2022",
+   "site": "Krita",
+   "date": "2022-01-05",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://krita.org/en/posts/2020/krita-in-2019-and-2020/",
+   "title": "Krita in 2019 and 2020",
+   "site": "Krita",
+   "date": "2020-01-14",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://flathub.org/api/v2/stats/org.kde.krita",
+   "title": "Krita install statistics",
+   "site": "Flathub",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://krita.org/en/release-notes/krita-5-0-release-notes/",
+   "title": "Krita 5.0 Release Notes",
+   "by": "Krita",
+   "site": "Krita",
+   "read": "2026-12-23"
+  },
+  {
+   "title": "Release History - Krita",
+   "url": "https://krita.org/en/release-history/"
+  },
+  {
+   "url": "https://play.google.com/store/apps/details?id=org.krita",
+   "title": "Krita",
+   "site": "Google Play",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://docs.krita.org/en/reference_manual/layers_and_masks/transparency_masks.html",
+   "title": "Transparency Masks",
+   "by": "Krita Foundation",
+   "site": "Krita Manual",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://docs.krita.org/en/reference_manual/tools/multibrush.html",
+   "title": "Multibrush Tool",
+   "by": "Krita Foundation",
+   "site": "Krita Manual",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://krita.org/en/posts/2025/monthly-update-31/",
+   "title": "Krita Monthly Update - Edition 31",
+   "by": "Krita",
+   "site": "Krita",
+   "read": "2026-12-23"
+  }
+ ],
+ "lastChecked": "2026-12-23",
+ "features": {
+  "browser": {
+   "v": "no",
+   "src": [
+    2
+   ]
+  },
+  "ipad": {
+   "v": "no",
+   "src": [
+    2
+   ]
+  },
+  "iphone": {
+   "v": "no",
+   "note": "No iPhone version",
+   "src": [
+    2
+   ]
+  },
+  "android": {
+   "v": "partial",
+   "note": "Made for tablets and Chromebooks; limited on phones",
+   "src": [
+    22
+   ]
+  },
+  "desktop": {
+   "v": "yes",
+   "src": [
+    2
+   ]
+  },
+  "offline": {
+   "v": "yes"
+  },
+  "gpu": {
+   "v": "yes",
+   "note": "OpenGL canvas",
+   "src": [
+    2,
+    5
+   ]
+  },
+  "free": {
+   "v": "yes",
+   "src": [
+    4,
+    5
+   ]
+  },
+  "once": {
+   "v": "partial",
+   "note": "Optional paid store builds",
+   "src": [
+    2
+   ]
+  },
+  "subscription": {
+   "v": "no",
+   "src": [
+    5
+   ]
+  },
+  "opensource": {
+   "v": "yes",
+   "note": "GPL v3",
+   "src": [
+    4,
+    2
+   ]
+  },
+  "noaitraining": {
+   "v": "partial",
+   "note": "No built-in AI; Krita Foundation has said it opposes generative AI",
+   "src": [
+    12,
+    13
+   ]
+  },
+  "aifeatures": {
+   "v": "no",
+   "note": "Third-party AI plugins exist",
+   "src": [
+    13
+   ]
+  },
+  "noaccount": {
+   "v": "yes"
+  },
+  "pigment": {
+   "v": "no"
+  },
+  "wetblend": {
+   "v": "yes",
+   "note": "Color Smudge engine",
+   "src": [
+    5,
+    7
+   ]
+  },
+  "watercolor": {
+   "v": "partial",
+   "note": "Brush presets, not a fluid simulation"
+  },
+  "impasto": {
+   "v": "partial",
+   "note": "Bumpmap brushes"
+  },
+  "drying": {
+   "v": "no"
+  },
+  "ground": {
+   "v": "yes",
+   "note": "Brush textures",
+   "src": [
+    2
+   ]
+  },
+  "palette": {
+   "v": "partial",
+   "note": "Mixer brushes and docker, no separate surface"
+  },
+  "knife": {
+   "v": "partial"
+  },
+  "pressure": {
+   "v": "yes",
+   "src": [
+    6
+   ]
+  },
+  "tilt": {
+   "v": "yes",
+   "src": [
+    6
+   ]
+  },
+  "bristles": {
+   "v": "yes",
+   "note": "Bristle brush engine",
+   "src": [
+    7
+   ]
+  },
+  "brusheditor": {
+   "v": "yes",
+   "src": [
+    5,
+    2
+   ]
+  },
+  "brushimport": {
+   "v": "yes",
+   "note": "Brush textures from ABR files",
+   "src": [
+    8
+   ]
+  },
+  "smudge": {
+   "v": "yes",
+   "src": [
+    5
+   ]
+  },
+  "smoothing": {
+   "v": "yes",
+   "src": [
+    5
+   ]
+  },
+  "layers": {
+   "v": "yes",
+   "src": [
+    5,
+    2
+   ]
+  },
+  "infinite": {
+   "v": "partial",
+   "note": "Large canvases; Wrap-around mode",
+   "src": [
+    5
+   ]
+  },
+  "vector": {
+   "v": "yes",
+   "note": "Vector layers",
+   "src": [
+    5,
+    2
+   ]
+  },
+  "guides": {
+   "v": "yes",
+   "note": "Assistants, symmetry, perspective",
+   "src": [
+    5,
+    2
+   ]
+  },
+  "selection": {
+   "v": "yes",
+   "src": [
+    5
+   ]
+  },
+  "animation": {
+   "v": "yes",
+   "src": [
+    5,
+    2
+   ]
+  },
+  "blendmodes": {
+   "v": "yes",
+   "src": [
+    20
+   ]
+  },
+  "layermasks": {
+   "v": "yes",
+   "src": [
+    23
+   ]
+  },
+  "symmetry": {
+   "v": "yes",
+   "src": [
+    24
+   ]
+  },
+  "text": {
+   "v": "yes",
+   "src": [
+    5
+   ]
+  },
+  "photos": {
+   "v": "yes",
+   "src": [
+    20
+   ]
+  },
+  "filters": {
+   "v": "yes",
+   "src": [
+    10
+   ]
+  },
+  "undo": {
+   "v": "yes"
+  },
+  "timelapse": {
+   "v": "yes",
+   "note": "Recorder docker plus FFmpeg export",
+   "src": [
+    9
+   ]
+  },
+  "replay": {
+   "v": "no"
+  },
+  "deterministic": {
+   "v": "no"
+  },
+  "editablestrokes": {
+   "v": "partial",
+   "note": "Vector layers only"
+  },
+  "psd": {
+   "v": "yes",
+   "src": [
+    5,
+    2
+   ]
+  },
+  "agentapi": {
+   "v": "yes",
+   "note": "Python scripting API",
+   "src": [
+    5
+   ]
+  },
+  "plugins": {
+   "v": "yes",
+   "note": "Python plugins",
+   "src": [
+    5,
+    4
+   ]
+  },
+  "cloudsync": {
+   "v": "no"
+  },
+  "multiplayer": {
+   "v": "no"
+  },
+  "gallery": {
+   "v": "no"
+  },
+  "chat": {
+   "v": "unknown"
+  },
+  "contests": {
+   "v": "yes",
+   "note": "Monthly challenge on its forum",
+   "src": [
+    25
+   ]
+  },
+  "game": {
+   "v": "unknown"
+  },
+  "boardpost": {
+   "v": "no"
+  },
+  "tones": {
+   "v": "yes",
+   "note": "Screentone generator and Halftone filter",
+   "src": [
+    11,
+    10
+   ]
+  },
+  "masks": {
+   "v": "partial",
+   "note": "Color selection and masks",
+   "src": [
+    2,
+    5
+   ]
+  }
+ },
+ "year": 2005,
+ "yearNote": "with KOffice 1.4, June 2005; Krita’s own history page says 2004. The project began in 1999",
+ "era": "studio",
+ "oekaki": false,
+ "parents": [
+  {
+   "id": "gimp",
+   "rel": "inspired by",
+   "text": "KDE’s own image editor followed a 1998 demo that rebuilt GIMP’s interface"
+  },
+  {
+   "id": "photoshop",
+   "rel": "inspired by",
+   "text": "from 2004 to 2009 it aimed to be an editor in Photoshop’s style"
+  },
+  {
+   "id": "painter",
+   "rel": "inspired by",
+   "text": "in 2009 it changed course to become painting software like Corel Painter"
+  },
+  {
+   "id": "painttool-sai",
+   "rel": "inspired by",
+   "text": "in 2009 it changed course to become painting software like SAI"
+  }
+ ],
+ "story": "Krita grew out of KImageShop, an image editor project that KDE developers kicked off in 1999.[^1] It was renamed Krayon and then, in 2002, Krita.[^1,2] It shipped as a new application in KOffice 1.4 in June 2005.[^3,14] Since 2009 the project has focused on painting.[^1]",
+ "cites": {
+  "year": [
+   2,
+   3,
+   14
+  ],
+  "maker": [
+   2
+  ],
+  "platforms": [
+   2
+  ],
+  "price": [
+   2,
+   4
+  ],
+  "tech": [
+   2,
+   5
+  ],
+  "strengths": [
+   4,
+   5
+  ],
+  "summary": [
+   4,
+   5,
+   2
+  ],
+  "parents": [
+   [
+    1
+   ],
+   [
+    1
+   ],
+   [
+    2
+   ],
+   [
+    2
+   ]
+  ]
+ },
+ "icon": {
+  "file": "icons/krita.webp",
+  "url": "https://play.google.com/store/apps/details?id=org.krita",
+  "title": "App icon",
+  "by": "KDE",
+  "site": "Google Play",
+  "read": "2026-12-23",
+  "note": "From Google Play"
+ },
+ "signals": {
+  "wiki": 111520,
+  "hn": 162,
+  "stars": 11039,
+  "day": "2026-12-23"
+ },
+ "lastRelease": {
+  "date": "2026-12-23",
+  "what": "last change to its code",
+  "src": [
+   15
+  ]
+ },
+ "reach": [
+  {
+   "n": 3000000,
+   "unit": "active",
+   "year": 2021,
+   "text": "3 to 4 million Windows users a month, per its maintainer, from Microsoft figures",
+   "src": [
+    16
+   ]
+  },
+  {
+   "n": 5637579,
+   "unit": "downloads",
+   "year": 2021,
+   "text": "5,637,579 downloads in 2021 from its own download page, app stores not counted",
+   "src": [
+    17
+   ]
+  },
+  {
+   "n": 2346618,
+   "unit": "downloads",
+   "year": 2019,
+   "text": "2,346,618 unique downloads in 2019 from its own download page",
+   "src": [
+    18
+   ]
+  },
+  {
+   "n": 1851504,
+   "unit": "downloads",
+   "year": 2026,
+   "text": "1,851,504 installs on Linux from Flathub alone, by Flathub’s count",
+   "src": [
+    19
+   ]
+  }
+ ],
+ "versions": [
+  {
+   "year": 2006,
+   "name": "1.5",
+   "what": "color management, CMYK, watercolor simulation",
+   "src": [
+    21
+   ]
+  },
+  {
+   "year": 2010,
+   "name": "2.3",
+   "what": "first version meant for end users",
+   "src": [
+    21
+   ]
+  },
+  {
+   "year": 2012,
+   "name": "2.4",
+   "what": "first version ready for professional use",
+   "src": [
+    21
+   ]
+  },
+  {
+   "year": 2014,
+   "name": "2.8",
+   "what": "ready for Windows",
+   "src": [
+    21
+   ],
+   "shot": {
+    "file": "screens/krita-2_8-2014.webp",
+    "w": 1280,
+    "h": 809,
+    "alt": "Krita 2.8 painting a repeating pattern of yellow ducks, fish, and starfish in its wrap around mode, with color selector and brush presets on the right.",
+    "by": "The Krita team, krita.org",
+    "url": "https://web.archive.org/web/20140306043123/http://krita.org/",
+    "site": "krita.org",
+    "how": "press",
+    "version": "version 2.8 beta 2, 2014",
+    "read": "2026-12-23"
+   }
+  },
+  {
+   "year": 2016,
+   "name": "3.0",
+   "what": "animation, move to Qt 5",
+   "src": [
+    21
+   ],
+   "shot": {
+    "file": "screens/krita-3_0-2016.webp",
+    "w": 1280,
+    "h": 712,
+    "alt": "Krita 3.0 with a comic page template and a pixel art roof texture side by side, a menu of snapping choices, and grid and guide settings.",
+    "by": "Krita Foundation, krita.org",
+    "url": "https://web.archive.org/web/20170131112432/https://krita.org/en/krita-3-0-release-notes/",
+    "site": "krita.org",
+    "how": "press",
+    "version": "a test version of 3.0, March 2016",
+    "read": "2026-12-23"
+   }
+  },
+  {
+   "year": 2018,
+   "name": "4.0",
+   "what": "better vectors, text, and scripting",
+   "src": [
+    21
+   ],
+   "shot": {
+    "file": "screens/krita-4_0-2018.webp",
+    "w": 1280,
+    "h": 708,
+    "alt": "Krita 4.0 in its darker theme with a blue forest painting of a child and a dog beside a stone pillar, the Edit menu open, and brush presets, color wheel, and layers on the right.",
+    "by": "Krita Foundation, krita.org",
+    "url": "https://web.archive.org/web/20181217121212/https://krita.org/en/krita-4-0-release-notes/",
+    "site": "krita.org",
+    "how": "press",
+    "version": "version 4.0, 2018",
+    "read": "2026-12-23"
+   }
+  },
+  {
+   "year": 2021,
+   "name": "5.0",
+   "what": "new smudge brush, storyboards, recorder",
+   "src": [
+    21
+   ],
+   "shot": {
+    "file": "screens/krita-5_0-2021.webp",
+    "w": 1280,
+    "h": 666,
+    "alt": "Krita 5.0 with a painting of a squirrel character holding a green umbrella in a field of flowers, with color selector, layers, and brush presets on the right.",
+    "by": "Krita Foundation, krita.org; painting signed Tyson Tan",
+    "url": "https://web.archive.org/web/20230105222109/https://krita.org/en/krita-5-0-release-notes/",
+    "site": "krita.org",
+    "how": "press",
+    "version": "a test version of 5.0, August 2021",
+    "read": "2026-12-23"
+   }
+  },
+  {
+   "year": 2026,
+   "name": "6.0",
+   "what": "Qt 6, HDR on Linux",
+   "src": [
+    21
+   ]
+  }
+ ],
+ "orgs": [
+  "KDE"
+ ],
+ "byKind": "community",
+ "shot": {
+  "file": "screens/krita-1_6-2006.webp",
+  "w": 1280,
+  "h": 903,
+  "alt": "Krita 1.6 with a close-up photo of an orange dragonfly on a twig against blue, a toolbox on the left, and color wheel and layers on the right.",
+  "by": "The Krita Team, koffice.org; photograph by Balachandran Chandrasekharan",
+  "url": "https://web.archive.org/web/20070703041548/http://www.koffice.org/krita/",
+  "site": "koffice.org",
+  "how": "press",
+  "version": "version 1.6.2, 2006 or 2007",
+  "read": "2026-12-23"
+ },
+ "tags": {
+  "platforms": [
+   "Windows",
+   "Mac",
+   "Linux",
+   "Android"
+  ],
+  "cost": "free",
+  "open": "yes",
+  "license": "GPL v3",
+  "draw": true,
+  "ai": "no"
+ },
+ "try": [
+  {
+   "url": "https://play.google.com/store/apps/details?id=org.krita",
+   "label": "Google Play",
+   "kind": "store",
+   "platform": "Android",
+   "price": "free",
+   "checked": "2026-12-23"
+  },
+  {
+   "url": "https://store.steampowered.com/app/280680/Krita/",
+   "label": "Steam",
+   "kind": "store",
+   "platform": "Windows, Mac, Linux",
+   "price": "paid",
+   "checked": "2026-12-23"
+  },
+  {
+   "url": "https://krita.org/en/download/",
+   "label": "Free download",
+   "kind": "download",
+   "platform": "Windows, Mac, Linux",
+   "price": "free",
+   "checked": "2026-12-23"
+  }
+ ],
+ "approx": [
+  "year"
+ ]
+}

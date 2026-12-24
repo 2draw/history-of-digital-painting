@@ -1,0 +1,308 @@
+{
+ "id": "pictochat",
+ "name": "PictoChat",
+ "maker": "Nintendo",
+ "kind": "app",
+ "status": "abandoned",
+ "url": "https://en.wikipedia.org/wiki/PictoChat",
+ "platforms": "Nintendo DS, DS Lite, DSi",
+ "price": "Built in with the console",
+ "tech": "Local wireless",
+ "summary": "The drawing and text chat built into the Nintendo DS, for up to 16 people nearby.",
+ "strengths": "Already on every DS, with no setup or internet.",
+ "traction": "Shipped on Nintendo DS, DS Lite, and DSi consoles",
+ "lastChecked": "2026-12-23",
+ "sources": [
+  {
+   "url": "https://en.wikipedia.org/wiki/PictoChat",
+   "title": "PictoChat",
+   "by": "Wikipedia contributors",
+   "site": "Wikipedia",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://www.nintendoworldreport.com/news/25726/3ds-does-not-feature-a-messaging-system",
+   "title": "3DS Does Not Feature a Messaging System",
+   "site": "Nintendo World Report",
+   "date": "2011-03-16",
+   "read": "2026-12-23"
+  }
+ ],
+ "year": 2004,
+ "ended": 2012,
+ "endedNote": "last updated March 22, 2012; the 3DS left it out",
+ "era": "console",
+ "oekaki": false,
+ "origin": null,
+ "parents": [],
+ "story": "Nintendo preloaded PictoChat on the DS, launched in North America on November 21, 2004.[^1] People nearby sent handwritten messages and doodles, and made flip books by copying and editing them.[^1] The 3DS did not carry it over.[^2]",
+ "features": {
+  "browser": {
+   "v": "no"
+  },
+  "ipad": {
+   "v": "no"
+  },
+  "iphone": {
+   "v": "no"
+  },
+  "android": {
+   "v": "no"
+  },
+  "desktop": {
+   "v": "no"
+  },
+  "offline": {
+   "v": "yes",
+   "src": [
+    1
+   ]
+  },
+  "gpu": {
+   "v": "unknown"
+  },
+  "free": {
+   "v": "unknown",
+   "note": "Bundled with the console"
+  },
+  "once": {
+   "v": "unknown"
+  },
+  "subscription": {
+   "v": "no"
+  },
+  "opensource": {
+   "v": "unknown"
+  },
+  "noaitraining": {
+   "v": "unknown"
+  },
+  "aifeatures": {
+   "v": "unknown"
+  },
+  "noaccount": {
+   "v": "yes"
+  },
+  "pigment": {
+   "v": "unknown"
+  },
+  "wetblend": {
+   "v": "unknown"
+  },
+  "watercolor": {
+   "v": "unknown"
+  },
+  "impasto": {
+   "v": "unknown"
+  },
+  "drying": {
+   "v": "unknown"
+  },
+  "ground": {
+   "v": "unknown"
+  },
+  "palette": {
+   "v": "unknown"
+  },
+  "knife": {
+   "v": "unknown"
+  },
+  "pressure": {
+   "v": "unknown"
+  },
+  "tilt": {
+   "v": "unknown"
+  },
+  "bristles": {
+   "v": "unknown"
+  },
+  "brusheditor": {
+   "v": "unknown"
+  },
+  "brushimport": {
+   "v": "unknown"
+  },
+  "smudge": {
+   "v": "no"
+  },
+  "smoothing": {
+   "v": "unknown"
+  },
+  "layers": {
+   "v": "no"
+  },
+  "infinite": {
+   "v": "unknown"
+  },
+  "vector": {
+   "v": "unknown"
+  },
+  "guides": {
+   "v": "unknown"
+  },
+  "selection": {
+   "v": "unknown"
+  },
+  "animation": {
+   "v": "unknown"
+  },
+  "blendmodes": {
+   "v": "no"
+  },
+  "layermasks": {
+   "v": "no"
+  },
+  "symmetry": {
+   "v": "no"
+  },
+  "text": {
+   "v": "yes",
+   "note": "Typed letters can be placed anywhere",
+   "src": [
+    1
+   ]
+  },
+  "photos": {
+   "v": "no"
+  },
+  "filters": {
+   "v": "no"
+  },
+  "undo": {
+   "v": "unknown"
+  },
+  "timelapse": {
+   "v": "unknown"
+  },
+  "replay": {
+   "v": "unknown"
+  },
+  "deterministic": {
+   "v": "unknown"
+  },
+  "editablestrokes": {
+   "v": "unknown"
+  },
+  "psd": {
+   "v": "unknown"
+  },
+  "agentapi": {
+   "v": "unknown"
+  },
+  "plugins": {
+   "v": "unknown"
+  },
+  "cloudsync": {
+   "v": "unknown"
+  },
+  "multiplayer": {
+   "v": "yes",
+   "note": "Local chat; drawings are sent as messages, not a shared canvas",
+   "src": [
+    1
+   ]
+  },
+  "gallery": {
+   "v": "no"
+  },
+  "chat": {
+   "v": "yes",
+   "note": "Up to 16 people in a room",
+   "src": [
+    1
+   ]
+  },
+  "contests": {
+   "v": "unknown"
+  },
+  "game": {
+   "v": "unknown"
+  },
+  "boardpost": {
+   "v": "no"
+  },
+  "tones": {
+   "v": "unknown"
+  },
+  "masks": {
+   "v": "unknown"
+  }
+ },
+ "cites": {
+  "year": [
+   1
+  ],
+  "ended": [
+   1,
+   2
+  ],
+  "maker": [
+   1
+  ],
+  "platforms": [
+   1
+  ],
+  "price": [
+   1
+  ],
+  "tech": [
+   1
+  ],
+  "traction": [
+   1
+  ],
+  "summary": [
+   1
+  ]
+ },
+ "icon": {
+  "file": "icons/pictochat.webp",
+  "url": "https://en.wikipedia.org/wiki/File:Pictochat_logo.png",
+  "title": "Icon",
+  "by": "Nintendo",
+  "site": "Wikipedia",
+  "read": "2026-12-23",
+  "note": "From Wikipedia"
+ },
+ "signals": {
+  "hn": 5,
+  "day": "2026-12-23",
+  "wiki": 19953
+ },
+ "endKind": "withdrawn",
+ "orgs": [
+  "Nintendo"
+ ],
+ "byKind": "company",
+ "shot": {
+  "file": "screens/pictochat.webp",
+  "w": 256,
+  "h": 384,
+  "alt": "PictoChat on both Nintendo DS screens, with handwritten messages above and a drawing area and keyboard below.",
+  "by": "Nintendo software; screenshot published on English Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/File:Pictochat.png",
+  "site": "en.wikipedia.org",
+  "how": "encyclopedia",
+  "license": "Fair use",
+  "read": "2026-12-23"
+ },
+ "tags": {
+  "platforms": [
+   "Console"
+  ],
+  "cost": "free",
+  "open": "no",
+  "draw": true,
+  "ai": "no"
+ },
+ "try": [
+  {
+   "url": "https://paperchat.net/",
+   "label": "Paperchat, a fan successor",
+   "kind": "remake",
+   "platform": "Browser",
+   "price": "free",
+   "checked": "2026-12-23"
+  }
+ ]
+}

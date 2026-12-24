@@ -1,0 +1,403 @@
+{
+ "id": "drawesome",
+ "name": "Drawesome",
+ "maker": "A group of friends (not named)",
+ "kind": "web-app",
+ "status": "released",
+ "url": "https://draw.uy/",
+ "platforms": "Web browser on computers, tablets, and phones",
+ "price": "Free",
+ "tech": "Runs in the browser; strokes are kept as editable paths",
+ "summary": "A free site for drawing and chatting with friends in rooms, each with one endless canvas; it began with draw-and-guess games.",
+ "strengths": "A full set of paint tools on a shared canvas, with no account.",
+ "traction": "43 users of its Chrome extension",
+ "lastChecked": "2026-12-23",
+ "sources": [
+  {
+   "url": "https://draw.uy/",
+   "title": "Drawesome — Draw with Friends Online",
+   "by": "Drawesome",
+   "site": "draw.uy",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://chromewebstore.google.com/detail/drawesome-draw-with-frien/dmmofgeifiaondncjagdnknopbkhmpmf",
+   "title": "Drawesome: Draw with Friends Online - Chrome Web Store",
+   "by": "Drawesome",
+   "site": "Chrome Web Store",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://web.archive.org/web/20170218170738/https://drawesome.uy/",
+   "title": "Drawesome — Social Drawing with Friends, for Fun, Together. ツ",
+   "by": "Drawesome",
+   "site": "drawesome.uy",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://web.archive.org/web/20221231180119/https://drawesome.uy/",
+   "title": "Drawesome — Social Drawing with Friends, for Fun, Together. ツ",
+   "by": "Drawesome",
+   "site": "drawesome.uy",
+   "read": "2026-12-23"
+  }
+ ],
+ "year": 2015,
+ "yearNote": "its own date",
+ "ended": null,
+ "era": "social",
+ "oekaki": false,
+ "origin": null,
+ "parents": [],
+ "story": "Drawesome says it started in 2015 with drawing rooms and draw-and-guess games.[^1] In 2017 it lived at drawesome.uy, where one player drew a word and the others guessed it, and called itself the joint effort of a group of friends.[^3] By the end of 2022 it described itself as a shared canvas first.[^4] It has since moved to draw.uy and been rebuilt around one endless canvas per room.[^1]",
+ "lastRelease": {
+  "date": "2026-11-30",
+  "what": "browser extension 26.11.28",
+  "src": [
+   2
+  ]
+ },
+ "features": {
+  "browser": {
+   "v": "yes",
+   "src": [
+    1
+   ]
+  },
+  "ipad": {
+   "v": "partial",
+   "note": "In the browser; Apple Pencil supported",
+   "src": [
+    1
+   ]
+  },
+  "iphone": {
+   "v": "yes",
+   "note": "In the browser; the maker says phones work",
+   "src": [
+    1
+   ]
+  },
+  "android": {
+   "v": "yes",
+   "note": "In the browser; the maker says phones work",
+   "src": [
+    1
+   ]
+  },
+  "desktop": {
+   "v": "unknown"
+  },
+  "offline": {
+   "v": "partial",
+   "note": "Keeps drawing while the connection drops",
+   "src": [
+    1
+   ]
+  },
+  "gpu": {
+   "v": "unknown"
+  },
+  "free": {
+   "v": "yes",
+   "src": [
+    1
+   ]
+  },
+  "once": {
+   "v": "no"
+  },
+  "subscription": {
+   "v": "no"
+  },
+  "opensource": {
+   "v": "unknown"
+  },
+  "noaitraining": {
+   "v": "unknown"
+  },
+  "aifeatures": {
+   "v": "unknown"
+  },
+  "noaccount": {
+   "v": "yes",
+   "src": [
+    1
+   ]
+  },
+  "pigment": {
+   "v": "unknown"
+  },
+  "wetblend": {
+   "v": "unknown"
+  },
+  "watercolor": {
+   "v": "unknown"
+  },
+  "impasto": {
+   "v": "unknown"
+  },
+  "drying": {
+   "v": "unknown"
+  },
+  "ground": {
+   "v": "unknown"
+  },
+  "palette": {
+   "v": "unknown"
+  },
+  "knife": {
+   "v": "unknown"
+  },
+  "pressure": {
+   "v": "yes",
+   "src": [
+    1,
+    2
+   ]
+  },
+  "tilt": {
+   "v": "yes",
+   "note": "Turns the brush tip",
+   "src": [
+    1
+   ]
+  },
+  "bristles": {
+   "v": "partial",
+   "note": "A bristle brush tip",
+   "src": [
+    1
+   ]
+  },
+  "brusheditor": {
+   "v": "yes",
+   "note": "Make a brush from anything on the canvas",
+   "src": [
+    1
+   ]
+  },
+  "brushimport": {
+   "v": "unknown"
+  },
+  "smudge": {
+   "v": "yes",
+   "src": [
+    1
+   ]
+  },
+  "smoothing": {
+   "v": "yes",
+   "src": [
+    1
+   ]
+  },
+  "layers": {
+   "v": "yes",
+   "note": "Shared, with blend modes and clipping",
+   "src": [
+    1
+   ]
+  },
+  "infinite": {
+   "v": "yes",
+   "src": [
+    1
+   ]
+  },
+  "vector": {
+   "v": "yes",
+   "note": "Edit any stroke by its Bézier nodes",
+   "src": [
+    1
+   ]
+  },
+  "guides": {
+   "v": "yes",
+   "note": "Symmetry and a perspective grid",
+   "src": [
+    1
+   ]
+  },
+  "selection": {
+   "v": "yes",
+   "note": "Lasso, resize, rotate, and a liquify tool",
+   "src": [
+    1
+   ]
+  },
+  "animation": {
+   "v": "partial",
+   "note": "The 2017 site had a key-frame tool",
+   "src": [
+    3
+   ]
+  },
+  "blendmodes": {
+   "v": "yes",
+   "note": "For layers and for single strokes",
+   "src": [
+    1
+   ]
+  },
+  "layermasks": {
+   "v": "yes",
+   "note": "Clipping masks and alpha lock",
+   "src": [
+    1
+   ]
+  },
+  "symmetry": {
+   "v": "yes",
+   "src": [
+    1
+   ]
+  },
+  "text": {
+   "v": "unknown"
+  },
+  "photos": {
+   "v": "unknown"
+  },
+  "filters": {
+   "v": "unknown"
+  },
+  "undo": {
+   "v": "yes",
+   "src": [
+    1,
+    2
+   ]
+  },
+  "timelapse": {
+   "v": "unknown"
+  },
+  "replay": {
+   "v": "unknown"
+  },
+  "deterministic": {
+   "v": "unknown"
+  },
+  "editablestrokes": {
+   "v": "yes",
+   "note": "Strokes stay editable as paths",
+   "src": [
+    1
+   ]
+  },
+  "psd": {
+   "v": "unknown"
+  },
+  "agentapi": {
+   "v": "unknown"
+  },
+  "plugins": {
+   "v": "unknown"
+  },
+  "cloudsync": {
+   "v": "unknown"
+  },
+  "multiplayer": {
+   "v": "yes",
+   "src": [
+    1,
+    4
+   ]
+  },
+  "gallery": {
+   "v": "unknown"
+  },
+  "chat": {
+   "v": "yes",
+   "note": "Text and voice messages",
+   "src": [
+    1
+   ]
+  },
+  "contests": {
+   "v": "unknown"
+  },
+  "game": {
+   "v": "yes",
+   "note": "Built in at first; now played by hand",
+   "src": [
+    1
+   ]
+  },
+  "boardpost": {
+   "v": "unknown"
+  },
+  "tones": {
+   "v": "unknown"
+  },
+  "masks": {
+   "v": "unknown"
+  }
+ },
+ "cites": {
+  "year": [
+   1,
+   2
+  ],
+  "maker": [
+   3
+  ],
+  "platforms": [
+   1
+  ],
+  "price": [
+   1
+  ],
+  "tech": [
+   1
+  ],
+  "summary": [
+   1
+  ],
+  "strengths": [
+   1
+  ],
+  "traction": [
+   2
+  ]
+ },
+ "icon": {
+  "file": "icons/drawesome.webp",
+  "url": "https://draw.uy/",
+  "title": "App icon",
+  "site": "draw.uy",
+  "read": "2026-12-23",
+  "note": "From draw.uy"
+ },
+ "orgs": [],
+ "byKind": "people",
+ "shot": {
+  "file": "screens/drawesome.webp",
+  "w": 1280,
+  "h": 800,
+  "alt": "Drawesome room with a line drawing of a house, tree, and sun, tools around the canvas, and an empty chat panel.",
+  "url": "https://draw.uy/",
+  "site": "draw.uy",
+  "how": "captured",
+  "version": "December 23, 2026",
+  "read": "2026-12-23"
+ },
+ "tags": {
+  "platforms": [
+   "Web"
+  ],
+  "cost": "free",
+  "open": "unknown",
+  "draw": true,
+  "ai": "no"
+ },
+ "try": [
+  {
+   "url": "https://draw.uy/",
+   "label": "Draw in the browser",
+   "kind": "browser",
+   "price": "free",
+   "checked": "2026-12-23"
+  }
+ ]
+}

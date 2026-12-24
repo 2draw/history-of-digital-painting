@@ -1,0 +1,564 @@
+{
+ "id": "opencanvas",
+ "name": "openCanvas",
+ "maker": "PGN (formerly System Product); 1.1 developed by nattou.org",
+ "kind": "app",
+ "status": "released",
+ "url": "https://www.portalgraphics.net/oc/",
+ "platforms": "Windows",
+ "price": "Free up to 1.1; paid from version 2 (4,700 yen at launch); now sold on Steam",
+ "tech": "Native Windows",
+ "summary": "A Windows paint program known for shared-canvas drawing over a network and for event files that play back how a picture was made.",
+ "strengths": "Recorded event files let viewers watch a drawing being built, years before video sharing.",
+ "traction": "unknown",
+ "lastChecked": "2026-12-23",
+ "sources": [
+  {
+   "url": "https://forest.watch.impress.co.jp/article/2000/09/07/opencanvas.html",
+   "title": "ホワイトボード共有機能を備えたペイントソフト「openCanvas」v1.1 b22",
+   "by": "日沼 諭史 (Satoshi Hinuma)",
+   "site": "窓の杜 (Windows Forest)",
+   "date": "2000-09-07",
+   "read": "2026-12-23",
+   "titleEn": "openCanvas v1.1 b22, a paint program with a shared whiteboard"
+  },
+  {
+   "url": "https://nattou.org/essay/2023/oc.html",
+   "title": "openCanvasの系譜",
+   "by": "nattou.org",
+   "site": "nattou.org",
+   "date": "2023-02-19",
+   "read": "2026-12-23",
+   "titleEn": "The lineage of openCanvas"
+  },
+  {
+   "url": "https://ja.wikipedia.org/wiki/OpenCanvas",
+   "title": "openCanvas",
+   "by": "Wikipedia contributors",
+   "site": "Japanese Wikipedia",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/OpenCanvas",
+   "title": "openCanvas",
+   "by": "Wikipedia contributors",
+   "site": "Wikipedia",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://www.steamspy.com/app/398810",
+   "title": "openCanvas 7",
+   "site": "SteamSpy",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://www.portalgraphics.net/oc/download/",
+   "title": "ダウンロード｜ペイントソフト openCanvas",
+   "by": "portalgraphics.net",
+   "site": "portalgraphics.net",
+   "date": "2019-10-15",
+   "read": "2026-12-23",
+   "titleEn": "Download: openCanvas paint program"
+  },
+  {
+   "url": "https://store.steampowered.com/app/398810",
+   "title": "openCanvas 7 on Steam",
+   "by": "PGN Inc",
+   "site": "Steam",
+   "read": "2026-12-23"
+  }
+ ],
+ "features": {
+  "browser": {
+   "v": "no",
+   "src": [
+    4
+   ]
+  },
+  "ipad": {
+   "v": "unknown"
+  },
+  "iphone": {
+   "v": "no",
+   "note": "Windows only"
+  },
+  "android": {
+   "v": "no",
+   "note": "Windows only"
+  },
+  "desktop": {
+   "v": "yes",
+   "src": [
+    4
+   ]
+  },
+  "offline": {
+   "v": "partial",
+   "note": "solo painting is local"
+  },
+  "gpu": {
+   "v": "unknown"
+  },
+  "free": {
+   "v": "partial",
+   "note": "1.x was freeware",
+   "src": [
+    3,
+    1
+   ]
+  },
+  "once": {
+   "v": "yes",
+   "note": "paid from version 2",
+   "src": [
+    3
+   ]
+  },
+  "subscription": {
+   "v": "no"
+  },
+  "opensource": {
+   "v": "unknown"
+  },
+  "noaitraining": {
+   "v": "unknown"
+  },
+  "aifeatures": {
+   "v": "unknown"
+  },
+  "noaccount": {
+   "v": "unknown"
+  },
+  "pigment": {
+   "v": "unknown"
+  },
+  "wetblend": {
+   "v": "unknown"
+  },
+  "watercolor": {
+   "v": "unknown"
+  },
+  "impasto": {
+   "v": "unknown"
+  },
+  "drying": {
+   "v": "unknown"
+  },
+  "ground": {
+   "v": "unknown"
+  },
+  "palette": {
+   "v": "unknown"
+  },
+  "knife": {
+   "v": "unknown"
+  },
+  "pressure": {
+   "v": "yes",
+   "src": [
+    1
+   ]
+  },
+  "tilt": {
+   "v": "unknown"
+  },
+  "bristles": {
+   "v": "unknown"
+  },
+  "brusheditor": {
+   "v": "yes",
+   "src": [
+    3
+   ]
+  },
+  "brushimport": {
+   "v": "partial",
+   "note": "pen tip import in version 4",
+   "src": [
+    3
+   ]
+  },
+  "smudge": {
+   "v": "unknown"
+  },
+  "smoothing": {
+   "v": "unknown"
+  },
+  "layers": {
+   "v": "yes",
+   "src": [
+    1,
+    3
+   ]
+  },
+  "infinite": {
+   "v": "unknown"
+  },
+  "vector": {
+   "v": "unknown"
+  },
+  "guides": {
+   "v": "yes",
+   "note": "perspective rulers in 5.5",
+   "src": [
+    3
+   ]
+  },
+  "selection": {
+   "v": "yes",
+   "src": [
+    3
+   ]
+  },
+  "animation": {
+   "v": "unknown"
+  },
+  "blendmodes": {
+   "v": "yes",
+   "src": [
+    7
+   ]
+  },
+  "layermasks": {
+   "v": "yes",
+   "note": "Clipping since version 5",
+   "src": [
+    3
+   ]
+  },
+  "symmetry": {
+   "v": "yes",
+   "src": [
+    7
+   ]
+  },
+  "text": {
+   "v": "yes",
+   "src": [
+    3
+   ]
+  },
+  "photos": {
+   "v": "unknown"
+  },
+  "filters": {
+   "v": "yes",
+   "src": [
+    7
+   ]
+  },
+  "undo": {
+   "v": "unknown"
+  },
+  "timelapse": {
+   "v": "partial",
+   "note": "GIF export of event playback from 6.1",
+   "src": [
+    3
+   ]
+  },
+  "replay": {
+   "v": "yes",
+   "note": "event files",
+   "src": [
+    1,
+    3
+   ]
+  },
+  "deterministic": {
+   "v": "unknown"
+  },
+  "editablestrokes": {
+   "v": "unknown"
+  },
+  "psd": {
+   "v": "yes",
+   "note": "from version 3",
+   "src": [
+    3
+   ]
+  },
+  "agentapi": {
+   "v": "unknown"
+  },
+  "plugins": {
+   "v": "unknown"
+  },
+  "cloudsync": {
+   "v": "unknown"
+  },
+  "multiplayer": {
+   "v": "yes",
+   "note": "network painting in 1.1",
+   "src": [
+    1,
+    3
+   ]
+  },
+  "gallery": {
+   "v": "partial",
+   "note": "portalgraphics, closed 2016",
+   "src": [
+    3
+   ]
+  },
+  "chat": {
+   "v": "yes",
+   "note": "In version 1.1",
+   "src": [
+    1
+   ]
+  },
+  "contests": {
+   "v": "unknown"
+  },
+  "game": {
+   "v": "unknown"
+  },
+  "boardpost": {
+   "v": "unknown"
+  },
+  "tones": {
+   "v": "yes",
+   "note": "screentone generation in 3 Plus",
+   "src": [
+    3
+   ]
+  },
+  "masks": {
+   "v": "unknown"
+  }
+ },
+ "year": 2000,
+ "ended": null,
+ "era": "studio",
+ "oekaki": false,
+ "origin": "Japan",
+ "parents": [],
+ "story": "openCanvas 1.1 appeared in 2000 as free software paired with the portalgraphics posting site, with shared-canvas chat and replayable event files.[^1,2,3] Version 2 in 2001 became paid shareware.[^3] The original author of 1.1 left the company in 2004 and went on to make FireAlpaca in 2011.[^2,3] The portalgraphics community closed in July 2016. Version 7, released in 2017, is the latest major version; its last update came in October 2019, and it is still sold on Steam.[^3,4]",
+ "cites": {
+  "year": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "maker": [
+   2,
+   3,
+   4
+  ],
+  "platforms": [
+   4
+  ],
+  "price": [
+   3,
+   4
+  ],
+  "tech": [
+   4
+  ],
+  "strengths": [
+   1,
+   3
+  ],
+  "summary": [
+   1,
+   3
+  ]
+ },
+ "icon": {
+  "file": "icons/opencanvas.webp",
+  "url": "https://www.portalgraphics.net/oc/images/oc7_index_logo01.png",
+  "title": "Icon",
+  "by": "PGN",
+  "site": "portalgraphics.net",
+  "read": "2026-12-23",
+  "note": "From portalgraphics.net"
+ },
+ "signals": {
+  "wiki": 3371,
+  "day": "2026-12-23"
+ },
+ "reach": [
+  {
+   "n": 20000,
+   "unit": "copies",
+   "year": 2026,
+   "text": "20,000 to 50,000 owners of version 7 on Steam, an estimate by SteamSpy",
+   "src": [
+    5
+   ]
+  }
+ ],
+ "lastRelease": {
+  "date": "2019-10-15",
+  "what": "version 7.0.25",
+  "src": [
+   3,
+   4
+  ]
+ },
+ "versions": [
+  {
+   "year": 2001,
+   "name": "2",
+   "what": "becomes paid shareware",
+   "src": [
+    3
+   ],
+   "shot": {
+    "file": "screens/opencanvas-2.webp",
+    "w": 819,
+    "h": 555,
+    "alt": "openCanvas 2.0 on Windows: a green and yellow tree on the canvas, with layer, mask, preview, color, palette, and brush windows around it.",
+    "by": "窓の杜 (Windows Forest, Impress Watch)",
+    "url": "https://forest.watch.impress.co.jp/article/2001/07/03/opencanvas.html",
+    "site": "forest.watch.impress.co.jp",
+    "how": "press",
+    "version": "version 2.0, 2001",
+    "read": "2026-12-23"
+   }
+  },
+  {
+   "year": 2003,
+   "name": "3",
+   "what": "more layer modes and filters",
+   "src": [
+    3
+   ],
+   "shot": {
+    "file": "screens/opencanvas-3.webp",
+    "w": 280,
+    "h": 298,
+    "alt": "openCanvas 3 on Windows: an orange and yellow drawing of a face in profile, with tone, gradient, and brush windows laid over the main window. The maker arranged several windows into one picture.",
+    "by": "portalgraphics.net, via the Internet Archive",
+    "url": "https://web.archive.org/web/20041102124621/http://www.portalgraphics.net/oc/ja/products.html",
+    "site": "web.archive.org",
+    "how": "press",
+    "version": "version 3, 2003",
+    "read": "2026-12-23"
+   }
+  },
+  {
+   "year": 2004,
+   "name": "4",
+   "what": "custom brush tips, stronger pen settings",
+   "src": [
+    3
+   ],
+   "shot": {
+    "file": "screens/opencanvas-4.webp",
+    "w": 446,
+    "h": 335,
+    "alt": "openCanvas 4 on Windows: a drawing of a girl in an orange cap, with brush list, pen nib, brush setting, and tone collection windows. The maker arranged several windows into one picture.",
+    "by": "portalgraphics.net, via the Internet Archive",
+    "url": "https://web.archive.org/web/20050408021433/http://www.portalgraphics.net/en/oc/oc4/products.html",
+    "site": "web.archive.org",
+    "how": "press",
+    "version": "version 4, 2004",
+    "read": "2026-12-23"
+   }
+  },
+  {
+   "year": 2010,
+   "name": "5",
+   "what": "new pen engine, curves, free transform",
+   "src": [
+    3
+   ]
+  },
+  {
+   "year": 2012,
+   "name": "5.5",
+   "what": "perspective rulers, layer folders",
+   "src": [
+    3
+   ]
+  },
+  {
+   "year": 2014,
+   "name": "6",
+   "what": "64-bit Windows, layer masks",
+   "src": [
+    3
+   ],
+   "shot": {
+    "file": "screens/opencanvas-6.webp",
+    "w": 1280,
+    "h": 688,
+    "alt": "openCanvas 6 on Windows 8 in Japanese: a bright painting of a blue-haired winged girl, with brush, color, ruler, and layer panels on the right.",
+    "by": "PGN (portalgraphics.net), via Steam",
+    "url": "https://store.steampowered.com/app/301610/",
+    "site": "store.steampowered.com",
+    "how": "press",
+    "version": "version 6, 2014",
+    "read": "2026-12-23"
+   }
+  },
+  {
+   "year": 2017,
+   "name": "7",
+   "what": "new interface and brush engine, on Steam",
+   "src": [
+    3
+   ],
+   "shot": {
+    "file": "screens/opencanvas-7.webp",
+    "w": 1280,
+    "h": 720,
+    "alt": "openCanvas 7 with its dark interface: a painting of a white-haired girl in a kimono holding a brush, surrounded by brush, color, ruler, and layer panels.",
+    "by": "PGN (portalgraphics.net), via Steam",
+    "url": "https://store.steampowered.com/app/398810/",
+    "site": "store.steampowered.com",
+    "how": "press",
+    "version": "version 7, 2017",
+    "read": "2026-12-23"
+   }
+  }
+ ],
+ "orgs": [
+  "System Product",
+  "PGN"
+ ],
+ "byKind": "company",
+ "shot": {
+  "file": "screens/opencanvas.webp",
+  "w": 710,
+  "h": 578,
+  "alt": "openCanvas 1.1 on Windows: a drawing of a custard pudding with a face, with color, brush, preview, and layer windows.",
+  "by": "窓の杜 (Windows Forest, Impress Watch)",
+  "url": "https://forest.watch.impress.co.jp/article/2000/09/07/opencanvas.html",
+  "site": "forest.watch.impress.co.jp",
+  "how": "press",
+  "version": "version 1.1, 2000",
+  "read": "2026-12-23"
+ },
+ "tags": {
+  "platforms": [
+   "Windows"
+  ],
+  "cost": "paid",
+  "open": "no",
+  "draw": true,
+  "ai": "no"
+ },
+ "try": [
+  {
+   "url": "https://store.steampowered.com/app/398810/",
+   "label": "openCanvas 7 on Steam",
+   "kind": "store",
+   "platform": "Windows",
+   "price": "paid",
+   "checked": "2026-12-23"
+  },
+  {
+   "url": "https://www.portalgraphics.net/oc/download/",
+   "label": "Free 120-day trial",
+   "kind": "download",
+   "platform": "Windows",
+   "price": "free trial",
+   "checked": "2026-12-23"
+  }
+ ]
+}

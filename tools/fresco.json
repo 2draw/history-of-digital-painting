@@ -1,0 +1,534 @@
+{
+ "id": "fresco",
+ "name": "Adobe Fresco",
+ "maker": "Adobe",
+ "kind": "app",
+ "status": "released",
+ "url": "https://www.adobe.com/products/fresco.html",
+ "platforms": "iPad, iPhone, Windows",
+ "price": "Free for everyone since Oct 2024 (Premium subscription ended)",
+ "tech": "Native; GPU-accelerated live brush engine",
+ "summary": "Adobe's stylus-first painting app with live watercolor and oil brushes.",
+ "strengths": "Live watercolor and oil brushes that blend like real paint, plus Creative Cloud integration.",
+ "traction": "Unknown; popular with Adobe iPad users",
+ "sources": [
+  {
+   "url": "https://blog.adobe.com/en/publish/2018/10/15/introducing-project-gemini",
+   "title": "Introducing Project Gemini",
+   "by": "Adobe",
+   "site": "Adobe Blog",
+   "date": "2018-10-15",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://techcrunch.com/2019/09/24/adobes-next-gen-fresco-drawing-and-painting-app-launches-on-ipad",
+   "title": "Adobe's next-gen Fresco drawing and painting app launches on iPad",
+   "by": "Frederic Lardinois",
+   "site": "TechCrunch",
+   "date": "2019-09-24",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://www.macrumors.com/2019/09/24/adobe-launches-fresco-app-for-ipad/",
+   "title": "Adobe Launches 'Fresco' Painting and Drawing App for iPad",
+   "by": "Juli Clover",
+   "site": "MacRumors",
+   "date": "2019-09-24",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://www.engadget.com/2019-06-17-adobe-fresco-project-gemini-painting-app.html",
+   "title": "Adobe's upcoming iPad painting app is called Adobe Fresco",
+   "by": "Amrita Khalid",
+   "site": "Engadget",
+   "date": "2019-06-17",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://blog.adobe.com/en/publish/2024/10/23/celebrating-five-years-fresco-powerful-new-updates-unlock-digital-drawing-painting-everyone",
+   "title": "Celebrating five years of Fresco with powerful new updates that unlock digital drawing and painting for everyone",
+   "by": "Adobe",
+   "site": "Adobe Blog",
+   "date": "2024-10-23",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://www.creativebloq.com/art/digital-art/adobe-fresco-is-now-completely-free-for-all",
+   "title": "Adobe Fresco is now completely free for all",
+   "by": "Joe Foley",
+   "site": "Creative Bloq",
+   "date": "2024-10-23",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://www.adobe.com/products/fresco.html",
+   "title": "Digital painting and drawing app | Adobe Fresco",
+   "by": "Adobe",
+   "site": "Adobe",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://apps.apple.com/us/app/adobe-fresco-draw-paint-app/id1458660369",
+   "title": "Adobe Fresco: Draw & Paint",
+   "by": "Adobe Inc.",
+   "site": "App Store",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Adobe_Fresco",
+   "title": "Adobe Fresco",
+   "by": "Wikipedia contributors",
+   "site": "Wikipedia",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://mwm.ai/apps/adobe-fresco-draw-paint-app/1458660369",
+   "title": "Adobe Fresco: Draw & Paint App",
+   "site": "MWM",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://paperlike.com/de/blogs/paperlikers-insights/adobe-fresco-review",
+   "title": "Adobe Fresco Review & Deep Dive (2026)",
+   "by": "Paperlike",
+   "site": "Paperlike",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://www.creativebloq.com/reviews/adobe-fresco",
+   "title": "Adobe Fresco review",
+   "by": "Phil Galloway",
+   "site": "Creative Bloq",
+   "read": "2026-12-23"
+  }
+ ],
+ "lastChecked": "2026-12-23",
+ "features": {
+  "browser": {
+   "v": "no"
+  },
+  "ipad": {
+   "v": "yes"
+  },
+  "iphone": {
+   "v": "yes",
+   "note": "Native app",
+   "src": [
+    8
+   ]
+  },
+  "android": {
+   "v": "no",
+   "note": "No Android version",
+   "src": [
+    9
+   ]
+  },
+  "desktop": {
+   "v": "yes",
+   "note": "Windows only",
+   "src": [
+    9
+   ]
+  },
+  "offline": {
+   "v": "yes"
+  },
+  "gpu": {
+   "v": "yes"
+  },
+  "free": {
+   "v": "yes",
+   "note": "Premium features free since Oct 2024",
+   "src": [
+    5,
+    6,
+    7
+   ]
+  },
+  "once": {
+   "v": "no"
+  },
+  "subscription": {
+   "v": "no"
+  },
+  "opensource": {
+   "v": "no",
+   "src": [
+    9
+   ]
+  },
+  "noaitraining": {
+   "v": "partial",
+   "note": "Adobe policy on customer content; Firefly features exist"
+  },
+  "aifeatures": {
+   "v": "partial",
+   "note": "Some Firefly tie-ins"
+  },
+  "noaccount": {
+   "v": "no",
+   "note": "Needs an Adobe ID, which is free",
+   "src": [
+    11
+   ]
+  },
+  "pigment": {
+   "v": "no"
+  },
+  "wetblend": {
+   "v": "yes",
+   "note": "Live oil blending"
+  },
+  "watercolor": {
+   "v": "yes",
+   "note": "Live watercolor brushes with bloom",
+   "src": [
+    4,
+    1
+   ]
+  },
+  "impasto": {
+   "v": "partial",
+   "note": "Oil brushes with some thickness"
+  },
+  "drying": {
+   "v": "yes",
+   "note": "Live brushes dry over time"
+  },
+  "ground": {
+   "v": "yes",
+   "note": "Paper texture"
+  },
+  "palette": {
+   "v": "no"
+  },
+  "knife": {
+   "v": "no"
+  },
+  "pressure": {
+   "v": "yes"
+  },
+  "tilt": {
+   "v": "yes"
+  },
+  "bristles": {
+   "v": "partial"
+  },
+  "brusheditor": {
+   "v": "partial",
+   "note": "Brush settings, no full editor"
+  },
+  "brushimport": {
+   "v": "yes",
+   "note": "ABR and Kyle brushes",
+   "src": [
+    5,
+    8
+   ]
+  },
+  "smudge": {
+   "v": "yes",
+   "note": "Since version 2 (2020)",
+   "src": [
+    9
+   ]
+  },
+  "smoothing": {
+   "v": "yes",
+   "src": [
+    12
+   ]
+  },
+  "layers": {
+   "v": "yes",
+   "src": [
+    1,
+    3
+   ]
+  },
+  "infinite": {
+   "v": "no"
+  },
+  "vector": {
+   "v": "yes",
+   "src": [
+    2,
+    3
+   ]
+  },
+  "guides": {
+   "v": "yes",
+   "note": "Perspective and symmetry",
+   "src": [
+    8
+   ]
+  },
+  "selection": {
+   "v": "yes",
+   "src": [
+    1,
+    3
+   ]
+  },
+  "animation": {
+   "v": "yes",
+   "note": "Frame by frame and motion paths",
+   "src": [
+    8
+   ]
+  },
+  "blendmodes": {
+   "v": "yes"
+  },
+  "layermasks": {
+   "v": "yes",
+   "note": "Clipping masks since version 1.8 (2020)",
+   "src": [
+    9
+   ]
+  },
+  "symmetry": {
+   "v": "yes",
+   "src": [
+    8
+   ]
+  },
+  "text": {
+   "v": "yes",
+   "note": "Since version 2 (2020)",
+   "src": [
+    8,
+    9
+   ]
+  },
+  "photos": {
+   "v": "yes",
+   "src": [
+    8
+   ]
+  },
+  "filters": {
+   "v": "yes",
+   "note": "Color adjustment layers and liquify",
+   "src": [
+    8
+   ]
+  },
+  "undo": {
+   "v": "yes"
+  },
+  "timelapse": {
+   "v": "yes",
+   "note": "Process replay export"
+  },
+  "replay": {
+   "v": "partial",
+   "note": "Time-lapse video"
+  },
+  "deterministic": {
+   "v": "no"
+  },
+  "editablestrokes": {
+   "v": "partial",
+   "note": "Vector layers only"
+  },
+  "psd": {
+   "v": "yes"
+  },
+  "agentapi": {
+   "v": "no"
+  },
+  "plugins": {
+   "v": "no"
+  },
+  "cloudsync": {
+   "v": "yes",
+   "note": "Creative Cloud",
+   "src": [
+    4
+   ]
+  },
+  "multiplayer": {
+   "v": "no"
+  },
+  "gallery": {
+   "v": "partial",
+   "note": "Behance sharing"
+  },
+  "chat": {
+   "v": "unknown"
+  },
+  "contests": {
+   "v": "unknown"
+  },
+  "game": {
+   "v": "unknown"
+  },
+  "boardpost": {
+   "v": "unknown"
+  },
+  "tones": {
+   "v": "unknown"
+  },
+  "masks": {
+   "v": "unknown"
+  }
+ },
+ "year": 2019,
+ "yearNote": "iPad launch September 24, 2019",
+ "era": "mobile",
+ "oekaki": false,
+ "origin": "United States",
+ "parents": [
+  {
+   "id": "photoshop",
+   "rel": "uses the engine of",
+   "text": "Adobe announced it as building on Photoshop’s brush engine"
+  },
+  {
+   "id": "adobe-sketch",
+   "rel": "same maker as",
+   "text": "Adobe planned it to go beyond Photoshop Sketch and Illustrator Draw"
+  }
+ ],
+ "story": "Adobe previewed the app as Project Gemini in 2018[^1] and released it as Adobe Fresco for iPad in September 2019.[^2,3] Its live watercolor and oil brushes simulate wet paint.[^3,4] It became free for everyone in October 2024.[^5,6]",
+ "cites": {
+  "year": [
+   2,
+   3
+  ],
+  "maker": [
+   2,
+   3
+  ],
+  "platforms": [
+   8,
+   9
+  ],
+  "price": [
+   5,
+   6,
+   7
+  ],
+  "strengths": [
+   4,
+   3
+  ],
+  "summary": [
+   1,
+   3
+  ],
+  "parents": [
+   [
+    1
+   ],
+   [
+    1
+   ]
+  ]
+ },
+ "icon": {
+  "file": "icons/fresco.webp",
+  "url": "https://apps.apple.com/us/app/adobe-fresco-draw-paint-app/id1458660369",
+  "title": "App icon",
+  "by": "Adobe",
+  "site": "App Store",
+  "read": "2026-12-23",
+  "note": "From the App Store"
+ },
+ "signals": {
+  "wiki": 14949,
+  "hn": 2,
+  "ios": 63834,
+  "day": "2026-12-23"
+ },
+ "lastRelease": {
+  "date": "2026-12-17",
+  "what": "version 8.3.0 on the App Store",
+  "src": [
+   8
+  ]
+ },
+ "reach": [
+  {
+   "n": 12500000,
+   "unit": "downloads",
+   "year": 2026,
+   "text": "over 12.5 million App Store downloads, an estimate by MWM, an app publisher; Adobe gives no figure",
+   "src": [
+    10
+   ]
+  }
+ ],
+ "versions": [
+  {
+   "year": 2020,
+   "name": "2.0",
+   "what": "iPhone version, text, smudge brushes",
+   "src": [
+    9
+   ]
+  },
+  {
+   "year": 2021,
+   "name": "Motion",
+   "what": "basic animation with motion tools",
+   "src": [
+    9
+   ]
+  },
+  {
+   "year": 2024,
+   "name": "Free",
+   "what": "free for everyone",
+   "src": [
+    6
+   ]
+  }
+ ],
+ "orgs": [
+  "Adobe"
+ ],
+ "byKind": "company",
+ "shot": {
+  "file": "screens/fresco.webp",
+  "w": 1280,
+  "h": 720,
+  "alt": "Adobe Fresco with the watercolor Live Brushes panel open beside a painting of a person by a train window, and layers at right.",
+  "by": "TechRadar (Future), review of Adobe Fresco",
+  "url": "https://www.techradar.com/reviews/adobe-fresco-review",
+  "site": "techradar.com",
+  "how": "press",
+  "read": "2026-12-23"
+ },
+ "tags": {
+  "platforms": [
+   "iPad",
+   "iPhone",
+   "Windows"
+  ],
+  "cost": "free",
+  "open": "no",
+  "draw": true,
+  "ai": "no"
+ },
+ "try": [
+  {
+   "url": "https://apps.apple.com/us/app/adobe-fresco-draw-paint-app/id1458660369",
+   "label": "App Store",
+   "kind": "store",
+   "platform": "iPad and iPhone",
+   "price": "free",
+   "checked": "2026-12-23"
+  },
+  {
+   "url": "https://www.adobe.com/products/fresco.html",
+   "label": "Adobe's Fresco page",
+   "kind": "download",
+   "platform": "iPad and iPhone",
+   "price": "free",
+   "checked": "2026-12-23"
+  }
+ ]
+}

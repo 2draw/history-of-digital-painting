@@ -1,0 +1,398 @@
+{
+ "id": "tumblr",
+ "name": "Tumblr",
+ "kind": "art site",
+ "era": "share",
+ "maker": "David Karp and Marco Arment",
+ "orgs": [
+  "Tumblr",
+  "Yahoo",
+  "Verizon",
+  "Automattic"
+ ],
+ "byKind": "company",
+ "url": "https://www.tumblr.com/",
+ "status": "released",
+ "origin": "United States",
+ "year": 2007,
+ "yearNote": "first version February 19, 2007",
+ "ended": null,
+ "summary": "A blogging site where artists posted sketches and finished work, and other people passed it along by reblogging.",
+ "story": "David Karp and Marco Arment launched Tumblr in 2007.[^1] Reblogging let art travel from blog to blog, and one former ImagineFX editor recalls game and film artists showing sketches and process there.[^2,3] In December 2018 it banned most adult content, illustrations included.[^4] Ahead of the ban, its filter also marked pictures of Batman and Garfield.[^5] Some users, artists among them, looked to Twitter and Patreon.[^6] Tumblr allowed nudity again in 2022, but not explicit sex.[^7] Automattic has owned it since 2019.[^7]",
+ "reach": [
+  {
+   "n": 140000000,
+   "unit": "active",
+   "year": 2026,
+   "text": "apparently around 140 million monthly active users across the whole site, as reported by Creative Bloq",
+   "src": [
+    3
+   ]
+  }
+ ],
+ "versions": [
+  {
+   "year": 2007,
+   "name": "Reblogging",
+   "what": "Added following and reblogging, so a post could spread from one blog to another.",
+   "src": [
+    2
+   ]
+  },
+  {
+   "year": 2018,
+   "name": "Adult ban",
+   "what": "Banned most adult content from December 17, with exceptions for nudity classed as art.",
+   "src": [
+    4,
+    6
+   ]
+  },
+  {
+   "year": 2022,
+   "name": "Nudity returns",
+   "what": "Welcomed art showing the naked human form again, while explicit sex stayed banned.",
+   "src": [
+    7
+   ]
+  },
+  {
+   "year": 2024,
+   "name": "AI opt-out",
+   "what": "Its owner said it was working with selected AI companies and would share only public posts from blogs that had not opted out.",
+   "src": [
+    9
+   ]
+  }
+ ],
+ "parents": [],
+ "features": {
+  "browser": {
+   "v": "unknown"
+  },
+  "ipad": {
+   "v": "unknown"
+  },
+  "iphone": {
+   "v": "unknown"
+  },
+  "android": {
+   "v": "unknown"
+  },
+  "desktop": {
+   "v": "unknown"
+  },
+  "offline": {
+   "v": "unknown"
+  },
+  "gpu": {
+   "v": "unknown"
+  },
+  "free": {
+   "v": "unknown"
+  },
+  "once": {
+   "v": "unknown"
+  },
+  "subscription": {
+   "v": "unknown"
+  },
+  "opensource": {
+   "v": "unknown"
+  },
+  "noaitraining": {
+   "v": "unknown"
+  },
+  "aifeatures": {
+   "v": "unknown"
+  },
+  "noaccount": {
+   "v": "unknown"
+  },
+  "pigment": {
+   "v": "unknown"
+  },
+  "wetblend": {
+   "v": "unknown"
+  },
+  "watercolor": {
+   "v": "unknown"
+  },
+  "impasto": {
+   "v": "unknown"
+  },
+  "drying": {
+   "v": "unknown"
+  },
+  "ground": {
+   "v": "unknown"
+  },
+  "palette": {
+   "v": "unknown"
+  },
+  "knife": {
+   "v": "unknown"
+  },
+  "pressure": {
+   "v": "unknown"
+  },
+  "tilt": {
+   "v": "unknown"
+  },
+  "bristles": {
+   "v": "unknown"
+  },
+  "brusheditor": {
+   "v": "unknown"
+  },
+  "brushimport": {
+   "v": "unknown"
+  },
+  "smudge": {
+   "v": "unknown"
+  },
+  "smoothing": {
+   "v": "unknown"
+  },
+  "layers": {
+   "v": "unknown"
+  },
+  "infinite": {
+   "v": "unknown"
+  },
+  "vector": {
+   "v": "unknown"
+  },
+  "guides": {
+   "v": "unknown"
+  },
+  "selection": {
+   "v": "unknown"
+  },
+  "animation": {
+   "v": "unknown"
+  },
+  "blendmodes": {
+   "v": "unknown"
+  },
+  "layermasks": {
+   "v": "unknown"
+  },
+  "symmetry": {
+   "v": "unknown"
+  },
+  "text": {
+   "v": "unknown"
+  },
+  "photos": {
+   "v": "unknown"
+  },
+  "filters": {
+   "v": "unknown"
+  },
+  "undo": {
+   "v": "unknown"
+  },
+  "timelapse": {
+   "v": "unknown"
+  },
+  "replay": {
+   "v": "unknown"
+  },
+  "deterministic": {
+   "v": "unknown"
+  },
+  "editablestrokes": {
+   "v": "unknown"
+  },
+  "psd": {
+   "v": "unknown"
+  },
+  "agentapi": {
+   "v": "unknown"
+  },
+  "plugins": {
+   "v": "unknown"
+  },
+  "cloudsync": {
+   "v": "unknown"
+  },
+  "multiplayer": {
+   "v": "unknown"
+  },
+  "gallery": {
+   "v": "unknown"
+  },
+  "chat": {
+   "v": "unknown"
+  },
+  "contests": {
+   "v": "unknown"
+  },
+  "game": {
+   "v": "unknown"
+  },
+  "boardpost": {
+   "v": "unknown"
+  },
+  "tones": {
+   "v": "unknown"
+  },
+  "masks": {
+   "v": "unknown"
+  }
+ },
+ "sources": [
+  {
+   "read": "2026-12-23",
+   "title": "Today in Media History: David Karp and Marco Arment launched Tumblr in 2007",
+   "by": "David Shedden",
+   "site": "Poynter",
+   "date": "2015-02-19",
+   "url": "https://www.poynter.org/reporting-editing/2015/today-in-media-history-david-karp-and-marco-arment-launched-tumblr-in-2007/"
+  },
+  {
+   "read": "2026-12-23",
+   "title": "The One-Person Product",
+   "by": "Marco Arment",
+   "site": "Marco.org",
+   "date": "2013-05-20",
+   "url": "https://marco.org/2013/05/20/one-person-product"
+  },
+  {
+   "read": "2026-12-23",
+   "title": "I revisited Tumblr's concept art archives, and I don't want to leave",
+   "by": "Ian Dean",
+   "site": "Creative Bloq",
+   "date": "2026-05-20",
+   "url": "https://www.creativebloq.com/art/digital-art/i-revisited-tumblrs-concept-art-archives-and-i-dont-want-to-leave"
+  },
+  {
+   "read": "2026-12-23",
+   "title": "Can Tumblr Culture Be Saved?",
+   "by": "Emily Jensen",
+   "site": "Hypebeast",
+   "date": "2018-12-07",
+   "url": "https://hypebeast.com/2018/12/tumblr-adult-content-ban-community-displacement-implications"
+  },
+  {
+   "read": "2026-12-23",
+   "title": "Tumblr's New Adult Content Filter Thinks This Bowl of Fruit Is NSFW",
+   "by": "Zachary Small",
+   "site": "Hyperallergic",
+   "date": "2018-12-06",
+   "url": "https://hyperallergic.com/tumblrs-new-adult-content-filter-thinks-this-bowl-of-fruit-is-nsfw/"
+  },
+  {
+   "read": "2026-12-23",
+   "title": "Tumblr's ban on adult content is pushing artists and sex workers to other sites, such as Twitter and Patreon",
+   "by": "Sara Salinas",
+   "site": "CNBC",
+   "date": "2018-12-22",
+   "url": "https://www.cnbc.com/2018/12/21/tumblrs-adult-content-ban-pushes-power-users-to-twitter-patreon.html"
+  },
+  {
+   "read": "2026-12-23",
+   "title": "Tumblr Brings Back Nudity, But Not Porn",
+   "by": "Samantha Cole",
+   "site": "VICE",
+   "date": "2022-11-01",
+   "url": "https://www.vice.com/en/article/tumblr-brings-back-nudity-but-not-porn/"
+  },
+  {
+   "read": "2026-12-23",
+   "title": "Tumblr",
+   "by": "Wikipedia contributors",
+   "site": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Tumblr"
+  },
+  {
+   "read": "2026-12-23",
+   "title": "Tumblr and WordPress posts will reportedly be used for OpenAI and Midjourney training",
+   "by": "Will Shanklin",
+   "site": "Engadget",
+   "date": "2024-02-27",
+   "url": "https://www.engadget.com/tumblr-and-wordpress-posts-will-reportedly-be-used-for-openai-and-midjourney-training-204425798.html"
+  },
+  {
+   "read": "2026-12-23",
+   "title": "Verizon is selling Tumblr to WordPress' owner",
+   "by": "Julia Alexander",
+   "site": "The Verge",
+   "date": "2019-08-12",
+   "url": "https://www.theverge.com/2019/8/12/20802639/tumblr-verizon-sold-wordpress-blogging-yahoo-adult-content"
+  }
+ ],
+ "cites": {
+  "year": [
+   1,
+   8
+  ],
+  "maker": [
+   1,
+   2
+  ],
+  "summary": [
+   2,
+   3
+  ],
+  "origin": [
+   2,
+   8
+  ],
+  "parents": []
+ },
+ "lastChecked": "2026-12-23",
+ "icon": {
+  "file": "icons/tumblr.webp",
+  "url": "https://apps.apple.com/us/app/tumblr-social-media-art/id305343404",
+  "title": "App icon",
+  "by": "Tumblr, Inc.",
+  "site": "App Store",
+  "read": "2026-12-23",
+  "note": "From the App Store"
+ },
+ "signals": {
+  "ios": 377694,
+  "hn": 1285,
+  "wiki": 386795,
+  "day": "2026-12-23"
+ },
+ "shot": {
+  "file": "screens/tumblr.webp",
+  "w": 900,
+  "h": 760,
+  "alt": "Tumblr page for the tag illustration: a grid of paintings and drawings on dark blue.",
+  "by": "Tumblr, via the Internet Archive",
+  "url": "https://web.archive.org/web/20130302125942/http://www.tumblr.com/tagged/illustration",
+  "site": "web.archive.org",
+  "how": "archive",
+  "version": "its illustration tag page in March 2013",
+  "read": "2026-12-23"
+ },
+ "try": [
+  {
+   "url": "https://www.tumblr.com/",
+   "label": "Open in the browser",
+   "kind": "browser",
+   "price": "free",
+   "checked": "2026-12-23"
+  },
+  {
+   "url": "https://apps.apple.com/us/app/tumblr-social-media-art/id305343404",
+   "label": "App Store",
+   "kind": "store",
+   "platform": "iPhone, iPad",
+   "price": "free",
+   "checked": "2026-12-23"
+  },
+  {
+   "url": "https://play.google.com/store/apps/details?id=com.tumblr",
+   "label": "Google Play",
+   "kind": "store",
+   "platform": "Android",
+   "price": "free",
+   "checked": "2026-12-23"
+  }
+ ]
+}

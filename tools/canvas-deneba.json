@@ -1,0 +1,422 @@
+{
+ "id": "canvas-deneba",
+ "name": "Canvas",
+ "maker": "Deneba, later ACD Systems, Canvas GFX, and Vector GFX",
+ "kind": "app",
+ "status": "released",
+ "url": "https://vectorgfx.net/products/canvas-x-draw/",
+ "platforms": "macOS and Windows",
+ "price": "$199 a year, or $399 once",
+ "tech": "Vector objects and pixels in one document",
+ "summary": "Drawing, painting, and technical illustration in one program, sold today as Canvas X Draw.",
+ "strengths": "Vector drawing and photo editing in one document.",
+ "traction": "No user count found",
+ "sources": [
+  {
+   "url": "https://archive.org/details/MacWorld_9212_December_1992",
+   "title": "Interview with Manny Menendez of Deneba",
+   "by": "Jerry Borrell",
+   "site": "Macworld",
+   "date": "1992-12",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://archive.org/details/MacWorld_8710_October_1987",
+   "title": "Advertisement for Canvas",
+   "by": "Deneba Software",
+   "site": "Macworld",
+   "date": "1987-10",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://www.cnet.com/tech/computing/the-rise-and-fall-of-canvas-for-mac/",
+   "title": "The Rise and Fall of Canvas for Mac",
+   "by": "CNET staff",
+   "site": "CNET",
+   "date": "2007-05-21",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Canvas_X",
+   "title": "Canvas X",
+   "by": "Wikipedia contributors",
+   "site": "Wikipedia",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://vectorgfx.net/products/canvas-x-draw/",
+   "title": "Canvas X Draw: Professional Technical Illustration Software",
+   "by": "Vector GFX",
+   "site": "Vector GFX",
+   "date": "2026-11-11",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://vectorgfx.net/about/",
+   "title": "About Vector GFX",
+   "by": "Vector GFX",
+   "site": "Vector GFX",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://www.canvasenvision.com/about-us",
+   "title": "Canvas Envision: 40 Years",
+   "by": "Canvas Envision",
+   "site": "Canvas Envision",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://www.cimdata.com/en/industry-summary-articles/item/28173-canvas-gfx-announces-latest-release-of-canvas-x-draw-for-macos",
+   "title": "Canvas GFX Announces Latest Release of Canvas X Draw for macOS",
+   "by": "CIMdata",
+   "site": "CIMdata",
+   "date": "2025-08-01",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://www.mactech.com/2001/10/14/canvas-8-for-mac-os-x/amp/",
+   "title": "Canvas 8 for Mac OS X",
+   "by": "MacTech",
+   "site": "MacTech",
+   "date": "2001-10-14",
+   "read": "2026-12-23"
+  }
+ ],
+ "lastChecked": "2026-12-23",
+ "features": {
+  "browser": {
+   "v": "no"
+  },
+  "ipad": {
+   "v": "unknown"
+  },
+  "iphone": {
+   "v": "no",
+   "note": "Desktop only"
+  },
+  "android": {
+   "v": "no",
+   "note": "Desktop only"
+  },
+  "desktop": {
+   "v": "yes",
+   "note": "macOS and Windows",
+   "src": [
+    5
+   ]
+  },
+  "offline": {
+   "v": "unknown"
+  },
+  "gpu": {
+   "v": "unknown"
+  },
+  "free": {
+   "v": "partial",
+   "note": "14-day trial",
+   "src": [
+    5
+   ]
+  },
+  "once": {
+   "v": "yes",
+   "note": "$399",
+   "src": [
+    5
+   ]
+  },
+  "subscription": {
+   "v": "yes",
+   "note": "$199 a year",
+   "src": [
+    5
+   ]
+  },
+  "opensource": {
+   "v": "no"
+  },
+  "noaitraining": {
+   "v": "unknown"
+  },
+  "aifeatures": {
+   "v": "unknown"
+  },
+  "noaccount": {
+   "v": "unknown"
+  },
+  "pigment": {
+   "v": "unknown"
+  },
+  "wetblend": {
+   "v": "unknown"
+  },
+  "watercolor": {
+   "v": "unknown"
+  },
+  "impasto": {
+   "v": "unknown"
+  },
+  "drying": {
+   "v": "unknown"
+  },
+  "ground": {
+   "v": "unknown"
+  },
+  "palette": {
+   "v": "unknown"
+  },
+  "knife": {
+   "v": "unknown"
+  },
+  "pressure": {
+   "v": "unknown"
+  },
+  "tilt": {
+   "v": "unknown"
+  },
+  "bristles": {
+   "v": "unknown"
+  },
+  "brusheditor": {
+   "v": "unknown"
+  },
+  "brushimport": {
+   "v": "unknown"
+  },
+  "smudge": {
+   "v": "unknown"
+  },
+  "smoothing": {
+   "v": "unknown"
+  },
+  "layers": {
+   "v": "yes",
+   "src": [
+    5
+   ]
+  },
+  "infinite": {
+   "v": "unknown"
+  },
+  "vector": {
+   "v": "yes",
+   "src": [
+    5
+   ]
+  },
+  "guides": {
+   "v": "yes",
+   "note": "Smart snapping",
+   "src": [
+    5
+   ]
+  },
+  "selection": {
+   "v": "unknown"
+  },
+  "animation": {
+   "v": "unknown"
+  },
+  "blendmodes": {
+   "v": "unknown"
+  },
+  "layermasks": {
+   "v": "yes",
+   "src": [
+    5
+   ]
+  },
+  "symmetry": {
+   "v": "unknown"
+  },
+  "text": {
+   "v": "yes",
+   "src": [
+    5
+   ]
+  },
+  "photos": {
+   "v": "yes",
+   "src": [
+    5
+   ]
+  },
+  "filters": {
+   "v": "yes",
+   "src": [
+    5
+   ]
+  },
+  "undo": {
+   "v": "unknown"
+  },
+  "timelapse": {
+   "v": "unknown"
+  },
+  "replay": {
+   "v": "unknown"
+  },
+  "deterministic": {
+   "v": "unknown"
+  },
+  "editablestrokes": {
+   "v": "yes",
+   "src": [
+    5
+   ]
+  },
+  "psd": {
+   "v": "yes",
+   "src": [
+    5
+   ]
+  },
+  "agentapi": {
+   "v": "partial",
+   "note": "AppleScript, in Canvas 8 for the Mac",
+   "src": [
+    9
+   ]
+  },
+  "plugins": {
+   "v": "unknown"
+  },
+  "cloudsync": {
+   "v": "unknown"
+  },
+  "multiplayer": {
+   "v": "unknown"
+  },
+  "gallery": {
+   "v": "unknown"
+  },
+  "chat": {
+   "v": "unknown"
+  },
+  "contests": {
+   "v": "unknown"
+  },
+  "game": {
+   "v": "unknown"
+  },
+  "boardpost": {
+   "v": "unknown"
+  },
+  "tones": {
+   "v": "unknown"
+  },
+  "masks": {
+   "v": "yes",
+   "src": [
+    5
+   ]
+  }
+ },
+ "year": 1987,
+ "yearNote": "August 1987 by its maker’s account; Wikipedia says November",
+ "ended": null,
+ "era": "vector",
+ "oekaki": false,
+ "origin": "United States",
+ "parents": [],
+ "story": "Manny Menendez, Joaquin de Soto, and George Miranda ran Deneba in Miami, and shipped Canvas 1.0 for the Macintosh in August 1987.[^1] It put drawing and painting in one program.[^2] ACD Systems bought Deneba in 2003 and later dropped the Mac version, which came back in 2015.[^3,4] Vector GFX now develops it as Canvas X Draw.[^6]",
+ "cites": {
+  "year": [
+   1,
+   4
+  ],
+  "maker": [
+   1,
+   4,
+   6,
+   7
+  ],
+  "platforms": [
+   5
+  ],
+  "price": [
+   5
+  ],
+  "tech": [
+   5
+  ],
+  "summary": [
+   2,
+   5
+  ],
+  "strengths": [
+   5
+  ],
+  "origin": [
+   1
+  ]
+ },
+ "lastRelease": {
+  "date": "2025",
+  "what": "Canvas X Draw update for macOS, announced by August 1",
+  "src": [
+   8
+  ]
+ },
+ "icon": {
+  "file": "icons/canvas-deneba.webp",
+  "url": "https://www.canvasgfx.com/",
+  "title": "App icon",
+  "site": "canvasgfx.com",
+  "read": "2026-12-23",
+  "note": "From canvasgfx.com"
+ },
+ "orgs": [
+  "Deneba",
+  "ACD Systems",
+  "Canvas GFX",
+  "Vector GFX"
+ ],
+ "byKind": "company",
+ "shot": {
+  "file": "screens/canvas-deneba.webp",
+  "w": 640,
+  "h": 480,
+  "alt": "Deneba Canvas 3.52 on Windows with its tool palette, a colorful sample document, and the Managers menu open.",
+  "by": "Screenshot from WinWorld; software by Deneba Systems",
+  "url": "https://winworldpc.com/product/deneba-canvas/3x",
+  "site": "winworldpc.com",
+  "how": "other",
+  "version": "3.52 for Windows (1993)",
+  "read": "2026-12-23"
+ },
+ "vector": true,
+ "tags": {
+  "platforms": [
+   "Mac",
+   "Windows"
+  ],
+  "cost": "paid",
+  "open": "no",
+  "license": "Proprietary",
+  "draw": true,
+  "ai": "no"
+ },
+ "signals": {
+  "wiki": 3827,
+  "day": "2026-12-23"
+ },
+ "try": [
+  {
+   "url": "https://infinitemac.org/1996/System%207.5.3",
+   "label": "Canvas 3.5 in Infinite Mac",
+   "kind": "emulation",
+   "platform": "Browser",
+   "price": "free",
+   "checked": "2026-12-23"
+  },
+  {
+   "url": "https://vectorgfx.net/free-trial/",
+   "label": "Canvas X Draw free trial",
+   "kind": "download",
+   "platform": "Mac and Windows",
+   "price": "free trial",
+   "checked": "2026-12-23"
+  }
+ ]
+}

@@ -1,0 +1,406 @@
+{
+ "id": "altopaint",
+ "name": "AltoPaint",
+ "maker": "High Line Labs LLC",
+ "kind": "app",
+ "status": "released",
+ "url": "https://altopaint.app/",
+ "platforms": "iPhone, iPad (iOS 26+); listed for Mac and Vision",
+ "price": "$5.99 once; no ads or subscription",
+ "tech": "Native Apple app",
+ "summary": "Pocket-sized oil, watercolor, and gouache painting app with a tiny canvas and a pigment tin. Made for casual painters.",
+ "strengths": "Spectral pigment mixing and wet paint on a deliberately small canvas.",
+ "traction": "5 App Store ratings, 4.4 average",
+ "sources": [
+  {
+   "url": "https://indieappcatalog.com/app/5200",
+   "title": "AltoPaint: Oil & Watercolor",
+   "site": "Indie App Catalog",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://altopaint.app/press/",
+   "title": "Press kit · AltoPaint",
+   "by": "High Line Labs",
+   "site": "AltoPaint",
+   "date": "2026-10-21",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://apps.apple.com/us/app/id6825181273",
+   "title": "AltoPaint: Oil & Watercolor",
+   "by": "High Line Labs LLC",
+   "site": "App Store",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://altopaint.app/",
+   "title": "AltoPaint",
+   "by": "High Line Labs",
+   "site": "AltoPaint",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://apps.apple.com/us/app/altopaint-oil-watercolor/id6825181273",
+   "title": "AltoPaint: Oil & Watercolor",
+   "by": "High Line Labs LLC",
+   "site": "App Store",
+   "read": "2026-12-23"
+  }
+ ],
+ "lastChecked": "2026-12-23",
+ "features": {
+  "browser": {
+   "v": "no"
+  },
+  "ipad": {
+   "v": "yes",
+   "src": [
+    3,
+    1
+   ]
+  },
+  "iphone": {
+   "v": "yes",
+   "note": "Native app",
+   "src": [
+    3,
+    1
+   ]
+  },
+  "android": {
+   "v": "no",
+   "note": "Apple devices only"
+  },
+  "desktop": {
+   "v": "partial",
+   "note": "Mac listed on App Store, Apple Silicon",
+   "src": [
+    3,
+    1
+   ]
+  },
+  "offline": {
+   "v": "yes",
+   "note": "Saves locally; no network features listed"
+  },
+  "gpu": {
+   "v": "unknown"
+  },
+  "free": {
+   "v": "no",
+   "src": [
+    3
+   ]
+  },
+  "once": {
+   "v": "yes",
+   "note": "$5.99",
+   "src": [
+    3,
+    2
+   ]
+  },
+  "subscription": {
+   "v": "no",
+   "src": [
+    3,
+    2
+   ]
+  },
+  "opensource": {
+   "v": "no"
+  },
+  "noaitraining": {
+   "v": "unknown"
+  },
+  "aifeatures": {
+   "v": "no"
+  },
+  "noaccount": {
+   "v": "yes",
+   "src": [
+    3
+   ]
+  },
+  "pigment": {
+   "v": "yes",
+   "note": "Spectral reflectance mixing",
+   "src": [
+    3,
+    2
+   ]
+  },
+  "wetblend": {
+   "v": "yes",
+   "src": [
+    3,
+    2
+   ]
+  },
+  "watercolor": {
+   "v": "yes",
+   "note": "Transparent washes",
+   "src": [
+    3
+   ]
+  },
+  "impasto": {
+   "v": "yes",
+   "note": "Thick paint catches light",
+   "src": [
+    3
+   ]
+  },
+  "drying": {
+   "v": "partial",
+   "note": "Paint sets over time",
+   "src": [
+    2,
+    3
+   ]
+  },
+  "ground": {
+   "v": "unknown"
+  },
+  "palette": {
+   "v": "yes",
+   "note": "Mixing tray",
+   "src": [
+    3
+   ]
+  },
+  "knife": {
+   "v": "yes",
+   "src": [
+    3,
+    2
+   ]
+  },
+  "pressure": {
+   "v": "yes",
+   "src": [
+    2,
+    3
+   ]
+  },
+  "tilt": {
+   "v": "yes",
+   "note": "Tilt and azimuth",
+   "src": [
+    2,
+    3
+   ]
+  },
+  "bristles": {
+   "v": "partial",
+   "note": "Round and flat brushes",
+   "src": [
+    3
+   ]
+  },
+  "brusheditor": {
+   "v": "no"
+  },
+  "brushimport": {
+   "v": "no"
+  },
+  "smudge": {
+   "v": "yes",
+   "note": "A palette knife smears the wet paint",
+   "src": [
+    2
+   ]
+  },
+  "smoothing": {
+   "v": "unknown"
+  },
+  "layers": {
+   "v": "no"
+  },
+  "infinite": {
+   "v": "no"
+  },
+  "vector": {
+   "v": "no"
+  },
+  "guides": {
+   "v": "unknown"
+  },
+  "selection": {
+   "v": "no"
+  },
+  "animation": {
+   "v": "no"
+  },
+  "blendmodes": {
+   "v": "unknown"
+  },
+  "layermasks": {
+   "v": "unknown"
+  },
+  "symmetry": {
+   "v": "unknown"
+  },
+  "text": {
+   "v": "unknown"
+  },
+  "photos": {
+   "v": "unknown"
+  },
+  "filters": {
+   "v": "unknown"
+  },
+  "undo": {
+   "v": "no",
+   "note": "No undo by design",
+   "src": [
+    3,
+    4
+   ]
+  },
+  "timelapse": {
+   "v": "no"
+  },
+  "replay": {
+   "v": "no"
+  },
+  "deterministic": {
+   "v": "unknown"
+  },
+  "editablestrokes": {
+   "v": "unknown"
+  },
+  "psd": {
+   "v": "no"
+  },
+  "agentapi": {
+   "v": "unknown"
+  },
+  "plugins": {
+   "v": "unknown"
+  },
+  "cloudsync": {
+   "v": "unknown"
+  },
+  "multiplayer": {
+   "v": "no"
+  },
+  "gallery": {
+   "v": "no"
+  },
+  "chat": {
+   "v": "unknown"
+  },
+  "contests": {
+   "v": "unknown"
+  },
+  "game": {
+   "v": "unknown"
+  },
+  "boardpost": {
+   "v": "unknown"
+  },
+  "tones": {
+   "v": "unknown"
+  },
+  "masks": {
+   "v": "unknown"
+  }
+ },
+ "year": 2026,
+ "yearNote": "released October 23, 2026",
+ "era": "mobile",
+ "oekaki": false,
+ "origin": "United States",
+ "parents": [],
+ "story": "High Line Labs released AltoPaint for iPhone and iPad on October 23, 2026.[^1,2] It is a small-canvas oil, watercolor, and gouache app, bought once with no subscription.[^3]",
+ "cites": {
+  "year": [
+   2,
+   1
+  ],
+  "maker": [
+   2,
+   1
+  ],
+  "platforms": [
+   3,
+   1
+  ],
+  "price": [
+   3,
+   2
+  ],
+  "tech": [
+   3
+  ],
+  "traction": [
+   3
+  ],
+  "strengths": [
+   3,
+   4
+  ],
+  "summary": [
+   3,
+   2
+  ]
+ },
+ "icon": {
+  "file": "icons/altopaint.webp",
+  "url": "https://apps.apple.com/us/app/altopaint-oil-watercolor/id6825181273",
+  "title": "App icon",
+  "site": "App Store",
+  "read": "2026-12-23",
+  "note": "From the App Store"
+ },
+ "signals": {
+  "hn": 0,
+  "ios": 5,
+  "day": "2026-12-23"
+ },
+ "lastRelease": {
+  "date": "2026-12-22",
+  "what": "version 1.3.2 on the App Store",
+  "src": [
+   5
+  ]
+ },
+ "orgs": [
+  "High Line Labs"
+ ],
+ "byKind": "company",
+ "shot": {
+  "file": "screens/altopaint.webp",
+  "w": 800,
+  "h": 1067,
+  "alt": "AltoPaint on iPad: a mountain lake painting in a tin lid above a palette of paint dabs, with brush buttons below.",
+  "by": "AltoPaint",
+  "url": "https://altopaint.app/press/",
+  "site": "altopaint.app",
+  "how": "developer",
+  "read": "2026-12-23"
+ },
+ "tags": {
+  "platforms": [
+   "iPhone",
+   "iPad"
+  ],
+  "cost": "paid",
+  "open": "no",
+  "license": "Proprietary",
+  "draw": true,
+  "ai": "unknown"
+ },
+ "try": [
+  {
+   "url": "https://apps.apple.com/us/app/altopaint-oil-watercolor/id6825181273",
+   "label": "App Store",
+   "kind": "store",
+   "platform": "iPhone and iPad",
+   "price": "paid",
+   "checked": "2026-12-23"
+  }
+ ]
+}

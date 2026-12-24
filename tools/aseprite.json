@@ -1,0 +1,558 @@
+{
+ "id": "aseprite",
+ "name": "Aseprite",
+ "maker": "Igara Studio (David Capello)",
+ "kind": "app",
+ "status": "released",
+ "url": "https://www.aseprite.org/",
+ "platforms": "Windows, macOS, Linux",
+ "price": "$19.99 on Steam; the trial cannot save",
+ "tech": "C++ and Lua",
+ "summary": "Pixel art and sprite animation editor for game makers. Frames, layers, and palettes are built around small images.",
+ "strengths": "Pixel-perfect strokes, onion skin, and sprite sheets in one small program.",
+ "traction": "1 to 2 million Steam owners by SteamSpy's estimate; about 41,700 GitHub stars",
+ "sources": [
+  {
+   "url": "https://aseprite.org/",
+   "title": "Aseprite - Animated sprite editor & pixel art tool",
+   "by": "Igara Studio",
+   "site": "Aseprite",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://blog.aseprite.org/2016/09/01/new-source-code-license/",
+   "title": "New source code license",
+   "by": "David Capello",
+   "site": "Aseprite blog",
+   "date": "2016-09-01",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://store.steampowered.com/app/431730/Aseprite/",
+   "title": "Aseprite",
+   "by": "Igara Studio",
+   "site": "Steam",
+   "date": "2016-02-22",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://aseprite.org/release-notes/",
+   "title": "Release notes",
+   "by": "Igara Studio",
+   "site": "Aseprite",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Aseprite",
+   "title": "Aseprite",
+   "by": "Wikipedia contributors",
+   "site": "Wikipedia",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://steamspy.com/app/431730",
+   "title": "Aseprite",
+   "by": "SteamSpy",
+   "site": "SteamSpy",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://aseprite.org/docs/dynamics/",
+   "title": "Dynamics",
+   "by": "Igara Studio",
+   "site": "Aseprite Docs",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://aseprite.org/docs/extensions/",
+   "title": "Extensions",
+   "by": "Igara Studio",
+   "site": "Aseprite Docs",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://aseprite.org/trial/",
+   "title": "Trial version",
+   "by": "Igara Studio",
+   "site": "Aseprite",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://github.com/aseprite/aseprite",
+   "title": "aseprite/aseprite",
+   "by": "Igara Studio",
+   "site": "GitHub",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://aseprite.org/docs/symmetry/",
+   "title": "Symmetry",
+   "by": "Igara Studio",
+   "site": "Aseprite Docs",
+   "read": "2026-12-23"
+  },
+  {
+   "title": "Aseprite 1.0 released!",
+   "url": "https://blog.aseprite.org/2014/06/06/aseprite-10-released/"
+  },
+  {
+   "title": "Aseprite v1.1 released!",
+   "url": "https://blog.aseprite.org/2015/08/21/aseprite-v11-released/"
+  },
+  {
+   "title": "Aseprite v1.2",
+   "url": "https://blog.aseprite.org/2017/09/26/aseprite-v12/"
+  },
+  {
+   "title": "Aseprite v1.3",
+   "url": "https://blog.aseprite.org/2023/11/27/aseprite-v13/"
+  },
+  {
+   "url": "https://www.aseprite.org/docs/ink/",
+   "title": "Aseprite - Docs - Ink",
+   "by": "Igara Studio",
+   "site": "Aseprite",
+   "read": "2026-12-23"
+  }
+ ],
+ "lastChecked": "2026-12-23",
+ "features": {
+  "browser": {
+   "v": "no"
+  },
+  "ipad": {
+   "v": "no"
+  },
+  "iphone": {
+   "v": "no",
+   "note": "Desktop only"
+  },
+  "android": {
+   "v": "no",
+   "note": "Desktop only"
+  },
+  "desktop": {
+   "v": "yes",
+   "src": [
+    3
+   ]
+  },
+  "offline": {
+   "v": "yes"
+  },
+  "gpu": {
+   "v": "unknown"
+  },
+  "free": {
+   "v": "partial",
+   "note": "Trial cannot save; free to compile for yourself",
+   "src": [
+    9,
+    2
+   ]
+  },
+  "once": {
+   "v": "yes",
+   "note": "$19.99",
+   "src": [
+    3
+   ]
+  },
+  "subscription": {
+   "v": "no"
+  },
+  "opensource": {
+   "v": "no",
+   "note": "Source is public, but copies may not be passed on",
+   "src": [
+    2
+   ]
+  },
+  "noaitraining": {
+   "v": "unknown"
+  },
+  "aifeatures": {
+   "v": "unknown"
+  },
+  "noaccount": {
+   "v": "yes"
+  },
+  "pigment": {
+   "v": "no"
+  },
+  "wetblend": {
+   "v": "no"
+  },
+  "watercolor": {
+   "v": "no"
+  },
+  "impasto": {
+   "v": "no"
+  },
+  "drying": {
+   "v": "no"
+  },
+  "ground": {
+   "v": "no"
+  },
+  "palette": {
+   "v": "no"
+  },
+  "knife": {
+   "v": "no"
+  },
+  "pressure": {
+   "v": "yes",
+   "note": "Changes size, angle, or gradient",
+   "src": [
+    7
+   ]
+  },
+  "tilt": {
+   "v": "unknown"
+  },
+  "bristles": {
+   "v": "no"
+  },
+  "brusheditor": {
+   "v": "yes",
+   "note": "Custom brushes",
+   "src": [
+    1
+   ]
+  },
+  "brushimport": {
+   "v": "unknown"
+  },
+  "smudge": {
+   "v": "unknown"
+  },
+  "smoothing": {
+   "v": "yes",
+   "note": "Since version 1.3",
+   "src": [
+    7
+   ]
+  },
+  "layers": {
+   "v": "yes",
+   "note": "Blend modes and groups",
+   "src": [
+    1,
+    5
+   ]
+  },
+  "infinite": {
+   "v": "no"
+  },
+  "vector": {
+   "v": "no"
+  },
+  "guides": {
+   "v": "partial",
+   "note": "Symmetry and grid",
+   "src": [
+    11,
+    4
+   ]
+  },
+  "selection": {
+   "v": "yes",
+   "note": "Pixel-art rotation",
+   "src": [
+    1
+   ]
+  },
+  "animation": {
+   "v": "yes",
+   "note": "Frames, tags, onion skin",
+   "src": [
+    1
+   ]
+  },
+  "blendmodes": {
+   "v": "yes",
+   "src": [
+    1
+   ]
+  },
+  "layermasks": {
+   "v": "partial",
+   "note": "An ink that keeps the layer's transparency",
+   "src": [
+    16
+   ]
+  },
+  "symmetry": {
+   "v": "yes",
+   "src": [
+    11
+   ]
+  },
+  "text": {
+   "v": "yes",
+   "src": [
+    4
+   ]
+  },
+  "photos": {
+   "v": "yes",
+   "src": [
+    4
+   ]
+  },
+  "filters": {
+   "v": "yes",
+   "src": [
+    14
+   ]
+  },
+  "undo": {
+   "v": "yes"
+  },
+  "timelapse": {
+   "v": "unknown"
+  },
+  "replay": {
+   "v": "no"
+  },
+  "deterministic": {
+   "v": "no"
+  },
+  "editablestrokes": {
+   "v": "no"
+  },
+  "psd": {
+   "v": "partial",
+   "note": "Through extensions",
+   "src": [
+    4
+   ]
+  },
+  "agentapi": {
+   "v": "yes",
+   "note": "Command line and Lua scripts",
+   "src": [
+    1,
+    5
+   ]
+  },
+  "plugins": {
+   "v": "yes",
+   "note": "Extensions",
+   "src": [
+    8
+   ]
+  },
+  "cloudsync": {
+   "v": "no"
+  },
+  "multiplayer": {
+   "v": "no"
+  },
+  "gallery": {
+   "v": "unknown"
+  },
+  "chat": {
+   "v": "unknown"
+  },
+  "contests": {
+   "v": "unknown"
+  },
+  "game": {
+   "v": "unknown"
+  },
+  "boardpost": {
+   "v": "no"
+  },
+  "tones": {
+   "v": "partial",
+   "note": "Dithering with custom brushes",
+   "src": [
+    1
+   ]
+  },
+  "masks": {
+   "v": "unknown"
+  }
+ },
+ "year": 2001,
+ "yearNote": "work began between 1998 and 2001",
+ "lastRelease": {
+  "date": "2026-12-15",
+  "what": "version 1.3.18.7",
+  "src": [
+   4
+  ]
+ },
+ "era": "studio",
+ "oekaki": false,
+ "origin": null,
+ "parents": [],
+ "story": "David Capello started it as a spare-time project between 1998 and 2001, and it was first released in 2001 as the free Allegro Sprite Editor.[^2,5] Version 1.0 of 2014 was the first one sold, and Capello has lived from it since March 2015.[^2] In September 2016 a new license ended free redistribution but left the source open to read and compile.[^2] Games such as TowerFall and Celeste were made with it.[^5]",
+ "cites": {
+  "year": [
+   5,
+   2
+  ],
+  "maker": [
+   1,
+   2
+  ],
+  "platforms": [
+   3,
+   5
+  ],
+  "price": [
+   3,
+   9
+  ],
+  "tech": [
+   5
+  ],
+  "traction": [
+   6,
+   10
+  ],
+  "strengths": [
+   1,
+   3
+  ],
+  "summary": [
+   1,
+   3
+  ]
+ },
+ "reach": [
+  {
+   "n": 1000000,
+   "unit": "users",
+   "year": 2026,
+   "text": "1 to 2 million owners on Steam, an estimate by SteamSpy, not a published sales figure",
+   "src": [
+    6
+   ]
+  }
+ ],
+ "versions": [
+  {
+   "year": 2014,
+   "name": "1.0",
+   "what": "downloads become paid",
+   "src": [
+    12
+   ]
+  },
+  {
+   "year": 2015,
+   "name": "1.1",
+   "what": "export tags or layers",
+   "src": [
+    13
+   ]
+  },
+  {
+   "year": 2016,
+   "name": "EULA",
+   "what": "license that bars redistribution replaces the GPL",
+   "src": [
+    5
+   ]
+  },
+  {
+   "year": 2017,
+   "name": "1.2",
+   "what": "layer groups, pixel aspect ratio",
+   "src": [
+    14
+   ]
+  },
+  {
+   "year": 2023,
+   "name": "1.3",
+   "what": "tilemaps, stabilizer, and dark theme",
+   "src": [
+    15
+   ]
+  }
+ ],
+ "icon": {
+  "file": "icons/aseprite.webp",
+  "url": "https://github.com/aseprite/aseprite",
+  "title": "App icon",
+  "site": "github.com",
+  "read": "2026-12-23",
+  "note": "From github.com"
+ },
+ "orgs": [
+  "Igara Studio"
+ ],
+ "byKind": "company",
+ "shot": {
+  "file": "screens/aseprite.webp",
+  "w": 1280,
+  "h": 703,
+  "alt": "Aseprite editing a pixel-art platform game scene, with palette, layers, palette editor, and preview window open.",
+  "by": "Igara Studio, Steam listing",
+  "url": "https://store.steampowered.com/app/431730/Aseprite/",
+  "site": "store.steampowered.com",
+  "how": "store",
+  "version": "version 1.1.2",
+  "read": "2026-12-23"
+ },
+ "tags": {
+  "platforms": [
+   "Windows",
+   "Mac",
+   "Linux"
+  ],
+  "cost": "paid",
+  "open": "no",
+  "license": "Aseprite EULA (source public, copies may not be passed on); GPL before 2016",
+  "draw": true,
+  "ai": "no"
+ },
+ "signals": {
+  "stars": 41757,
+  "wiki": 18814,
+  "hn": 8,
+  "day": "2026-12-23"
+ },
+ "try": [
+  {
+   "url": "https://store.steampowered.com/app/431730/Aseprite/",
+   "label": "Steam",
+   "kind": "store",
+   "platform": "Windows, Mac, Linux",
+   "price": "paid",
+   "checked": "2026-12-23"
+  },
+  {
+   "url": "https://aseprite.org/",
+   "label": "Aseprite's own site",
+   "kind": "store",
+   "platform": "Windows, Mac, Linux",
+   "price": "paid",
+   "checked": "2026-12-23"
+  },
+  {
+   "url": "https://aseprite.org/trial/",
+   "label": "Free trial",
+   "kind": "download",
+   "platform": "Windows, Mac, Linux",
+   "price": "free trial",
+   "checked": "2026-12-23"
+  },
+  {
+   "url": "https://github.com/aseprite/aseprite",
+   "label": "Source code",
+   "kind": "source",
+   "platform": "Windows, Mac, Linux",
+   "price": "unknown",
+   "checked": "2026-12-23"
+  }
+ ],
+ "approx": [
+  "year"
+ ]
+}

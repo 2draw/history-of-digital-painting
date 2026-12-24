@@ -1,0 +1,441 @@
+{
+ "id": "pixia",
+ "name": "Pixia",
+ "maker": "Isao Maruoka; early versions with Tacmi Co.",
+ "kind": "app",
+ "status": "released",
+ "url": "https://www7b.biglobe.ne.jp/~pixia/",
+ "platforms": "Windows",
+ "price": "Free",
+ "tech": "Native Windows; 32-bit and 64-bit builds",
+ "summary": "Free Japanese paint program with layers, masks, and pen pressure. It drew anime and manga artists first.",
+ "strengths": "Layers, masks, and filters for free, at a time when hardly any free program had them.",
+ "traction": "About 100,000 downloads from Uptodown alone; no total published",
+ "sources": [
+  {
+   "url": "https://forest.watch.impress.co.jp/docs/special/626030.html",
+   "title": "【公開15周年記念企画】「Pixia」作者 丸岡勇夫氏インタビュー",
+   "by": "窓の杜 (Windows Forest)",
+   "site": "窓の杜 (Windows Forest, Impress)",
+   "date": "2013-12-05",
+   "read": "2026-12-23",
+   "titleEn": "15th anniversary special: an interview with Isao Maruoka, creator of Pixia"
+  },
+  {
+   "url": "https://forest.watch.impress.co.jp/article/1999/05/21/pixia.html",
+   "title": "レイヤーに対応したフリーのペイントソフト「Pixia」v1.0d",
+   "by": "日沼諭史",
+   "site": "窓の杜 (Windows Forest, Impress)",
+   "date": "1999-05-21",
+   "read": "2026-12-23",
+   "titleEn": "Pixia v1.0d, a free paint program with layers",
+   "byEn": "Satoshi Hinuma"
+  },
+  {
+   "url": "https://forest.watch.impress.co.jp/library/software/pixia/",
+   "title": "「Pixia」フリーのペイントソフト",
+   "by": "窓の杜 (Windows Forest)",
+   "site": "窓の杜 (Windows Forest, Impress)",
+   "read": "2026-12-23",
+   "titleEn": "Pixia, a free paint program"
+  },
+  {
+   "url": "https://forest.watch.impress.co.jp/docs/news/1074800.html",
+   "title": "老舗のペイントソフト「Pixia」が\"ストア\"に登場、無償でダウンロード可能",
+   "by": "窓の杜 (Windows Forest)",
+   "site": "窓の杜 (Windows Forest, Impress)",
+   "date": "2017-08-08",
+   "read": "2026-12-23",
+   "titleEn": "The long-running paint program Pixia comes to the Store as a free download"
+  },
+  {
+   "url": "https://www7b.biglobe.ne.jp/~pixia/",
+   "title": "Introducing Pixia",
+   "by": "Pixia",
+   "site": "Pixia English site",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Pixia",
+   "title": "Pixia",
+   "by": "Wikipedia contributors",
+   "site": "Wikipedia",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://pixia.en.uptodown.com/windows",
+   "title": "Pixia for Windows",
+   "by": "Uptodown",
+   "site": "Uptodown",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://ja.wikipedia.org/wiki/Pixia",
+   "title": "Pixia",
+   "by": "Wikipedia contributors",
+   "site": "Wikipedia (Japanese)",
+   "read": "2026-12-23"
+  }
+ ],
+ "lastChecked": "2026-12-23",
+ "features": {
+  "browser": {
+   "v": "no"
+  },
+  "ipad": {
+   "v": "no"
+  },
+  "iphone": {
+   "v": "no"
+  },
+  "android": {
+   "v": "no"
+  },
+  "desktop": {
+   "v": "yes",
+   "note": "Windows",
+   "src": [
+    3
+   ]
+  },
+  "offline": {
+   "v": "unknown"
+  },
+  "gpu": {
+   "v": "unknown"
+  },
+  "free": {
+   "v": "yes",
+   "src": [
+    3
+   ]
+  },
+  "once": {
+   "v": "no"
+  },
+  "subscription": {
+   "v": "no"
+  },
+  "opensource": {
+   "v": "no"
+  },
+  "noaitraining": {
+   "v": "unknown"
+  },
+  "aifeatures": {
+   "v": "unknown"
+  },
+  "noaccount": {
+   "v": "yes"
+  },
+  "pigment": {
+   "v": "unknown"
+  },
+  "wetblend": {
+   "v": "partial",
+   "note": "Blur, rub, and stir tools",
+   "src": [
+    5
+   ]
+  },
+  "watercolor": {
+   "v": "unknown"
+  },
+  "impasto": {
+   "v": "unknown"
+  },
+  "drying": {
+   "v": "unknown"
+  },
+  "ground": {
+   "v": "partial",
+   "note": "Textures as fills or brush tips",
+   "src": [
+    5
+   ]
+  },
+  "palette": {
+   "v": "unknown"
+  },
+  "knife": {
+   "v": "unknown"
+  },
+  "pressure": {
+   "v": "yes",
+   "src": [
+    5,
+    2
+   ]
+  },
+  "tilt": {
+   "v": "unknown"
+  },
+  "bristles": {
+   "v": "unknown"
+  },
+  "brusheditor": {
+   "v": "yes",
+   "note": "Own brush tips",
+   "src": [
+    2,
+    5
+   ]
+  },
+  "brushimport": {
+   "v": "unknown"
+  },
+  "smudge": {
+   "v": "partial",
+   "note": "Through its Rub tool",
+   "src": [
+    5
+   ]
+  },
+  "smoothing": {
+   "v": "unknown"
+  },
+  "layers": {
+   "v": "yes",
+   "note": "Over a dozen modes, with masks",
+   "src": [
+    5
+   ]
+  },
+  "infinite": {
+   "v": "no"
+  },
+  "vector": {
+   "v": "partial",
+   "note": "Bezier paths",
+   "src": [
+    5
+   ]
+  },
+  "guides": {
+   "v": "unknown"
+  },
+  "selection": {
+   "v": "yes",
+   "src": [
+    5
+   ]
+  },
+  "animation": {
+   "v": "no"
+  },
+  "blendmodes": {
+   "v": "yes",
+   "src": [
+    5
+   ]
+  },
+  "layermasks": {
+   "v": "yes",
+   "src": [
+    5
+   ]
+  },
+  "symmetry": {
+   "v": "unknown"
+  },
+  "text": {
+   "v": "unknown"
+  },
+  "photos": {
+   "v": "yes",
+   "src": [
+    3
+   ]
+  },
+  "filters": {
+   "v": "yes",
+   "src": [
+    5
+   ]
+  },
+  "undo": {
+   "v": "yes",
+   "src": [
+    8
+   ]
+  },
+  "timelapse": {
+   "v": "unknown"
+  },
+  "replay": {
+   "v": "no"
+  },
+  "deterministic": {
+   "v": "no"
+  },
+  "editablestrokes": {
+   "v": "no"
+  },
+  "psd": {
+   "v": "yes",
+   "src": [
+    5
+   ]
+  },
+  "agentapi": {
+   "v": "unknown"
+  },
+  "plugins": {
+   "v": "yes",
+   "note": "Filters and plug-ins by users",
+   "src": [
+    6
+   ]
+  },
+  "cloudsync": {
+   "v": "no"
+  },
+  "multiplayer": {
+   "v": "no"
+  },
+  "gallery": {
+   "v": "no"
+  },
+  "chat": {
+   "v": "unknown"
+  },
+  "contests": {
+   "v": "unknown"
+  },
+  "game": {
+   "v": "unknown"
+  },
+  "boardpost": {
+   "v": "no"
+  },
+  "tones": {
+   "v": "partial",
+   "note": "Toning filter for comics",
+   "src": [
+    5
+   ]
+  },
+  "masks": {
+   "v": "partial",
+   "note": "Transparent color setting, with a filter",
+   "src": [
+    6
+   ]
+  }
+ },
+ "year": 1998,
+ "yearNote": "the maker marked 15 years on November 1, 2013",
+ "lastRelease": {
+  "date": "2024-10-07",
+  "what": "version 6.62b (32-bit)",
+  "src": [
+   3
+  ]
+ },
+ "era": "studio",
+ "oekaki": false,
+ "origin": "Japan",
+ "parents": [
+  {
+   "name": "ART/fw",
+   "rel": "sequel to"
+  }
+ ],
+ "story": "Isao Maruoka, who had made the paint programs Marupa and DaisyArt at the company Ichikawa Soft Laboratory, wrote Pixia from scratch and released it free in the fall of 1998.[^1,6] Maruoka had tired of commercial paint programs being compared by how many functions they had.[^1] By May 1999 it had layers, 15 filters, pen pressure, and brush tips that users could change.[^2] It was translated into 12 languages, came with Wacom tablets, and entered the Microsoft Store in 2017.[^1,8,4]",
+ "cites": {
+  "year": [
+   1,
+   4
+  ],
+  "origin": [
+   5
+  ],
+  "maker": [
+   1,
+   6
+  ],
+  "platforms": [
+   3
+  ],
+  "price": [
+   3
+  ],
+  "tech": [
+   3
+  ],
+  "traction": [
+   7
+  ],
+  "strengths": [
+   6
+  ],
+  "summary": [
+   5,
+   6
+  ],
+  "parents": [
+   [
+    6,
+    8
+   ]
+  ]
+ },
+ "reach": [
+  {
+   "n": 100000,
+   "unit": "downloads",
+   "year": 2026,
+   "text": "about 100,000 downloads from the site Uptodown alone",
+   "src": [
+    7
+   ]
+  }
+ ],
+ "icon": {
+  "file": "icons/pixia.webp",
+  "url": "https://apps.microsoft.com/detail/9n2fnt787lv1",
+  "title": "App icon",
+  "site": "Microsoft Store",
+  "read": "2026-12-23",
+  "note": "From the Microsoft Store"
+ },
+ "orgs": [
+  "Isao Maruoka"
+ ],
+ "byKind": "people",
+ "shot": {
+  "file": "screens/pixia.webp",
+  "w": 890,
+  "h": 645,
+  "alt": "Pixia 1.0 on Windows: a landscape with see-through logo layers, beside color wheel, layer, pen, and palette panels.",
+  "by": "窓の杜 (Windows Forest, Impress Watch)",
+  "url": "https://forest.watch.impress.co.jp/article/1999/05/21/pixia.html",
+  "site": "forest.watch.impress.co.jp",
+  "how": "press",
+  "version": "version 1.0d, 1999",
+  "read": "2026-12-23"
+ },
+ "tags": {
+  "platforms": [
+   "Windows"
+  ],
+  "cost": "free",
+  "open": "no",
+  "draw": true,
+  "ai": "no"
+ },
+ "signals": {
+  "wiki": 3729,
+  "day": "2026-12-23"
+ },
+ "try": [
+  {
+   "url": "https://www7b.biglobe.ne.jp/~pixia/download.html",
+   "label": "Download from the maker",
+   "kind": "download",
+   "platform": "Windows",
+   "price": "free",
+   "checked": "2026-12-23"
+  }
+ ]
+}

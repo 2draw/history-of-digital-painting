@@ -1,0 +1,406 @@
+{
+ "id": "takamin-oekaki-chat",
+ "name": "タカミンお絵描きチャット (Takamin drawing chat)",
+ "maker": "Takamin; illustream, Ltd. named on the earlier site",
+ "kind": "community",
+ "status": "released",
+ "url": "https://www.takamin.com/",
+ "platforms": "Web (phone, tablet, PC)",
+ "price": "Free",
+ "tech": "Rebuilt from scratch for current browsers, without Java",
+ "summary": "A free drawing chat where rooms of people draw on one canvas, long rented out to home page owners.",
+ "strengths": "A shared room opens by link with no registration.",
+ "traction": "unknown",
+ "lastChecked": "2026-12-23",
+ "sources": [
+  {
+   "url": "https://legacy.takamin.com/service.html",
+   "title": "ご挨拶 (サービスの運営について)",
+   "by": "鈴木 貴路 (Takamichi Suzuki), illustream, Ltd.",
+   "site": "タカミンお絵描きチャット",
+   "read": "2026-12-23",
+   "titleEn": "Greetings (about running the service)",
+   "siteEn": "Takamin drawing chat"
+  },
+  {
+   "url": "https://www.takamin.com/updates/",
+   "title": "アップデート情報",
+   "by": "Takamichi Suzuki",
+   "site": "タカミンお絵描きチャット",
+   "read": "2026-12-23",
+   "titleEn": "Updates",
+   "siteEn": "Takamin drawing chat"
+  },
+  {
+   "url": "https://www.takamin.com/",
+   "title": "タカミンお絵描きチャット｜ブラウザで遊べる無料の絵チャ",
+   "by": "Takamichi Suzuki",
+   "site": "タカミンお絵描きチャット",
+   "read": "2026-12-23",
+   "titleEn": "Takamin drawing chat: a free drawing chat in your browser",
+   "siteEn": "Takamin drawing chat"
+  },
+  {
+   "url": "https://legacy.takamin.com/",
+   "title": "無料レンタル「タカミンお絵描きチャット」",
+   "by": "illustream, Ltd.",
+   "site": "タカミンお絵描きチャット",
+   "read": "2026-12-23",
+   "titleEn": "Free hosting: Takamin drawing chat",
+   "siteEn": "Takamin drawing chat"
+  },
+  {
+   "url": "https://legacy.takamin.com/q_and_a/index.html",
+   "title": "FAQ",
+   "by": "illustream, Ltd.",
+   "site": "タカミンお絵描きチャット",
+   "read": "2026-12-23",
+   "siteEn": "Takamin drawing chat"
+  },
+  {
+   "url": "https://ja.wikipedia.org/wiki/お絵かきチャット",
+   "title": "お絵かきチャット",
+   "by": "Wikipedia contributors",
+   "site": "Wikipedia",
+   "read": "2026-12-23",
+   "titleEn": "Drawing chat"
+  },
+  {
+   "read": "2026-12-23",
+   "url": "https://web.archive.org/web/20030217145144/http://www.takamin.com/",
+   "site": "takamin.com",
+   "title": "無料レンタル「タカミンお絵描きチャット」",
+   "by": "Takamin",
+   "titleEn": "Free hosting: Takamin drawing chat"
+  },
+  {
+   "url": "https://web.archive.org/web/20050701025756/http://www.takamin.com/",
+   "title": "無料レンタル「タカミンお絵描きチャット」",
+   "by": "たかみん",
+   "site": "takamin.com (Wayback Machine)",
+   "date": "2004-02-25",
+   "read": "2026-12-23",
+   "titleEn": "Free hosting: Takamin drawing chat",
+   "byEn": "Takamin"
+  }
+ ],
+ "features": {
+  "browser": {
+   "v": "yes",
+   "src": [
+    3,
+    2
+   ]
+  },
+  "ipad": {
+   "v": "yes",
+   "src": [
+    3
+   ]
+  },
+  "iphone": {
+   "v": "yes",
+   "note": "In the browser, with a phone layout",
+   "src": [
+    3
+   ]
+  },
+  "android": {
+   "v": "yes",
+   "note": "In the browser, with a phone layout",
+   "src": [
+    3
+   ]
+  },
+  "desktop": {
+   "v": "unknown"
+  },
+  "offline": {
+   "v": "unknown"
+  },
+  "gpu": {
+   "v": "unknown"
+  },
+  "free": {
+   "v": "yes",
+   "src": [
+    3
+   ]
+  },
+  "once": {
+   "v": "unknown"
+  },
+  "subscription": {
+   "v": "unknown"
+  },
+  "opensource": {
+   "v": "unknown"
+  },
+  "noaitraining": {
+   "v": "unknown"
+  },
+  "aifeatures": {
+   "v": "unknown"
+  },
+  "noaccount": {
+   "v": "yes",
+   "note": "Rooms open by link"
+  },
+  "pigment": {
+   "v": "unknown"
+  },
+  "wetblend": {
+   "v": "unknown"
+  },
+  "watercolor": {
+   "v": "unknown"
+  },
+  "impasto": {
+   "v": "unknown"
+  },
+  "drying": {
+   "v": "unknown"
+  },
+  "ground": {
+   "v": "unknown"
+  },
+  "palette": {
+   "v": "unknown"
+  },
+  "knife": {
+   "v": "unknown"
+  },
+  "pressure": {
+   "v": "yes",
+   "note": "On computers and tablets, Apple Pencil included",
+   "src": [
+    3
+   ]
+  },
+  "tilt": {
+   "v": "unknown"
+  },
+  "bristles": {
+   "v": "unknown"
+  },
+  "brusheditor": {
+   "v": "unknown"
+  },
+  "brushimport": {
+   "v": "unknown"
+  },
+  "smudge": {
+   "v": "unknown"
+  },
+  "smoothing": {
+   "v": "unknown"
+  },
+  "layers": {
+   "v": "yes",
+   "src": [
+    2
+   ]
+  },
+  "infinite": {
+   "v": "unknown"
+  },
+  "vector": {
+   "v": "unknown"
+  },
+  "guides": {
+   "v": "unknown"
+  },
+  "selection": {
+   "v": "yes",
+   "note": "move, copy, scale and rotate a rectangle",
+   "src": [
+    2
+   ]
+  },
+  "animation": {
+   "v": "unknown"
+  },
+  "blendmodes": {
+   "v": "unknown"
+  },
+  "layermasks": {
+   "v": "unknown"
+  },
+  "symmetry": {
+   "v": "unknown"
+  },
+  "text": {
+   "v": "unknown"
+  },
+  "photos": {
+   "v": "partial",
+   "note": "A paste command in the old version",
+   "src": [
+    5
+   ]
+  },
+  "filters": {
+   "v": "unknown"
+  },
+  "undo": {
+   "v": "yes",
+   "note": "one's own strokes, in the rebuild",
+   "src": [
+    2
+   ]
+  },
+  "timelapse": {
+   "v": "yes",
+   "note": "Saves a drawing log as a video",
+   "src": [
+    2
+   ]
+  },
+  "replay": {
+   "v": "unknown"
+  },
+  "deterministic": {
+   "v": "unknown"
+  },
+  "editablestrokes": {
+   "v": "unknown"
+  },
+  "psd": {
+   "v": "unknown"
+  },
+  "agentapi": {
+   "v": "unknown"
+  },
+  "plugins": {
+   "v": "unknown"
+  },
+  "cloudsync": {
+   "v": "unknown"
+  },
+  "multiplayer": {
+   "v": "yes",
+   "src": [
+    3,
+    6
+   ]
+  },
+  "gallery": {
+   "v": "unknown"
+  },
+  "chat": {
+   "v": "yes",
+   "src": [
+    6
+   ]
+  },
+  "contests": {
+   "v": "unknown"
+  },
+  "game": {
+   "v": "unknown"
+  },
+  "boardpost": {
+   "v": "unknown"
+  },
+  "tones": {
+   "v": "unknown"
+  },
+  "masks": {
+   "v": "unknown"
+  }
+ },
+ "year": 1996,
+ "yearNote": "online since February 1996; rented out from April 1997",
+ "ended": null,
+ "era": "social",
+ "oekaki": false,
+ "origin": null,
+ "parents": [],
+ "story": "Takamin's drawing chat went online in February 1996 and began renting out rooms in April 1997.[^1] Its front page was taking rental sign-ups again in February 2003.[^7] The company illustream, Ltd. was later set up to develop it further.[^1] The service has since been rebuilt from scratch for current browsers, without Java.[^2] The rebuild added layers and canvas rotation, and the old site was moved to legacy.takamin.com.[^2]",
+ "cites": {
+  "year": [
+   1
+  ],
+  "maker": [
+   1,
+   2
+  ],
+  "platforms": [
+   3
+  ],
+  "price": [
+   3
+  ],
+  "tech": [
+   2
+  ],
+  "strengths": [
+   3
+  ],
+  "summary": [
+   3,
+   1
+  ]
+ },
+ "icon": {
+  "file": "icons/takamin-oekaki-chat.webp",
+  "url": "https://legacy.takamin.com/images/logo_L.png",
+  "title": "Icon",
+  "by": "Takamin",
+  "site": "legacy.takamin.com",
+  "read": "2026-12-23",
+  "note": "From legacy.takamin.com"
+ },
+ "reach": [
+  {
+   "n": 50000,
+   "unit": "boards",
+   "year": 2004,
+   "text": "over 50,000 rental chat rooms in February 2004, by the maker's count",
+   "src": [
+    8
+   ]
+  }
+ ],
+ "lastRelease": {
+  "date": "2026-11-20",
+  "what": "scaling and rotating a selection",
+  "src": [
+   2
+  ]
+ },
+ "orgs": [
+  "Takamin"
+ ],
+ "byKind": "people",
+ "shot": {
+  "file": "screens/takamin-oekaki-chat.webp",
+  "w": 1280,
+  "h": 960,
+  "alt": "Takamin drawing chat's Classic layout with colored lines on a shared canvas, tools at left, and a chat box below.",
+  "by": "Takamichi Suzuki, takamin.com user manual",
+  "url": "https://www.takamin.com/help/",
+  "site": "takamin.com",
+  "how": "developer",
+  "version": "the rebuilt version, 2026",
+  "read": "2026-12-23"
+ },
+ "tags": {
+  "platforms": [
+   "Web"
+  ],
+  "cost": "free",
+  "open": "unknown",
+  "draw": true,
+  "ai": "no"
+ },
+ "try": [
+  {
+   "url": "https://www.takamin.com/",
+   "label": "Draw in the browser",
+   "kind": "browser",
+   "price": "free",
+   "checked": "2026-12-23"
+  }
+ ]
+}

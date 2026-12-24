@@ -1,0 +1,664 @@
+{
+ "id": "photoshop",
+ "name": "Photoshop",
+ "maker": "Adobe",
+ "kind": "app",
+ "status": "released",
+ "url": "https://www.adobe.com/products/photoshop.html",
+ "platforms": "Windows, macOS, iPad, iPhone, Android, web; IRIX and Solaris from 1993 to 1996",
+ "price": "Adobe subscription; free tiers on the web and phones",
+ "tech": "Native desktop with GPU acceleration; iPad and web editions are smaller",
+ "summary": "Industry-standard image editor and painting app. The iPad and web versions cover a subset of the desktop tools. Aimed at professionals and photographers.",
+ "strengths": "Unmatched editing depth and the PSD format everyone else imports.",
+ "traction": "The standard editor for graphics professionals",
+ "sources": [
+  {
+   "url": "https://computerhistory.org/profile/john-knoll/",
+   "title": "John Knoll",
+   "by": "Computer History Museum",
+   "site": "Computer History Museum",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://www.cultofmac.com/apple-history/photoshop-launch-mac-exclusive",
+   "title": "Photoshop launches as Mac exclusive: Today in Apple history",
+   "by": "Luke Dormehl",
+   "site": "Cult of Mac",
+   "date": "2026-02-19",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Adobe_Photoshop",
+   "title": "Adobe Photoshop",
+   "by": "Wikipedia contributors",
+   "site": "Wikipedia",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://www.adobe.com/products/photoshop.html",
+   "title": "Official Adobe Photoshop | Free Trial and Online Photo & Design App",
+   "by": "Adobe",
+   "site": "Adobe",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://apps.apple.com/us/app/adobe-photoshop-photo-editor/id1457771281",
+   "title": "Adobe Photoshop: Photo Editor",
+   "by": "Adobe Inc.",
+   "site": "App Store",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://www.imaging-resource.com/news/adobe-celebrates-photoshops-20th-anniversary/",
+   "title": "Adobe celebrates Photoshop's 20th anniversary",
+   "site": "Imaging Resource",
+   "date": "2010-02-19",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://computerhistory.org/blog/adobe-photoshop-source-code/",
+   "title": "Adobe Photoshop Source Code",
+   "by": "Len Shustek",
+   "site": "Computer History Museum",
+   "date": "2013-02-13",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://ohiostate.pressbooks.pub/app/uploads/sites/45/2017/09/paint.pdf",
+   "title": "Digital Paint Systems: An Anecdotal and Historical Overview",
+   "by": "Alvy Ray Smith",
+   "site": "IEEE Annals of the History of Computing",
+   "date": "2001-04",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://www.ilm.com/john-thomas-knoll-photoshop-archives-interview/",
+   "title": "John and Thomas Knoll Share the Origin Story of Photoshop with Adobe’s Russell Preston Brown",
+   "by": "ILM.com Team",
+   "site": "Industrial Light & Magic",
+   "date": "2025-09-21",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://lowendmac.com/software/p/photoshop.html",
+   "title": "Photoshop: Mac Software Guide",
+   "by": "Low End Mac",
+   "site": "lowendmac.com",
+   "read": "2026-12-23"
+  }
+ ],
+ "lastChecked": "2026-12-23",
+ "features": {
+  "browser": {
+   "v": "yes",
+   "note": "Photoshop on the web",
+   "src": [
+    4
+   ]
+  },
+  "ipad": {
+   "v": "yes",
+   "src": [
+    2
+   ]
+  },
+  "iphone": {
+   "v": "yes",
+   "note": "iPhone app",
+   "src": [
+    4
+   ]
+  },
+  "android": {
+   "v": "yes",
+   "note": "Android app",
+   "src": [
+    4
+   ]
+  },
+  "desktop": {
+   "v": "yes",
+   "src": [
+    3
+   ]
+  },
+  "offline": {
+   "v": "yes",
+   "note": "Desktop"
+  },
+  "gpu": {
+   "v": "yes"
+  },
+  "free": {
+   "v": "partial",
+   "note": "Trial",
+   "src": [
+    4
+   ]
+  },
+  "once": {
+   "v": "no",
+   "src": [
+    3
+   ]
+  },
+  "subscription": {
+   "v": "yes",
+   "src": [
+    4
+   ]
+  },
+  "opensource": {
+   "v": "no",
+   "src": [
+    3
+   ]
+  },
+  "noaitraining": {
+   "v": "partial",
+   "note": "Adobe says it does not train Firefly on customer content"
+  },
+  "aifeatures": {
+   "v": "yes",
+   "note": "Firefly generative fill and expand",
+   "src": [
+    4
+   ]
+  },
+  "noaccount": {
+   "v": "partial",
+   "note": "Early boxed versions needed no account",
+   "src": [
+    4
+   ]
+  },
+  "pigment": {
+   "v": "partial",
+   "note": "Mixer brush wetness and mix"
+  },
+  "wetblend": {
+   "v": "yes",
+   "note": "Mixer Brush",
+   "src": [
+    3
+   ]
+  },
+  "watercolor": {
+   "v": "partial",
+   "note": "Brushes only"
+  },
+  "impasto": {
+   "v": "partial",
+   "note": "Brush texture and 3D tools are limited"
+  },
+  "drying": {
+   "v": "no"
+  },
+  "ground": {
+   "v": "yes",
+   "note": "Texture brushes and patterns"
+  },
+  "palette": {
+   "v": "no"
+  },
+  "knife": {
+   "v": "no"
+  },
+  "pressure": {
+   "v": "yes"
+  },
+  "tilt": {
+   "v": "yes"
+  },
+  "bristles": {
+   "v": "yes",
+   "note": "Bristle tips",
+   "src": [
+    3
+   ]
+  },
+  "brusheditor": {
+   "v": "yes",
+   "src": [
+    4
+   ]
+  },
+  "brushimport": {
+   "v": "yes",
+   "note": "ABR"
+  },
+  "smudge": {
+   "v": "yes"
+  },
+  "smoothing": {
+   "v": "yes",
+   "note": "Since Photoshop CC 2018",
+   "src": [
+    3
+   ]
+  },
+  "layers": {
+   "v": "yes",
+   "src": [
+    3,
+    4
+   ]
+  },
+  "infinite": {
+   "v": "no"
+  },
+  "vector": {
+   "v": "yes",
+   "note": "Shape layers",
+   "src": [
+    3,
+    4
+   ]
+  },
+  "guides": {
+   "v": "yes"
+  },
+  "selection": {
+   "v": "yes",
+   "src": [
+    4
+   ]
+  },
+  "animation": {
+   "v": "yes",
+   "note": "Video timeline",
+   "src": [
+    3
+   ]
+  },
+  "blendmodes": {
+   "v": "yes",
+   "src": [
+    4
+   ]
+  },
+  "layermasks": {
+   "v": "yes",
+   "src": [
+    3
+   ]
+  },
+  "symmetry": {
+   "v": "yes",
+   "note": "Since Photoshop CC 2018",
+   "src": [
+    3
+   ]
+  },
+  "text": {
+   "v": "yes",
+   "src": [
+    7
+   ]
+  },
+  "photos": {
+   "v": "yes",
+   "src": [
+    5
+   ]
+  },
+  "filters": {
+   "v": "yes",
+   "src": [
+    7
+   ]
+  },
+  "undo": {
+   "v": "yes",
+   "note": "History panel"
+  },
+  "timelapse": {
+   "v": "partial",
+   "note": "Via actions or third-party tools"
+  },
+  "replay": {
+   "v": "no"
+  },
+  "deterministic": {
+   "v": "no"
+  },
+  "editablestrokes": {
+   "v": "no"
+  },
+  "psd": {
+   "v": "yes",
+   "src": [
+    3,
+    4
+   ]
+  },
+  "agentapi": {
+   "v": "yes",
+   "note": "UXP scripting and ExtendScript"
+  },
+  "plugins": {
+   "v": "yes",
+   "note": "UXP plugins",
+   "src": [
+    3
+   ]
+  },
+  "cloudsync": {
+   "v": "yes",
+   "note": "Creative Cloud documents",
+   "src": [
+    4
+   ]
+  },
+  "multiplayer": {
+   "v": "no"
+  },
+  "gallery": {
+   "v": "partial",
+   "note": "Behance outside the app"
+  },
+  "chat": {
+   "v": "unknown"
+  },
+  "contests": {
+   "v": "unknown"
+  },
+  "game": {
+   "v": "unknown"
+  },
+  "boardpost": {
+   "v": "no"
+  },
+  "tones": {
+   "v": "partial",
+   "note": "Color Halftone filter and pattern fills"
+  },
+  "masks": {
+   "v": "partial",
+   "note": "Color Range selections"
+  }
+ },
+ "year": 1990,
+ "yearNote": "version 1.0, February 1990",
+ "era": "studio",
+ "oekaki": false,
+ "origin": "United States",
+ "parents": [
+  {
+   "id": "superpaint",
+   "rel": "inspired by",
+   "text": "Alvy Ray Smith’s history traces it to SuperPaint through Lucasfilm’s paint programs"
+  },
+  {
+   "name": "Pixar Image Computer",
+   "rel": "inspired by",
+   "text": "John Knoll saw one at work and wanted similar tools on ordinary computers",
+   "year": 1986
+  }
+ ],
+ "story": "Thomas Knoll began the program in 1987 as a student at the University of Michigan and developed it with John Knoll.[^1,2] Adobe shipped version 1.0 for the Macintosh in February 1990.[^2] It became the standard editing tool for graphics professionals,[^2] and layers arrived with version 3.0 in 1994.[^3]",
+ "cites": {
+  "year": [
+   2,
+   3
+  ],
+  "maker": [
+   3,
+   4
+  ],
+  "platforms": [
+   3,
+   4,
+   10
+  ],
+  "price": [
+   4
+  ],
+  "tech": [
+   3
+  ],
+  "strengths": [
+   3
+  ],
+  "summary": [
+   4,
+   2
+  ],
+  "traction": [
+   2
+  ],
+  "parents": [
+   [
+    8
+   ],
+   [
+    9
+   ]
+  ]
+ },
+ "icon": {
+  "file": "icons/photoshop.webp",
+  "url": "https://apps.apple.com/us/app/adobe-photoshop-photo-editor/id1457771281",
+  "title": "App icon",
+  "by": "Adobe",
+  "site": "App Store",
+  "read": "2026-12-23",
+  "note": "From the App Store"
+ },
+ "signals": {
+  "wiki": 412258,
+  "hn": 1312,
+  "ios": 96826,
+  "day": "2026-12-23"
+ },
+ "lastRelease": {
+  "date": "2026-12-17",
+  "what": "version 7.8.3 of the iPhone and iPad app; the desktop program was at 28.0 in November 2026",
+  "src": [
+   5,
+   3
+  ]
+ },
+ "reach": [
+  {
+   "n": 10000000,
+   "unit": "users",
+   "year": 2010,
+   "text": "over 10 million users worldwide, in Adobe's 20th anniversary announcement",
+   "src": [
+    6
+   ]
+  },
+  {
+   "n": 3000000,
+   "unit": "copies",
+   "year": 2000,
+   "text": "more than 3 million copies sold in its first ten years",
+   "src": [
+    7
+   ]
+  }
+ ],
+ "versions": [
+  {
+   "year": 1992,
+   "name": "2.5",
+   "what": "first version for Windows",
+   "src": [
+    3
+   ]
+  },
+  {
+   "year": 1994,
+   "name": "3.0",
+   "what": "layers added",
+   "src": [
+    3
+   ],
+   "shot": {
+    "file": "screens/photoshop-3_0-1994.webp",
+    "w": 640,
+    "h": 480,
+    "alt": "Adobe Photoshop 3 on Windows with a color test picture of a woman in a fruit hat, a small still life, and the new Layers palette beside the brushes and color picker.",
+    "by": "Screenshot from WinWorld; software by Adobe",
+    "url": "https://winworldpc.com/product/ad-ps/30",
+    "site": "winworldpc.com",
+    "how": "press",
+    "version": "version 3.0.4, 1994",
+    "read": "2026-12-23"
+   }
+  },
+  {
+   "year": 2003,
+   "name": "CS",
+   "what": "joins the Creative Suite, new name",
+   "src": [
+    3
+   ]
+  },
+  {
+   "year": 2005,
+   "name": "CS2",
+   "what": "smart objects",
+   "src": [
+    3
+   ],
+   "shot": {
+    "file": "screens/photoshop-cs2-2005.webp",
+    "w": 1112,
+    "h": 702,
+    "alt": "Adobe Photoshop CS2 on Windows with a Van Gogh wheat field under a stormy sky, a feather at the top of the toolbox, and floating navigator, color, history, and layers palettes.",
+    "by": "Screenshot via Version Museum, which credits onlineresize.club; software by Adobe",
+    "url": "https://www.versionmuseum.com/history-of/adobe-photoshop",
+    "site": "versionmuseum.com",
+    "how": "press",
+    "version": "Photoshop CS2, 2005",
+    "read": "2026-12-23"
+   }
+  },
+  {
+   "year": 2013,
+   "name": "CC",
+   "what": "sold only by subscription",
+   "src": [
+    3
+   ]
+  },
+  {
+   "year": 2017,
+   "name": "CC 2018",
+   "what": "brush folders and stroke smoothing",
+   "src": [
+    3
+   ],
+   "shot": {
+    "file": "screens/photoshop-cc-2018-2017.webp",
+    "w": 1107,
+    "h": 730,
+    "alt": "Adobe Photoshop CC 2018 on a Mac in its dark interface, with a brown horse outlined in yellow by the Curvature Pen tool and panels for histogram, adjustments, and layers.",
+    "by": "Macworld, via Version Museum; software by Adobe",
+    "url": "https://www.versionmuseum.com/history-of/adobe-photoshop",
+    "site": "versionmuseum.com",
+    "how": "press",
+    "version": "Photoshop CC 2018 (released 2017)",
+    "read": "2026-12-23"
+   }
+  },
+  {
+   "year": 2019,
+   "name": "iPad",
+   "what": "iPad version, alongside Photoshop 2020",
+   "src": [
+    3
+   ],
+   "shot": {
+    "file": "screens/photoshop-ipad-2019.webp",
+    "w": 700,
+    "h": 525,
+    "alt": "Photoshop on the iPad with a collage of buildings, flowers, butterflies, and a hot air balloon above a highway, a slim tool column on the left, and layer thumbnails on the right.",
+    "by": "Adobe",
+    "url": "https://blog.adobe.com/en/publish/2019/11/04/creativity-is-everywhere-now-photoshop-is-too-begin-the-journey-of-photoshop-reimagined-for-the-ipad",
+    "site": "blog.adobe.com",
+    "how": "press",
+    "version": "Photoshop iPad, 2019",
+    "read": "2026-12-23"
+   }
+  },
+  {
+   "year": 2023,
+   "name": "2024",
+   "what": "Generative Fill for commercial use",
+   "src": [
+    3
+   ]
+  }
+ ],
+ "orgs": [
+  "Adobe"
+ ],
+ "byKind": "company",
+ "shot": {
+  "file": "screens/photoshop.webp",
+  "w": 460,
+  "h": 341,
+  "alt": "Early black-and-white Photoshop on a Macintosh with its toolbox, a small checkered drawing, and brush and color palettes.",
+  "by": "creativebits, via the Computer History Museum",
+  "url": "https://computerhistory.org/blog/adobe-photoshop-source-code",
+  "site": "computerhistory.org",
+  "how": "press",
+  "version": "version 1.0, 1990",
+  "read": "2026-12-23"
+ },
+ "tags": {
+  "platforms": [
+   "Mac",
+   "Windows",
+   "iPad",
+   "iPhone",
+   "Android",
+   "Web",
+   "Other"
+  ],
+  "cost": "paid",
+  "open": "no",
+  "license": "Proprietary; version 1.0.1 source shown by the Computer History Museum",
+  "draw": true,
+  "ai": "no",
+  "systems": [
+   "IRIX",
+   "Solaris"
+  ]
+ },
+ "try": [
+  {
+   "url": "https://www.adobe.com/products/photoshop/online.html",
+   "label": "Photoshop on the web",
+   "kind": "browser",
+   "price": "free",
+   "checked": "2026-12-23"
+  },
+  {
+   "url": "https://infinitemac.org/1992/System%207.1",
+   "label": "Photoshop 1.0 on Infinite Mac",
+   "kind": "emulation",
+   "price": "free",
+   "checked": "2026-12-23"
+  },
+  {
+   "url": "https://apps.apple.com/us/app/adobe-photoshop-photo-editor/id1457771281",
+   "label": "App Store",
+   "kind": "store",
+   "platform": "iPhone, iPad",
+   "price": "free",
+   "checked": "2026-12-23"
+  },
+  {
+   "url": "https://play.google.com/store/apps/details?id=com.adobe.photoshop.retail",
+   "label": "Google Play",
+   "kind": "store",
+   "platform": "Android",
+   "price": "free",
+   "checked": "2026-12-23"
+  }
+ ]
+}

@@ -1,0 +1,543 @@
+{
+ "id": "rebelle",
+ "name": "Rebelle",
+ "maker": "Escape Motions",
+ "kind": "app",
+ "status": "released",
+ "url": "https://escapemotions.com/products/rebelle/",
+ "platforms": "Windows, macOS (Apple Silicon native), Linux (Rebelle 8.5)",
+ "price": "Lifetime license with 1 year of updates (Rebelle 8 and 8 Pro); no subscription; sale prices vary",
+ "tech": "Native desktop; fluid and pigment simulation engine",
+ "summary": "Desktop painting software that simulates watercolor, oil, and acrylic with real paint physics. Aimed at traditional painters moving to digital.",
+ "strengths": "The deepest paint and water simulation among mainstream apps.",
+ "traction": "Established product since 2015, now at version 8.5; users unknown",
+ "sources": [
+  {
+   "url": "https://www.escapemotions.com/aboutus",
+   "title": "About Escape Motions – Digital Art Software Development",
+   "by": "Escape Motions",
+   "site": "Escape Motions",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Rebelle_(software)",
+   "title": "Rebelle (software)",
+   "by": "Wikipedia contributors",
+   "site": "Wikipedia",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://www.cgchannel.com/2015/05/escape-motions-unveils-rebelle-paint-package/",
+   "title": "Escape Motions releases Rebelle paint package",
+   "by": "Jim Thacker",
+   "site": "CG Channel",
+   "date": "2015-05-28",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://escapemotions.com/products/rebelle/",
+   "title": "Rebelle",
+   "by": "Escape Motions",
+   "site": "Escape Motions",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://www.escapemotions.com/blog/rebelle-85-released-full-rebelle-experience-now-on-linux",
+   "title": "Rebelle for Linux: The Full Creative Experience Arrives with Rebelle 8.5 Today!",
+   "by": "Escape Motions",
+   "site": "Escape Motions",
+   "date": "2026-12-11",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://www.escapemotions.com/community/forum/t/41172/text-tool",
+   "title": "Text Tool",
+   "by": "Escape Motions community",
+   "site": "Escape Motions forum",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://www.escapemotions.com/blog/fall-dtiys-challenge-2026-winners-announced",
+   "title": "Fall DTIYS Challenge 2026: Winners Announced",
+   "by": "Escape Motions",
+   "site": "Escape Motions blog",
+   "read": "2026-12-23"
+  }
+ ],
+ "lastChecked": "2026-12-23",
+ "features": {
+  "browser": {
+   "v": "no"
+  },
+  "ipad": {
+   "v": "no"
+  },
+  "iphone": {
+   "v": "no",
+   "note": "Desktop only"
+  },
+  "android": {
+   "v": "no",
+   "note": "Desktop only"
+  },
+  "desktop": {
+   "v": "yes",
+   "src": [
+    4
+   ]
+  },
+  "offline": {
+   "v": "partial",
+   "note": "Internet needed for activation",
+   "src": [
+    4
+   ]
+  },
+  "gpu": {
+   "v": "unknown"
+  },
+  "free": {
+   "v": "partial",
+   "note": "Trial",
+   "src": [
+    4
+   ]
+  },
+  "once": {
+   "v": "yes",
+   "note": "Lifetime license with 1 year of updates",
+   "src": [
+    4
+   ]
+  },
+  "subscription": {
+   "v": "no"
+  },
+  "opensource": {
+   "v": "no"
+  },
+  "noaitraining": {
+   "v": "unknown"
+  },
+  "aifeatures": {
+   "v": "no"
+  },
+  "noaccount": {
+   "v": "unknown"
+  },
+  "pigment": {
+   "v": "yes",
+   "note": "Pro feature",
+   "src": [
+    4
+   ]
+  },
+  "wetblend": {
+   "v": "yes",
+   "src": [
+    4,
+    3
+   ]
+  },
+  "watercolor": {
+   "v": "yes",
+   "note": "Granulation, DropEngine, wet/dry/blow",
+   "src": [
+    4
+   ]
+  },
+  "impasto": {
+   "v": "yes",
+   "src": [
+    4
+   ]
+  },
+  "drying": {
+   "v": "yes",
+   "note": "Wet, dry, blow-dry steps",
+   "src": [
+    4,
+    3
+   ]
+  },
+  "ground": {
+   "v": "yes",
+   "note": "Paper and canvas",
+   "src": [
+    4
+   ]
+  },
+  "palette": {
+   "v": "yes",
+   "note": "Mixing palette",
+   "src": [
+    4
+   ]
+  },
+  "knife": {
+   "v": "yes",
+   "src": [
+    4
+   ]
+  },
+  "pressure": {
+   "v": "yes",
+   "src": [
+    3
+   ]
+  },
+  "tilt": {
+   "v": "yes",
+   "note": "Tilt-to-flow",
+   "src": [
+    2
+   ]
+  },
+  "bristles": {
+   "v": "yes",
+   "note": "Pro Bristle Brushes",
+   "src": [
+    4
+   ]
+  },
+  "brusheditor": {
+   "v": "yes",
+   "note": "Brush Creator",
+   "src": [
+    4
+   ]
+  },
+  "brushimport": {
+   "v": "unknown"
+  },
+  "smudge": {
+   "v": "yes",
+   "src": [
+    2
+   ]
+  },
+  "smoothing": {
+   "v": "yes",
+   "src": [
+    4
+   ]
+  },
+  "layers": {
+   "v": "yes",
+   "src": [
+    3,
+    2
+   ]
+  },
+  "infinite": {
+   "v": "no"
+  },
+  "vector": {
+   "v": "no"
+  },
+  "guides": {
+   "v": "yes",
+   "note": "Ruler, perspective, symmetry",
+   "src": [
+    4
+   ]
+  },
+  "selection": {
+   "v": "yes",
+   "note": "Transform, warp, liquify",
+   "src": [
+    4
+   ]
+  },
+  "animation": {
+   "v": "partial",
+   "note": "Motion IO scripting (Pro)",
+   "src": [
+    4
+   ]
+  },
+  "blendmodes": {
+   "v": "yes",
+   "src": [
+    2
+   ]
+  },
+  "layermasks": {
+   "v": "yes",
+   "src": [
+    2
+   ]
+  },
+  "symmetry": {
+   "v": "yes",
+   "src": [
+    4
+   ]
+  },
+  "text": {
+   "v": "no",
+   "note": "Users were still asking for one in 2024",
+   "src": [
+    6
+   ]
+  },
+  "photos": {
+   "v": "yes",
+   "src": [
+    4
+   ]
+  },
+  "filters": {
+   "v": "yes",
+   "src": [
+    2
+   ]
+  },
+  "undo": {
+   "v": "yes"
+  },
+  "timelapse": {
+   "v": "yes",
+   "src": [
+    4
+   ]
+  },
+  "replay": {
+   "v": "partial",
+   "note": "Time-lapse recording",
+   "src": [
+    4
+   ]
+  },
+  "deterministic": {
+   "v": "no"
+  },
+  "editablestrokes": {
+   "v": "no"
+  },
+  "psd": {
+   "v": "yes",
+   "note": "Pro import and export",
+   "src": [
+    4
+   ]
+  },
+  "agentapi": {
+   "v": "partial",
+   "note": "Motion IO scripting tool (Pro)",
+   "src": [
+    4
+   ]
+  },
+  "plugins": {
+   "v": "partial",
+   "note": "Photoshop plug-in (Pro)",
+   "src": [
+    4,
+    2
+   ]
+  },
+  "cloudsync": {
+   "v": "no"
+  },
+  "multiplayer": {
+   "v": "no"
+  },
+  "gallery": {
+   "v": "no"
+  },
+  "chat": {
+   "v": "unknown"
+  },
+  "contests": {
+   "v": "yes",
+   "src": [
+    7
+   ]
+  },
+  "game": {
+   "v": "unknown"
+  },
+  "boardpost": {
+   "v": "no"
+  },
+  "tones": {
+   "v": "unknown"
+  },
+  "masks": {
+   "v": "unknown"
+  }
+ },
+ "year": 2015,
+ "yearNote": "first version May 2015",
+ "era": "studio",
+ "oekaki": false,
+ "origin": "Slovakia",
+ "parents": [
+  {
+   "name": "Flame Painter",
+   "rel": "same maker as",
+   "text": "Peter Blaškovič’s particle painting program, made before Rebelle",
+   "year": 2009
+  }
+ ],
+ "story": "Escape Motions, a studio in Slovakia that had already made Flame Painter, released Rebelle in 2015.[^1,2] At release it mimicked watercolor and acrylic paint, with fluid flow and blending.[^3] Oils arrived with Rebelle 4 in December 2020.[^2] It is desktop software for Windows, macOS, and Linux.[^4]",
+ "cites": {
+  "year": [
+   3,
+   1,
+   2
+  ],
+  "maker": [
+   1,
+   2
+  ],
+  "platforms": [
+   4
+  ],
+  "price": [
+   4
+  ],
+  "tech": [
+   4
+  ],
+  "traction": [
+   1,
+   4
+  ],
+  "strengths": [
+   4
+  ],
+  "summary": [
+   4
+  ],
+  "parents": [
+   [
+    1
+   ]
+  ]
+ },
+ "icon": {
+  "file": "icons/rebelle.webp",
+  "url": "https://rebelle.en.uptodown.com/windows",
+  "title": "Icon",
+  "by": "Escape Motions",
+  "site": "Uptodown",
+  "read": "2026-12-23",
+  "note": "From Uptodown"
+ },
+ "signals": {
+  "wiki": 6144,
+  "day": "2026-12-23"
+ },
+ "lastRelease": {
+  "date": "2026-12-11",
+  "what": "version 8.5",
+  "src": [
+   5
+  ]
+ },
+ "versions": [
+  {
+   "year": 2017,
+   "name": "2",
+   "what": "new brush engine, selections, layered PSD",
+   "src": [
+    2
+   ]
+  },
+  {
+   "year": 2018,
+   "name": "3",
+   "what": "redesigned watercolor, realistic papers",
+   "src": [
+    2
+   ]
+  },
+  {
+   "year": 2020,
+   "name": "4",
+   "what": "oils, wet and dry mixing",
+   "src": [
+    2
+   ]
+  },
+  {
+   "year": 2021,
+   "name": "5",
+   "what": "Pro edition, pigment color mixing",
+   "src": [
+    2
+   ]
+  },
+  {
+   "year": 2022,
+   "name": "6",
+   "what": "liquify, warp, and layer masks",
+   "src": [
+    2
+   ]
+  },
+  {
+   "year": 2023,
+   "name": "7",
+   "what": "metallic materials, native Apple silicon",
+   "src": [
+    2
+   ]
+  },
+  {
+   "year": 2025,
+   "name": "8",
+   "what": "bristle brushes, soft paint shadows",
+   "src": [
+    2
+   ]
+  }
+ ],
+ "orgs": [
+  "Escape Motions"
+ ],
+ "byKind": "company",
+ "shot": {
+  "file": "screens/rebelle.webp",
+  "w": 1280,
+  "h": 720,
+  "alt": "Rebelle 7: a painting of a dark house under green northern lights, with brushes, watercolor settings, color wheel, and layers.",
+  "by": "Creative Bloq (Future)",
+  "url": "https://www.creativebloq.com/reviews/rebelle-7",
+  "site": "creativebloq.com",
+  "how": "press",
+  "version": "Rebelle 7",
+  "read": "2026-12-23"
+ },
+ "tags": {
+  "platforms": [
+   "Windows",
+   "Mac",
+   "Linux"
+  ],
+  "cost": "paid",
+  "open": "no",
+  "draw": true,
+  "ai": "no"
+ },
+ "try": [
+  {
+   "url": "https://www.escapemotions.com/products/rebelle/download.php",
+   "label": "Free trial",
+   "kind": "download",
+   "platform": "Windows, Mac, and Linux",
+   "price": "free trial",
+   "checked": "2026-12-23"
+  },
+  {
+   "url": "https://www.escapemotions.com/shop",
+   "label": "Buy from Escape Motions",
+   "kind": "download",
+   "platform": "Windows, Mac, and Linux",
+   "price": "paid",
+   "checked": "2026-12-23"
+  }
+ ]
+}

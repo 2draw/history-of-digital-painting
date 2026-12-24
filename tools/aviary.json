@@ -1,0 +1,412 @@
+{
+ "id": "aviary",
+ "name": "Aviary (Phoenix, Raven, and the Flash suite)",
+ "maker": "Aviary, founded by Avi Muchnick, Israel Derdik, and Michael Galpert",
+ "kind": "web-app",
+ "status": "abandoned",
+ "url": "https://en.wikipedia.org/wiki/Aviary_(image_editor)",
+ "platforms": "Web browser (Flash)",
+ "price": "Free, with a Pro account at $24.99 a year",
+ "tech": "Flash; files saved on Aviary's servers",
+ "summary": "A set of browser art tools, led by Phoenix for painting and photo editing and Raven for vector drawing.",
+ "strengths": "Phoenix had layers, smudging, and filters in the browser.",
+ "traction": "Used by millions, by the founder's account",
+ "lastChecked": "2026-12-23",
+ "sources": [
+  {
+   "url": "https://techcrunch.com/2007/07/13/aviarys-incredibly-ambitious-art-project/",
+   "title": "Aviary's Incredibly Ambitious Art Project",
+   "site": "TechCrunch",
+   "date": "2007-07-13",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://techcrunch.com/2008/02/05/aviary-invites-readers-to-try-their-online-design-suite/",
+   "title": "Aviary Invites Readers To Try Their Online Design Suite",
+   "site": "TechCrunch",
+   "date": "2008-02-05",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://techcrunch.com/2009/02/06/aviary-encroaches-on-adobe-illustrator-with-raven-the-first-vector-graphics-editor-for-the-web/",
+   "title": "Aviary Encroaches On Adobe Illustrator With Raven",
+   "by": "Mark Hendrickson",
+   "site": "TechCrunch",
+   "date": "2009-02-06",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://cdm.link/cloud-music-making-just-vapor-amidst-shifting-businesses-standards-aviary-closes-shop/",
+   "title": "Cloud Music Making, Just Vapor? Amidst Shifting Businesses, Standards, Aviary Closes Shop",
+   "by": "Peter Kirn",
+   "site": "CDM",
+   "date": "2012-07-25",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://techcrunch.com/2012/12/14/aviary-ceo-says-its-company-goal-is-to-democratize-creativity-and-its-clearly-working/",
+   "title": "Aviary CEO says its company goal is to democratize creativity",
+   "by": "Drew Olanoff",
+   "site": "TechCrunch",
+   "date": "2012-12-14",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Aviary_(image_editor)",
+   "title": "Aviary (image editor)",
+   "site": "Wikipedia",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://www.technologyreview.com/2009/05/08/213270/a-powerful-way-to-edit-images-online/",
+   "title": "A Powerful Way to Edit Images Online",
+   "by": "Kate Greene",
+   "site": "MIT Technology Review",
+   "date": "2009-05-08",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://code.flickr.net/tag/flash/",
+   "title": "Building an HTML5 Photo Editor",
+   "by": "Ari Fuchs",
+   "site": "code.flickr.com",
+   "date": "2012-04-18",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://techcrunch.com/2009/06/17/aviary-launches-falcon-a-lightweight-browser-based-image-editor/",
+   "title": "Aviary Launches Falcon, A Browser Based Image Editor",
+   "by": "Leena Rao",
+   "site": "TechCrunch",
+   "date": "2009-06-17",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://www.digit.in/features/general/featured-ria-aviary-phoenix-5993.html",
+   "title": "Featured RIA: Aviary Phoenix",
+   "by": "Kshitij Sobti",
+   "site": "Digit",
+   "read": "2026-12-23"
+  }
+ ],
+ "year": 2008,
+ "yearNote": "Phoenix opened to TechCrunch readers in February 2008; shown in July 2007, and Aviary later counted 2007 as its first release",
+ "ended": 2012,
+ "endedNote": "shutdown: the Flash suite was retired on September 15, 2012; the company's photo editor went on until 2018",
+ "era": "browser",
+ "oekaki": false,
+ "origin": null,
+ "parents": [],
+ "story": "Avi Muchnick's New York team showed Phoenix and Raven in July 2007,[^1] and let the first readers into Phoenix in February 2008.[^2] Raven, its vector editor, opened in February 2009.[^3] Aviary retired the Flash tools on September 15, 2012, to work on photo editing for other people's apps.[^4,5] Adobe bought the company in 2014.[^6]",
+ "features": {
+  "browser": {
+   "v": "yes",
+   "note": "Needed Flash",
+   "src": [
+    7
+   ]
+  },
+  "ipad": {
+   "v": "unknown"
+  },
+  "iphone": {
+   "v": "no",
+   "note": "Needed Flash, which iPhones never ran"
+  },
+  "android": {
+   "v": "unknown",
+   "note": "Needed Flash"
+  },
+  "desktop": {
+   "v": "unknown"
+  },
+  "offline": {
+   "v": "unknown"
+  },
+  "gpu": {
+   "v": "unknown"
+  },
+  "free": {
+   "v": "yes",
+   "src": [
+    8
+   ]
+  },
+  "once": {
+   "v": "unknown"
+  },
+  "subscription": {
+   "v": "partial",
+   "note": "Pro account, $24.99 a year",
+   "src": [
+    9
+   ]
+  },
+  "opensource": {
+   "v": "unknown"
+  },
+  "noaitraining": {
+   "v": "unknown"
+  },
+  "aifeatures": {
+   "v": "unknown"
+  },
+  "noaccount": {
+   "v": "yes",
+   "note": "Phoenix; an account was needed to save online",
+   "src": [
+    10
+   ]
+  },
+  "pigment": {
+   "v": "unknown"
+  },
+  "wetblend": {
+   "v": "unknown"
+  },
+  "watercolor": {
+   "v": "unknown"
+  },
+  "impasto": {
+   "v": "unknown"
+  },
+  "drying": {
+   "v": "unknown"
+  },
+  "ground": {
+   "v": "unknown"
+  },
+  "palette": {
+   "v": "unknown"
+  },
+  "knife": {
+   "v": "unknown"
+  },
+  "pressure": {
+   "v": "unknown"
+  },
+  "tilt": {
+   "v": "unknown"
+  },
+  "bristles": {
+   "v": "unknown"
+  },
+  "brusheditor": {
+   "v": "unknown"
+  },
+  "brushimport": {
+   "v": "unknown"
+  },
+  "smudge": {
+   "v": "yes",
+   "note": "Phoenix",
+   "src": [
+    10
+   ]
+  },
+  "smoothing": {
+   "v": "unknown"
+  },
+  "layers": {
+   "v": "yes",
+   "note": "Phoenix",
+   "src": [
+    2
+   ]
+  },
+  "infinite": {
+   "v": "unknown"
+  },
+  "vector": {
+   "v": "yes",
+   "note": "Raven",
+   "src": [
+    3
+   ]
+  },
+  "guides": {
+   "v": "unknown"
+  },
+  "selection": {
+   "v": "unknown"
+  },
+  "animation": {
+   "v": "unknown"
+  },
+  "blendmodes": {
+   "v": "yes",
+   "note": "Phoenix",
+   "src": [
+    10
+   ]
+  },
+  "layermasks": {
+   "v": "yes",
+   "note": "Phoenix",
+   "src": [
+    10
+   ]
+  },
+  "symmetry": {
+   "v": "unknown"
+  },
+  "text": {
+   "v": "unknown"
+  },
+  "photos": {
+   "v": "yes",
+   "note": "Phoenix; also from Flickr, Facebook, and Picasa",
+   "src": [
+    10
+   ]
+  },
+  "filters": {
+   "v": "yes",
+   "note": "Phoenix; more effects in Peacock",
+   "src": [
+    10
+   ]
+  },
+  "undo": {
+   "v": "unknown"
+  },
+  "timelapse": {
+   "v": "unknown"
+  },
+  "replay": {
+   "v": "unknown"
+  },
+  "deterministic": {
+   "v": "unknown"
+  },
+  "editablestrokes": {
+   "v": "unknown"
+  },
+  "psd": {
+   "v": "unknown"
+  },
+  "agentapi": {
+   "v": "partial",
+   "note": "Web API for other sites",
+   "src": [
+    7
+   ]
+  },
+  "plugins": {
+   "v": "unknown"
+  },
+  "cloudsync": {
+   "v": "unknown"
+  },
+  "multiplayer": {
+   "v": "unknown"
+  },
+  "gallery": {
+   "v": "yes",
+   "src": [
+    3
+   ]
+  },
+  "chat": {
+   "v": "unknown"
+  },
+  "contests": {
+   "v": "unknown"
+  },
+  "game": {
+   "v": "unknown"
+  },
+  "boardpost": {
+   "v": "unknown"
+  },
+  "tones": {
+   "v": "unknown"
+  },
+  "masks": {
+   "v": "unknown"
+  }
+ },
+ "cites": {
+  "year": [
+   2
+  ],
+  "ended": [
+   4
+  ],
+  "maker": [
+   6
+  ],
+  "platforms": [
+   7
+  ],
+  "price": [
+   9
+  ],
+  "tech": [
+   7
+  ],
+  "traction": [
+   5
+  ],
+  "summary": [
+   1,
+   2,
+   3
+  ],
+  "strengths": [
+   2
+  ]
+ },
+ "reach": [
+  {
+   "n": 1000000,
+   "unit": "users",
+   "year": 2012,
+   "text": "millions of people, by the founder's account",
+   "src": [
+    5
+   ]
+  }
+ ],
+ "icon": {
+  "file": "icons/aviary.webp",
+  "url": "https://en.wikipedia.org/wiki/File:Aviary_Logo.png",
+  "title": "App icon",
+  "site": "Wikipedia",
+  "read": "2026-12-23",
+  "note": "From Wikipedia"
+ },
+ "orgs": [
+  "Aviary"
+ ],
+ "byKind": "company",
+ "shot": {
+  "file": "screens/aviary.webp",
+  "w": 640,
+  "h": 512,
+  "alt": "Aviary's Phoenix image editor in a browser window: a photo of a cat in a box being selected, with tools, menu, and layers.",
+  "by": "Mynavi News (TECH+)",
+  "url": "https://news.mynavi.jp/techplus/article/lifehack-64/",
+  "site": "news.mynavi.jp",
+  "how": "press",
+  "version": "Phoenix, 2008",
+  "read": "2026-12-23"
+ },
+ "tags": {
+  "platforms": [
+   "Web"
+  ],
+  "cost": "free with paid extras",
+  "open": "no",
+  "license": "Proprietary",
+  "draw": true,
+  "ai": "no"
+ },
+ "signals": {
+  "wiki": 1791,
+  "day": "2026-12-23"
+ },
+ "approx": [
+  "year"
+ ]
+}

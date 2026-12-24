@@ -1,0 +1,468 @@
+{
+ "id": "flockmod",
+ "name": "FlockMod (from FlockDraw)",
+ "maker": "Flockmod team",
+ "kind": "web-app",
+ "status": "released",
+ "url": "https://flockmod.com/",
+ "platforms": "Web browser; Windows desktop app",
+ "price": "Free",
+ "tech": "Flash at first, later HTML5",
+ "summary": "A shared drawing room service with chat and moderation, begun as a modified version of FlockDraw.",
+ "strengths": "Rooms with owner and moderator controls, layers, and no account needed.",
+ "traction": "Site reports over 1 million gallery drawings and 170,000 sign-ups",
+ "lastChecked": "2026-12-23",
+ "sources": [
+  {
+   "url": "https://wireframes.linowski.ca/2009/12/flockdraw",
+   "title": "FlockDraw",
+   "by": "Jakub Linowski",
+   "site": "Wireframes Magazine",
+   "date": "2009-12-16",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://github.com/YourKinsman/flockmod-source-code",
+   "title": "flockmod-source-code",
+   "by": "YourKinsman",
+   "site": "GitHub",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://flockmod.com/category/news/page/2",
+   "title": "News",
+   "by": "FlockMod",
+   "site": "FlockMod",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://flockmod.com/",
+   "title": "FlockMod: draw online together, a free drawing website",
+   "by": "FlockMod",
+   "site": "FlockMod",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=8209725",
+   "title": "Comment by lunixbochs, the builder of FlockDraw",
+   "by": "lunixbochs",
+   "site": "Hacker News",
+   "date": "2014-08-21",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://flockmod.com/category/news/page/3",
+   "title": "News",
+   "by": "FlockMod",
+   "site": "FlockMod",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://flockmod.com/faq",
+   "title": "FlockMod FAQ",
+   "by": "FlockMod",
+   "site": "FlockMod",
+   "read": "2026-12-23"
+  },
+  {
+   "read": "2026-12-23",
+   "url": "https://web.archive.org/web/20140309080335/http://flockmod.com/",
+   "site": "flockmod.com",
+   "title": "Flockmod: Interactive drawing for the modern age",
+   "by": "Flockmod"
+  },
+  {
+   "url": "https://flockmod.com/category/news/",
+   "title": "News - FlockMod",
+   "by": "FlockMod",
+   "site": "FlockMod",
+   "date": "2026-12-07",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://flockmod.com/help/tools/",
+   "title": "FlockMod Drawing Tools, Their Options and Shortcuts",
+   "by": "FlockMod",
+   "site": "FlockMod",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://flockmod.com/help/drawing-games/",
+   "title": "9 Drawing Games to Play With Friends Online on a Shared Canvas",
+   "by": "FlockMod",
+   "site": "FlockMod",
+   "read": "2026-12-23"
+  }
+ ],
+ "year": 2010,
+ "yearNote": "in December 2020 FlockMod said it was born over a decade ago; FlockDraw, which it modified, dates from November 2009",
+ "ended": null,
+ "era": "social",
+ "oekaki": false,
+ "origin": null,
+ "parents": [],
+ "story": "FlockDraw was a Flash shared canvas online by December 2009.[^1] FlockMod started as a modification of FlockDraw and later moved to its own servers, no longer depending on FlockDraw.[^2] It moved to its own domain, flockmod.com, in January 2014, and by March offered a desktop version that supported tablet pressure.[^6,8] It once ran under Flash and was later rebuilt on newer web standards.[^3] It is still running.[^4]",
+ "features": {
+  "browser": {
+   "v": "yes",
+   "src": [
+    4,
+    7
+   ]
+  },
+  "ipad": {
+   "v": "yes",
+   "src": [
+    7
+   ]
+  },
+  "iphone": {
+   "v": "yes",
+   "note": "In the browser, by finger or stylus",
+   "src": [
+    7
+   ]
+  },
+  "android": {
+   "v": "yes",
+   "note": "In the browser, by finger or stylus",
+   "src": [
+    7
+   ]
+  },
+  "desktop": {
+   "v": "yes",
+   "src": [
+    4
+   ]
+  },
+  "offline": {
+   "v": "unknown"
+  },
+  "gpu": {
+   "v": "unknown"
+  },
+  "free": {
+   "v": "yes",
+   "src": [
+    7,
+    4
+   ]
+  },
+  "once": {
+   "v": "no"
+  },
+  "subscription": {
+   "v": "unknown"
+  },
+  "opensource": {
+   "v": "unknown"
+  },
+  "noaitraining": {
+   "v": "unknown"
+  },
+  "aifeatures": {
+   "v": "unknown"
+  },
+  "noaccount": {
+   "v": "yes",
+   "src": [
+    7
+   ]
+  },
+  "pigment": {
+   "v": "unknown"
+  },
+  "wetblend": {
+   "v": "unknown"
+  },
+  "watercolor": {
+   "v": "unknown"
+  },
+  "impasto": {
+   "v": "unknown"
+  },
+  "drying": {
+   "v": "unknown"
+  },
+  "ground": {
+   "v": "unknown"
+  },
+  "palette": {
+   "v": "unknown"
+  },
+  "knife": {
+   "v": "unknown"
+  },
+  "pressure": {
+   "v": "yes",
+   "note": "Windows desktop app",
+   "src": [
+    7
+   ]
+  },
+  "tilt": {
+   "v": "unknown"
+  },
+  "bristles": {
+   "v": "unknown"
+  },
+  "brusheditor": {
+   "v": "yes",
+   "note": "Savable brush presets",
+   "src": [
+    4
+   ]
+  },
+  "brushimport": {
+   "v": "unknown"
+  },
+  "smudge": {
+   "v": "yes",
+   "src": [
+    10
+   ]
+  },
+  "smoothing": {
+   "v": "yes",
+   "note": "Smoothing setting and a stabilizer",
+   "src": [
+    10
+   ]
+  },
+  "layers": {
+   "v": "yes",
+   "note": "With blend modes",
+   "src": [
+    4
+   ]
+  },
+  "infinite": {
+   "v": "unknown"
+  },
+  "vector": {
+   "v": "unknown"
+  },
+  "guides": {
+   "v": "unknown"
+  },
+  "selection": {
+   "v": "unknown"
+  },
+  "animation": {
+   "v": "yes",
+   "note": "Animation mode",
+   "src": [
+    4
+   ]
+  },
+  "blendmodes": {
+   "v": "yes",
+   "note": "Only in rooms with a single layer",
+   "src": [
+    10
+   ]
+  },
+  "layermasks": {
+   "v": "unknown"
+  },
+  "symmetry": {
+   "v": "unknown"
+  },
+  "text": {
+   "v": "yes",
+   "src": [
+    10
+   ]
+  },
+  "photos": {
+   "v": "yes",
+   "note": "Needs upload rights in the room",
+   "src": [
+    10
+   ]
+  },
+  "filters": {
+   "v": "unknown"
+  },
+  "undo": {
+   "v": "unknown"
+  },
+  "timelapse": {
+   "v": "unknown"
+  },
+  "replay": {
+   "v": "unknown"
+  },
+  "deterministic": {
+   "v": "unknown"
+  },
+  "editablestrokes": {
+   "v": "unknown"
+  },
+  "psd": {
+   "v": "unknown"
+  },
+  "agentapi": {
+   "v": "unknown"
+  },
+  "plugins": {
+   "v": "unknown"
+  },
+  "cloudsync": {
+   "v": "unknown"
+  },
+  "multiplayer": {
+   "v": "yes",
+   "src": [
+    4
+   ]
+  },
+  "gallery": {
+   "v": "yes",
+   "src": [
+    4
+   ]
+  },
+  "chat": {
+   "v": "yes",
+   "src": [
+    4
+   ]
+  },
+  "contests": {
+   "v": "partial",
+   "note": "Flocktober, a community event with daily prompts",
+   "src": [
+    9
+   ]
+  },
+  "game": {
+   "v": "partial",
+   "note": "Games played by hand on the shared canvas",
+   "src": [
+    11
+   ]
+  },
+  "boardpost": {
+   "v": "unknown"
+  },
+  "tones": {
+   "v": "unknown"
+  },
+  "masks": {
+   "v": "unknown"
+  }
+ },
+ "cites": {
+  "year": [
+   3,
+   4,
+   1
+  ],
+  "maker": [
+   2,
+   4
+  ],
+  "platforms": [
+   4
+  ],
+  "price": [
+   7,
+   4
+  ],
+  "tech": [
+   3,
+   2
+  ],
+  "traction": [
+   4
+  ],
+  "strengths": [
+   4,
+   7
+  ],
+  "summary": [
+   2,
+   4
+  ]
+ },
+ "icon": {
+  "file": "icons/flockmod.webp",
+  "url": "https://flockmod.com/favicon-180.png",
+  "title": "Icon",
+  "by": "FlockMod",
+  "site": "flockmod.com",
+  "read": "2026-12-23",
+  "note": "From flockmod.com"
+ },
+ "reach": [
+  {
+   "n": 1074697,
+   "unit": "works",
+   "year": 2026,
+   "text": "1,074,697 drawings shared in its gallery, by the site's count",
+   "src": [
+    4
+   ]
+  },
+  {
+   "n": 170000,
+   "unit": "users",
+   "year": 2026,
+   "text": "more than 170,000 sign-ups, by the site's count",
+   "src": [
+    4
+   ]
+  }
+ ],
+ "lastRelease": {
+  "date": "2026-12-07",
+  "what": "update to brushes, pens, and animation",
+  "src": [
+   9
+  ]
+ },
+ "orgs": [
+  "Flockmod team"
+ ],
+ "byKind": "community",
+ "shot": {
+  "file": "screens/flockmod.webp",
+  "w": 1280,
+  "h": 678,
+  "alt": "A FlockMod room: a shared Halloween camp scene drawn by many people, with user list, tool options, presets, and colors.",
+  "by": "FlockMod",
+  "url": "https://flockmod.com/",
+  "site": "flockmod.com",
+  "how": "developer",
+  "version": "version 13",
+  "read": "2026-12-23"
+ },
+ "tags": {
+  "platforms": [
+   "Web",
+   "Windows"
+  ],
+  "cost": "free",
+  "open": "no",
+  "draw": true,
+  "ai": "no"
+ },
+ "signals": {
+  "hn": 0,
+  "day": "2026-12-23"
+ },
+ "try": [
+  {
+   "url": "https://flockmod.com/draw/",
+   "label": "Draw in the browser",
+   "kind": "browser",
+   "price": "free",
+   "checked": "2026-12-23"
+  }
+ ],
+ "approx": [
+  "year"
+ ]
+}

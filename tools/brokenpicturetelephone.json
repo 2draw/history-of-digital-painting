@@ -1,0 +1,354 @@
+{
+ "id": "brokenpicturetelephone",
+ "name": "Broken Picture Telephone",
+ "maker": "Alishah Novin",
+ "kind": "web-app",
+ "status": "abandoned",
+ "url": "https://web.archive.org/web/20140329203045/http://www.brokenpicturetelephone.com/",
+ "platforms": "Web browser and Android",
+ "price": "Free; took donations",
+ "tech": "unknown",
+ "summary": "A web version of the telephone game that alternated between written descriptions and drawings by strangers.",
+ "strengths": "Set the pattern that Drawception and Gartic Phone followed.",
+ "traction": "53,614 completed games by July 2009",
+ "lastChecked": "2026-12-23",
+ "sources": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Telephone_game",
+   "title": "Telephone game",
+   "site": "Wikipedia",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://web.archive.org/web/20090701173659/http://www.brokenpicturetelephone.com/",
+   "title": "BrokenPictureTelephone.com - The Game of Miscommunication",
+   "by": "Alishah Novin",
+   "site": "brokenpicturetelephone.com",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://jayisgames.com/review/broken-picture-telephone.php",
+   "title": "Broken Picture Telephone",
+   "by": "zxo",
+   "site": "Jay Is Games",
+   "date": "2009-06-17",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://web.archive.org/web/20140329203045/http://www.brokenpicturetelephone.com/",
+   "title": "Broken Picture Telephone",
+   "site": "brokenpicturetelephone.com",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://ricedigital.co.uk/what-is-gartic-phone/",
+   "title": "What is Gartic Phone?",
+   "by": "Pete Davison",
+   "site": "Rice Digital",
+   "date": "2021-08-13",
+   "read": "2026-12-23"
+  }
+ ],
+ "year": 2007,
+ "yearNote": "early 2007, by Wikipedia's account; the oldest page we read is from July 2009",
+ "ended": 2015,
+ "endedNote": "last seen online in November 2015, when Wikipedia cited finished games on it; no shutdown notice found, and the address now belongs to an unrelated site",
+ "era": "social",
+ "oekaki": false,
+ "origin": null,
+ "parents": [
+  {
+   "name": "Eat Poop You Cat, the paper game",
+   "rel": "inspired by"
+  }
+ ],
+ "story": "Alishah Novin put Broken Picture Telephone online in early 2007.[^1] Players had ten minutes a turn, six brush sizes, and eleven colors.[^1,3] Traffic and trolling took it offline in 2010, and it was relaunched in 2013.[^1] By 2021 the original was long gone.[^5]",
+ "features": {
+  "browser": {
+   "v": "yes",
+   "src": [
+    2
+   ]
+  },
+  "ipad": {
+   "v": "unknown"
+  },
+  "iphone": {
+   "v": "unknown"
+  },
+  "android": {
+   "v": "yes",
+   "note": "Native app, October 2012",
+   "src": [
+    1
+   ]
+  },
+  "desktop": {
+   "v": "unknown"
+  },
+  "offline": {
+   "v": "unknown"
+  },
+  "gpu": {
+   "v": "unknown"
+  },
+  "free": {
+   "v": "yes",
+   "src": [
+    2
+   ]
+  },
+  "once": {
+   "v": "unknown"
+  },
+  "subscription": {
+   "v": "unknown"
+  },
+  "opensource": {
+   "v": "unknown"
+  },
+  "noaitraining": {
+   "v": "unknown"
+  },
+  "aifeatures": {
+   "v": "unknown"
+  },
+  "noaccount": {
+   "v": "no",
+   "note": "Only the archives were open to all",
+   "src": [
+    3
+   ]
+  },
+  "pigment": {
+   "v": "unknown"
+  },
+  "wetblend": {
+   "v": "unknown"
+  },
+  "watercolor": {
+   "v": "unknown"
+  },
+  "impasto": {
+   "v": "unknown"
+  },
+  "drying": {
+   "v": "unknown"
+  },
+  "ground": {
+   "v": "unknown"
+  },
+  "palette": {
+   "v": "unknown"
+  },
+  "knife": {
+   "v": "unknown"
+  },
+  "pressure": {
+   "v": "unknown"
+  },
+  "tilt": {
+   "v": "unknown"
+  },
+  "bristles": {
+   "v": "unknown"
+  },
+  "brusheditor": {
+   "v": "unknown"
+  },
+  "brushimport": {
+   "v": "unknown"
+  },
+  "smudge": {
+   "v": "unknown"
+  },
+  "smoothing": {
+   "v": "unknown"
+  },
+  "layers": {
+   "v": "unknown"
+  },
+  "infinite": {
+   "v": "unknown"
+  },
+  "vector": {
+   "v": "unknown"
+  },
+  "guides": {
+   "v": "unknown"
+  },
+  "selection": {
+   "v": "unknown"
+  },
+  "animation": {
+   "v": "unknown"
+  },
+  "blendmodes": {
+   "v": "unknown"
+  },
+  "layermasks": {
+   "v": "unknown"
+  },
+  "symmetry": {
+   "v": "unknown"
+  },
+  "text": {
+   "v": "unknown"
+  },
+  "photos": {
+   "v": "unknown"
+  },
+  "filters": {
+   "v": "unknown"
+  },
+  "undo": {
+   "v": "unknown"
+  },
+  "timelapse": {
+   "v": "unknown"
+  },
+  "replay": {
+   "v": "unknown"
+  },
+  "deterministic": {
+   "v": "unknown"
+  },
+  "editablestrokes": {
+   "v": "unknown"
+  },
+  "psd": {
+   "v": "unknown"
+  },
+  "agentapi": {
+   "v": "unknown"
+  },
+  "plugins": {
+   "v": "unknown"
+  },
+  "cloudsync": {
+   "v": "unknown"
+  },
+  "multiplayer": {
+   "v": "partial",
+   "note": "Players take turns in a chain",
+   "src": [
+    1
+   ]
+  },
+  "gallery": {
+   "v": "yes",
+   "note": "Archive of finished games",
+   "src": [
+    2
+   ]
+  },
+  "chat": {
+   "v": "unknown"
+  },
+  "contests": {
+   "v": "unknown"
+  },
+  "game": {
+   "v": "yes",
+   "src": [
+    3
+   ]
+  },
+  "boardpost": {
+   "v": "unknown"
+  },
+  "tones": {
+   "v": "unknown"
+  },
+  "masks": {
+   "v": "unknown"
+  }
+ },
+ "cites": {
+  "year": [
+   1
+  ],
+  "ended": [
+   1,
+   5
+  ],
+  "maker": [
+   1,
+   2
+  ],
+  "platforms": [
+   1,
+   2
+  ],
+  "price": [
+   2
+  ],
+  "traction": [
+   2
+  ],
+  "summary": [
+   2
+  ],
+  "strengths": [
+   1
+  ],
+  "parents": [
+   [
+    5
+   ]
+  ]
+ },
+ "reach": [
+  {
+   "n": 53614,
+   "unit": "works",
+   "year": 2009,
+   "text": "53,614 completed games by July 2009, by the site's own counter, each with several drawings",
+   "src": [
+    2
+   ]
+  }
+ ],
+ "orgs": [
+  "Alishah Novin"
+ ],
+ "byKind": "people",
+ "shot": {
+  "file": "screens/brokenpicturetelephone.webp",
+  "w": 782,
+  "h": 479,
+  "alt": "Broken Picture Telephone's game page, with a written prompt on a yellow note beside an empty note with drawing tools.",
+  "by": "Broken Picture Telephone, screenshot on Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/File:Broken_Picture_Telephone_screenshot_-_drawing_interface.png",
+  "site": "en.wikipedia.org",
+  "how": "encyclopedia",
+  "license": "Fair use (non-free)",
+  "read": "2026-12-23"
+ },
+ "tags": {
+  "platforms": [
+   "Web",
+   "Android"
+  ],
+  "cost": "free",
+  "open": "unknown",
+  "draw": true,
+  "ai": "no"
+ },
+ "icon": {
+  "file": "icons/brokenpicturetelephone.webp",
+  "url": "https://jayisgames.com/review/broken-picture-telephone.php",
+  "title": "Broken Picture Telephone review, title picture",
+  "by": "Broken Picture Telephone",
+  "site": "jayisgames.com",
+  "read": "2026-12-23",
+  "note": "The phone from its logo, in a Jay Is Games review"
+ },
+ "signals": {
+  "hn": 0,
+  "day": "2026-12-23"
+ },
+ "approx": [
+  "ended"
+ ]
+}

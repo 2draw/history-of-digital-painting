@@ -1,0 +1,424 @@
+{
+ "id": "sketchport",
+ "name": "SketchPort",
+ "maker": "SeaFuj (Sean Fujiwara)",
+ "kind": "web-app",
+ "status": "released",
+ "url": "https://www.sketchport.com/",
+ "platforms": "Web browser, iPhone, and iPad",
+ "price": "Free",
+ "tech": "JavaScript site; the iPhone and iPad app is in Swift",
+ "summary": "A drawing community with a vector canvas that has no edges, timelapse videos, live broadcasts, and a drawing game.",
+ "strengths": "Vector lines that stay sharp at any zoom, and videos made by itself.",
+ "traction": "8 App Store ratings",
+ "lastChecked": "2026-12-23",
+ "sources": [
+  {
+   "url": "https://www.sketchport.com/about",
+   "title": "About » SketchPort",
+   "by": "SketchPort",
+   "site": "sketchport.com",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://web.archive.org/web/20120712034655/http://www.sketchport.com/",
+   "title": "SketchPort",
+   "by": "SketchPort",
+   "site": "sketchport.com",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://web.archive.org/web/20201111231337/http://www.sketchport.com/",
+   "title": "SketchPort - Drawing inspiration",
+   "by": "SketchPort",
+   "site": "sketchport.com",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://www.sketchport.com/",
+   "title": "SketchPort - Drawing inspiration",
+   "by": "SketchPort",
+   "site": "sketchport.com",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://www.sketchport.com/updates",
+   "title": "Updates » SketchPort",
+   "by": "SketchPort",
+   "site": "sketchport.com",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://www.sketchport.com/help",
+   "title": "Help » SketchPort",
+   "by": "SketchPort",
+   "site": "sketchport.com",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://apps.apple.com/us/app/sketchport/id660006246",
+   "title": "SketchPort App - App Store",
+   "by": "Sean Fujiwara",
+   "site": "App Store",
+   "read": "2026-12-23"
+  }
+ ],
+ "year": 2012,
+ "yearNote": "created in 2011, still invite-only in July 2012",
+ "ended": null,
+ "era": "social",
+ "oekaki": false,
+ "origin": null,
+ "parents": [],
+ "story": "SeaFuj created SketchPort in 2011 to experiment with the future of art on the internet,[^1] and it was still invite-only in July 2012.[^2] An app came out in June 2013,[^7] and live broadcasts followed that November.[^5] The canvas has no edges and drawings become timelapse videos by themselves.[^3] The app was rewritten in October 2026.[^7]",
+ "lastRelease": {
+  "date": "2026-11-29",
+  "what": "version 2.1.0 on the App Store",
+  "src": [
+   7
+  ]
+ },
+ "features": {
+  "browser": {
+   "v": "yes",
+   "src": [
+    4
+   ]
+  },
+  "ipad": {
+   "v": "yes",
+   "note": "Apple Pencil since November 2026",
+   "src": [
+    7
+   ]
+  },
+  "iphone": {
+   "v": "yes",
+   "note": "Native app, or in the browser",
+   "src": [
+    7
+   ]
+  },
+  "android": {
+   "v": "yes",
+   "note": "In the browser; the site lists Android as supported",
+   "src": [
+    3
+   ]
+  },
+  "desktop": {
+   "v": "unknown"
+  },
+  "offline": {
+   "v": "unknown"
+  },
+  "gpu": {
+   "v": "unknown"
+  },
+  "free": {
+   "v": "yes",
+   "src": [
+    4,
+    7
+   ]
+  },
+  "once": {
+   "v": "unknown"
+  },
+  "subscription": {
+   "v": "unknown"
+  },
+  "opensource": {
+   "v": "unknown"
+  },
+  "noaitraining": {
+   "v": "unknown"
+  },
+  "aifeatures": {
+   "v": "unknown"
+  },
+  "noaccount": {
+   "v": "unknown"
+  },
+  "pigment": {
+   "v": "unknown"
+  },
+  "wetblend": {
+   "v": "unknown"
+  },
+  "watercolor": {
+   "v": "unknown"
+  },
+  "impasto": {
+   "v": "unknown"
+  },
+  "drying": {
+   "v": "unknown"
+  },
+  "ground": {
+   "v": "unknown"
+  },
+  "palette": {
+   "v": "unknown"
+  },
+  "knife": {
+   "v": "unknown"
+  },
+  "pressure": {
+   "v": "unknown"
+  },
+  "tilt": {
+   "v": "unknown"
+  },
+  "bristles": {
+   "v": "unknown"
+  },
+  "brusheditor": {
+   "v": "unknown"
+  },
+  "brushimport": {
+   "v": "unknown"
+  },
+  "smudge": {
+   "v": "unknown"
+  },
+  "smoothing": {
+   "v": "unknown"
+  },
+  "layers": {
+   "v": "yes",
+   "note": "Multiply, screen, and overlay modes",
+   "src": [
+    6,
+    5
+   ]
+  },
+  "infinite": {
+   "v": "yes",
+   "src": [
+    4,
+    7
+   ]
+  },
+  "vector": {
+   "v": "yes",
+   "src": [
+    4
+   ]
+  },
+  "guides": {
+   "v": "partial",
+   "note": "Grid and straight lines",
+   "src": [
+    6
+   ]
+  },
+  "selection": {
+   "v": "unknown"
+  },
+  "animation": {
+   "v": "unknown"
+  },
+  "blendmodes": {
+   "v": "yes",
+   "src": [
+    5
+   ]
+  },
+  "layermasks": {
+   "v": "unknown"
+  },
+  "symmetry": {
+   "v": "unknown"
+  },
+  "text": {
+   "v": "unknown"
+  },
+  "photos": {
+   "v": "partial",
+   "note": "For reference only",
+   "src": [
+    6
+   ]
+  },
+  "filters": {
+   "v": "unknown"
+  },
+  "undo": {
+   "v": "yes",
+   "src": [
+    6,
+    7
+   ]
+  },
+  "timelapse": {
+   "v": "yes",
+   "note": "Made by itself for each drawing",
+   "src": [
+    3
+   ]
+  },
+  "replay": {
+   "v": "unknown"
+  },
+  "deterministic": {
+   "v": "unknown"
+  },
+  "editablestrokes": {
+   "v": "unknown"
+  },
+  "psd": {
+   "v": "unknown"
+  },
+  "agentapi": {
+   "v": "unknown"
+  },
+  "plugins": {
+   "v": "unknown"
+  },
+  "cloudsync": {
+   "v": "unknown"
+  },
+  "multiplayer": {
+   "v": "partial",
+   "note": "Live broadcasts and a drawing game; no shared canvas found",
+   "src": [
+    5
+   ]
+  },
+  "gallery": {
+   "v": "yes",
+   "src": [
+    4
+   ]
+  },
+  "chat": {
+   "v": "yes",
+   "note": "A chat box on the site",
+   "src": [
+    5
+   ]
+  },
+  "contests": {
+   "v": "partial",
+   "note": "Challenges posted by members",
+   "src": [
+    5
+   ]
+  },
+  "game": {
+   "v": "yes",
+   "note": "One part of the site",
+   "src": [
+    5
+   ]
+  },
+  "boardpost": {
+   "v": "yes",
+   "note": "Submits to its own gallery",
+   "src": [
+    6,
+    7
+   ]
+  },
+  "tones": {
+   "v": "unknown"
+  },
+  "masks": {
+   "v": "unknown"
+  }
+ },
+ "cites": {
+  "year": [
+   1,
+   2
+  ],
+  "maker": [
+   1,
+   7
+  ],
+  "platforms": [
+   4,
+   7
+  ],
+  "price": [
+   4,
+   7
+  ],
+  "tech": [
+   1,
+   7
+  ],
+  "summary": [
+   4,
+   5
+  ],
+  "strengths": [
+   4,
+   3
+  ],
+  "traction": [
+   7
+  ]
+ },
+ "icon": {
+  "file": "icons/sketchport.webp",
+  "url": "https://apps.apple.com/us/app/sketchport/id660006246",
+  "title": "App icon",
+  "by": "Sean Fujiwara",
+  "site": "App Store",
+  "read": "2026-12-23",
+  "note": "From the App Store"
+ },
+ "orgs": [
+  "Sean Fujiwara"
+ ],
+ "byKind": "people",
+ "shot": {
+  "file": "screens/sketchport.webp",
+  "w": 1280,
+  "h": 800,
+  "alt": "SketchPort's web drawing page with a simple house, tree, and sun, recent colors, and brightness, size, and opacity sliders.",
+  "url": "https://www.sketchport.com/draw",
+  "site": "sketchport.com",
+  "how": "captured",
+  "version": "December 23, 2026",
+  "read": "2026-12-23"
+ },
+ "tags": {
+  "platforms": [
+   "Web",
+   "iPhone",
+   "iPad"
+  ],
+  "cost": "free",
+  "open": "unknown",
+  "draw": true,
+  "ai": "no"
+ },
+ "signals": {
+  "ios": 8,
+  "hn": 1,
+  "day": "2026-12-23"
+ },
+ "try": [
+  {
+   "url": "https://www.sketchport.com/draw",
+   "label": "Draw in the browser",
+   "kind": "browser",
+   "price": "free",
+   "checked": "2026-12-23"
+  },
+  {
+   "url": "https://apps.apple.com/us/app/sketchport/id660006246",
+   "label": "App Store",
+   "kind": "store",
+   "platform": "iPhone, iPad",
+   "price": "free",
+   "checked": "2026-12-23"
+  }
+ ],
+ "approx": [
+  "year"
+ ]
+}

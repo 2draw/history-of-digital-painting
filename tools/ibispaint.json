@@ -1,0 +1,624 @@
+{
+ "id": "ibispaint",
+ "name": "ibisPaint",
+ "maker": "ibis inc. (Eiji Kamiya)",
+ "status": "released",
+ "url": "https://ibispaint.com/",
+ "platforms": "iPad and iPhone, Android, Windows, macOS",
+ "price": "Free with ads; Premium Membership $2.99 a month or $27.99 a year in the US; ad-free edition $15.99",
+ "tech": "C++, painting on the GPU",
+ "summary": "Illustration, manga, and animation app for phones and tablets. It records the drawing process as a video, and has its own gallery site.",
+ "strengths": "Records and shares how each drawing was made, and gives phones manga tools such as screentones and frame dividers.",
+ "traction": "Over 500 million downloads by September 2025, the maker says",
+ "year": 2011,
+ "yearNote": "version 1.0.0 for iPad, June 21, 2011",
+ "origin": "Japan",
+ "lastRelease": {
+  "date": "2026-12-15",
+  "what": "version 14.1.8 on the App Store",
+  "src": [
+   5
+  ]
+ },
+ "reach": [
+  {
+   "n": 500000000,
+   "unit": "downloads",
+   "year": 2025,
+   "text": "over 500 million downloads in all by September 2025, the maker says",
+   "src": [
+    4
+   ]
+  },
+  {
+   "n": 100000000,
+   "unit": "downloads",
+   "year": 2026,
+   "text": "100 million or more downloads of ibis Paint X on Google Play",
+   "src": [
+    8
+   ]
+  },
+  {
+   "n": 1000000,
+   "unit": "downloads",
+   "year": 2013,
+   "text": "1 million downloads on iPhone and iPad by November 2013, the maker says",
+   "src": [
+    9
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "url": "https://ibispaint.com/information.jsp?newsID=1",
+   "title": "ibisPaint ver. 1.0.0 released",
+   "by": "ibis inc.",
+   "site": "ibisPaint",
+   "date": "2011-06-21",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://kamiyan.hatenablog.jp/entry/20110626",
+   "title": "ibisPaint for iPad 開発秘話",
+   "by": "kamiyan",
+   "site": "かみやんの技術者ブログ",
+   "date": "2011-06-26",
+   "read": "2026-12-23",
+   "titleEn": "The inside story of making ibisPaint for iPad",
+   "siteEn": "Kamiyan's engineering blog"
+  },
+  {
+   "url": "https://levtech.jp/media/article/interview/detail_278/",
+   "title": "累計3.3億DL突破「ibisPaint」GPUベース、C++ワンソースを選んだ理由は？",
+   "by": "Levtech Lab",
+   "site": "レバテックLAB",
+   "date": "2023-07-26",
+   "read": "2026-12-23",
+   "titleEn": "ibisPaint passes 330 million downloads: why it chose a GPU-based design and a single C++ codebase",
+   "siteEn": "Levtech LAB"
+  },
+  {
+   "url": "https://koubo.jp/press-release/prtimes/c15594_r72",
+   "title": "累計5億ダウンロードの「ibisPaint」、全世界ユーザー数7年連続No.1を達成",
+   "by": "ibis inc.",
+   "site": "Koubo",
+   "date": "2025-12-23",
+   "read": "2026-12-23",
+   "titleEn": "ibisPaint, with 500 million downloads, is No. 1 in users worldwide for the seventh year running"
+  },
+  {
+   "url": "https://apps.apple.com/us/app/id450722833",
+   "title": "ibis Paint X",
+   "by": "ibis inc.",
+   "site": "App Store",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://ibispaint.com/about.jsp",
+   "title": "About ibisPaint",
+   "by": "ibis inc.",
+   "site": "ibisPaint",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://ibispaint.com/information.jsp?newsID=6",
+   "title": "ibisPaint ver. 2.0.0 released",
+   "by": "ibis inc.",
+   "site": "ibisPaint",
+   "date": "2011-09-20",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://play.google.com/store/apps/details?id=jp.ne.ibis.ibispaintx.app",
+   "title": "ibis Paint X",
+   "by": "ibis inc.",
+   "site": "Google Play",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://ict-enews.net/2013/11/28ibis/",
+   "title": "ソーシャルお絵描きアプリ「ibisPaintシリーズ」が100万ダウンロードを達成",
+   "site": "ICT教育ニュース",
+   "date": "2013-11-28",
+   "read": "2026-12-23",
+   "titleEn": "The social drawing app series ibisPaint reaches 1 million downloads",
+   "siteEn": "ICT Education News"
+  },
+  {
+   "url": "https://gamebiz.jp/news/127641",
+   "title": "アイビス、『ibisPaint X』のAndroid版をリリース",
+   "site": "gamebiz",
+   "date": "2014-03-03",
+   "read": "2026-12-23",
+   "titleEn": "ibis releases ibisPaint X for Android"
+  },
+  {
+   "url": "https://www.itmedia.co.jp/news/article/2207/01/1220701158/",
+   "title": "お絵かきアプリ「ibisPaint」にWindows版",
+   "by": "ITmedia",
+   "site": "ITmedia NEWS",
+   "date": "2022-07-01",
+   "read": "2026-12-23",
+   "titleEn": "The drawing app ibisPaint gets a Windows version"
+  },
+  {
+   "url": "https://ascii.jp/elem/000/004/317/4317280/",
+   "title": "人気お絵描きアプリ「アイビスペイント」Mac版ついに発売",
+   "by": "スミーレ",
+   "site": "ASCII.jp",
+   "date": "2025-09-03",
+   "read": "2026-12-23",
+   "titleEn": "The popular drawing app ibisPaint finally goes on sale for Mac",
+   "byEn": "Sumire"
+  },
+  {
+   "url": "https://itunes.apple.com/lookup?id=441179131",
+   "title": "ibis Paint (App Store listing, iTunes lookup)",
+   "by": "Apple",
+   "site": "iTunes Search API",
+   "read": "2026-12-23"
+  },
+  {
+   "title": "History - ibisPaint",
+   "url": "https://ibispaint.com/historyAndRights.jsp"
+  },
+  {
+   "title": "アイビスペイントに待望のWindows版が登場 - BCN+R",
+   "url": "https://www.bcnretail.com/news/detail/20220708_287597.html",
+   "titleEn": "The long-awaited Windows version of ibisPaint arrives"
+  },
+  {
+   "title": "Ibis Paint - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Ibis_Paint"
+  },
+  {
+   "url": "https://ibispaint.com/lecture/index.jsp",
+   "title": "01. Introduction - How to use ibisPaint",
+   "by": "ibis inc.",
+   "site": "ibisPaint",
+   "read": "2026-12-23"
+  }
+ ],
+ "lastChecked": "2026-12-23",
+ "features": {
+  "browser": {
+   "v": "no",
+   "src": [
+    6
+   ]
+  },
+  "ipad": {
+   "v": "yes",
+   "src": [
+    6
+   ]
+  },
+  "iphone": {
+   "v": "yes",
+   "note": "Native app",
+   "src": [
+    6
+   ]
+  },
+  "android": {
+   "v": "yes",
+   "note": "Native app",
+   "src": [
+    6
+   ]
+  },
+  "desktop": {
+   "v": "yes",
+   "note": "Windows and Mac",
+   "src": [
+    6
+   ]
+  },
+  "offline": {
+   "v": "unknown"
+  },
+  "gpu": {
+   "v": "yes",
+   "src": [
+    3
+   ]
+  },
+  "free": {
+   "v": "yes",
+   "note": "With ads",
+   "src": [
+    4
+   ]
+  },
+  "once": {
+   "v": "partial",
+   "note": "Ad-free edition; all features still need the membership",
+   "src": [
+    13
+   ]
+  },
+  "subscription": {
+   "v": "yes",
+   "note": "$2.99 a month or $27.99 a year in the US",
+   "src": [
+    5
+   ]
+  },
+  "opensource": {
+   "v": "no"
+  },
+  "noaitraining": {
+   "v": "partial",
+   "note": "AI Disturbance adds noise meant to stop image models from being tuned on a drawing",
+   "src": [
+    6
+   ]
+  },
+  "aifeatures": {
+   "v": "partial",
+   "note": "AI upscaling and background removal; no generator named",
+   "src": [
+    6
+   ]
+  },
+  "noaccount": {
+   "v": "yes",
+   "note": "Posting to its gallery site needs one"
+  },
+  "pigment": {
+   "v": "unknown"
+  },
+  "wetblend": {
+   "v": "unknown"
+  },
+  "watercolor": {
+   "v": "partial",
+   "note": "Watercolor brushes",
+   "src": [
+    6
+   ]
+  },
+  "impasto": {
+   "v": "unknown"
+  },
+  "drying": {
+   "v": "unknown"
+  },
+  "ground": {
+   "v": "unknown"
+  },
+  "palette": {
+   "v": "unknown"
+  },
+  "knife": {
+   "v": "unknown"
+  },
+  "pressure": {
+   "v": "yes",
+   "src": [
+    5
+   ]
+  },
+  "tilt": {
+   "v": "unknown"
+  },
+  "bristles": {
+   "v": "unknown"
+  },
+  "brusheditor": {
+   "v": "yes",
+   "src": [
+    6
+   ]
+  },
+  "brushimport": {
+   "v": "unknown"
+  },
+  "smudge": {
+   "v": "unknown"
+  },
+  "smoothing": {
+   "v": "yes",
+   "src": [
+    17
+   ]
+  },
+  "layers": {
+   "v": "yes",
+   "src": [
+    5
+   ]
+  },
+  "infinite": {
+   "v": "unknown"
+  },
+  "vector": {
+   "v": "yes",
+   "note": "Vector tools",
+   "src": [
+    5
+   ]
+  },
+  "guides": {
+   "v": "yes",
+   "note": "Straight, radial, and symmetry rulers",
+   "src": [
+    5
+   ]
+  },
+  "selection": {
+   "v": "yes",
+   "note": "Mesh transform",
+   "src": [
+    6
+   ]
+  },
+  "animation": {
+   "v": "yes",
+   "note": "With onion skin",
+   "src": [
+    6
+   ]
+  },
+  "blendmodes": {
+   "v": "yes",
+   "src": [
+    13
+   ]
+  },
+  "layermasks": {
+   "v": "yes",
+   "note": "Clipping and alpha lock",
+   "src": [
+    17
+   ]
+  },
+  "symmetry": {
+   "v": "yes",
+   "src": [
+    13
+   ]
+  },
+  "text": {
+   "v": "yes",
+   "src": [
+    6
+   ]
+  },
+  "photos": {
+   "v": "yes",
+   "src": [
+    13
+   ]
+  },
+  "filters": {
+   "v": "yes",
+   "src": [
+    13
+   ]
+  },
+  "undo": {
+   "v": "unknown"
+  },
+  "timelapse": {
+   "v": "yes",
+   "src": [
+    5,
+    6
+   ]
+  },
+  "replay": {
+   "v": "unknown"
+  },
+  "deterministic": {
+   "v": "unknown"
+  },
+  "editablestrokes": {
+   "v": "unknown"
+  },
+  "psd": {
+   "v": "unknown"
+  },
+  "agentapi": {
+   "v": "unknown"
+  },
+  "plugins": {
+   "v": "unknown"
+  },
+  "cloudsync": {
+   "v": "yes",
+   "src": [
+    6
+   ]
+  },
+  "multiplayer": {
+   "v": "unknown"
+  },
+  "gallery": {
+   "v": "yes",
+   "note": "ibispaint.com",
+   "src": [
+    6
+   ]
+  },
+  "chat": {
+   "v": "unknown"
+  },
+  "contests": {
+   "v": "yes",
+   "note": "Including a contest for drawing materials",
+   "src": [
+    14
+   ]
+  },
+  "game": {
+   "v": "unknown"
+  },
+  "boardpost": {
+   "v": "unknown"
+  },
+  "tones": {
+   "v": "yes",
+   "note": "46 kinds",
+   "src": [
+    6
+   ]
+  },
+  "masks": {
+   "v": "unknown"
+  }
+ },
+ "story": "Eiji Kamiya, the founder of ibis inc., planned ibisPaint after reading about Japanese videos that showed people drawing, and wanted to bring that to the iPad.[^2,3] It came out for iPad on June 21, 2011,[^1] and for iPhone that September.[^7] Versions followed for Android in 2014,[^10] Windows in 2022,[^11] and Mac in 2025.[^12] The maker says more than 90 percent of its users are outside Japan.[^4]",
+ "cites": {
+  "year": [
+   1
+  ],
+  "maker": [
+   3,
+   4
+  ],
+  "platforms": [
+   6
+  ],
+  "price": [
+   5,
+   13
+  ],
+  "tech": [
+   3
+  ],
+  "traction": [
+   4
+  ],
+  "summary": [
+   5,
+   6
+  ],
+  "strengths": [
+   6
+  ],
+  "origin": [
+   4
+  ],
+  "lastRelease": [
+   5
+  ]
+ },
+ "era": "mobile",
+ "kind": "app",
+ "oekaki": false,
+ "parents": [],
+ "versions": [
+  {
+   "year": 2014,
+   "name": "Android",
+   "what": "version 3 for Android",
+   "src": [
+    14
+   ]
+  },
+  {
+   "year": 2022,
+   "name": "Windows",
+   "what": "Windows version",
+   "src": [
+    15
+   ]
+  },
+  {
+   "year": 2024,
+   "name": "AI guard",
+   "what": "noise to hinder AI training",
+   "src": [
+    16
+   ]
+  },
+  {
+   "year": 2025,
+   "name": "Mac",
+   "what": "Mac version by August",
+   "src": [
+    14
+   ]
+  }
+ ],
+ "icon": {
+  "file": "icons/ibispaint.webp",
+  "url": "https://apps.apple.com/us/app/ibis-paint-x/id450722833",
+  "title": "App icon",
+  "by": "ibis inc.",
+  "site": "App Store",
+  "read": "2026-12-23",
+  "note": "From the App Store"
+ },
+ "orgs": [
+  "ibis"
+ ],
+ "byKind": "company",
+ "shot": {
+  "file": "screens/ibispaint.webp",
+  "w": 1280,
+  "h": 676,
+  "alt": "Photo of ibisPaint X on an iPad, Korean tool labels at left, one drawn line, and a hand holding a stylus.",
+  "by": "씰Seal, Wikimedia Commons",
+  "url": "https://commons.wikimedia.org/wiki/File:IbisPaint_X_on_iPad.jpg",
+  "site": "commons.wikimedia.org",
+  "how": "free-license",
+  "license": "CC BY 3.0",
+  "version": "2023",
+  "read": "2026-12-23"
+ },
+ "tags": {
+  "platforms": [
+   "iPhone",
+   "iPad",
+   "Android",
+   "Windows",
+   "Mac"
+  ],
+  "cost": "free with paid extras",
+  "open": "no",
+  "draw": true,
+  "ai": "no"
+ },
+ "signals": {
+  "ios": 307393,
+  "hn": 0,
+  "day": "2026-12-23"
+ },
+ "try": [
+  {
+   "url": "https://apps.apple.com/us/app/ibis-paint-x/id450722833",
+   "label": "App Store",
+   "kind": "store",
+   "platform": "iPhone and iPad",
+   "price": "free",
+   "checked": "2026-12-23"
+  },
+  {
+   "url": "https://play.google.com/store/apps/details?id=jp.ne.ibis.ibispaintx.app",
+   "label": "Google Play",
+   "kind": "store",
+   "platform": "Android",
+   "price": "free",
+   "checked": "2026-12-23"
+  },
+  {
+   "url": "https://apps.microsoft.com/detail/9pfdf2zd4z4n",
+   "label": "Microsoft Store",
+   "kind": "store",
+   "platform": "Windows",
+   "price": "free",
+   "checked": "2026-12-23"
+  },
+  {
+   "url": "https://apps.apple.com/us/app/ibispaint-your-art-studio/id6737590363",
+   "label": "Mac App Store",
+   "kind": "store",
+   "platform": "Mac",
+   "price": "free",
+   "checked": "2026-12-23"
+  }
+ ]
+}

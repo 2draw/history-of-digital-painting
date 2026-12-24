@@ -1,0 +1,394 @@
+{
+ "id": "anondraw",
+ "name": "Anondraw",
+ "maker": "Squarific",
+ "kind": "open-source project",
+ "status": "unknown",
+ "url": "https://github.com/Squarific/Anondraw",
+ "platforms": "Web browser",
+ "price": "No price given",
+ "tech": "JavaScript, with a Node server",
+ "summary": "A site for drawing on an endless canvas with strangers or friends, without giving a name.",
+ "strengths": "Public or private rooms on one endless canvas, with public code.",
+ "traction": "48 GitHub stars",
+ "lastChecked": "2026-12-23",
+ "sources": [
+  {
+   "url": "https://github.com/Squarific/Anondraw/commit/55c91f1c3301368b369c1304831c801698460769",
+   "title": "Started working on version 2 of drawtogheter",
+   "by": "Squarific",
+   "site": "GitHub",
+   "date": "2015-01-04",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://web.archive.org/web/20150208234129/http://www.anondraw.com/",
+   "title": "AnonDraw - Draw together anonymously",
+   "by": "Anondraw",
+   "site": "anondraw.com",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://web.archive.org/web/20200901172257/https://www.anondraw.com/",
+   "title": "AnonDraw - Draw online on an infinite paint canvas",
+   "by": "Anondraw",
+   "site": "anondraw.com",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://web.archive.org/web/20240308045356/http://www.anondraw.com/",
+   "title": "AnonDraw - Draw online on an infinite paint canvas",
+   "by": "Anondraw",
+   "site": "anondraw.com",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://github.com/Squarific/Anondraw",
+   "title": "GitHub - Squarific/Anondraw: Source code of anondraw.com. An artistic collaboration tool with an infinite canvas. · GitHub",
+   "by": "Squarific",
+   "site": "GitHub",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://github.com/Squarific/Anondraw/blob/main/LICENSE.md",
+   "title": "LICENSE.md",
+   "by": "Squarific",
+   "site": "GitHub",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://github.com/Squarific/Anondraw/commit/5896fc5dd62cfcada4b3203f67b2ea316adb5394",
+   "title": "Fix node version for realtime server dockerfile (#232)",
+   "by": "Squarific",
+   "site": "GitHub",
+   "date": "2023-08-29",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://web.archive.org/web/20260906092056/https://www.anondraw.com/",
+   "title": "AnonDraw - Draw online on an infinite paint canvas",
+   "by": "Anondraw",
+   "site": "anondraw.com",
+   "date": "2026-09-06",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://github.com/Squarific/Anondraw/blob/main/src/client/src/scripts/Views/home.js",
+   "title": "home.js",
+   "by": "Squarific",
+   "site": "GitHub",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://github.com/Squarific/Anondraw/blob/main/src/client/src/scripts/Views/faq.js",
+   "title": "faq.js",
+   "by": "Squarific",
+   "site": "GitHub",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://github.com/Squarific/Anondraw/blob/main/src/client/src/scripts/Views/contest.js",
+   "title": "contest.js",
+   "by": "Squarific",
+   "site": "GitHub",
+   "read": "2026-12-23"
+  }
+ ],
+ "year": 2015,
+ "yearNote": "online by February 8, 2015",
+ "ended": null,
+ "era": "social",
+ "oekaki": false,
+ "origin": null,
+ "parents": [],
+ "story": "Squarific started Anondraw in January 2015 as version 2 of a project called drawtogether.[^1] By that February the site invited people to draw together without a name, or in private with friends.[^2] By 2020 it offered an endless canvas in public and private rooms.[^3] Its code last changed in August 2023,[^7] and the site was still up in September 2026.[^8]",
+ "lastRelease": {
+  "date": "2023-08-29",
+  "what": "last change to its code",
+  "src": [
+   7
+  ]
+ },
+ "features": {
+  "browser": {
+   "v": "yes",
+   "src": [
+    3
+   ]
+  },
+  "ipad": {
+   "v": "unknown"
+  },
+  "iphone": {
+   "v": "unknown"
+  },
+  "android": {
+   "v": "unknown"
+  },
+  "desktop": {
+   "v": "unknown"
+  },
+  "offline": {
+   "v": "unknown"
+  },
+  "gpu": {
+   "v": "unknown"
+  },
+  "free": {
+   "v": "unknown"
+  },
+  "once": {
+   "v": "unknown"
+  },
+  "subscription": {
+   "v": "unknown"
+  },
+  "opensource": {
+   "v": "partial",
+   "note": "Public code under CC BY-NC-SA 4.0, so no commercial use",
+   "src": [
+    5,
+    6
+   ]
+  },
+  "noaitraining": {
+   "v": "unknown"
+  },
+  "aifeatures": {
+   "v": "unknown"
+  },
+  "noaccount": {
+   "v": "yes",
+   "src": [
+    9
+   ]
+  },
+  "pigment": {
+   "v": "unknown"
+  },
+  "wetblend": {
+   "v": "unknown"
+  },
+  "watercolor": {
+   "v": "unknown"
+  },
+  "impasto": {
+   "v": "unknown"
+  },
+  "drying": {
+   "v": "unknown"
+  },
+  "ground": {
+   "v": "unknown"
+  },
+  "palette": {
+   "v": "unknown"
+  },
+  "knife": {
+   "v": "unknown"
+  },
+  "pressure": {
+   "v": "unknown"
+  },
+  "tilt": {
+   "v": "unknown"
+  },
+  "bristles": {
+   "v": "unknown"
+  },
+  "brusheditor": {
+   "v": "unknown"
+  },
+  "brushimport": {
+   "v": "unknown"
+  },
+  "smudge": {
+   "v": "unknown"
+  },
+  "smoothing": {
+   "v": "unknown"
+  },
+  "layers": {
+   "v": "unknown"
+  },
+  "infinite": {
+   "v": "yes",
+   "src": [
+    3,
+    5
+   ]
+  },
+  "vector": {
+   "v": "unknown"
+  },
+  "guides": {
+   "v": "unknown"
+  },
+  "selection": {
+   "v": "unknown"
+  },
+  "animation": {
+   "v": "unknown"
+  },
+  "blendmodes": {
+   "v": "unknown"
+  },
+  "layermasks": {
+   "v": "unknown"
+  },
+  "symmetry": {
+   "v": "unknown"
+  },
+  "text": {
+   "v": "yes",
+   "note": "From its public code"
+  },
+  "photos": {
+   "v": "unknown"
+  },
+  "filters": {
+   "v": "unknown"
+  },
+  "undo": {
+   "v": "unknown"
+  },
+  "timelapse": {
+   "v": "unknown"
+  },
+  "replay": {
+   "v": "unknown"
+  },
+  "deterministic": {
+   "v": "unknown"
+  },
+  "editablestrokes": {
+   "v": "unknown"
+  },
+  "psd": {
+   "v": "unknown"
+  },
+  "agentapi": {
+   "v": "unknown"
+  },
+  "plugins": {
+   "v": "unknown"
+  },
+  "cloudsync": {
+   "v": "unknown"
+  },
+  "multiplayer": {
+   "v": "yes",
+   "src": [
+    2,
+    3,
+    5
+   ]
+  },
+  "gallery": {
+   "v": "unknown"
+  },
+  "chat": {
+   "v": "yes",
+   "src": [
+    10
+   ]
+  },
+  "contests": {
+   "v": "yes",
+   "note": "Monthly contest with a theme, in 2018",
+   "src": [
+    11
+   ]
+  },
+  "game": {
+   "v": "yes",
+   "note": "A guess-the-word mode",
+   "src": [
+    10
+   ]
+  },
+  "boardpost": {
+   "v": "unknown"
+  },
+  "tones": {
+   "v": "unknown"
+  },
+  "masks": {
+   "v": "unknown"
+  }
+ },
+ "cites": {
+  "year": [
+   1,
+   2
+  ],
+  "maker": [
+   5
+  ],
+  "platforms": [
+   3
+  ],
+  "tech": [
+   5
+  ],
+  "summary": [
+   2,
+   3
+  ],
+  "strengths": [
+   3,
+   5
+  ],
+  "traction": [
+   5
+  ]
+ },
+ "icon": {
+  "file": "icons/anondraw.webp",
+  "url": "https://github.com/Squarific/Anondraw",
+  "title": "App icon",
+  "site": "GitHub",
+  "read": "2026-12-23",
+  "note": "From GitHub"
+ },
+ "orgs": [
+  "Squarific"
+ ],
+ "byKind": "people",
+ "shot": {
+  "file": "screens/anondraw.webp",
+  "w": 830,
+  "h": 398,
+  "alt": "Anondraw's selection menu with buttons to share, export video, protect a region, inspect, create a grid, and enter the contest.",
+  "by": "Squarific",
+  "url": "https://github.com/Squarific/Anondraw",
+  "site": "github.com",
+  "how": "free-license",
+  "license": "CC BY-NC-SA 4.0 (repository LICENSE.md)",
+  "read": "2026-12-23"
+ },
+ "tags": {
+  "platforms": [
+   "Web"
+  ],
+  "cost": "unknown",
+  "open": "no",
+  "license": "CC BY-NC-SA 4.0 (source public, no commercial use)",
+  "draw": true,
+  "ai": "no"
+ },
+ "signals": {
+  "stars": 48,
+  "hn": 0,
+  "day": "2026-12-23"
+ },
+ "try": [
+  {
+   "url": "https://github.com/Squarific/Anondraw",
+   "label": "Source code",
+   "kind": "source",
+   "price": "free",
+   "checked": "2026-12-23"
+  }
+ ]
+}

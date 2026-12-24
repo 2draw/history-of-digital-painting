@@ -1,0 +1,347 @@
+{
+ "id": "isketch",
+ "name": "iSketch",
+ "maker": "Robert Wahlstedt",
+ "kind": "web-app",
+ "status": "released",
+ "url": "https://www.isketch.net/",
+ "platforms": "Web browser; Shockwave until 2026",
+ "price": "Not stated",
+ "tech": "Adobe Shockwave until 2026; now a web app",
+ "summary": "An online game in the style of Pictionary: one player draws a word while the others in the room race to guess it.",
+ "strengths": "Word lists in more than 20 languages, themed rooms, and several game modes.",
+ "traction": "Unknown",
+ "lastChecked": "2026-12-23",
+ "sources": [
+  {
+   "url": "https://en.wikipedia.org/wiki/ISketch",
+   "title": "ISketch",
+   "by": "Wikipedia contributors",
+   "site": "Wikipedia",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://web.archive.org/web/20000620042939/http://www.isketch.net/",
+   "title": "iSketch",
+   "by": "Robert Wahlstedt",
+   "site": "isketch.net",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://web.archive.org/web/20261209013805/http://www.isketch.net/",
+   "title": "iSketch (old site)",
+   "by": "iSketch",
+   "site": "isketch.net",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://www.isketch.net/play/",
+   "title": "iSketch",
+   "by": "iSketch",
+   "site": "isketch.net",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://isketch.net/play/manifest.webmanifest",
+   "title": "iSketch web app manifest",
+   "by": "iSketch",
+   "site": "isketch.net",
+   "read": "2026-12-23"
+  }
+ ],
+ "year": 1999,
+ "yearNote": "June 15, 1999, from Wikipedia; its own app description also says 1999",
+ "ended": 2019,
+ "era": "social",
+ "oekaki": false,
+ "origin": null,
+ "revived": 2026,
+ "revivedNote": "a new version runs in current browsers; the old one stopped working properly when Shockwave ended in 2019",
+ "parents": [],
+ "story": "Robert Wahlstedt launched iSketch on June 15, 1999.[^1] It described itself as something like an online Pictionary:[^2] players took turns to draw a word while the rest guessed.[^1] It was made in Shockwave, and stopped working properly when support for that ended in April 2019.[^1] The old site was still up on December 9, 2026,[^3] and a version for current browsers replaced it later that month.[^1,4]",
+ "lastRelease": {
+  "date": "2026-12",
+  "what": "new version without Shockwave",
+  "src": [
+   1
+  ]
+ },
+ "features": {
+  "browser": {
+   "v": "yes",
+   "note": "Needed Shockwave until 2026",
+   "src": [
+    1,
+    4
+   ]
+  },
+  "ipad": {
+   "v": "unknown"
+  },
+  "iphone": {
+   "v": "yes",
+   "note": "In the browser, since the December 2026 version",
+   "src": [
+    4
+   ]
+  },
+  "android": {
+   "v": "yes",
+   "note": "In the browser, since the December 2026 version",
+   "src": [
+    4
+   ]
+  },
+  "desktop": {
+   "v": "unknown"
+  },
+  "offline": {
+   "v": "unknown"
+  },
+  "gpu": {
+   "v": "unknown"
+  },
+  "free": {
+   "v": "unknown"
+  },
+  "once": {
+   "v": "unknown"
+  },
+  "subscription": {
+   "v": "unknown"
+  },
+  "opensource": {
+   "v": "unknown"
+  },
+  "noaitraining": {
+   "v": "unknown"
+  },
+  "aifeatures": {
+   "v": "unknown"
+  },
+  "noaccount": {
+   "v": "unknown"
+  },
+  "pigment": {
+   "v": "unknown"
+  },
+  "wetblend": {
+   "v": "unknown"
+  },
+  "watercolor": {
+   "v": "unknown"
+  },
+  "impasto": {
+   "v": "unknown"
+  },
+  "drying": {
+   "v": "unknown"
+  },
+  "ground": {
+   "v": "unknown"
+  },
+  "palette": {
+   "v": "unknown"
+  },
+  "knife": {
+   "v": "unknown"
+  },
+  "pressure": {
+   "v": "unknown"
+  },
+  "tilt": {
+   "v": "unknown"
+  },
+  "bristles": {
+   "v": "unknown"
+  },
+  "brusheditor": {
+   "v": "unknown"
+  },
+  "brushimport": {
+   "v": "unknown"
+  },
+  "smudge": {
+   "v": "unknown"
+  },
+  "smoothing": {
+   "v": "unknown"
+  },
+  "layers": {
+   "v": "unknown"
+  },
+  "infinite": {
+   "v": "unknown"
+  },
+  "vector": {
+   "v": "unknown"
+  },
+  "guides": {
+   "v": "unknown"
+  },
+  "selection": {
+   "v": "unknown"
+  },
+  "animation": {
+   "v": "unknown"
+  },
+  "blendmodes": {
+   "v": "unknown"
+  },
+  "layermasks": {
+   "v": "unknown"
+  },
+  "symmetry": {
+   "v": "unknown"
+  },
+  "text": {
+   "v": "unknown"
+  },
+  "photos": {
+   "v": "unknown"
+  },
+  "filters": {
+   "v": "unknown"
+  },
+  "undo": {
+   "v": "unknown"
+  },
+  "timelapse": {
+   "v": "unknown"
+  },
+  "replay": {
+   "v": "unknown"
+  },
+  "deterministic": {
+   "v": "unknown"
+  },
+  "editablestrokes": {
+   "v": "unknown"
+  },
+  "psd": {
+   "v": "unknown"
+  },
+  "agentapi": {
+   "v": "unknown"
+  },
+  "plugins": {
+   "v": "unknown"
+  },
+  "cloudsync": {
+   "v": "unknown"
+  },
+  "multiplayer": {
+   "v": "partial",
+   "note": "One draws while the others watch and guess; two draw together in Tandem mode",
+   "src": [
+    1
+   ]
+  },
+  "gallery": {
+   "v": "unknown"
+  },
+  "chat": {
+   "v": "yes",
+   "note": "Had chat rooms besides the game rooms",
+   "src": [
+    1
+   ]
+  },
+  "contests": {
+   "v": "unknown"
+  },
+  "game": {
+   "v": "yes",
+   "src": [
+    1
+   ]
+  },
+  "boardpost": {
+   "v": "unknown"
+  },
+  "tones": {
+   "v": "unknown"
+  },
+  "masks": {
+   "v": "unknown"
+  }
+ },
+ "cites": {
+  "year": [
+   1,
+   5
+  ],
+  "revived": [
+   1,
+   4
+  ],
+  "maker": [
+   1
+  ],
+  "platforms": [
+   1,
+   5
+  ],
+  "tech": [
+   1,
+   5
+  ],
+  "summary": [
+   1,
+   2
+  ],
+  "strengths": [
+   1
+  ],
+  "ended": [
+   1,
+   3
+  ]
+ },
+ "icon": {
+  "file": "icons/isketch.webp",
+  "url": "https://isketch.net/",
+  "title": "App icon",
+  "site": "isketch.net",
+  "read": "2026-12-23",
+  "note": "From isketch.net"
+ },
+ "orgs": [
+  "Robert Wahlstedt"
+ ],
+ "byKind": "people",
+ "endedNote": "stopped working properly when Shockwave support ended in April 2019; the old site itself stayed up until December 2026",
+ "shot": {
+  "file": "screens/isketch.webp",
+  "w": 1280,
+  "h": 800,
+  "alt": "iSketch v5 beta start screen with a cartoon woman, a language menu, a username box, and a Play button.",
+  "url": "https://www.isketch.net/play/",
+  "site": "isketch.net",
+  "how": "captured",
+  "version": "December 23, 2026",
+  "read": "2026-12-23"
+ },
+ "tags": {
+  "platforms": [
+   "Web"
+  ],
+  "cost": "free",
+  "open": "unknown",
+  "draw": true,
+  "ai": "no"
+ },
+ "signals": {
+  "wiki": 2831,
+  "day": "2026-12-23"
+ },
+ "try": [
+  {
+   "url": "https://www.isketch.net/play/",
+   "label": "Play in the browser",
+   "kind": "browser",
+   "price": "unknown",
+   "checked": "2026-12-23"
+  }
+ ]
+}

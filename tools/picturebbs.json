@@ -1,0 +1,300 @@
+{
+ "id": "picturebbs",
+ "name": "PictureBBS",
+ "maker": "お～の (Ohno)",
+ "kind": "app",
+ "status": "abandoned",
+ "url": "https://web.archive.org/web/20011003194315/http://www16.cds.ne.jp/~ohno/picbbs/",
+ "platforms": "Java applet",
+ "price": "Free",
+ "tech": "Java applet with CGI board script",
+ "summary": "An oekaki board applet with layers, an airbrush, curve tools and reopening of posted pictures.",
+ "strengths": "The earliest known oekaki applet not written by poo, with layers within weeks of launch.",
+ "traction": "unknown",
+ "lastChecked": "2026-12-23",
+ "sources": [
+  {
+   "url": "https://10eastern.com/oekaki-history",
+   "title": "Oekaki History",
+   "by": "10eastern",
+   "site": "10eastern",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://web.archive.org/web/20011003194315/http://www16.cds.ne.jp/~ohno/picbbs/",
+   "read": "2026-12-23",
+   "site": "Wayback Machine",
+   "title": "Scenery and Fish - PictureBBS",
+   "by": "お～の",
+   "byEn": "Ohno"
+  },
+  {
+   "url": "https://web.archive.org/web/20041205012137/http://wondercatstudio.com/html/PicApp_manual.htm",
+   "read": "2026-12-23",
+   "site": "WonderCatStudio",
+   "title": "PicApp Manual, release 1.17",
+   "by": "Yasuo Ohno"
+  },
+  {
+   "url": "https://web.archive.org/web/20040704235829/http://wondercatstudio.com/html/pic_app.html",
+   "read": "2026-12-23",
+   "site": "WonderCatStudio",
+   "title": "PictureBBS",
+   "by": "WonderCatStudio"
+  }
+ ],
+ "features": {
+  "browser": {
+   "v": "partial",
+   "note": "Java applet",
+   "src": [
+    1
+   ]
+  },
+  "ipad": {
+   "v": "unknown"
+  },
+  "iphone": {
+   "v": "no"
+  },
+  "android": {
+   "v": "no"
+  },
+  "desktop": {
+   "v": "unknown"
+  },
+  "offline": {
+   "v": "unknown"
+  },
+  "gpu": {
+   "v": "unknown"
+  },
+  "free": {
+   "v": "yes"
+  },
+  "once": {
+   "v": "unknown"
+  },
+  "subscription": {
+   "v": "no"
+  },
+  "opensource": {
+   "v": "unknown"
+  },
+  "noaitraining": {
+   "v": "unknown"
+  },
+  "aifeatures": {
+   "v": "no"
+  },
+  "noaccount": {
+   "v": "unknown"
+  },
+  "pigment": {
+   "v": "unknown"
+  },
+  "wetblend": {
+   "v": "unknown"
+  },
+  "watercolor": {
+   "v": "unknown"
+  },
+  "impasto": {
+   "v": "unknown"
+  },
+  "drying": {
+   "v": "unknown"
+  },
+  "ground": {
+   "v": "unknown"
+  },
+  "palette": {
+   "v": "unknown"
+  },
+  "knife": {
+   "v": "unknown"
+  },
+  "pressure": {
+   "v": "unknown"
+  },
+  "tilt": {
+   "v": "unknown"
+  },
+  "bristles": {
+   "v": "unknown"
+  },
+  "brusheditor": {
+   "v": "unknown"
+  },
+  "brushimport": {
+   "v": "unknown"
+  },
+  "smudge": {
+   "v": "no"
+  },
+  "smoothing": {
+   "v": "yes",
+   "note": "A curve tool that smooths fast strokes"
+  },
+  "layers": {
+   "v": "yes",
+   "src": [
+    1
+   ]
+  },
+  "infinite": {
+   "v": "unknown"
+  },
+  "vector": {
+   "v": "unknown"
+  },
+  "guides": {
+   "v": "unknown"
+  },
+  "selection": {
+   "v": "unknown"
+  },
+  "animation": {
+   "v": "unknown"
+  },
+  "blendmodes": {
+   "v": "partial",
+   "note": "An effect multiplies a layer with those below"
+  },
+  "layermasks": {
+   "v": "partial",
+   "note": "Can lock a layer's transparent areas"
+  },
+  "symmetry": {
+   "v": "no"
+  },
+  "text": {
+   "v": "no"
+  },
+  "photos": {
+   "v": "no",
+   "note": "Reopens only pictures posted to the board"
+  },
+  "filters": {
+   "v": "no"
+  },
+  "undo": {
+   "v": "yes",
+   "note": "with redo",
+   "src": [
+    3
+   ]
+  },
+  "timelapse": {
+   "v": "unknown"
+  },
+  "replay": {
+   "v": "unknown"
+  },
+  "deterministic": {
+   "v": "unknown"
+  },
+  "editablestrokes": {
+   "v": "unknown"
+  },
+  "psd": {
+   "v": "unknown"
+  },
+  "agentapi": {
+   "v": "unknown"
+  },
+  "plugins": {
+   "v": "unknown"
+  },
+  "cloudsync": {
+   "v": "unknown"
+  },
+  "multiplayer": {
+   "v": "unknown"
+  },
+  "gallery": {
+   "v": "unknown"
+  },
+  "chat": {
+   "v": "unknown"
+  },
+  "contests": {
+   "v": "unknown"
+  },
+  "game": {
+   "v": "unknown"
+  },
+  "boardpost": {
+   "v": "yes",
+   "src": [
+    1
+   ]
+  },
+  "tones": {
+   "v": "unknown"
+  },
+  "masks": {
+   "v": "yes",
+   "note": "protects the transparent color"
+  }
+ },
+ "year": 2000,
+ "yearNote": "1.0 dated August 13, 2000 in the release history",
+ "ended": 2002,
+ "endedNote": "1.17 Final, February 12, 2002",
+ "era": "applet",
+ "oekaki": true,
+ "origin": "Japan",
+ "parents": [],
+ "story": "お～の (Ohno) released PictureBBS 1.0 on August 13, 2000, and shipped sixteen releases in eleven weeks.[^1] By mid-September it had layers, an airbrush, and JPEG output, and from release 1.8 posted pictures could be reopened.[^1] The 1.17 Final package of February 12, 2002 was distributed by WonderCatStudio, and a planned 1.18 was never released.[^1]",
+ "cites": {
+  "year": [
+   1
+  ],
+  "ended": [
+   1,
+   4
+  ],
+  "maker": [
+   1
+  ],
+  "platforms": [
+   1
+  ],
+  "tech": [
+   1
+  ],
+  "strengths": [
+   1
+  ],
+  "summary": [
+   1
+  ]
+ },
+ "endKind": "last release",
+ "orgs": [
+  "お～の (Ohno)"
+ ],
+ "byKind": "people",
+ "shot": {
+  "file": "screens/picturebbs.webp",
+  "w": 304,
+  "h": 311,
+  "alt": "The canvas window of PictureBBS's PicApp applet, with the word Canvas hand-drawn in blue over green strokes.",
+  "by": "Yasuo Ohno, PicApp manual, via the Internet Archive",
+  "url": "https://web.archive.org/web/20041205012137/http://wondercatstudio.com/html/PicApp_manual.htm",
+  "site": "web.archive.org",
+  "how": "archive",
+  "version": "PicApp 1.17 manual (2002)",
+  "read": "2026-12-23"
+ },
+ "tags": {
+  "platforms": [
+   "Web"
+  ],
+  "cost": "free",
+  "open": "unknown",
+  "draw": true,
+  "ai": "no"
+ }
+}

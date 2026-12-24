@@ -1,0 +1,734 @@
+{
+ "id": "sketchbook",
+ "name": "Sketchbook",
+ "maker": "Sketchbook, Inc.; earlier Alias|Wavefront, Alias, and Autodesk",
+ "kind": "app",
+ "status": "released",
+ "url": "https://www.sketchbook.com/",
+ "platforms": "iPhone, iPad, Android, Windows, macOS",
+ "price": "Free on phones and tablets, with a paid Premium Bundle; Sketchbook Pro for Mac $24.99",
+ "tech": "Native apps for each platform",
+ "summary": "Sketching and painting app with a sparse screen that keeps tools out of the way. For anyone who draws, from quick ideas to finished art.",
+ "strengths": "A clean, pen-first screen, with menus opened by a flick of the pen.",
+ "traction": "More than 100 million installs on Google Play; about 220,700 App Store ratings in the United States",
+ "sources": [
+  {
+   "url": "https://www.animationmagazine.net/2002/11/alias-sketchbook-pro-unveiled-for-tablet-pc/",
+   "title": "Alias SketchBook Pro Unveiled For Tablet PC",
+   "by": "Ryan Ball",
+   "site": "Animation Magazine",
+   "date": "2002-11-07",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://news.microsoft.com/source/2002/11/07/windows-xp-based-tablet-pcs-arrive-with-broad-industry-support/",
+   "title": "Windows XP-Based Tablet PCs Arrive With Broad Industry Support",
+   "by": "Microsoft",
+   "site": "Microsoft",
+   "date": "2002-11-07",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://www.itmedia.co.jp/products/0312/10/tb_alias.html",
+   "title": "エイリアス、高機能デジタルスケッチブックソフト「Alias SketchBook Pro日本語版」を発売",
+   "by": "ITmedia",
+   "site": "ITmedia",
+   "date": "2003-12-10",
+   "read": "2026-12-23",
+   "titleEn": "Alias releases the Japanese version of Alias SketchBook Pro, a full-featured digital sketchbook program"
+  },
+  {
+   "url": "https://www.itmedia.co.jp/pcupdate/articles/0401/30/news029.html",
+   "title": "タブレットPCに最適化された新感覚のインタフェース〜「Alias SketchBook Pro 日本語版」：レビュー",
+   "by": "吉澤亨史",
+   "site": "ITmedia PC USER",
+   "date": "2004-01-30",
+   "read": "2026-12-23",
+   "titleEn": "A fresh interface made for Tablet PCs: a review of the Japanese version of Alias SketchBook Pro",
+   "byEn": "Kouji Yoshizawa"
+  },
+  {
+   "url": "https://www.cgw.com/Publications/CGW/2004/Volume-27-Issue-3-March-2004-/SketchBook-Pro.aspx",
+   "title": "SketchBook Pro",
+   "by": "Chris Hipp",
+   "site": "Computer Graphics World",
+   "date": "2004-03",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://www.smallbusinesscomputing.com/software/microsoft-still-committed-to-tablet-pc/",
+   "title": "Microsoft Still Committed to Tablet PC",
+   "by": "Eric Grevstad",
+   "site": "Small Business Computing",
+   "date": "2003-11",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://www.animationmagazine.net/2005/08/alias-sketchbook-pro-now-part-of-thinkpad-x41-tablet/",
+   "title": "Alias SketchBook Pro Now Part of ThinkPad X41 Tablet",
+   "by": "Ramin Zahed",
+   "site": "Animation Magazine",
+   "date": "2005-08-04",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://9to5mac.com/2011/09/20/autodesks-sketchbook-for-iphone-becomes-a-14-million-app/",
+   "title": "Autodesk's SketchBook for iPhone becomes a $14 million app",
+   "by": "9to5Mac",
+   "site": "9to5Mac",
+   "date": "2011-09-20",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://adsknews.autodesk.com/en/pressrelease/autodesk-announces-the-next-evolution-of-sketchbook-one-of-the-most-popular-digital-drawing-apps/",
+   "title": "Autodesk Announces the Next Evolution of SketchBook",
+   "by": "Autodesk",
+   "site": "Autodesk News",
+   "date": "2014-08",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://www.sketchbook.com/blog/welcome-home-sketchbook",
+   "title": "Welcome home, Sketchbook",
+   "by": "LeeAnn Manon",
+   "site": "Sketchbook",
+   "date": "2021-06-22",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://play.google.com/store/apps/details?id=com.adsk.sketchbook",
+   "title": "Sketchbook",
+   "by": "Sketchbook, Inc.",
+   "site": "Google Play",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://apps.apple.com/us/app/sketchbook/id883738213",
+   "title": "Sketchbook",
+   "by": "Sketchbook, Inc.",
+   "site": "App Store",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://apps.apple.com/us/app/sketchbook-pro/id1570472288",
+   "title": "Sketchbook Pro",
+   "by": "Sketchbook, Inc.",
+   "site": "Mac App Store",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://help.sketchbook.com/docs/whats-new",
+   "title": "What's New",
+   "by": "Sketchbook, Inc.",
+   "site": "Sketchbook Help",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://www.sketchbook.com/blog/whats-next-for-sketchbook",
+   "title": "What's next for Sketchbook",
+   "by": "Sketchbook, Inc.",
+   "site": "Sketchbook",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://www.sketchbook.com/",
+   "title": "Sketchbook - For everyone who loves to draw",
+   "by": "Sketchbook, Inc.",
+   "site": "Sketchbook",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://www.bdcnetwork.com/home/news/55155316/launching-microsofts-tablet-pc",
+   "title": "Launching Microsoft's Tablet PC",
+   "by": "Building Design + Construction",
+   "site": "Building Design + Construction",
+   "read": "2026-12-23"
+  },
+  {
+   "title": "Sketchbook (software) - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Sketchbook_(software)"
+  },
+  {
+   "url": "https://help.sketchbook.com/docs/do-i-need-to-create-an-account",
+   "title": "Do I need to sign in or create an account?",
+   "by": "Sketchbook",
+   "site": "Sketchbook Help",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://help.sketchbook.com/docs/blending-brushes",
+   "title": "Blending brushes",
+   "by": "Sketchbook",
+   "site": "Sketchbook Help",
+   "read": "2026-12-23"
+  }
+ ],
+ "lastChecked": "2026-12-23",
+ "features": {
+  "browser": {
+   "v": "no"
+  },
+  "ipad": {
+   "v": "yes",
+   "src": [
+    12
+   ]
+  },
+  "iphone": {
+   "v": "yes",
+   "note": "Native app",
+   "src": [
+    12,
+    11
+   ]
+  },
+  "android": {
+   "v": "yes",
+   "note": "Native app",
+   "src": [
+    12,
+    11
+   ]
+  },
+  "desktop": {
+   "v": "yes",
+   "note": "Sketchbook Pro for macOS and Windows",
+   "src": [
+    16,
+    13
+   ]
+  },
+  "offline": {
+   "v": "unknown"
+  },
+  "gpu": {
+   "v": "unknown"
+  },
+  "free": {
+   "v": "yes",
+   "note": "Phones and tablets",
+   "src": [
+    12,
+    11
+   ]
+  },
+  "once": {
+   "v": "yes",
+   "note": "$24.99 on the Mac; Premium Bundle on phones and tablets",
+   "src": [
+    13,
+    12
+   ]
+  },
+  "subscription": {
+   "v": "no",
+   "src": [
+    15
+   ]
+  },
+  "opensource": {
+   "v": "no"
+  },
+  "noaitraining": {
+   "v": "unknown"
+  },
+  "aifeatures": {
+   "v": "unknown"
+  },
+  "noaccount": {
+   "v": "yes",
+   "note": "Some older versions asked for one",
+   "src": [
+    19
+   ]
+  },
+  "pigment": {
+   "v": "unknown"
+  },
+  "wetblend": {
+   "v": "partial",
+   "note": "Smear brushes",
+   "src": [
+    12
+   ]
+  },
+  "watercolor": {
+   "v": "unknown"
+  },
+  "impasto": {
+   "v": "unknown"
+  },
+  "drying": {
+   "v": "unknown"
+  },
+  "ground": {
+   "v": "partial",
+   "note": "Textures inside brushes",
+   "src": [
+    14
+   ]
+  },
+  "palette": {
+   "v": "unknown"
+  },
+  "knife": {
+   "v": "unknown"
+  },
+  "pressure": {
+   "v": "yes",
+   "src": [
+    14
+   ]
+  },
+  "tilt": {
+   "v": "yes",
+   "src": [
+    14
+   ]
+  },
+  "bristles": {
+   "v": "unknown"
+  },
+  "brusheditor": {
+   "v": "yes",
+   "src": [
+    12
+   ]
+  },
+  "brushimport": {
+   "v": "partial",
+   "note": "Brushes made in Sketchbook",
+   "src": [
+    12,
+    13
+   ]
+  },
+  "smudge": {
+   "v": "yes",
+   "src": [
+    20
+   ]
+  },
+  "smoothing": {
+   "v": "yes",
+   "src": [
+    12
+   ]
+  },
+  "layers": {
+   "v": "yes",
+   "src": [
+    12
+   ]
+  },
+  "infinite": {
+   "v": "no"
+  },
+  "vector": {
+   "v": "unknown"
+  },
+  "guides": {
+   "v": "yes",
+   "note": "Perspective, symmetry, rulers",
+   "src": [
+    14,
+    12
+   ]
+  },
+  "selection": {
+   "v": "yes",
+   "src": [
+    14
+   ]
+  },
+  "animation": {
+   "v": "yes",
+   "note": "Flipbook, on computers",
+   "src": [
+    13
+   ]
+  },
+  "blendmodes": {
+   "v": "yes",
+   "src": [
+    11
+   ]
+  },
+  "layermasks": {
+   "v": "yes",
+   "src": [
+    12
+   ]
+  },
+  "symmetry": {
+   "v": "yes",
+   "src": [
+    12
+   ]
+  },
+  "text": {
+   "v": "yes",
+   "src": [
+    14
+   ]
+  },
+  "photos": {
+   "v": "yes",
+   "src": [
+    5
+   ]
+  },
+  "filters": {
+   "v": "yes",
+   "src": [
+    12
+   ]
+  },
+  "undo": {
+   "v": "yes",
+   "note": "Undo and redo",
+   "src": [
+    17
+   ]
+  },
+  "timelapse": {
+   "v": "yes",
+   "src": [
+    12,
+    14
+   ]
+  },
+  "replay": {
+   "v": "no"
+  },
+  "deterministic": {
+   "v": "no"
+  },
+  "editablestrokes": {
+   "v": "no"
+  },
+  "psd": {
+   "v": "yes",
+   "note": "Layered PSD, on computers",
+   "src": [
+    13
+   ]
+  },
+  "agentapi": {
+   "v": "unknown"
+  },
+  "plugins": {
+   "v": "unknown"
+  },
+  "cloudsync": {
+   "v": "unknown"
+  },
+  "multiplayer": {
+   "v": "no"
+  },
+  "gallery": {
+   "v": "no"
+  },
+  "chat": {
+   "v": "unknown"
+  },
+  "contests": {
+   "v": "unknown"
+  },
+  "game": {
+   "v": "unknown"
+  },
+  "boardpost": {
+   "v": "no"
+  },
+  "tones": {
+   "v": "unknown"
+  },
+  "masks": {
+   "v": "unknown"
+  }
+ },
+ "year": 2002,
+ "yearNote": "free introductory version on November 7, 2002; the full program followed in January 2003",
+ "lastRelease": {
+  "date": "2026-12-07",
+  "what": "version 6.3.3 for iPhone and iPad",
+  "src": [
+   14,
+   12
+  ]
+ },
+ "era": "studio",
+ "oekaki": false,
+ "origin": null,
+ "parents": [],
+ "story": "Alias|Wavefront announced SketchBook Pro on November 7, 2002, the day the Tablet PC launched, with a free introductory version to download at once.[^1,2] The full English program followed in January 2003 and came with Tablet PCs sold outside Japan; by November 2003 Alias said it had shipped 100,000 copies at $179, and in 2005 a trial came on every Lenovo ThinkPad X41 Tablet.[^3,6,7] Reviewers praised the bare screen and the menus opened by a flick of the pen, and one missed a lasso and a way to scale.[^4,5] Autodesk later put it on phones and tablets, and in June 2021 it left Autodesk as the independent company Sketchbook, Inc.[^8,9,10]",
+ "cites": {
+  "year": [
+   1,
+   3
+  ],
+  "maker": [
+   1,
+   6,
+   9,
+   10
+  ],
+  "platforms": [
+   16,
+   12,
+   11
+  ],
+  "price": [
+   12,
+   13
+  ],
+  "tech": [
+   16
+  ],
+  "traction": [
+   11,
+   12
+  ],
+  "strengths": [
+   12,
+   4
+  ],
+  "summary": [
+   12
+  ]
+ },
+ "reach": [
+  {
+   "n": 100000000,
+   "unit": "downloads",
+   "year": 2026,
+   "text": "more than 100 million installs on Google Play alone",
+   "src": [
+    11
+   ]
+  },
+  {
+   "n": 25000000,
+   "unit": "users",
+   "year": 2014,
+   "text": "more than 25 million users of the SketchBook family, according to Autodesk",
+   "src": [
+    9
+   ]
+  },
+  {
+   "n": 7000000,
+   "unit": "downloads",
+   "year": 2011,
+   "text": "about 7 million downloads on phones and tablets, according to Autodesk's chief executive",
+   "src": [
+    8
+   ]
+  },
+  {
+   "n": 100000,
+   "unit": "copies",
+   "year": 2003,
+   "text": "100,000 copies shipped in its first year, according to Alias",
+   "src": [
+    6
+   ]
+  }
+ ],
+ "versions": [
+  {
+   "year": 2005,
+   "name": "2.0",
+   "what": "last major version under Alias",
+   "src": [
+    18
+   ],
+   "shot": {
+    "file": "screens/sketchbook-2_0-2005.webp",
+    "w": 400,
+    "h": 250,
+    "alt": "Alias SketchBook Pro 2 on a Mac with a color sketch of a new science building, handwritten layer names, brush properties, and a color wheel.",
+    "by": "Architosh, screenshot of Alias SketchBook Pro 2",
+    "url": "https://architosh.com/features/2006/reviews/sketchbookpro/sketchbookpro_3.html",
+    "site": "architosh.com",
+    "how": "press",
+    "version": "version 2.0, 2005",
+    "read": "2026-12-23"
+   }
+  },
+  {
+   "year": 2009,
+   "name": "Mobile",
+   "what": "iPhone version, same paint engine",
+   "src": [
+    18
+   ],
+   "shot": {
+    "file": "screens/sketchbook-mobile-2009.webp",
+    "w": 280,
+    "h": 420,
+    "alt": "SketchBook Mobile on an iPhone with a painting of a red, long-haired face, and a ring of tool icons around a brush size dial.",
+    "by": "Autodesk; image courtesy of CreatureBox, LLC",
+    "url": "https://www.archiweb.cz/en/n/press/autodesk-prinasi-sketchbook-mobile-na-pulty-app-store",
+    "site": "archiweb.cz",
+    "how": "press",
+    "version": "Sketchbook Mobile, 2009",
+    "read": "2026-12-23"
+   }
+  },
+  {
+   "year": 2010,
+   "name": "Android",
+   "what": "SketchBook Mobile for Android",
+   "src": [
+    18
+   ]
+  },
+  {
+   "year": 2012,
+   "name": "Pro 6",
+   "what": "return to plain version numbers",
+   "src": [
+    18
+   ]
+  },
+  {
+   "year": 2014,
+   "name": "7",
+   "what": "perspective guides, new drawing engine, optional subscription",
+   "src": [
+    9,
+    18
+   ],
+   "shot": {
+    "file": "screens/sketchbook-7-2014.webp",
+    "w": 642,
+    "h": 324,
+    "alt": "Autodesk SketchBook Pro 7 on Windows with a line drawing of a corner building in perspective, the brush palette, and the layer list.",
+    "by": "Autodesk demo video, screen capture by Architosh",
+    "url": "https://architosh.com/2014/08/autodesk-announces-next-evolution-of-sketchbook-pro-in-version-7-for-mac-and-windows/",
+    "site": "architosh.com",
+    "how": "press",
+    "version": "version 7, 2014",
+    "read": "2026-12-23"
+   }
+  },
+  {
+   "year": 2017,
+   "name": "iOS 4",
+   "what": "two-hand workflow, improved toolbar and rendering engine",
+   "src": [
+    18
+   ],
+   "shot": {
+    "file": "screens/sketchbook-free-2018.webp",
+    "w": 1280,
+    "h": 720,
+    "alt": "Autodesk SketchBook on an iPad with a bright drawing of a purple-haired girl in a blue kimono, the brush list at left, and layers at right.",
+    "by": "Autodesk, via Digital Production",
+    "url": "https://digitalproduction.com/2018/05/16/autodesk-scetchbook-kostenfrei/",
+    "site": "digitalproduction.com",
+    "how": "press",
+    "version": "the iOS app, pictured in 2018",
+    "read": "2026-12-23"
+   }
+  },
+  {
+   "year": 2018,
+   "name": "Free",
+   "what": "full version free for everyone",
+   "src": [
+    18
+   ]
+  },
+  {
+   "year": 2021,
+   "name": "Spin-off",
+   "what": "leaves Autodesk for Sketchbook, Inc",
+   "src": [
+    18
+   ]
+  }
+ ],
+ "icon": {
+  "file": "icons/sketchbook.webp",
+  "url": "https://apps.apple.com/us/app/sketchbook/id883738213",
+  "title": "App icon",
+  "by": "Sketchbook, Inc.",
+  "site": "App Store",
+  "read": "2026-12-23",
+  "note": "From the App Store"
+ },
+ "orgs": [
+  "Alias",
+  "Autodesk",
+  "Sketchbook, Inc."
+ ],
+ "byKind": "company",
+ "shot": {
+  "file": "screens/sketchbook-1-2004.webp",
+  "w": 800,
+  "h": 600,
+  "alt": "The Japanese edition of Alias SketchBook Pro, before version 2, on Windows XP, with a sketched and a finished monkey, layers, a color wheel, the brush editor, and the blue corner tool menu.",
+  "by": "ITmedia PC USER, screenshot of Alias SketchBook Pro",
+  "url": "https://www.itmedia.co.jp/pcupdate/articles/0401/30/news029.html",
+  "site": "itmedia.co.jp",
+  "how": "press",
+  "version": "the Japanese edition, before version 2, January 2004",
+  "read": "2026-12-23"
+ },
+ "tags": {
+  "platforms": [
+   "Windows",
+   "Mac",
+   "iPad",
+   "iPhone",
+   "Android"
+  ],
+  "cost": "free with paid extras",
+  "open": "no",
+  "draw": true,
+  "ai": "no"
+ },
+ "signals": {
+  "ios": 220726,
+  "hn": 1,
+  "wiki": 15022,
+  "day": "2026-12-23"
+ },
+ "try": [
+  {
+   "url": "https://apps.apple.com/us/app/sketchbook/id883738213",
+   "label": "App Store",
+   "kind": "store",
+   "platform": "iPad, iPhone",
+   "price": "free",
+   "checked": "2026-12-23"
+  },
+  {
+   "url": "https://play.google.com/store/apps/details?id=com.adsk.sketchbook",
+   "label": "Google Play",
+   "kind": "store",
+   "platform": "Android",
+   "price": "free",
+   "checked": "2026-12-23"
+  },
+  {
+   "url": "https://apps.microsoft.com/detail/9npqcdpgj6sz",
+   "label": "Sketchbook Pro, Microsoft Store",
+   "kind": "store",
+   "platform": "Windows",
+   "price": "paid",
+   "checked": "2026-12-23"
+  },
+  {
+   "url": "https://apps.apple.com/us/app/sketchbook-pro/id1570472288",
+   "label": "Sketchbook Pro, Mac App Store",
+   "kind": "store",
+   "platform": "Mac",
+   "price": "paid",
+   "checked": "2026-12-23"
+  }
+ ]
+}

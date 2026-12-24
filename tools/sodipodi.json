@@ -1,0 +1,417 @@
+{
+ "id": "sodipodi",
+ "name": "Sodipodi",
+ "maker": "Lauris Kaplinski",
+ "kind": "open-source project",
+ "status": "abandoned",
+ "url": "https://sourceforge.net/projects/sodipodi/",
+ "platforms": "Linux and Windows",
+ "price": "Free",
+ "tech": "SVG as its own file format; began on the Gnome canvas library",
+ "summary": "A free vector drawing program for Linux, and the start of Inkscape.",
+ "strengths": "Draws straight into the open SVG format.",
+ "traction": "About 1.5 million downloads on SourceForge, clip art and all other files included",
+ "sources": [
+  {
+   "url": "https://linux.omnipotent.net/article/12529.html",
+   "title": "Linux.com Interviews Lauris Kaplinski",
+   "by": "The Staff of Linux.com",
+   "site": "Linux.com",
+   "date": "2001-09-24",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "http://www.levien.com/svg/",
+   "title": "SVG in Gnome",
+   "by": "Raph Levien",
+   "site": "levien.com",
+   "date": "1999",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://sourceforge.net/projects/sodipodi/",
+   "title": "Sodipodi",
+   "by": "Sodipodi project",
+   "site": "SourceForge",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://sourceforge.net/projects/sodipodi/files/stats/timeline",
+   "title": "Sodipodi download statistics",
+   "by": "SourceForge",
+   "site": "SourceForge",
+   "date": "2026-12-22",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://inkscape.org/learn/faq/",
+   "title": "Frequently asked questions",
+   "by": "Inkscape project",
+   "site": "Inkscape",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://wiki.inkscape.org/wiki/Announcement_to_Sodipodi",
+   "title": "Announcement to Sodipodi",
+   "by": "Inkscape developers",
+   "site": "Inkscape Wiki",
+   "date": "2003-11-05",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Sodipodi",
+   "title": "Sodipodi",
+   "by": "Wikipedia contributors",
+   "site": "Wikipedia",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Inkscape",
+   "title": "Inkscape",
+   "by": "Wikipedia contributors",
+   "site": "Wikipedia",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://ftp.gwdg.de/pub/gnu/www/directory/all/sodipodi.html",
+   "title": "Sodipodi",
+   "by": "Free Software Foundation",
+   "site": "GNU Free Software Directory (mirror)",
+   "read": "2026-12-23"
+  }
+ ],
+ "lastChecked": "2026-12-23",
+ "features": {
+  "browser": {
+   "v": "no"
+  },
+  "ipad": {
+   "v": "unknown"
+  },
+  "iphone": {
+   "v": "no",
+   "note": "Desktop only, ended 2004"
+  },
+  "android": {
+   "v": "no",
+   "note": "Desktop only, ended 2004"
+  },
+  "desktop": {
+   "v": "yes",
+   "note": "Linux and Windows",
+   "src": [
+    3
+   ]
+  },
+  "offline": {
+   "v": "unknown"
+  },
+  "gpu": {
+   "v": "unknown"
+  },
+  "free": {
+   "v": "yes",
+   "src": [
+    3
+   ]
+  },
+  "once": {
+   "v": "unknown"
+  },
+  "subscription": {
+   "v": "unknown"
+  },
+  "opensource": {
+   "v": "yes",
+   "note": "GPL",
+   "src": [
+    3
+   ]
+  },
+  "noaitraining": {
+   "v": "unknown"
+  },
+  "aifeatures": {
+   "v": "unknown"
+  },
+  "noaccount": {
+   "v": "yes"
+  },
+  "pigment": {
+   "v": "unknown"
+  },
+  "wetblend": {
+   "v": "unknown"
+  },
+  "watercolor": {
+   "v": "unknown"
+  },
+  "impasto": {
+   "v": "unknown"
+  },
+  "drying": {
+   "v": "unknown"
+  },
+  "ground": {
+   "v": "unknown"
+  },
+  "palette": {
+   "v": "unknown"
+  },
+  "knife": {
+   "v": "unknown"
+  },
+  "pressure": {
+   "v": "unknown"
+  },
+  "tilt": {
+   "v": "unknown"
+  },
+  "bristles": {
+   "v": "unknown"
+  },
+  "brusheditor": {
+   "v": "unknown"
+  },
+  "brushimport": {
+   "v": "unknown"
+  },
+  "smudge": {
+   "v": "unknown"
+  },
+  "smoothing": {
+   "v": "unknown"
+  },
+  "layers": {
+   "v": "unknown"
+  },
+  "infinite": {
+   "v": "unknown"
+  },
+  "vector": {
+   "v": "yes",
+   "src": [
+    1
+   ]
+  },
+  "guides": {
+   "v": "unknown"
+  },
+  "selection": {
+   "v": "unknown"
+  },
+  "animation": {
+   "v": "unknown"
+  },
+  "blendmodes": {
+   "v": "unknown"
+  },
+  "layermasks": {
+   "v": "unknown"
+  },
+  "symmetry": {
+   "v": "unknown"
+  },
+  "text": {
+   "v": "yes",
+   "src": [
+    9
+   ]
+  },
+  "photos": {
+   "v": "yes",
+   "src": [
+    9
+   ]
+  },
+  "filters": {
+   "v": "unknown"
+  },
+  "undo": {
+   "v": "unknown"
+  },
+  "timelapse": {
+   "v": "unknown"
+  },
+  "replay": {
+   "v": "unknown"
+  },
+  "deterministic": {
+   "v": "unknown"
+  },
+  "editablestrokes": {
+   "v": "yes",
+   "src": [
+    1
+   ]
+  },
+  "psd": {
+   "v": "unknown"
+  },
+  "agentapi": {
+   "v": "unknown"
+  },
+  "plugins": {
+   "v": "unknown"
+  },
+  "cloudsync": {
+   "v": "unknown"
+  },
+  "multiplayer": {
+   "v": "no"
+  },
+  "gallery": {
+   "v": "unknown"
+  },
+  "chat": {
+   "v": "unknown"
+  },
+  "contests": {
+   "v": "unknown"
+  },
+  "game": {
+   "v": "unknown"
+  },
+  "boardpost": {
+   "v": "unknown"
+  },
+  "tones": {
+   "v": "unknown"
+  },
+  "masks": {
+   "v": "unknown"
+  }
+ },
+ "year": 1999,
+ "yearNote": "in development since 1999; on SourceForge since March 2000",
+ "ended": 2004,
+ "endedNote": "last release, 0.34, in February 2004; its fork Inkscape carried on",
+ "era": "vector",
+ "oekaki": false,
+ "origin": "Estonia",
+ "parents": [
+  {
+   "name": "Gill",
+   "year": 1999,
+   "rel": "built on"
+  },
+  {
+   "id": "coreldraw",
+   "rel": "inspired by"
+  }
+ ],
+ "story": "Lauris Kaplinski of Tartu, Estonia, was impressed by CorelDRAW 3 in 1993 and wanted something comparable for Linux.[^1] Sodipodi grew out of the code of Gill, an SVG drawing program that Raph Levien had started for the Gnome desktop.[^1,2] Four of its developers left in November 2003 to start Inkscape from the same code.[^5,6] The last release, 0.34, came out in February 2004.[^7]",
+ "cites": {
+  "year": [
+   8
+  ],
+  "ended": [
+   7
+  ],
+  "maker": [
+   1
+  ],
+  "parents": [
+   [
+    1,
+    2
+   ],
+   [
+    1
+   ]
+  ],
+  "platforms": [
+   3
+  ],
+  "price": [
+   3
+  ],
+  "tech": [
+   1
+  ],
+  "summary": [
+   1,
+   5
+  ],
+  "strengths": [
+   1
+  ],
+  "traction": [
+   4
+  ],
+  "origin": [
+   1
+  ]
+ },
+ "reach": [
+  {
+   "n": 1501161,
+   "unit": "downloads",
+   "year": 2026,
+   "text": "1,501,161 downloads of all project files on SourceForge since 2000",
+   "src": [
+    4
+   ]
+  }
+ ],
+ "icon": {
+  "file": "icons/sodipodi.webp",
+  "url": "https://commons.wikimedia.org/wiki/File:Sodipodi-logo_squirrel.svg",
+  "title": "App icon",
+  "site": "Wikimedia Commons",
+  "read": "2026-12-23",
+  "note": "From Wikimedia Commons"
+ },
+ "orgs": [
+  "Lauris Kaplinski"
+ ],
+ "byKind": "people",
+ "shot": {
+  "file": "screens/sodipodi.webp",
+  "w": 1000,
+  "h": 510,
+  "alt": "Sodipodi in German on Linux with a tan square and a dashed red shape, a toolbox, and an object style window.",
+  "by": "Sodipodi Community (software), Michael Krahe (drawing), via Wikimedia Commons",
+  "url": "https://commons.wikimedia.org/wiki/File:Sodipodi.png",
+  "site": "commons.wikimedia.org",
+  "how": "free-license",
+  "license": "GPL",
+  "version": "2004",
+  "read": "2026-12-23"
+ },
+ "vector": true,
+ "tags": {
+  "platforms": [
+   "Linux",
+   "Windows"
+  ],
+  "cost": "free",
+  "open": "yes",
+  "license": "GPL",
+  "draw": true,
+  "ai": "no"
+ },
+ "signals": {
+  "hn": 0,
+  "wiki": 5708,
+  "day": "2026-12-23"
+ },
+ "try": [
+  {
+   "url": "https://inkscape.org/release/",
+   "label": "Inkscape, its successor",
+   "kind": "download",
+   "platform": "Windows, Mac, Linux",
+   "price": "free",
+   "checked": "2026-12-23"
+  },
+  {
+   "url": "https://sourceforge.net/projects/sodipodi/files/",
+   "label": "The 2004 original",
+   "kind": "download",
+   "platform": "Windows, Linux",
+   "price": "free",
+   "checked": "2026-12-23"
+  }
+ ]
+}

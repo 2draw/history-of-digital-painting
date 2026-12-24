@@ -1,0 +1,466 @@
+{
+ "id": "twitter",
+ "name": "Twitter (now X)",
+ "kind": "art site",
+ "era": "share",
+ "maker": "Jack Dorsey, Noah Glass, Biz Stone, and Evan Williams",
+ "orgs": [
+  "Odeo",
+  "Obvious",
+  "Twitter",
+  "X Corp.",
+  "xAI",
+  "SpaceX"
+ ],
+ "byKind": "company",
+ "url": "https://x.com/",
+ "status": "released",
+ "origin": "United States",
+ "year": 2006,
+ "yearNote": "July 15, 2006; renamed X in 2023",
+ "ended": null,
+ "summary": "A short-message network that became a common place for illustrators and comic artists to show work, meet fans, and find paid jobs.",
+ "story": "Odeo released Twttr in 2006 as a way to text a group of friends.[^1] It later became a popular showcase for independent illustrators and comic artists, and a large following could bring paid work.[^2] After Elon Musk bought it in 2022, some artists left while others stayed for their audience.[^3] When 2024 terms allowed AI training on posts, some artists urged a move to Bluesky.[^4] After AI image editing arrived in 2025, several manga artists posted less art there.[^5] It is now called X.[^6]",
+ "reach": [
+  {
+   "n": 200000000,
+   "unit": "active",
+   "year": 2012,
+   "text": "over 200 million monthly active users across the whole site, by the maker's count",
+   "src": [
+    6
+   ]
+  },
+  {
+   "n": 330000000,
+   "unit": "active",
+   "year": 2019,
+   "text": "more than 330 million monthly active users across the whole site in early 2019",
+   "src": [
+    6
+   ]
+  }
+ ],
+ "versions": [
+  {
+   "year": 2011,
+   "name": "Photo uploads",
+   "what": "Announced its own photo sharing, so a picture could be attached to a post directly.",
+   "src": [
+    6
+   ]
+  },
+  {
+   "year": 2021,
+   "name": "Taller previews",
+   "what": "Stopped cropping many single pictures in its phone apps, a change artists welcomed.",
+   "src": [
+    7,
+    8
+   ]
+  },
+  {
+   "year": 2023,
+   "name": "Reading limits",
+   "what": "Limited how many posts people could view, and at least 20 Japanese illustrators opened Weibo accounts within days.",
+   "src": [
+    2,
+    9
+   ]
+  },
+  {
+   "year": 2024,
+   "name": "AI terms",
+   "what": "New terms, in force on November 15, let the company train AI on public posts.",
+   "src": [
+    4,
+    10
+   ]
+  },
+  {
+   "year": 2025,
+   "name": "AI editing",
+   "what": "Added AI image editing, and manga artist Boichi paused posting art there in December.",
+   "src": [
+    5
+   ]
+  }
+ ],
+ "parents": [],
+ "features": {
+  "browser": {
+   "v": "unknown"
+  },
+  "ipad": {
+   "v": "unknown"
+  },
+  "iphone": {
+   "v": "unknown"
+  },
+  "android": {
+   "v": "unknown"
+  },
+  "desktop": {
+   "v": "unknown"
+  },
+  "offline": {
+   "v": "unknown"
+  },
+  "gpu": {
+   "v": "unknown"
+  },
+  "free": {
+   "v": "unknown"
+  },
+  "once": {
+   "v": "unknown"
+  },
+  "subscription": {
+   "v": "unknown"
+  },
+  "opensource": {
+   "v": "unknown"
+  },
+  "noaitraining": {
+   "v": "unknown"
+  },
+  "aifeatures": {
+   "v": "unknown"
+  },
+  "noaccount": {
+   "v": "unknown"
+  },
+  "pigment": {
+   "v": "unknown"
+  },
+  "wetblend": {
+   "v": "unknown"
+  },
+  "watercolor": {
+   "v": "unknown"
+  },
+  "impasto": {
+   "v": "unknown"
+  },
+  "drying": {
+   "v": "unknown"
+  },
+  "ground": {
+   "v": "unknown"
+  },
+  "palette": {
+   "v": "unknown"
+  },
+  "knife": {
+   "v": "unknown"
+  },
+  "pressure": {
+   "v": "unknown"
+  },
+  "tilt": {
+   "v": "unknown"
+  },
+  "bristles": {
+   "v": "unknown"
+  },
+  "brusheditor": {
+   "v": "unknown"
+  },
+  "brushimport": {
+   "v": "unknown"
+  },
+  "smudge": {
+   "v": "unknown"
+  },
+  "smoothing": {
+   "v": "unknown"
+  },
+  "layers": {
+   "v": "unknown"
+  },
+  "infinite": {
+   "v": "unknown"
+  },
+  "vector": {
+   "v": "unknown"
+  },
+  "guides": {
+   "v": "unknown"
+  },
+  "selection": {
+   "v": "unknown"
+  },
+  "animation": {
+   "v": "unknown"
+  },
+  "blendmodes": {
+   "v": "unknown"
+  },
+  "layermasks": {
+   "v": "unknown"
+  },
+  "symmetry": {
+   "v": "unknown"
+  },
+  "text": {
+   "v": "unknown"
+  },
+  "photos": {
+   "v": "unknown"
+  },
+  "filters": {
+   "v": "unknown"
+  },
+  "undo": {
+   "v": "unknown"
+  },
+  "timelapse": {
+   "v": "unknown"
+  },
+  "replay": {
+   "v": "unknown"
+  },
+  "deterministic": {
+   "v": "unknown"
+  },
+  "editablestrokes": {
+   "v": "unknown"
+  },
+  "psd": {
+   "v": "unknown"
+  },
+  "agentapi": {
+   "v": "unknown"
+  },
+  "plugins": {
+   "v": "unknown"
+  },
+  "cloudsync": {
+   "v": "unknown"
+  },
+  "multiplayer": {
+   "v": "unknown"
+  },
+  "gallery": {
+   "v": "unknown"
+  },
+  "chat": {
+   "v": "unknown"
+  },
+  "contests": {
+   "v": "unknown"
+  },
+  "game": {
+   "v": "unknown"
+  },
+  "boardpost": {
+   "v": "unknown"
+  },
+  "tones": {
+   "v": "unknown"
+  },
+  "masks": {
+   "v": "unknown"
+  }
+ },
+ "sources": [
+  {
+   "read": "2026-12-23",
+   "title": "Odeo Releases Twttr",
+   "by": "Michael Arrington",
+   "site": "TechCrunch",
+   "date": "2006-07-15",
+   "url": "https://techcrunch.com/2006/07/15/is-twttr-interesting/"
+  },
+  {
+   "read": "2026-12-23",
+   "title": "The Bizarre Adventure of Twitter Artists Entering into Chinese Social Media",
+   "by": "Isabella Jiangcheng",
+   "site": "Superpixel",
+   "date": "2023-07-26",
+   "url": "https://www.superpixel.com/article/586504/bizarre-adventure-twitter-artists-entering-into-chinese-social-media"
+  },
+  {
+   "read": "2026-12-23",
+   "title": "Is it time to #Twexit? How Elon Musk's Twitter shake-up has divided creatives",
+   "by": "Aimee Dawson",
+   "site": "The Art Newspaper",
+   "date": "2022-11-29",
+   "url": "https://www.theartnewspaper.com/2022/11/29/is-it-time-to-twexit-how-elon-musks-twitter-shake-up-has-divided-creatives"
+  },
+  {
+   "read": "2026-12-23",
+   "title": "X's new AI user data policy, block function change send Bluesky signups skyrocketing",
+   "by": "Marlon Ettinger",
+   "site": "The Daily Dot",
+   "date": "2024-10-17",
+   "url": "https://dailydot.com/x-terms-and-conditions-ai-content"
+  },
+  {
+   "read": "2026-12-23",
+   "title": "Dr. Stone's Boichi, Other Artists Stop Posting Art on X (Formerly Twitter)",
+   "by": "Ken Iikura-Gross",
+   "site": "Anime News Network",
+   "date": "2026-01-05",
+   "url": "https://www.animenewsnetwork.com/interest/2026-01-05/dr-stone-boichi-other-artists-stop-posting-art-on-x/.232621"
+  },
+  {
+   "read": "2026-12-23",
+   "title": "Twitter",
+   "by": "Wikipedia contributors",
+   "site": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Twitter"
+  },
+  {
+   "read": "2026-12-23",
+   "title": "The Twitter Crop Is Gone—On Mobile, At Least",
+   "by": "Briana Lawrence",
+   "site": "The Mary Sue",
+   "date": "2021-05-06",
+   "url": "https://www.themarysue.com/no-more-twitter-crop/"
+  },
+  {
+   "read": "2026-12-23",
+   "title": "Twitter artists will love this new image option",
+   "by": "Rhys Wood",
+   "site": "TechRadar",
+   "date": "2021-03-11",
+   "url": "https://www.techradar.com/news/twitter-artists-will-love-this-new-image-option"
+  },
+  {
+   "read": "2026-12-23",
+   "title": "Amid Twitter Chaos, Japanese Illustrators Flock to Weibo — and Welcomed With Open Arms",
+   "by": "Yang Caini",
+   "site": "Sixth Tone",
+   "date": "2023-07-05",
+   "url": "https://www.sixthtone.com/news/1013241"
+  },
+  {
+   "read": "2026-12-23",
+   "title": "Unlike X, Bluesky says it won't train AI on your posts",
+   "by": "Aisha Malik",
+   "site": "TechCrunch",
+   "date": "2024-11-15",
+   "url": "https://techcrunch.com/2024/11/15/unlike-x-bluesky-says-it-wont-train-ai-on-your-posts/"
+  }
+ ],
+ "cites": {
+  "year": [
+   1,
+   6
+  ],
+  "maker": [
+   6
+  ],
+  "summary": [
+   2
+  ],
+  "origin": [
+   6
+  ],
+  "parents": []
+ },
+ "lastChecked": "2026-12-23",
+ "icon": {
+  "file": "icons/twitter.webp",
+  "url": "https://apps.apple.com/us/app/x/id333903271",
+  "title": "App icon",
+  "by": "X Corp.",
+  "site": "App Store",
+  "read": "2026-12-23",
+  "note": "From the App Store"
+ },
+ "signals": {
+  "ios": 11287444,
+  "hn": 343136,
+  "wiki": 2536405,
+  "day": "2026-12-23"
+ },
+ "shot": {
+  "file": "screens/twitter-2009.webp",
+  "w": 1100,
+  "h": 480,
+  "alt": "deviantART's Twitter page in 2009: the bubbly blue Twitter logo, a green 'Join today!' button, and a post linking to a picture on TwitPic.",
+  "by": "Twitter, via the Internet Archive",
+  "url": "https://web.archive.org/web/20091027172500/http://twitter.com/deviantart",
+  "site": "web.archive.org",
+  "how": "archive",
+  "version": "deviantART’s page on October 27, 2009",
+  "read": "2026-12-23"
+ },
+ "try": [
+  {
+   "url": "https://x.com/",
+   "label": "Visit the site",
+   "kind": "browser",
+   "price": "unknown",
+   "checked": "2026-12-23"
+  },
+  {
+   "url": "https://apps.apple.com/us/app/x/id333903271",
+   "label": "App Store",
+   "kind": "store",
+   "platform": "iPhone and iPad",
+   "price": "free",
+   "checked": "2026-12-23"
+  },
+  {
+   "url": "https://play.google.com/store/apps/details?id=com.twitter.android",
+   "label": "Google Play",
+   "kind": "store",
+   "platform": "Android",
+   "price": "free",
+   "checked": "2026-12-23"
+  }
+ ],
+ "pics": [
+  {
+   "file": "screens/twitter-2014.webp",
+   "w": 1100,
+   "h": 850,
+   "alt": "Wacom's Twitter page in 2014, with a pinned post on how to draw a cat and a large picture of a hand-drawn Garfield. The banner area is plain black.",
+   "by": "Twitter, via the Internet Archive; post by Wacom, with Garfield by Jim Davis",
+   "url": "https://web.archive.org/web/20140604133431/https://twitter.com/wacom",
+   "site": "web.archive.org",
+   "how": "archive",
+   "version": "Wacom’s page on June 4, 2014",
+   "read": "2026-12-23"
+  },
+  {
+   "file": "screens/twitter.webp",
+   "w": 900,
+   "h": 1030,
+   "alt": "Twitter page for the hashtag inktober: the Inktober account above a post of ink drawings of characters.",
+   "by": "Twitter, via the Internet Archive; drawings by Max Gibson",
+   "url": "https://web.archive.org/web/20171102044643/https://twitter.com/hashtag/inktober",
+   "site": "web.archive.org",
+   "how": "archive",
+   "version": "the Inktober hashtag in November 2017",
+   "read": "2026-12-23"
+  },
+  {
+   "file": "screens/twitter-2023.webp",
+   "w": 1100,
+   "h": 850,
+   "alt": "Clip Studio Paint's Twitter page in July 2023, with the blue bird logo, a gold check mark, and a banner of three illustrations.",
+   "by": "Twitter, via the Internet Archive; page by Clip Studio Paint",
+   "url": "https://web.archive.org/web/20230705180046/https://twitter.com/clipstudiopaint",
+   "site": "web.archive.org",
+   "how": "archive",
+   "version": "Clip Studio Paint’s page on July 5, 2023",
+   "read": "2026-12-23"
+  }
+ ],
+ "now": {
+  "file": "screens/twitter-2026.webp",
+  "w": 1100,
+  "h": 850,
+  "alt": "Clip Studio Paint’s page on X in October 2026, white with black buttons, beside a “Log in or sign up for X” box. Its banner was not archived.",
+  "by": "X, via the Internet Archive; page by Clip Studio Paint",
+  "url": "https://web.archive.org/web/20261005223224/https://x.com/clipstudiopaint",
+  "site": "web.archive.org",
+  "how": "archive",
+  "version": "as X, October 5, 2026",
+  "read": "2026-12-23"
+ }
+}

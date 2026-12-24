@@ -1,0 +1,429 @@
+{
+ "id": "artstation",
+ "name": "ArtStation",
+ "kind": "art site",
+ "era": "share",
+ "maker": "Leonard Teo and Kevin Strike",
+ "orgs": [
+  "Ballistiq",
+  "Epic Games",
+  "KitBash"
+ ],
+ "byKind": "company",
+ "url": "https://www.artstation.com/",
+ "status": "released",
+ "year": 2014,
+ "yearNote": "in closed beta by April 2014",
+ "ended": null,
+ "summary": "A portfolio site where artists for games, film, and entertainment show their work and look for jobs.",
+ "story": "Leonard Teo and Kevin Strike founded ArtStation in 2014 to put artists' portfolios in one place where people could find them.[^2] Epic Games bought it in 2021 and cut the marketplace fee from 30% to 12%.[^4] In December 2022, artists flooded the site with a crossed-out \"AI\" image because generated pictures were being featured on its Explore page.[^5] ArtStation did not ban them,[^6] but added an opt-in NoAI tag.[^7] KitBash bought the site in August 2026[^9] and soon turned NoAI on by default.[^10]",
+ "reach": [
+  {
+   "n": 5000,
+   "unit": "users",
+   "year": 2014,
+   "text": "over 5,000 sign-ups on the first day, by the founder's count",
+   "src": [
+    2
+   ]
+  },
+  {
+   "n": 10000000,
+   "unit": "users",
+   "year": 2026,
+   "text": "over 10 million registered users, per Creative Bloq",
+   "src": [
+    8
+   ]
+  }
+ ],
+ "versions": [
+  {
+   "year": 2021,
+   "name": "Epic Games",
+   "what": "Epic Games bought the site and lowered its cut of marketplace sales from 30% to 12%.",
+   "src": [
+    4
+   ]
+  },
+  {
+   "year": 2022,
+   "name": "NoAI tag",
+   "what": "After the protest, artists could tag one work or a whole portfolio as off limits to AI programs. The tag was off unless they turned it on.",
+   "src": [
+    7
+   ]
+  },
+  {
+   "year": 2026,
+   "name": "KitBash",
+   "what": "KitBash's purchase of ArtStation and Sketchfab from Epic Games was announced on August 10. ArtStation said portfolios, sales, and subscriptions would carry on as before.",
+   "src": [
+    9,
+    8
+   ]
+  },
+  {
+   "year": 2026,
+   "name": "NoAI default",
+   "what": "In September the NoAI tag was turned on for all new and existing work, and the site said it was working with Cloudflare to block known AI crawlers.",
+   "src": [
+    10
+   ]
+  },
+  {
+   "year": 2026,
+   "name": "AI filter",
+   "what": "From November, artists are asked to declare any generative AI in a project, and projects declared as AI-generated are hidden by default.",
+   "src": [
+    11
+   ]
+  }
+ ],
+ "parents": [
+  {
+   "name": "CGSociety",
+   "rel": "shares a founder with",
+   "text": "Leonard Teo's earlier ventures included CGSociety and its forum, CGTalk",
+   "id": "cgtalk"
+  }
+ ],
+ "features": {
+  "browser": {
+   "v": "unknown"
+  },
+  "ipad": {
+   "v": "unknown"
+  },
+  "iphone": {
+   "v": "unknown"
+  },
+  "android": {
+   "v": "unknown"
+  },
+  "desktop": {
+   "v": "unknown"
+  },
+  "offline": {
+   "v": "unknown"
+  },
+  "gpu": {
+   "v": "unknown"
+  },
+  "free": {
+   "v": "unknown"
+  },
+  "once": {
+   "v": "unknown"
+  },
+  "subscription": {
+   "v": "unknown"
+  },
+  "opensource": {
+   "v": "unknown"
+  },
+  "noaitraining": {
+   "v": "unknown"
+  },
+  "aifeatures": {
+   "v": "unknown"
+  },
+  "noaccount": {
+   "v": "unknown"
+  },
+  "pigment": {
+   "v": "unknown"
+  },
+  "wetblend": {
+   "v": "unknown"
+  },
+  "watercolor": {
+   "v": "unknown"
+  },
+  "impasto": {
+   "v": "unknown"
+  },
+  "drying": {
+   "v": "unknown"
+  },
+  "ground": {
+   "v": "unknown"
+  },
+  "palette": {
+   "v": "unknown"
+  },
+  "knife": {
+   "v": "unknown"
+  },
+  "pressure": {
+   "v": "unknown"
+  },
+  "tilt": {
+   "v": "unknown"
+  },
+  "bristles": {
+   "v": "unknown"
+  },
+  "brusheditor": {
+   "v": "unknown"
+  },
+  "brushimport": {
+   "v": "unknown"
+  },
+  "smudge": {
+   "v": "unknown"
+  },
+  "smoothing": {
+   "v": "unknown"
+  },
+  "layers": {
+   "v": "unknown"
+  },
+  "infinite": {
+   "v": "unknown"
+  },
+  "vector": {
+   "v": "unknown"
+  },
+  "guides": {
+   "v": "unknown"
+  },
+  "selection": {
+   "v": "unknown"
+  },
+  "animation": {
+   "v": "unknown"
+  },
+  "blendmodes": {
+   "v": "unknown"
+  },
+  "layermasks": {
+   "v": "unknown"
+  },
+  "symmetry": {
+   "v": "unknown"
+  },
+  "text": {
+   "v": "unknown"
+  },
+  "photos": {
+   "v": "unknown"
+  },
+  "filters": {
+   "v": "unknown"
+  },
+  "undo": {
+   "v": "unknown"
+  },
+  "timelapse": {
+   "v": "unknown"
+  },
+  "replay": {
+   "v": "unknown"
+  },
+  "deterministic": {
+   "v": "unknown"
+  },
+  "editablestrokes": {
+   "v": "unknown"
+  },
+  "psd": {
+   "v": "unknown"
+  },
+  "agentapi": {
+   "v": "unknown"
+  },
+  "plugins": {
+   "v": "unknown"
+  },
+  "cloudsync": {
+   "v": "unknown"
+  },
+  "multiplayer": {
+   "v": "unknown"
+  },
+  "gallery": {
+   "v": "unknown"
+  },
+  "chat": {
+   "v": "unknown"
+  },
+  "contests": {
+   "v": "unknown"
+  },
+  "game": {
+   "v": "unknown"
+  },
+  "boardpost": {
+   "v": "unknown"
+  },
+  "tones": {
+   "v": "unknown"
+  },
+  "masks": {
+   "v": "unknown"
+  }
+ },
+ "sources": [
+  {
+   "read": "2026-12-23",
+   "title": "ArtStation – new portfolio and forum service",
+   "by": "CGP Staff",
+   "site": "CGPress",
+   "date": "2014-04-30",
+   "url": "https://cgpress.org/archives/artstation___new_portfolio_and_forum_service.html"
+  },
+  {
+   "read": "2026-12-23",
+   "title": "Digital artist community ArtStation acquired by Epic Games",
+   "by": "Miranda Perez",
+   "site": "They Got Acquired",
+   "date": "2022-08-25",
+   "url": "https://theygotacquired.com/community/artstation-acquired-by-epic-games/"
+  },
+  {
+   "read": "2026-12-23",
+   "title": "ArtStation",
+   "by": "Ballistiq Digital",
+   "site": "artstation.com",
+   "date": "2014-12-29",
+   "url": "https://web.archive.org/web/20141229125003/http://www.artstation.com/"
+  },
+  {
+   "read": "2026-12-23",
+   "title": "Epic acquires ArtStation",
+   "by": "Brendan Sinclair",
+   "site": "GamesIndustry.biz",
+   "date": "2021-04-30",
+   "url": "https://www.gamesindustry.biz/epic-acquires-artstation"
+  },
+  {
+   "read": "2026-12-23",
+   "title": "Artists Are Revolting Against AI Art on ArtStation",
+   "by": "Chloe Xiang",
+   "site": "Vice",
+   "date": "2022-12-14",
+   "url": "https://www.vice.com/en/article/artists-are-revolt-against-ai-art-on-artstation/"
+  },
+  {
+   "read": "2026-12-23",
+   "title": "ArtStation protests intensify after Epic says it won't ban AI images",
+   "site": "GamesRadar+",
+   "date": "2022-12-14",
+   "url": "https://www.gamesradar.com/artstation-protests-intensify-after-epic-says-it-wont-ban-ai-images"
+  },
+  {
+   "read": "2026-12-23",
+   "title": "ArtStation will allow artists to opt out of AI programs using their creations, but concerns remain",
+   "by": "Ted Litchfield",
+   "site": "PC Gamer",
+   "date": "2022-12-17",
+   "url": "https://www.pcgamer.com/artstation-will-allow-artists-to-opt-out-of-ai-programs-using-their-creations-but-concerns-remain"
+  },
+  {
+   "read": "2026-12-23",
+   "title": "What does the sale of ArtStation and Sketchfab mean for digital artists?",
+   "by": "Joe Foley",
+   "site": "Creative Bloq",
+   "date": "2026-08-11",
+   "url": "https://www.creativebloq.com/art/digital-art/what-does-the-sale-of-artstation-and-sketchfab-mean-for-digital-artists"
+  },
+  {
+   "read": "2026-12-23",
+   "title": "KitBash Buys ArtStation and Sketchfab",
+   "by": "Bela Beier",
+   "site": "Digital Production",
+   "date": "2026-08-12",
+   "url": "https://digitalproduction.com/2026/08/12/kitbash-buys-artstation-and-sketchfab/"
+  },
+  {
+   "read": "2026-12-23",
+   "title": "ArtStation Will Block AI Crawlers From Scraping Artists' Work",
+   "by": "David Jagneaux",
+   "site": "80 Level",
+   "date": "2026-09-03",
+   "url": "https://80.lv/articles/artstation-will-block-ai-crawlers-from-scraping-artists-work/"
+  },
+  {
+   "read": "2026-12-23",
+   "title": "ArtStation Adds AI Declarations & Default AI Filtering for Artwork",
+   "by": "Emma Collins",
+   "site": "80 Level",
+   "date": "2026-11-10",
+   "url": "https://80.lv/articles/artstation-adds-ai-declarations-default-ai-filtering-for-artwork/"
+  }
+ ],
+ "cites": {
+  "year": [
+   1,
+   2
+  ],
+  "maker": [
+   2,
+   8
+  ],
+  "summary": [
+   5,
+   8,
+   9
+  ],
+  "parents": [
+   [
+    2,
+    1
+   ]
+  ]
+ },
+ "lastChecked": "2026-12-23",
+ "icon": {
+  "file": "icons/artstation.webp",
+  "url": "https://apps.apple.com/us/app/artstation-app/id924645286",
+  "title": "App icon",
+  "by": "Epic Games ArtStation Inc.",
+  "site": "App Store",
+  "read": "2026-12-23",
+  "note": "From the App Store"
+ },
+ "signals": {
+  "ios": 837,
+  "hn": 26,
+  "day": "2026-12-23"
+ },
+ "shot": {
+  "file": "screens/artstation.webp",
+  "w": 1280,
+  "h": 427,
+  "alt": "Two rows of ArtStation artwork, half of it replaced by a crossed-out AI sign that reads No to AI Generated Images.",
+  "by": "ArtStation, via PC Gamer",
+  "url": "https://www.pcgamer.com/artstation-will-allow-artists-to-opt-out-of-ai-programs-using-their-creations-but-concerns-remain",
+  "site": "pcgamer.com",
+  "how": "press",
+  "version": "its front page during the AI protest of December 2022",
+  "read": "2026-12-23"
+ },
+ "try": [
+  {
+   "url": "https://www.artstation.com/",
+   "label": "Visit the site",
+   "kind": "browser",
+   "price": "unknown",
+   "checked": "2026-12-23"
+  },
+  {
+   "url": "https://apps.apple.com/us/app/artstation-app/id924645286",
+   "label": "App Store",
+   "kind": "store",
+   "platform": "iPhone and iPad",
+   "price": "free",
+   "checked": "2026-12-23"
+  },
+  {
+   "url": "https://play.google.com/store/apps/details?id=com.ballistiq.artstation",
+   "label": "Google Play",
+   "kind": "store",
+   "platform": "Android",
+   "price": "free",
+   "checked": "2026-12-23"
+  }
+ ]
+}

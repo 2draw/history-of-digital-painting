@@ -1,0 +1,439 @@
+{
+ "id": "linearity",
+ "name": "Linearity Curve",
+ "maker": "Linearity",
+ "kind": "app",
+ "status": "released",
+ "url": "https://www.linearity.io",
+ "platforms": "iPad, iPhone, and Mac",
+ "price": "Free plan; Pro is $8 a month, billed yearly",
+ "tech": "Native app for Apple devices",
+ "summary": "Vector drawing for the iPad, iPhone, and Mac, called Vectornator until 2023.",
+ "strengths": "Full vector tools on a tablet, with the Apple Pencil.",
+ "traction": "Almost half a million designers a month in 2022",
+ "sources": [
+  {
+   "url": "https://techcrunch.com/2021/09/01/vector-design-tool-vectornator-raises-20m-round-led-by-eqt-ventures/",
+   "title": "Vector design tool Vectornator raises $20M round led by EQT Ventures",
+   "by": "Mike Butcher",
+   "site": "TechCrunch",
+   "date": "2021-09-01",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://www.linearity.io/blog/future-plans/",
+   "title": "The future of Linearity: insights from our CEO",
+   "by": "Vladimir Danila",
+   "site": "Linearity Blog",
+   "date": "2023-08-04",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://apps.apple.com/us/app/linearity-curve-graphic-art/id1219074514",
+   "title": "Linearity Curve: Graphic Art",
+   "by": "Linearity",
+   "site": "App Store",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://2022.techsylvania.com/speakers/vladimir-danila/",
+   "title": "Vladimir Danila",
+   "by": "Techsylvania",
+   "site": "Techsylvania",
+   "date": "2022-06-17",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://www.linearity.io/pricing/",
+   "title": "Linearity Pricing",
+   "by": "Linearity",
+   "site": "Linearity",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://www.linearity.io/vectornator/",
+   "title": "Vectornator is now Linearity Curve",
+   "by": "Linearity",
+   "site": "Linearity",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://www.linearity.io/academy/curve/mac/user-guide/vector-editing/drawing-tools",
+   "title": "Drawing Tools",
+   "by": "Linearity",
+   "site": "Linearity Academy",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://www.linearity.io/academy/curve/mac/user-guide/text/",
+   "title": "Text",
+   "by": "Linearity",
+   "site": "Linearity Academy",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://www.linearity.io/academy/curve/mac/user-guide/images/",
+   "title": "Images",
+   "by": "Linearity",
+   "site": "Linearity Academy",
+   "read": "2026-12-23"
+  }
+ ],
+ "lastChecked": "2026-12-23",
+ "features": {
+  "browser": {
+   "v": "unknown"
+  },
+  "ipad": {
+   "v": "yes",
+   "src": [
+    3
+   ]
+  },
+  "iphone": {
+   "v": "yes",
+   "src": [
+    3
+   ]
+  },
+  "android": {
+   "v": "no",
+   "note": "Apple devices only"
+  },
+  "desktop": {
+   "v": "partial",
+   "note": "Mac only",
+   "src": [
+    3
+   ]
+  },
+  "offline": {
+   "v": "unknown"
+  },
+  "gpu": {
+   "v": "unknown"
+  },
+  "free": {
+   "v": "yes",
+   "src": [
+    5
+   ]
+  },
+  "once": {
+   "v": "unknown"
+  },
+  "subscription": {
+   "v": "yes",
+   "note": "$8 a month, billed yearly",
+   "src": [
+    5
+   ]
+  },
+  "opensource": {
+   "v": "no"
+  },
+  "noaitraining": {
+   "v": "unknown"
+  },
+  "aifeatures": {
+   "v": "yes",
+   "note": "Background removal",
+   "src": [
+    3
+   ]
+  },
+  "noaccount": {
+   "v": "partial",
+   "note": "A later update made signing up required",
+   "src": [
+    3
+   ]
+  },
+  "pigment": {
+   "v": "unknown"
+  },
+  "wetblend": {
+   "v": "unknown"
+  },
+  "watercolor": {
+   "v": "unknown"
+  },
+  "impasto": {
+   "v": "unknown"
+  },
+  "drying": {
+   "v": "unknown"
+  },
+  "ground": {
+   "v": "unknown"
+  },
+  "palette": {
+   "v": "unknown"
+  },
+  "knife": {
+   "v": "unknown"
+  },
+  "pressure": {
+   "v": "yes",
+   "src": [
+    3
+   ]
+  },
+  "tilt": {
+   "v": "unknown"
+  },
+  "bristles": {
+   "v": "unknown"
+  },
+  "brusheditor": {
+   "v": "yes",
+   "note": "Custom vector brushes",
+   "src": [
+    3
+   ]
+  },
+  "brushimport": {
+   "v": "unknown"
+  },
+  "smudge": {
+   "v": "unknown"
+  },
+  "smoothing": {
+   "v": "yes",
+   "src": [
+    7
+   ]
+  },
+  "layers": {
+   "v": "yes",
+   "src": [
+    3
+   ]
+  },
+  "infinite": {
+   "v": "unknown"
+  },
+  "vector": {
+   "v": "yes",
+   "src": [
+    3
+   ]
+  },
+  "guides": {
+   "v": "yes",
+   "note": "Guides and grids",
+   "src": [
+    3
+   ]
+  },
+  "selection": {
+   "v": "unknown"
+  },
+  "animation": {
+   "v": "unknown"
+  },
+  "blendmodes": {
+   "v": "yes",
+   "src": [
+    3
+   ]
+  },
+  "layermasks": {
+   "v": "yes",
+   "src": [
+    3
+   ]
+  },
+  "symmetry": {
+   "v": "unknown"
+  },
+  "text": {
+   "v": "yes",
+   "src": [
+    8
+   ]
+  },
+  "photos": {
+   "v": "yes",
+   "src": [
+    9
+   ]
+  },
+  "filters": {
+   "v": "unknown"
+  },
+  "undo": {
+   "v": "unknown"
+  },
+  "timelapse": {
+   "v": "unknown"
+  },
+  "replay": {
+   "v": "unknown"
+  },
+  "deterministic": {
+   "v": "unknown"
+  },
+  "editablestrokes": {
+   "v": "yes",
+   "src": [
+    3
+   ]
+  },
+  "psd": {
+   "v": "unknown"
+  },
+  "agentapi": {
+   "v": "unknown"
+  },
+  "plugins": {
+   "v": "unknown"
+  },
+  "cloudsync": {
+   "v": "yes",
+   "src": [
+    3
+   ]
+  },
+  "multiplayer": {
+   "v": "unknown"
+  },
+  "gallery": {
+   "v": "unknown"
+  },
+  "chat": {
+   "v": "unknown"
+  },
+  "contests": {
+   "v": "unknown"
+  },
+  "game": {
+   "v": "unknown"
+  },
+  "boardpost": {
+   "v": "unknown"
+  },
+  "tones": {
+   "v": "unknown"
+  },
+  "masks": {
+   "v": "yes",
+   "src": [
+    3
+   ]
+  }
+ },
+ "year": 2017,
+ "ended": null,
+ "era": "vector",
+ "oekaki": false,
+ "origin": null,
+ "parents": [],
+ "story": "Vladimir Danila learned to code out of frustration with design software, and launched Vectornator in 2017, at 17 and still in high school.[^4,1] The company raised $20 million in September 2021.[^1] It renamed the app Linearity Curve in 2023.[^2,6]",
+ "cites": {
+  "year": [
+   2,
+   3
+  ],
+  "maker": [
+   3
+  ],
+  "platforms": [
+   3
+  ],
+  "price": [
+   5
+  ],
+  "tech": [
+   3
+  ],
+  "summary": [
+   3,
+   6
+  ],
+  "strengths": [
+   3
+  ],
+  "traction": [
+   4
+  ]
+ },
+ "reach": [
+  {
+   "n": 500000,
+   "unit": "active",
+   "year": 2022,
+   "text": "almost half a million designers a month, from a conference profile of its founder",
+   "src": [
+    4
+   ]
+  }
+ ],
+ "lastRelease": {
+  "date": "2026-12-22",
+  "what": "version 7.3.1",
+  "src": [
+   3
+  ]
+ },
+ "icon": {
+  "file": "icons/linearity.webp",
+  "url": "https://apps.apple.com/us/app/linearity-curve-graphic-art/id1219074514",
+  "title": "App icon",
+  "by": "Linearity GmbH",
+  "site": "App Store",
+  "read": "2026-12-23",
+  "note": "From the App Store"
+ },
+ "orgs": [
+  "Linearity"
+ ],
+ "byKind": "company",
+ "shot": {
+  "file": "screens/linearity.webp",
+  "w": 1280,
+  "h": 809,
+  "alt": "Linearity Curve on a MacBook and an iPad, each showing a colorful vector illustration with layers and style panels.",
+  "by": "Linearity",
+  "url": "https://www.linearity.io/curve/",
+  "site": "linearity.io",
+  "how": "developer",
+  "version": "2026",
+  "read": "2026-12-23"
+ },
+ "vector": true,
+ "tags": {
+  "platforms": [
+   "iPad",
+   "iPhone",
+   "Mac"
+  ],
+  "cost": "free with paid extras",
+  "open": "no",
+  "draw": true,
+  "ai": "no"
+ },
+ "signals": {
+  "ios": 14520,
+  "hn": 5,
+  "day": "2026-12-23"
+ },
+ "try": [
+  {
+   "url": "https://apps.apple.com/us/app/linearity-curve-graphic-art/id1219074514",
+   "label": "App Store",
+   "kind": "store",
+   "platform": "iPad, iPhone, and Mac",
+   "price": "free",
+   "checked": "2026-12-23"
+  },
+  {
+   "url": "https://www.linearity.io/download/",
+   "label": "Linearity's download page",
+   "kind": "download",
+   "platform": "Mac, iPad, and iPhone",
+   "price": "free",
+   "checked": "2026-12-23"
+  }
+ ]
+}

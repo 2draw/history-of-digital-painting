@@ -1,0 +1,387 @@
+{
+ "id": "alchemy",
+ "name": "Alchemy",
+ "maker": "Karl D.D. Willis, Jacob Hina, and contributors",
+ "kind": "app",
+ "status": "abandoned",
+ "url": "http://al.chemy.org/",
+ "platforms": "Windows, Mac, and Linux",
+ "price": "Free",
+ "tech": "Java, with JPen for pen tablets",
+ "summary": "An experimental sketching app for finding ideas in random, mirrored, and distorted shapes. It left out undo, selecting, and editing on purpose.",
+ "strengths": "Its limits kept people sketching instead of polishing.",
+ "traction": "",
+ "sources": [
+  {
+   "url": "http://al.chemy.org/download/",
+   "title": "Download",
+   "by": "Alchemy",
+   "site": "al.chemy.org",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "http://al.chemy.org/about/",
+   "title": "About",
+   "by": "Alchemy",
+   "site": "al.chemy.org",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://github.com/karldd/Alchemy",
+   "title": "Alchemy: an open drawing project",
+   "by": "Karl D.D. Willis and contributors",
+   "site": "GitHub",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "http://al.chemy.org/features/",
+   "title": "Features",
+   "by": "Alchemy",
+   "site": "al.chemy.org",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "http://al.chemy.org/category/news/",
+   "title": "News",
+   "by": "Alchemy",
+   "site": "al.chemy.org",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://al.chemy.org/download/version-history/",
+   "title": "Version History",
+   "by": "Alchemy",
+   "site": "al.chemy.org",
+   "date": "2010-01-08",
+   "read": "2026-12-23"
+  }
+ ],
+ "lastChecked": "2026-12-23",
+ "features": {
+  "browser": {
+   "v": "no",
+   "src": [
+    1
+   ]
+  },
+  "ipad": {
+   "v": "unknown"
+  },
+  "iphone": {
+   "v": "no",
+   "note": "Desktop only"
+  },
+  "android": {
+   "v": "no",
+   "note": "Desktop only"
+  },
+  "desktop": {
+   "v": "yes",
+   "src": [
+    1
+   ]
+  },
+  "offline": {
+   "v": "unknown"
+  },
+  "gpu": {
+   "v": "unknown"
+  },
+  "free": {
+   "v": "yes",
+   "src": [
+    1
+   ]
+  },
+  "once": {
+   "v": "unknown"
+  },
+  "subscription": {
+   "v": "unknown"
+  },
+  "opensource": {
+   "v": "yes",
+   "note": "GPL 3",
+   "src": [
+    2
+   ]
+  },
+  "noaitraining": {
+   "v": "unknown"
+  },
+  "aifeatures": {
+   "v": "unknown"
+  },
+  "noaccount": {
+   "v": "yes"
+  },
+  "pigment": {
+   "v": "unknown"
+  },
+  "wetblend": {
+   "v": "unknown"
+  },
+  "watercolor": {
+   "v": "unknown"
+  },
+  "impasto": {
+   "v": "unknown"
+  },
+  "drying": {
+   "v": "unknown"
+  },
+  "ground": {
+   "v": "unknown"
+  },
+  "palette": {
+   "v": "unknown"
+  },
+  "knife": {
+   "v": "unknown"
+  },
+  "pressure": {
+   "v": "yes",
+   "note": "Pressure Shapes module",
+   "src": [
+    5
+   ]
+  },
+  "tilt": {
+   "v": "unknown"
+  },
+  "bristles": {
+   "v": "unknown"
+  },
+  "brusheditor": {
+   "v": "unknown"
+  },
+  "brushimport": {
+   "v": "unknown"
+  },
+  "smudge": {
+   "v": "unknown"
+  },
+  "smoothing": {
+   "v": "yes",
+   "src": [
+    6
+   ]
+  },
+  "layers": {
+   "v": "unknown"
+  },
+  "infinite": {
+   "v": "unknown"
+  },
+  "vector": {
+   "v": "partial",
+   "note": "opens the sketch in a vector program",
+   "src": [
+    4
+   ]
+  },
+  "guides": {
+   "v": "partial",
+   "note": "mirrored drawing",
+   "src": [
+    4
+   ]
+  },
+  "selection": {
+   "v": "no",
+   "src": [
+    4
+   ]
+  },
+  "animation": {
+   "v": "unknown"
+  },
+  "blendmodes": {
+   "v": "unknown"
+  },
+  "layermasks": {
+   "v": "unknown"
+  },
+  "symmetry": {
+   "v": "yes",
+   "src": [
+    4
+   ]
+  },
+  "text": {
+   "v": "unknown"
+  },
+  "photos": {
+   "v": "partial",
+   "note": "Only as a background to draw over",
+   "src": [
+    6
+   ]
+  },
+  "filters": {
+   "v": "unknown"
+  },
+  "undo": {
+   "v": "no",
+   "note": "left out on purpose",
+   "src": [
+    4
+   ]
+  },
+  "timelapse": {
+   "v": "partial",
+   "note": "saves pages to a PDF at set intervals",
+   "src": [
+    4
+   ]
+  },
+  "replay": {
+   "v": "unknown"
+  },
+  "deterministic": {
+   "v": "unknown"
+  },
+  "editablestrokes": {
+   "v": "unknown"
+  },
+  "psd": {
+   "v": "unknown"
+  },
+  "agentapi": {
+   "v": "unknown"
+  },
+  "plugins": {
+   "v": "yes",
+   "note": "modules that anyone can write",
+   "src": [
+    5
+   ]
+  },
+  "cloudsync": {
+   "v": "unknown"
+  },
+  "multiplayer": {
+   "v": "unknown"
+  },
+  "gallery": {
+   "v": "unknown"
+  },
+  "chat": {
+   "v": "unknown"
+  },
+  "contests": {
+   "v": "unknown"
+  },
+  "game": {
+   "v": "unknown"
+  },
+  "boardpost": {
+   "v": "unknown"
+  },
+  "tones": {
+   "v": "unknown"
+  },
+  "masks": {
+   "v": "unknown"
+  }
+ },
+ "year": 2008,
+ "yearNote": "first alpha, January 30, 2008",
+ "ended": 2014,
+ "endedNote": "last development version, June 29, 2014; the last numbered release was beta 008.1, January 8, 2010; no longer maintained",
+ "era": "studio",
+ "oekaki": false,
+ "origin": "Japan",
+ "parents": [],
+ "story": "Karl D.D. Willis and Jacob Hina started Alchemy to explore other ways of drawing on a computer, and developed it in Tokyo with support from the Exploratory Software Project.[^2] The first alpha came out on January 30, 2008.[^1] It had no undo, no selecting, and no editing. Its modules let people draw by shouting at the computer, draw blind, or start from random shapes.[^4] The website opened to everyone with beta 008 in January 2010,[^5] and the project is now kept only as an archive.[^3]",
+ "cites": {
+  "year": [
+   1
+  ],
+  "ended": [
+   1,
+   3,
+   6
+  ],
+  "maker": [
+   2
+  ],
+  "platforms": [
+   1
+  ],
+  "price": [
+   1
+  ],
+  "tech": [
+   2,
+   3
+  ],
+  "summary": [
+   4
+  ],
+  "strengths": [
+   4
+  ],
+  "origin": [
+   2
+  ]
+ },
+ "reach": [],
+ "icon": {
+  "file": "icons/alchemy.webp",
+  "url": "https://github.com/karldd/Alchemy/blob/HEAD/res/dmg/Alchemy.png",
+  "title": "App icon",
+  "site": "GitHub",
+  "read": "2026-12-23",
+  "note": "From the project’s source code"
+ },
+ "orgs": [
+  "Alchemy"
+ ],
+ "byKind": "community",
+ "shot": {
+  "file": "screens/alchemy.webp",
+  "w": 1024,
+  "h": 640,
+  "alt": "Alchemy window on a Mac with the Create menu open over scribbled black, white, and green mirrored shapes.",
+  "by": "Alchemy project (al.chemy.org)",
+  "url": "http://al.chemy.org/features/",
+  "site": "al.chemy.org",
+  "how": "developer",
+  "license": "Creative Commons BY-NC-SA 3.0 (site content, per the site footer)",
+  "read": "2026-12-23"
+ },
+ "tags": {
+  "platforms": [
+   "Windows",
+   "Mac",
+   "Linux"
+  ],
+  "cost": "free",
+  "open": "yes",
+  "license": "GPL-3.0",
+  "draw": true,
+  "ai": "no"
+ },
+ "signals": {
+  "stars": 129,
+  "day": "2026-12-23"
+ },
+ "try": [
+  {
+   "url": "https://al.chemy.org/download/",
+   "label": "Free download",
+   "kind": "download",
+   "platform": "Windows, Mac, Linux",
+   "price": "free",
+   "checked": "2026-12-23"
+  },
+  {
+   "url": "https://github.com/karldd/Alchemy",
+   "label": "Source code",
+   "kind": "source",
+   "price": "free",
+   "checked": "2026-12-23"
+  }
+ ]
+}

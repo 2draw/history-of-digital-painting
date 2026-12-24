@@ -1,0 +1,321 @@
+{
+ "id": "vcl",
+ "name": "VCL",
+ "kind": "art site",
+ "era": "share",
+ "maker": "Brian W. Antoine, then a team of administrators",
+ "orgs": [
+  "VCL"
+ ],
+ "byKind": "community",
+ "url": "https://web.archive.org/web/20010504131428/http://us.vclart.net/vcl/",
+ "status": "abandoned",
+ "year": 1995,
+ "yearNote": "November 30, 1995, according to WikiFur",
+ "ended": 2023,
+ "endedNote": "new pictures were still arriving in June 2023; WikiFur found it unreachable by October 9, 2023. A copy of the front page is online again, but the gallery pages we tried in December 2026 were not found",
+ "summary": "A free, donation-funded archive of furry art and stories that hosted artists of every skill level.",
+ "story": "VCL started as Brian W. Antoine's private art archive, the Velan Central Library, in 1995, according to WikiFur.[^1] It grew into a free, donation-funded home for furry art,[^2] open to beginners and experts, and hosted the pictures itself instead of linking to other sites.[^3] Viewers could hide artists they did not enjoy with a filter called the Sieve.[^2] New pictures were still arriving in June 2023,[^4] but it was unreachable by that October.[^1] A private mirror now keeps a converted copy of its pictures.[^5]",
+ "reach": [
+  {
+   "n": 70000,
+   "unit": "works",
+   "year": 2001,
+   "text": "over 70,000 images by over 1,200 artists, by the site's own count",
+   "src": [
+    3
+   ]
+  },
+  {
+   "n": 298056,
+   "unit": "works",
+   "year": 2013,
+   "text": "298,056 images by 4,415 artists, by the site's own count",
+   "src": [
+    6
+   ]
+  }
+ ],
+ "versions": [
+  {
+   "year": 2001,
+   "name": "Sieve",
+   "what": "By May 2001 viewers could filter out art they did not want to see.",
+   "src": [
+    3
+   ]
+  },
+  {
+   "year": 2005,
+   "name": "US servers",
+   "what": "The Swedish copy was taken down in January over objectionable content, and two more US sites followed a month later, per WikiFur.",
+   "src": [
+    1
+   ]
+  }
+ ],
+ "parents": [],
+ "features": {
+  "browser": {
+   "v": "unknown"
+  },
+  "ipad": {
+   "v": "unknown"
+  },
+  "iphone": {
+   "v": "unknown"
+  },
+  "android": {
+   "v": "unknown"
+  },
+  "desktop": {
+   "v": "unknown"
+  },
+  "offline": {
+   "v": "unknown"
+  },
+  "gpu": {
+   "v": "unknown"
+  },
+  "free": {
+   "v": "unknown"
+  },
+  "once": {
+   "v": "unknown"
+  },
+  "subscription": {
+   "v": "unknown"
+  },
+  "opensource": {
+   "v": "unknown"
+  },
+  "noaitraining": {
+   "v": "unknown"
+  },
+  "aifeatures": {
+   "v": "unknown"
+  },
+  "noaccount": {
+   "v": "unknown"
+  },
+  "pigment": {
+   "v": "unknown"
+  },
+  "wetblend": {
+   "v": "unknown"
+  },
+  "watercolor": {
+   "v": "unknown"
+  },
+  "impasto": {
+   "v": "unknown"
+  },
+  "drying": {
+   "v": "unknown"
+  },
+  "ground": {
+   "v": "unknown"
+  },
+  "palette": {
+   "v": "unknown"
+  },
+  "knife": {
+   "v": "unknown"
+  },
+  "pressure": {
+   "v": "unknown"
+  },
+  "tilt": {
+   "v": "unknown"
+  },
+  "bristles": {
+   "v": "unknown"
+  },
+  "brusheditor": {
+   "v": "unknown"
+  },
+  "brushimport": {
+   "v": "unknown"
+  },
+  "smudge": {
+   "v": "unknown"
+  },
+  "smoothing": {
+   "v": "unknown"
+  },
+  "layers": {
+   "v": "unknown"
+  },
+  "infinite": {
+   "v": "unknown"
+  },
+  "vector": {
+   "v": "unknown"
+  },
+  "guides": {
+   "v": "unknown"
+  },
+  "selection": {
+   "v": "unknown"
+  },
+  "animation": {
+   "v": "unknown"
+  },
+  "blendmodes": {
+   "v": "unknown"
+  },
+  "layermasks": {
+   "v": "unknown"
+  },
+  "symmetry": {
+   "v": "unknown"
+  },
+  "text": {
+   "v": "unknown"
+  },
+  "photos": {
+   "v": "unknown"
+  },
+  "filters": {
+   "v": "unknown"
+  },
+  "undo": {
+   "v": "unknown"
+  },
+  "timelapse": {
+   "v": "unknown"
+  },
+  "replay": {
+   "v": "unknown"
+  },
+  "deterministic": {
+   "v": "unknown"
+  },
+  "editablestrokes": {
+   "v": "unknown"
+  },
+  "psd": {
+   "v": "unknown"
+  },
+  "agentapi": {
+   "v": "unknown"
+  },
+  "plugins": {
+   "v": "unknown"
+  },
+  "cloudsync": {
+   "v": "unknown"
+  },
+  "multiplayer": {
+   "v": "unknown"
+  },
+  "gallery": {
+   "v": "unknown"
+  },
+  "chat": {
+   "v": "unknown"
+  },
+  "contests": {
+   "v": "unknown"
+  },
+  "game": {
+   "v": "unknown"
+  },
+  "boardpost": {
+   "v": "unknown"
+  },
+  "tones": {
+   "v": "unknown"
+  },
+  "masks": {
+   "v": "unknown"
+  }
+ },
+ "sources": [
+  {
+   "read": "2026-12-23",
+   "title": "VCL",
+   "by": "WikiFur contributors",
+   "site": "WikiFur",
+   "url": "https://web.archive.org/web/20231217092825/https://en.wikifur.com/wiki/VCL"
+  },
+  {
+   "read": "2026-12-23",
+   "title": "VCL Introduction",
+   "by": "VCL",
+   "site": "VCLWiki",
+   "date": "2008-07-07",
+   "url": "https://web.archive.org/web/20130426210018/http://us.vclart.net/wiki/VCL_Introduction"
+  },
+  {
+   "read": "2026-12-23",
+   "title": "Welcome to the VCL",
+   "by": "VCL",
+   "site": "VCL",
+   "date": "2001-05-04",
+   "url": "https://web.archive.org/web/20010504131428/http://us.vclart.net/vcl/"
+  },
+  {
+   "read": "2026-12-23",
+   "title": "New Artwork",
+   "site": "VCL",
+   "date": "2023-06-10",
+   "url": "https://web.archive.org/web/20230610084550/http://us.vclart.net/vcl/Artists/New/"
+  },
+  {
+   "read": "2026-12-23",
+   "title": "Motivation",
+   "site": "Vixen Controlled Archive",
+   "url": "https://vixencontrolled.net/motivation.txt"
+  },
+  {
+   "read": "2026-12-23",
+   "title": "VCL Artist List",
+   "site": "VCL",
+   "date": "2013-01-13",
+   "url": "https://web.archive.org/web/20130113223221/http://us.vclart.net/vcl/Artists/"
+  }
+ ],
+ "cites": {
+  "year": [
+   1
+  ],
+  "ended": [
+   1,
+   4,
+   5
+  ],
+  "maker": [
+   1,
+   3
+  ],
+  "summary": [
+   2,
+   3
+  ],
+  "parents": []
+ },
+ "lastChecked": "2026-12-23",
+ "icon": {
+  "file": "icons/vcl.webp",
+  "url": "https://web.archive.org/web/20010504131428/http://us.vclart.net/vcl/",
+  "title": "VCL home page banner",
+  "by": "VCL",
+  "site": "web.archive.org",
+  "date": "2001-05-04",
+  "read": "2026-12-23",
+  "note": "The lettering of its 2001 site banner"
+ },
+ "shot": {
+  "file": "screens/vcl.webp",
+  "w": 1100,
+  "h": 900,
+  "alt": "VCL front page: links to view, find, read, and join, beside a large pale cartoon animal head and the VCL logo.",
+  "by": "VCL, via the Internet Archive",
+  "url": "https://web.archive.org/web/20080602031110/http://us.vclart.net/vcl/",
+  "site": "web.archive.org",
+  "how": "archive",
+  "version": "its front page in June 2008",
+  "read": "2026-12-23"
+ }
+}

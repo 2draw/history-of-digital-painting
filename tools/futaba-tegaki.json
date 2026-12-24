@@ -1,0 +1,273 @@
+{
+ "id": "futaba-tegaki",
+ "name": "Futaba handwritten posts (ふたば 手書き)",
+ "maker": "Futaba Channel",
+ "kind": "community",
+ "status": "unknown",
+ "url": "https://ja.wikipedia.org/wiki/ふたば☆ちゃんねる",
+ "platforms": "Web",
+ "price": "Free",
+ "tech": "Drawing field in the post form",
+ "summary": "A way to hand-draw a reply in Futaba Channel's ordinary post form.",
+ "strengths": "Put drawing inside the normal reply form, outside the dedicated oekaki boards.",
+ "traction": "unknown",
+ "lastChecked": "2026-12-23",
+ "sources": [
+  {
+   "url": "https://ja.wikipedia.org/wiki/ふたば☆ちゃんねる",
+   "title": "ふたば☆ちゃんねる",
+   "by": "Wikipedia contributors",
+   "site": "Japanese Wikipedia",
+   "read": "2026-12-23",
+   "titleEn": "Futaba Channel"
+  }
+ ],
+ "features": {
+  "browser": {
+   "v": "yes",
+   "src": [
+    1
+   ]
+  },
+  "ipad": {
+   "v": "unknown"
+  },
+  "iphone": {
+   "v": "unknown"
+  },
+  "android": {
+   "v": "unknown"
+  },
+  "desktop": {
+   "v": "unknown"
+  },
+  "offline": {
+   "v": "unknown"
+  },
+  "gpu": {
+   "v": "unknown"
+  },
+  "free": {
+   "v": "yes"
+  },
+  "once": {
+   "v": "unknown"
+  },
+  "subscription": {
+   "v": "unknown"
+  },
+  "opensource": {
+   "v": "unknown"
+  },
+  "noaitraining": {
+   "v": "unknown"
+  },
+  "aifeatures": {
+   "v": "unknown"
+  },
+  "noaccount": {
+   "v": "yes",
+   "note": "The board has no registration",
+   "src": [
+    1
+   ]
+  },
+  "pigment": {
+   "v": "unknown"
+  },
+  "wetblend": {
+   "v": "unknown"
+  },
+  "watercolor": {
+   "v": "unknown"
+  },
+  "impasto": {
+   "v": "unknown"
+  },
+  "drying": {
+   "v": "unknown"
+  },
+  "ground": {
+   "v": "unknown"
+  },
+  "palette": {
+   "v": "unknown"
+  },
+  "knife": {
+   "v": "unknown"
+  },
+  "pressure": {
+   "v": "unknown"
+  },
+  "tilt": {
+   "v": "unknown"
+  },
+  "bristles": {
+   "v": "unknown"
+  },
+  "brusheditor": {
+   "v": "unknown"
+  },
+  "brushimport": {
+   "v": "unknown"
+  },
+  "smudge": {
+   "v": "unknown"
+  },
+  "smoothing": {
+   "v": "unknown"
+  },
+  "layers": {
+   "v": "unknown"
+  },
+  "infinite": {
+   "v": "unknown"
+  },
+  "vector": {
+   "v": "unknown"
+  },
+  "guides": {
+   "v": "unknown"
+  },
+  "selection": {
+   "v": "unknown"
+  },
+  "animation": {
+   "v": "unknown"
+  },
+  "blendmodes": {
+   "v": "unknown"
+  },
+  "layermasks": {
+   "v": "unknown"
+  },
+  "symmetry": {
+   "v": "unknown"
+  },
+  "text": {
+   "v": "unknown"
+  },
+  "photos": {
+   "v": "unknown"
+  },
+  "filters": {
+   "v": "unknown"
+  },
+  "undo": {
+   "v": "unknown"
+  },
+  "timelapse": {
+   "v": "unknown"
+  },
+  "replay": {
+   "v": "unknown"
+  },
+  "deterministic": {
+   "v": "unknown"
+  },
+  "editablestrokes": {
+   "v": "unknown"
+  },
+  "psd": {
+   "v": "unknown"
+  },
+  "agentapi": {
+   "v": "unknown"
+  },
+  "plugins": {
+   "v": "unknown"
+  },
+  "cloudsync": {
+   "v": "unknown"
+  },
+  "multiplayer": {
+   "v": "unknown"
+  },
+  "gallery": {
+   "v": "unknown"
+  },
+  "chat": {
+   "v": "unknown"
+  },
+  "contests": {
+   "v": "unknown"
+  },
+  "game": {
+   "v": "unknown"
+  },
+  "boardpost": {
+   "v": "yes",
+   "note": "the drawing is the post",
+   "src": [
+    1
+   ]
+  },
+  "tones": {
+   "v": "unknown"
+  },
+  "masks": {
+   "v": "unknown"
+  }
+ },
+ "year": 2010,
+ "yearNote": "start of the feature test",
+ "ended": null,
+ "era": "social",
+ "oekaki": true,
+ "origin": "Japan",
+ "parents": [],
+ "story": "Futaba already ran several oekaki boards.[^1] On March 26, 2010 it began testing a handwritten post feature on its may board, and the board's catalog quickly filled with hand-drawn threads.[^1]",
+ "cites": {
+  "year": [
+   1
+  ],
+  "maker": [
+   1
+  ],
+  "platforms": [
+   1
+  ],
+  "tech": [
+   1
+  ],
+  "strengths": [
+   1
+  ],
+  "summary": [
+   1
+  ]
+ },
+ "icon": {
+  "file": "icons/futaba-tegaki.webp",
+  "url": "https://en.wikipedia.org/wiki/File:Futubaicon.png",
+  "title": "Icon",
+  "by": "Futaba Channel",
+  "site": "Wikipedia",
+  "read": "2026-12-23",
+  "note": "From Wikipedia"
+ },
+ "orgs": [
+  "Futaba Channel"
+ ],
+ "byKind": "community",
+ "shot": {
+  "file": "screens/futaba-tegaki.webp",
+  "w": 760,
+  "h": 640,
+  "alt": "Futaba reply form with its handwriting field open, showing a small drawing of a house, tree, and sun.",
+  "url": "https://may.2chan.net/b/res/1455038035.htm",
+  "site": "may.2chan.net",
+  "how": "captured",
+  "version": "December 23, 2026",
+  "read": "2026-12-23"
+ },
+ "tags": {
+  "platforms": [
+   "Web"
+  ],
+  "cost": "free",
+  "open": "unknown",
+  "draw": true,
+  "ai": "no"
+ }
+}

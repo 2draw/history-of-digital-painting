@@ -1,0 +1,395 @@
+{
+ "id": "thedrawingapp",
+ "features": {
+  "browser": {
+   "note": "Listed for Mac, Windows and iPad only",
+   "v": "no",
+   "src": [
+    2
+   ]
+  },
+  "ipad": {
+   "note": "Beta",
+   "v": "yes",
+   "src": [
+    2,
+    3
+   ]
+  },
+  "iphone": {
+   "v": "no",
+   "note": "A phone is only a remote control for its widgets",
+   "src": [
+    5
+   ]
+  },
+  "android": {
+   "v": "no",
+   "note": "A phone is only a remote control for its widgets",
+   "src": [
+    5
+   ]
+  },
+  "desktop": {
+   "note": "macOS and Windows, beta",
+   "v": "yes",
+   "src": [
+    2,
+    3
+   ]
+  },
+  "offline": {
+   "v": "unknown"
+  },
+  "gpu": {
+   "note": "GPU based; API not stated",
+   "v": "yes",
+   "src": [
+    1
+   ]
+  },
+  "free": {
+   "note": "Price to be announced",
+   "v": "unknown"
+  },
+  "once": {
+   "note": "Price to be announced",
+   "v": "unknown"
+  },
+  "subscription": {
+   "note": "Site says zero subscription",
+   "v": "no",
+   "src": [
+    2
+   ]
+  },
+  "opensource": {
+   "v": "unknown"
+  },
+  "noaitraining": {
+   "v": "unknown"
+  },
+  "aifeatures": {
+   "note": "Content-aware fill and Select Subject; generative AI not mentioned",
+   "v": "unknown"
+  },
+  "noaccount": {
+   "v": "unknown"
+  },
+  "pigment": {
+   "v": "unknown"
+  },
+  "wetblend": {
+   "v": "unknown"
+  },
+  "watercolor": {
+   "note": "Wet Edges brush setting only",
+   "v": "unknown"
+  },
+  "impasto": {
+   "v": "unknown"
+  },
+  "drying": {
+   "v": "unknown"
+  },
+  "ground": {
+   "note": "Texture brush setting; canvas grain not mentioned",
+   "v": "partial",
+   "src": [
+    1
+   ]
+  },
+  "palette": {
+   "v": "unknown"
+  },
+  "knife": {
+   "v": "unknown"
+  },
+  "pressure": {
+   "v": "unknown"
+  },
+  "tilt": {
+   "v": "unknown"
+  },
+  "bristles": {
+   "v": "unknown"
+  },
+  "brusheditor": {
+   "note": "Live brush tip editing with scratchpad",
+   "v": "yes",
+   "src": [
+    1
+   ]
+  },
+  "brushimport": {
+   "note": "ABR; claims 99% matching behavior",
+   "v": "yes",
+   "src": [
+    1
+   ]
+  },
+  "smudge": {
+   "v": "yes",
+   "src": [
+    5
+   ]
+  },
+  "smoothing": {
+   "v": "unknown"
+  },
+  "layers": {
+   "note": "Blend modes not described",
+   "v": "yes",
+   "src": [
+    1,
+    4
+   ]
+  },
+  "infinite": {
+   "v": "unknown"
+  },
+  "vector": {
+   "v": "unknown"
+  },
+  "guides": {
+   "note": "1/2/3-point, isometric and fisheye grids, perspective brush, symmetry",
+   "v": "yes",
+   "src": [
+    1
+   ]
+  },
+  "selection": {
+   "note": "Lassos, magic wand, similar color, Select Subject on macOS 14",
+   "v": "yes",
+   "src": [
+    1
+   ]
+  },
+  "animation": {
+   "note": "Flipbooks and physics text; experimental, on the back burner",
+   "v": "yes",
+   "src": [
+    1
+   ]
+  },
+  "blendmodes": {
+   "v": "unknown"
+  },
+  "layermasks": {
+   "v": "unknown"
+  },
+  "symmetry": {
+   "v": "partial",
+   "note": "Listed as in progress",
+   "src": [
+    1
+   ]
+  },
+  "text": {
+   "v": "yes",
+   "src": [
+    1
+   ]
+  },
+  "photos": {
+   "v": "partial",
+   "note": "On reference boards beside the canvas",
+   "src": [
+    1
+   ]
+  },
+  "filters": {
+   "v": "yes",
+   "src": [
+    1
+   ]
+  },
+  "undo": {
+   "note": "History and snapshots; 250 steps by default",
+   "v": "yes",
+   "src": [
+    1
+   ]
+  },
+  "timelapse": {
+   "note": "Records the page, live or time-lapse, with social templates",
+   "v": "yes",
+   "src": [
+    1
+   ]
+  },
+  "replay": {
+   "v": "unknown"
+  },
+  "deterministic": {
+   "v": "unknown"
+  },
+  "editablestrokes": {
+   "v": "unknown"
+  },
+  "psd": {
+   "note": "Imports PureRef boards; PSD not mentioned",
+   "v": "unknown"
+  },
+  "agentapi": {
+   "note": "Macros chain commands; no API mentioned",
+   "v": "unknown"
+  },
+  "plugins": {
+   "v": "unknown"
+  },
+  "cloudsync": {
+   "v": "unknown"
+  },
+  "multiplayer": {
+   "v": "unknown"
+  },
+  "gallery": {
+   "v": "unknown"
+  },
+  "chat": {
+   "v": "unknown"
+  },
+  "contests": {
+   "v": "unknown"
+  },
+  "game": {
+   "v": "unknown"
+  },
+  "boardpost": {
+   "v": "no"
+  },
+  "tones": {
+   "v": "unknown"
+  },
+  "masks": {
+   "v": "unknown"
+  }
+ },
+ "kind": "app",
+ "lastChecked": "2026-12-23",
+ "maker": "Not stated on the site",
+ "name": "The Drawing App",
+ "platforms": "macOS, Windows, iPad (invite beta)",
+ "price": "To be announced; site says zero subscription",
+ "sources": [
+  {
+   "url": "https://thedrawing.app/all-in-one",
+   "title": "All in one",
+   "site": "The Drawing App",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://thedrawing.app/",
+   "title": "The Drawing App",
+   "site": "The Drawing App",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://thedrawing.app/pricing",
+   "title": "Pricing",
+   "site": "The Drawing App",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://thedrawing.app/3d-reference-tool",
+   "title": "3D reference tool",
+   "site": "The Drawing App",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://thedrawing.app/make-it-yours",
+   "title": "Make it your own",
+   "site": "The Drawing App",
+   "read": "2026-12-23"
+  }
+ ],
+ "status": "beta",
+ "strengths": "Built-in 3D reference tool with 3,058 motion clips, plus Photoshop brush import the maker says matches within 99%.",
+ "summary": "An all-in-one drawing app with a reference board, timed poses, painting, perspective grids, flipbook animation, recording and a posable 3D figure tool. Its site calls it a canvas for artists.",
+ "tech": "GPU brush engine; sculpt mode based on SculptGL; text based on Pretext; MetaHuman face rig",
+ "traction": "Unknown; beta open to a small group of artists by request",
+ "url": "https://thedrawing.app/all-in-one",
+ "year": 2026,
+ "yearNote": "in closed beta in December 2026",
+ "era": "studio",
+ "oekaki": false,
+ "parents": [],
+ "story": "The Drawing App is an all-in-one sketchbook with reference boards, timed poses, painting, and animation.[^1] In December 2026 it was in a beta open to a small group of artists by request.[^2] The price is to be announced before release.[^3]",
+ "cites": {
+  "platforms": [
+   2,
+   3
+  ],
+  "price": [
+   3,
+   2
+  ],
+  "tech": [
+   1,
+   4
+  ],
+  "traction": [
+   2
+  ],
+  "strengths": [
+   4,
+   1
+  ],
+  "summary": [
+   1,
+   4,
+   2
+  ],
+  "year": [
+   2
+  ]
+ },
+ "icon": {
+  "file": "icons/thedrawingapp.webp",
+  "url": "https://thedrawing.app/img/icon-512.png",
+  "title": "Icon",
+  "by": "The Drawing App",
+  "site": "thedrawing.app",
+  "read": "2026-12-23",
+  "note": "From thedrawing.app"
+ },
+ "orgs": [],
+ "byKind": "unknown",
+ "shot": {
+  "file": "screens/thedrawingapp.webp",
+  "w": 1280,
+  "h": 703,
+  "alt": "The Drawing App's window with a sketchbook spread of pencil portraits, tools on the left, and layers on the right.",
+  "by": "The Drawing App",
+  "url": "https://thedrawing.app/all-in-one",
+  "site": "thedrawing.app",
+  "how": "developer",
+  "version": "Beta, 2026",
+  "read": "2026-12-23"
+ },
+ "tags": {
+  "platforms": [
+   "Mac",
+   "Windows",
+   "iPad"
+  ],
+  "cost": "unknown",
+  "open": "unknown",
+  "draw": true,
+  "ai": "unknown"
+ },
+ "try": [
+  {
+   "url": "https://thedrawing.app/",
+   "label": "Request the beta",
+   "kind": "download",
+   "platform": "Mac, Windows, and iPad",
+   "price": "unknown",
+   "checked": "2026-12-23"
+  }
+ ],
+ "approx": [
+  "year"
+ ]
+}

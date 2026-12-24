@@ -1,0 +1,458 @@
+{
+ "id": "excalidraw",
+ "name": "Excalidraw",
+ "maker": "Christopher Chedeau and contributors; now Excalidraw s.r.o.",
+ "kind": "open-source project",
+ "status": "released",
+ "url": "https://excalidraw.com/",
+ "platforms": "Web browser; installs as a web app",
+ "price": "Free; Excalidraw+ from $6 a month per user",
+ "tech": "TypeScript, React, and Rough.js",
+ "summary": "An open-source shared whiteboard for diagrams and sketches that look drawn by hand.",
+ "strengths": "Opens at once, needs no account, and encrypts shared drawings end to end.",
+ "traction": "About 137,900 GitHub stars; around 850,000 monthly users (its own figure)",
+ "lastChecked": "2026-12-23",
+ "sources": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Excalidraw",
+   "title": "Excalidraw",
+   "by": "Wikipedia contributors",
+   "site": "Wikipedia",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://github.com/excalidraw/excalidraw",
+   "title": "excalidraw/excalidraw",
+   "by": "Excalidraw",
+   "site": "GitHub",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://plus.excalidraw.com/blog/one-year-of-excalidraw",
+   "title": "Excalidraw blog | One Year of Excalidraw",
+   "by": "Excalidraw",
+   "site": "Excalidraw blog",
+   "date": "2021-01-01",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://plus.excalidraw.com/blog/building-excalidraw-p2p-collaboration-feature",
+   "title": "Excalidraw blog | Building Excalidraw's P2P Collaboration Feature",
+   "by": "idlewinn",
+   "site": "Excalidraw blog",
+   "date": "2020-03-29",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://plus.excalidraw.com/blog/year-three",
+   "title": "Excalidraw Blog | Three for three",
+   "by": "Excalidraw",
+   "site": "Excalidraw blog",
+   "date": "2023-01-04",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://plus.excalidraw.com/blog/excalidraw-in-2024",
+   "title": "Excalidraw in 2024",
+   "by": "Excalidraw",
+   "site": "Excalidraw blog",
+   "date": "2025-01-09",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://plus.excalidraw.com/pricing",
+   "title": "Excalidraw: Free Whiteboard Editor & Excalidraw+ Pricing",
+   "by": "Excalidraw",
+   "site": "excalidraw.com",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://plus.excalidraw.com/changelog",
+   "title": "Excalidraw+ Changelog - Latest Updates & New Features",
+   "by": "Excalidraw",
+   "site": "excalidraw.com",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://github.com/excalidraw/excalidraw/issues/4802",
+   "title": "Perfect Freehand Drawing",
+   "by": "An Excalidraw user",
+   "site": "GitHub",
+   "read": "2026-12-23"
+  }
+ ],
+ "year": 2020,
+ "ended": null,
+ "era": "social",
+ "oekaki": false,
+ "origin": null,
+ "parents": [],
+ "story": "Christopher Chedeau started Excalidraw on January 1, 2020, as a small tool for diagrams that look drawn by hand.[^1] That March two contributors added drawing together over a long weekend, with end-to-end encryption.[^4] A first version of freehand drawing came within the year.[^3] A company, Excalidraw s.r.o., now maintains it[^1] and sells a paid version, Excalidraw+.[^7]",
+ "reach": [
+  {
+   "n": 850000,
+   "unit": "active",
+   "year": 2025,
+   "text": "around 850,000 monthly users, by its own count",
+   "src": [
+    6
+   ]
+  },
+  {
+   "n": 350000,
+   "unit": "active",
+   "year": 2023,
+   "text": "350,000 monthly users, by its own count",
+   "src": [
+    5
+   ]
+  }
+ ],
+ "lastRelease": {
+  "date": "2026-11-30",
+  "what": "November 2026 update",
+  "src": [
+   8
+  ]
+ },
+ "features": {
+  "browser": {
+   "v": "yes",
+   "src": [
+    2
+   ]
+  },
+  "ipad": {
+   "v": "unknown"
+  },
+  "iphone": {
+   "v": "yes",
+   "note": "In the browser, with a layout made for phones",
+   "src": [
+    3
+   ]
+  },
+  "android": {
+   "v": "yes",
+   "note": "In the browser, with a layout made for phones",
+   "src": [
+    3
+   ]
+  },
+  "desktop": {
+   "v": "unknown"
+  },
+  "offline": {
+   "v": "yes",
+   "note": "As an installed web app",
+   "src": [
+    2
+   ]
+  },
+  "gpu": {
+   "v": "unknown"
+  },
+  "free": {
+   "v": "yes",
+   "src": [
+    7
+   ]
+  },
+  "once": {
+   "v": "no"
+  },
+  "subscription": {
+   "v": "yes",
+   "note": "Excalidraw+: $6 a month per user",
+   "src": [
+    7
+   ]
+  },
+  "opensource": {
+   "v": "yes",
+   "note": "MIT",
+   "src": [
+    2,
+    1
+   ]
+  },
+  "noaitraining": {
+   "v": "unknown"
+  },
+  "aifeatures": {
+   "v": "yes",
+   "note": "Text to diagram and wireframe to code",
+   "src": [
+    2,
+    7
+   ]
+  },
+  "noaccount": {
+   "v": "yes",
+   "src": [
+    1
+   ]
+  },
+  "pigment": {
+   "v": "unknown"
+  },
+  "wetblend": {
+   "v": "unknown"
+  },
+  "watercolor": {
+   "v": "unknown"
+  },
+  "impasto": {
+   "v": "unknown"
+  },
+  "drying": {
+   "v": "unknown"
+  },
+  "ground": {
+   "v": "unknown"
+  },
+  "palette": {
+   "v": "unknown"
+  },
+  "knife": {
+   "v": "unknown"
+  },
+  "pressure": {
+   "v": "unknown"
+  },
+  "tilt": {
+   "v": "unknown"
+  },
+  "bristles": {
+   "v": "unknown"
+  },
+  "brusheditor": {
+   "v": "unknown"
+  },
+  "brushimport": {
+   "v": "unknown"
+  },
+  "smudge": {
+   "v": "unknown"
+  },
+  "smoothing": {
+   "v": "yes",
+   "note": "Smooths freehand lines",
+   "src": [
+    9
+   ]
+  },
+  "layers": {
+   "v": "unknown"
+  },
+  "infinite": {
+   "v": "yes",
+   "src": [
+    2
+   ]
+  },
+  "vector": {
+   "v": "yes",
+   "note": "SVG export",
+   "src": [
+    2
+   ]
+  },
+  "guides": {
+   "v": "unknown"
+  },
+  "selection": {
+   "v": "unknown"
+  },
+  "animation": {
+   "v": "partial",
+   "note": "Animated presentations in Excalidraw+",
+   "src": [
+    8
+   ]
+  },
+  "blendmodes": {
+   "v": "unknown"
+  },
+  "layermasks": {
+   "v": "unknown"
+  },
+  "symmetry": {
+   "v": "unknown"
+  },
+  "text": {
+   "v": "yes",
+   "src": [
+    2
+   ]
+  },
+  "photos": {
+   "v": "yes",
+   "src": [
+    2
+   ]
+  },
+  "filters": {
+   "v": "unknown"
+  },
+  "undo": {
+   "v": "unknown"
+  },
+  "timelapse": {
+   "v": "unknown"
+  },
+  "replay": {
+   "v": "unknown"
+  },
+  "deterministic": {
+   "v": "unknown"
+  },
+  "editablestrokes": {
+   "v": "yes",
+   "note": "Open JSON file of the shapes",
+   "src": [
+    2
+   ]
+  },
+  "psd": {
+   "v": "unknown"
+  },
+  "agentapi": {
+   "v": "yes",
+   "note": "MCP and REST API in Excalidraw+, in beta",
+   "src": [
+    7
+   ]
+  },
+  "plugins": {
+   "v": "yes",
+   "note": "React component for other apps",
+   "src": [
+    2
+   ]
+  },
+  "cloudsync": {
+   "v": "partial",
+   "note": "Excalidraw+ only",
+   "src": [
+    7
+   ]
+  },
+  "multiplayer": {
+   "v": "yes",
+   "src": [
+    2,
+    4
+   ]
+  },
+  "gallery": {
+   "v": "unknown"
+  },
+  "chat": {
+   "v": "partial",
+   "note": "Voice calls, in Excalidraw+",
+   "src": [
+    6
+   ]
+  },
+  "contests": {
+   "v": "unknown"
+  },
+  "game": {
+   "v": "unknown"
+  },
+  "boardpost": {
+   "v": "unknown"
+  },
+  "tones": {
+   "v": "unknown"
+  },
+  "masks": {
+   "v": "unknown"
+  }
+ },
+ "cites": {
+  "year": [
+   1,
+   3
+  ],
+  "maker": [
+   1
+  ],
+  "platforms": [
+   2
+  ],
+  "price": [
+   7
+  ],
+  "tech": [
+   3
+  ],
+  "summary": [
+   2
+  ],
+  "strengths": [
+   2,
+   1
+  ],
+  "traction": [
+   2,
+   6
+  ]
+ },
+ "icon": {
+  "file": "icons/excalidraw.webp",
+  "url": "https://excalidraw.com/",
+  "title": "App icon",
+  "site": "excalidraw.com",
+  "read": "2026-12-23",
+  "note": "From excalidraw.com"
+ },
+ "orgs": [
+  "Excalidraw"
+ ],
+ "byKind": "company",
+ "shot": {
+  "file": "screens/excalidraw.webp",
+  "w": 1280,
+  "h": 800,
+  "alt": "Excalidraw with a hand-drawn house, tree, and sun, a toolbar on top, and stroke settings at left.",
+  "url": "https://excalidraw.com/",
+  "site": "excalidraw.com",
+  "how": "captured",
+  "version": "December 23, 2026",
+  "read": "2026-12-23"
+ },
+ "tags": {
+  "platforms": [
+   "Web"
+  ],
+  "cost": "free with paid extras",
+  "open": "yes",
+  "license": "MIT",
+  "draw": true,
+  "ai": "no"
+ },
+ "signals": {
+  "stars": 137935,
+  "hn": 103,
+  "wiki": 7552,
+  "day": "2026-12-23"
+ },
+ "try": [
+  {
+   "url": "https://excalidraw.com/",
+   "label": "Draw in the browser",
+   "kind": "browser",
+   "price": "free",
+   "checked": "2026-12-23"
+  },
+  {
+   "url": "https://github.com/excalidraw/excalidraw",
+   "label": "Source code",
+   "kind": "source",
+   "price": "free",
+   "checked": "2026-12-23"
+  }
+ ]
+}

@@ -1,0 +1,490 @@
+{
+ "id": "tuxpaint",
+ "name": "Tux Paint",
+ "maker": "Bill Kendrick and the Tux Paint Development Team",
+ "kind": "open-source project",
+ "status": "released",
+ "url": "https://tuxpaint.org/",
+ "platforms": "Windows, macOS, Linux, Android, ChromeOS, Haiku, and BSD",
+ "price": "Free",
+ "tech": "C with the SDL library",
+ "summary": "Free drawing program for children ages 3 to 12, with stamps, sounds, and a penguin that gives tips. Used in schools around the world.",
+ "strengths": "So simple that a small child can run it, with over 90 magic effects.",
+ "traction": "27.6 million SourceForge downloads since 2002; about 73,000 monthly Android users in 2025",
+ "sources": [
+  {
+   "url": "https://tuxpaint.org/history/",
+   "title": "20 Years of Tux Paint",
+   "by": "Tux Paint Development Team",
+   "site": "Tux Paint",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://tuxpaint.org/",
+   "title": "Tux Paint - Free art software for kids of all ages",
+   "by": "Tux Paint Development Team",
+   "site": "Tux Paint",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://tuxpaint.org/features/",
+   "title": "Features of Tux Paint",
+   "by": "Tux Paint Development Team",
+   "site": "Tux Paint",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://tuxpaint.org/latest/tuxpaint-0.9.35-press-release.php",
+   "title": "Announcing Tux Paint version 0.9.35",
+   "by": "Tux Paint Development Team",
+   "site": "Tux Paint",
+   "date": "2025-05-26",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://tuxpaint.org/presentations/ssu-2008-09/",
+   "title": "Tux Paint (talk slides)",
+   "by": "Bill Kendrick",
+   "site": "Tux Paint",
+   "date": "2008-09-11",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://sourceforge.net/projects/tuxpaint/files/stats/timeline?dates=2002-01-01+to+2026-12-22",
+   "title": "Tux Paint download statistics",
+   "by": "SourceForge",
+   "site": "SourceForge",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://sourceforge.net/p/tuxpaint/mailman/message/59191887/",
+   "title": "Re: [Tuxpaint-maintainers] Tux Paint 0.9.35 & friends source released",
+   "by": "Terrence Sheflin and Bill Kendrick",
+   "site": "Tux Paint mailing list",
+   "date": "2025-06-06",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Tux_Paint",
+   "title": "Tux Paint",
+   "by": "Wikipedia contributors",
+   "site": "Wikipedia",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://www.osnews.com/story/1549/interview-with-bill-kendrick-of-newbreedsoftware/",
+   "title": "Interview with Bill Kendrick of NewBreedSoftware",
+   "by": "Eugenia Loli",
+   "site": "OSNews",
+   "date": "2002-08-16",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://tuxpaint.org/download/",
+   "title": "Download Tux Paint",
+   "site": "Tux Paint",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://manpages.ubuntu.com/manpages/noble/man1/tuxpaint-import.1.html",
+   "title": "tuxpaint-import - Import image files into Tux Paint",
+   "by": "Tux Paint",
+   "site": "Ubuntu Manpages",
+   "read": "2026-12-23"
+  }
+ ],
+ "lastChecked": "2026-12-23",
+ "features": {
+  "browser": {
+   "v": "no"
+  },
+  "ipad": {
+   "v": "partial",
+   "note": "Unofficial version",
+   "src": [
+    2
+   ]
+  },
+  "iphone": {
+   "v": "no",
+   "note": "Only an unofficial paid port",
+   "src": [
+    10
+   ]
+  },
+  "android": {
+   "v": "yes",
+   "note": "Native app",
+   "src": [
+    2
+   ]
+  },
+  "desktop": {
+   "v": "yes",
+   "src": [
+    2
+   ]
+  },
+  "offline": {
+   "v": "yes",
+   "note": "Uses no network",
+   "src": [
+    4
+   ]
+  },
+  "gpu": {
+   "v": "unknown"
+  },
+  "free": {
+   "v": "yes",
+   "note": "No ads",
+   "src": [
+    2,
+    4
+   ]
+  },
+  "once": {
+   "v": "no"
+  },
+  "subscription": {
+   "v": "no"
+  },
+  "opensource": {
+   "v": "yes",
+   "note": "GPL",
+   "src": [
+    2
+   ]
+  },
+  "noaitraining": {
+   "v": "unknown"
+  },
+  "aifeatures": {
+   "v": "unknown"
+  },
+  "noaccount": {
+   "v": "yes"
+  },
+  "pigment": {
+   "v": "no"
+  },
+  "wetblend": {
+   "v": "partial",
+   "note": "Smudge and Wet Paint tools",
+   "src": [
+    3
+   ]
+  },
+  "watercolor": {
+   "v": "no"
+  },
+  "impasto": {
+   "v": "no"
+  },
+  "drying": {
+   "v": "no"
+  },
+  "ground": {
+   "v": "no"
+  },
+  "palette": {
+   "v": "no"
+  },
+  "knife": {
+   "v": "no"
+  },
+  "pressure": {
+   "v": "unknown"
+  },
+  "tilt": {
+   "v": "unknown"
+  },
+  "bristles": {
+   "v": "no"
+  },
+  "brusheditor": {
+   "v": "partial",
+   "note": "Adults can add brushes",
+   "src": [
+    3
+   ]
+  },
+  "brushimport": {
+   "v": "no"
+  },
+  "smudge": {
+   "v": "yes",
+   "src": [
+    3
+   ]
+  },
+  "smoothing": {
+   "v": "yes",
+   "note": "With a separate smoothing tool",
+   "src": [
+    3
+   ]
+  },
+  "layers": {
+   "v": "no"
+  },
+  "infinite": {
+   "v": "no"
+  },
+  "vector": {
+   "v": "no"
+  },
+  "guides": {
+   "v": "partial",
+   "note": "Symmetry and kaleidoscope tools",
+   "src": [
+    3
+   ]
+  },
+  "selection": {
+   "v": "no"
+  },
+  "animation": {
+   "v": "partial",
+   "note": "Slideshows export as animated GIFs",
+   "src": [
+    3
+   ]
+  },
+  "blendmodes": {
+   "v": "no"
+  },
+  "layermasks": {
+   "v": "no"
+  },
+  "symmetry": {
+   "v": "yes",
+   "src": [
+    3
+   ]
+  },
+  "text": {
+   "v": "yes",
+   "src": [
+    3
+   ]
+  },
+  "photos": {
+   "v": "partial",
+   "note": "Through a separate import command",
+   "src": [
+    11
+   ]
+  },
+  "filters": {
+   "v": "yes",
+   "src": [
+    3
+   ]
+  },
+  "undo": {
+   "v": "yes",
+   "note": "Multiple levels, with redo",
+   "src": [
+    3
+   ]
+  },
+  "timelapse": {
+   "v": "no"
+  },
+  "replay": {
+   "v": "no"
+  },
+  "deterministic": {
+   "v": "no"
+  },
+  "editablestrokes": {
+   "v": "no"
+  },
+  "psd": {
+   "v": "no"
+  },
+  "agentapi": {
+   "v": "unknown"
+  },
+  "plugins": {
+   "v": "unknown"
+  },
+  "cloudsync": {
+   "v": "unknown"
+  },
+  "multiplayer": {
+   "v": "no"
+  },
+  "gallery": {
+   "v": "partial",
+   "note": "Gallery on its site",
+   "src": [
+    2
+   ]
+  },
+  "chat": {
+   "v": "unknown"
+  },
+  "contests": {
+   "v": "unknown"
+  },
+  "game": {
+   "v": "unknown"
+  },
+  "boardpost": {
+   "v": "no"
+  },
+  "tones": {
+   "v": "yes",
+   "note": "Halftone, Comic Dots, and dither",
+   "src": [
+    3
+   ]
+  },
+  "masks": {
+   "v": "unknown"
+  }
+ },
+ "year": 2002,
+ "yearNote": "June 16, 2002",
+ "lastRelease": {
+  "date": "2025-05-26",
+  "what": "version 0.9.35",
+  "src": [
+   4
+  ]
+ },
+ "era": "studio",
+ "oekaki": false,
+ "origin": null,
+ "parents": [],
+ "story": "Bill Kendrick began Tux Paint on June 12, 2002, after a friend from a Linux users group complained that Linux had no drawing program for children, and released it four days later.[^1] It has a fixed canvas, sound effects, and a cartoon penguin that gives hints, and it runs without a network.[^3,4] By 2008 it came with the ASUS Eee PC and had been translated into more than 80 languages.[^5] Many see it as a free alternative to Kid Pix.[^8]",
+ "cites": {
+  "year": [
+   1
+  ],
+  "maker": [
+   1,
+   4
+  ],
+  "platforms": [
+   2,
+   4,
+   10
+  ],
+  "price": [
+   2
+  ],
+  "tech": [
+   5
+  ],
+  "traction": [
+   6,
+   7
+  ],
+  "strengths": [
+   3,
+   2
+  ],
+  "summary": [
+   2,
+   3
+  ],
+  "parents": []
+ },
+ "reach": [
+  {
+   "n": 27602103,
+   "unit": "downloads",
+   "year": 2026,
+   "text": "27.6 million downloads from SourceForge between November 2002 and December 2026",
+   "src": [
+    6
+   ]
+  },
+  {
+   "n": 73000,
+   "unit": "active",
+   "year": 2025,
+   "text": "about 73,000 people a month on Android, according to the project",
+   "src": [
+    7
+   ]
+  }
+ ],
+ "icon": {
+  "file": "icons/tuxpaint.webp",
+  "url": "https://f-droid.org/packages/org.tuxpaint/",
+  "title": "App icon",
+  "site": "F-Droid",
+  "read": "2026-12-23",
+  "note": "From F-Droid"
+ },
+ "orgs": [
+  "Tux Paint team"
+ ],
+ "byKind": "community",
+ "shot": {
+  "file": "screens/tuxpaint.webp",
+  "w": 806,
+  "h": 625,
+  "alt": "Tux Paint with a drawing of a tree beside a pond, tools at left, brushes at right, and colors below.",
+  "by": "Bill Kendrick, via Wikimedia Commons",
+  "url": "https://commons.wikimedia.org/wiki/File:Tuxpaint-drawing.png",
+  "site": "commons.wikimedia.org",
+  "how": "free-license",
+  "license": "Public domain",
+  "version": "2008 or earlier",
+  "read": "2026-12-23"
+ },
+ "tags": {
+  "platforms": [
+   "Linux",
+   "Windows",
+   "Mac",
+   "Android",
+   "Other"
+  ],
+  "cost": "free",
+  "open": "yes",
+  "license": "GPL-2.0-or-later",
+  "draw": true,
+  "ai": "no",
+  "systems": [
+   "Haiku",
+   "BSD"
+  ]
+ },
+ "signals": {
+  "hn": 1,
+  "wiki": 48088,
+  "day": "2026-12-23"
+ },
+ "try": [
+  {
+   "url": "https://play.google.com/store/apps/details?id=org.tuxpaint.android",
+   "label": "Google Play",
+   "kind": "store",
+   "platform": "Android",
+   "price": "free",
+   "checked": "2026-12-23"
+  },
+  {
+   "url": "https://f-droid.org/packages/org.tuxpaint/",
+   "label": "F-Droid",
+   "kind": "store",
+   "platform": "Android",
+   "price": "free",
+   "checked": "2026-12-23"
+  },
+  {
+   "url": "https://tuxpaint.org/download/",
+   "label": "Free download",
+   "kind": "download",
+   "platform": "Windows, Mac, Linux",
+   "price": "free",
+   "checked": "2026-12-23"
+  }
+ ]
+}

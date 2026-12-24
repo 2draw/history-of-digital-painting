@@ -1,0 +1,310 @@
+{
+ "id": "sketchfu",
+ "name": "SketchFu",
+ "maker": "A small team credited as Matt and andrew_null",
+ "kind": "community",
+ "status": "abandoned",
+ "url": "https://web.archive.org/web/20070516041616/http://sketchfu.com/",
+ "platforms": "Web browser (Flash)",
+ "price": "Free",
+ "tech": "Flash 8 or later; drawings stored as ordered strokes",
+ "summary": "A browser drawing site where every picture replayed itself stroke by stroke.",
+ "strengths": "Stroke replay on every drawing.",
+ "traction": "Drawing IDs passed 60,000 by February 2008",
+ "lastChecked": "2026-12-23",
+ "sources": [
+  {
+   "url": "https://rip.so/sketchfu.html",
+   "title": "Sketchfu (2007 - 2014)",
+   "site": "rip.so",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://www.deviantart.com/elevensiens/journal/Sad-Sketchfu-has-been-shut-down-433738687",
+   "title": "Sad, Sketchfu has been shut down...",
+   "by": "elevensiens",
+   "site": "DeviantArt",
+   "date": "2014-02-13",
+   "read": "2026-12-23"
+  },
+  {
+   "read": "2026-12-23",
+   "url": "https://web.archive.org/web/20070516041616/http://sketchfu.com/",
+   "site": "sketchfu.com",
+   "title": "sketchfu",
+   "by": "Sketchfu"
+  },
+  {
+   "read": "2026-12-23",
+   "url": "https://web.archive.org/web/20141104120901/http://sketchfu.com/",
+   "site": "sketchfu.com",
+   "title": "Sketchfu has been shut down :(",
+   "by": "Andrew, Sketchfu"
+  },
+  {
+   "url": "https://rdap.verisign.com/com/v1/domain/sketchfu.com",
+   "title": "Domain record: sketchfu.com, registered May 7, 2007",
+   "by": "Verisign",
+   "site": "rdap.verisign.com",
+   "read": "2026-12-23"
+  }
+ ],
+ "year": 2007,
+ "yearNote": "online by May 2007; its address was registered on May 7, 2007",
+ "ended": 2014,
+ "endedNote": "shut down January 30, 2014",
+ "era": "social",
+ "oekaki": false,
+ "origin": null,
+ "parents": [],
+ "story": "SketchFu was online by May 2007 with a few hundred drawings.[^3] It kept each drawing as strokes and replayed it.[^1] Funding ran out in 2012 and new signups were switched off.[^1] The site shut down on January 30, 2014, with a thank-you note to its users and volunteer moderators.[^4]",
+ "features": {
+  "browser": {
+   "v": "yes",
+   "note": "Replay needed Flash",
+   "src": [
+    1
+   ]
+  },
+  "ipad": {
+   "v": "unknown"
+  },
+  "iphone": {
+   "v": "no",
+   "note": "Needed Flash, which iPhones never ran"
+  },
+  "android": {
+   "v": "unknown"
+  },
+  "desktop": {
+   "v": "unknown"
+  },
+  "offline": {
+   "v": "unknown"
+  },
+  "gpu": {
+   "v": "unknown"
+  },
+  "free": {
+   "v": "yes"
+  },
+  "once": {
+   "v": "no"
+  },
+  "subscription": {
+   "v": "no"
+  },
+  "opensource": {
+   "v": "unknown"
+  },
+  "noaitraining": {
+   "v": "unknown"
+  },
+  "aifeatures": {
+   "v": "unknown"
+  },
+  "noaccount": {
+   "v": "yes",
+   "note": "Its 2007 gallery lists many anonymous drawings"
+  },
+  "pigment": {
+   "v": "unknown"
+  },
+  "wetblend": {
+   "v": "unknown"
+  },
+  "watercolor": {
+   "v": "unknown"
+  },
+  "impasto": {
+   "v": "unknown"
+  },
+  "drying": {
+   "v": "unknown"
+  },
+  "ground": {
+   "v": "unknown"
+  },
+  "palette": {
+   "v": "unknown"
+  },
+  "knife": {
+   "v": "unknown"
+  },
+  "pressure": {
+   "v": "unknown"
+  },
+  "tilt": {
+   "v": "unknown"
+  },
+  "bristles": {
+   "v": "unknown"
+  },
+  "brusheditor": {
+   "v": "unknown"
+  },
+  "brushimport": {
+   "v": "unknown"
+  },
+  "smudge": {
+   "v": "unknown"
+  },
+  "smoothing": {
+   "v": "unknown"
+  },
+  "layers": {
+   "v": "unknown"
+  },
+  "infinite": {
+   "v": "unknown"
+  },
+  "vector": {
+   "v": "unknown"
+  },
+  "guides": {
+   "v": "unknown"
+  },
+  "selection": {
+   "v": "unknown"
+  },
+  "animation": {
+   "v": "unknown"
+  },
+  "blendmodes": {
+   "v": "unknown"
+  },
+  "layermasks": {
+   "v": "unknown"
+  },
+  "symmetry": {
+   "v": "unknown"
+  },
+  "text": {
+   "v": "unknown"
+  },
+  "photos": {
+   "v": "unknown"
+  },
+  "filters": {
+   "v": "unknown"
+  },
+  "undo": {
+   "v": "unknown"
+  },
+  "timelapse": {
+   "v": "unknown"
+  },
+  "replay": {
+   "v": "yes",
+   "src": [
+    1
+   ]
+  },
+  "deterministic": {
+   "v": "unknown"
+  },
+  "editablestrokes": {
+   "v": "partial",
+   "note": "Stored as ordered strokes",
+   "src": [
+    1
+   ]
+  },
+  "psd": {
+   "v": "unknown"
+  },
+  "agentapi": {
+   "v": "unknown"
+  },
+  "plugins": {
+   "v": "unknown"
+  },
+  "cloudsync": {
+   "v": "unknown"
+  },
+  "multiplayer": {
+   "v": "unknown"
+  },
+  "gallery": {
+   "v": "yes",
+   "src": [
+    1
+   ]
+  },
+  "chat": {
+   "v": "unknown"
+  },
+  "contests": {
+   "v": "unknown"
+  },
+  "game": {
+   "v": "unknown"
+  },
+  "boardpost": {
+   "v": "yes",
+   "note": "Drawings made on the site are posted there",
+   "src": [
+    1
+   ]
+  },
+  "tones": {
+   "v": "unknown"
+  },
+  "masks": {
+   "v": "unknown"
+  }
+ },
+ "cites": {
+  "year": [
+   3,
+   5
+  ],
+  "ended": [
+   4
+  ],
+  "maker": [
+   1
+  ],
+  "platforms": [
+   1
+  ],
+  "tech": [
+   1
+  ],
+  "traction": [
+   1
+  ],
+  "strengths": [
+   1
+  ],
+  "summary": [
+   1
+  ]
+ },
+ "endKind": "shutdown",
+ "orgs": [
+  "Matt and andrew_null"
+ ],
+ "byKind": "people",
+ "icon": {
+  "file": "icons/sketchfu.webp",
+  "url": "https://web.archive.org/web/20110111175235/http://sketchfu.com/favicon.ico",
+  "title": "Site icon",
+  "site": "Internet Archive",
+  "read": "2026-12-23",
+  "note": "The site’s icon, from the Internet Archive"
+ },
+ "tags": {
+  "platforms": [
+   "Web"
+  ],
+  "cost": "free",
+  "open": "unknown",
+  "draw": true,
+  "ai": "no"
+ },
+ "signals": {
+  "hn": 0,
+  "day": "2026-12-23"
+ }
+}

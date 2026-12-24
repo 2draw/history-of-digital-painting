@@ -1,0 +1,620 @@
+{
+ "id": "paintshoppro",
+ "name": "PaintShop Pro",
+ "maker": "Corel; first Jasc Software (Robert Voit)",
+ "kind": "app",
+ "status": "released",
+ "url": "https://www.paintshoppro.com/en/products/paintshop-pro/",
+ "platforms": "Windows",
+ "price": "Bought once, no subscription; free trial",
+ "tech": "Native Windows; scripts in Python",
+ "summary": "Photo editor with paint and vector tools, known in the 1990s as the cheap shareware rival to Photoshop. For home users and hobbyists.",
+ "strengths": "Photo, vector, and natural-media paint tools in one affordable program.",
+ "traction": "20 million users in 2001, by its maker's advertising",
+ "sources": [
+  {
+   "url": "https://tedium.co/2020/05/19/paint-shop-pro-shareware-history/",
+   "title": "Paint Shop Pro History: How One Guy Took On Adobe",
+   "by": "Ernie Smith",
+   "site": "Tedium",
+   "date": "2020-05-19",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/PaintShop_Pro",
+   "title": "PaintShop Pro",
+   "by": "Wikipedia contributors",
+   "site": "Wikipedia",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://www.corel.com/uk/pdfs/press/Corel_Jasc_Press_Release.pdf",
+   "title": "Corel Corporation Acquires Jasc to Extend Graphics Software Portfolio",
+   "by": "Corel",
+   "site": "Corel",
+   "date": "2004-10-14",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://www.paintshoppro.com/en/pages/old-brands/jasc/",
+   "title": "Looking for Jasc?",
+   "by": "Corel",
+   "site": "PaintShop Pro",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://www.tacktech.com/news.cfm?subtype=tech&nid=29",
+   "title": "Jasc Software: Paint Shop Pro 7.02 patch",
+   "by": "Jasc Software",
+   "site": "TACKtech",
+   "date": "2001-03-05",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://www.paintshoppro.com/en/products/paintshop-pro/",
+   "title": "PaintShop Pro family",
+   "by": "Corel",
+   "site": "PaintShop Pro",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://www.paintshoppro.com/en/support/updates/",
+   "title": "PaintShop Pro Family - Product Patches and Updates",
+   "by": "Corel",
+   "site": "PaintShop Pro",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://help.corel.com/paintshop-pro/v25/Corel-PaintShop-Pro-en/Corel-PaintShop-Pro-2023.pdf",
+   "title": "Corel PaintShop Pro 2023 User Guide",
+   "by": "Corel",
+   "site": "Corel Help",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://techshelps.github.io/Paint%20Shop%20Pro/Painting/Retouching_Images.htm",
+   "title": "Retouching Images",
+   "by": "Jasc Software",
+   "site": "Paint Shop Pro help (techshelps copy)",
+   "read": "2026-12-23"
+  }
+ ],
+ "lastChecked": "2026-12-23",
+ "features": {
+  "browser": {
+   "v": "no"
+  },
+  "ipad": {
+   "v": "no"
+  },
+  "iphone": {
+   "v": "no"
+  },
+  "android": {
+   "v": "no"
+  },
+  "desktop": {
+   "v": "yes",
+   "note": "Windows",
+   "src": [
+    6
+   ]
+  },
+  "offline": {
+   "v": "unknown"
+  },
+  "gpu": {
+   "v": "unknown"
+  },
+  "free": {
+   "v": "partial",
+   "note": "Trial",
+   "src": [
+    6
+   ]
+  },
+  "once": {
+   "v": "yes",
+   "src": [
+    6
+   ]
+  },
+  "subscription": {
+   "v": "no",
+   "src": [
+    6
+   ]
+  },
+  "opensource": {
+   "v": "no"
+  },
+  "noaitraining": {
+   "v": "unknown"
+  },
+  "aifeatures": {
+   "v": "partial",
+   "note": "AI upscaling and denoising",
+   "src": [
+    8
+   ]
+  },
+  "noaccount": {
+   "v": "unknown"
+  },
+  "pigment": {
+   "v": "unknown"
+  },
+  "wetblend": {
+   "v": "yes",
+   "note": "Art Media layers stay wet",
+   "src": [
+    8
+   ]
+  },
+  "watercolor": {
+   "v": "unknown"
+  },
+  "impasto": {
+   "v": "unknown"
+  },
+  "drying": {
+   "v": "yes",
+   "note": "Commands dry or wet the paint layer",
+   "src": [
+    8
+   ]
+  },
+  "ground": {
+   "v": "yes",
+   "note": "Art Media canvas texture",
+   "src": [
+    8
+   ]
+  },
+  "palette": {
+   "v": "yes",
+   "note": "Mixer palette",
+   "src": [
+    8
+   ]
+  },
+  "knife": {
+   "v": "yes",
+   "note": "Palette Knife tool",
+   "src": [
+    8
+   ]
+  },
+  "pressure": {
+   "v": "yes",
+   "src": [
+    8
+   ]
+  },
+  "tilt": {
+   "v": "yes",
+   "note": "Tilt angle and direction",
+   "src": [
+    8
+   ]
+  },
+  "bristles": {
+   "v": "unknown"
+  },
+  "brusheditor": {
+   "v": "yes",
+   "src": [
+    8
+   ]
+  },
+  "brushimport": {
+   "v": "partial",
+   "note": "Brushes made in PaintShop Pro",
+   "src": [
+    8
+   ]
+  },
+  "smudge": {
+   "v": "yes",
+   "src": [
+    9
+   ]
+  },
+  "smoothing": {
+   "v": "unknown"
+  },
+  "layers": {
+   "v": "yes",
+   "note": "Blend modes, masks",
+   "src": [
+    6,
+    8
+   ]
+  },
+  "infinite": {
+   "v": "no"
+  },
+  "vector": {
+   "v": "yes",
+   "note": "Vector layers",
+   "src": [
+    8
+   ]
+  },
+  "guides": {
+   "v": "yes",
+   "note": "Rulers, grids, guides",
+   "src": [
+    8
+   ]
+  },
+  "selection": {
+   "v": "yes",
+   "src": [
+    8
+   ]
+  },
+  "animation": {
+   "v": "no"
+  },
+  "blendmodes": {
+   "v": "yes",
+   "src": [
+    2
+   ]
+  },
+  "layermasks": {
+   "v": "yes",
+   "src": [
+    2
+   ]
+  },
+  "symmetry": {
+   "v": "unknown"
+  },
+  "text": {
+   "v": "yes",
+   "src": [
+    2
+   ]
+  },
+  "photos": {
+   "v": "yes",
+   "src": [
+    1
+   ]
+  },
+  "filters": {
+   "v": "yes",
+   "src": [
+    2
+   ]
+  },
+  "undo": {
+   "v": "yes",
+   "note": "History palette",
+   "src": [
+    8
+   ]
+  },
+  "timelapse": {
+   "v": "unknown"
+  },
+  "replay": {
+   "v": "partial",
+   "note": "Recorded scripts",
+   "src": [
+    8
+   ]
+  },
+  "deterministic": {
+   "v": "no"
+  },
+  "editablestrokes": {
+   "v": "no"
+  },
+  "psd": {
+   "v": "yes",
+   "src": [
+    8
+   ]
+  },
+  "agentapi": {
+   "v": "yes",
+   "note": "Python scripts",
+   "src": [
+    8
+   ]
+  },
+  "plugins": {
+   "v": "yes",
+   "note": "Photoshop plug-ins",
+   "src": [
+    8
+   ]
+  },
+  "cloudsync": {
+   "v": "no"
+  },
+  "multiplayer": {
+   "v": "no"
+  },
+  "gallery": {
+   "v": "no"
+  },
+  "chat": {
+   "v": "unknown"
+  },
+  "contests": {
+   "v": "unknown"
+  },
+  "game": {
+   "v": "unknown"
+  },
+  "boardpost": {
+   "v": "no"
+  },
+  "tones": {
+   "v": "partial",
+   "note": "Halftone effect",
+   "src": [
+    8
+   ]
+  },
+  "masks": {
+   "v": "unknown"
+  }
+ },
+ "year": 1990,
+ "yearNote": "August 1990 for the first Paint Shop; Paint Shop Pro 1.0 is dated 1992, and other accounts start in 1991",
+ "lastRelease": {
+  "date": "2026-11-05",
+  "what": "PaintShop Pro 2023 Update 3",
+  "src": [
+   7
+  ]
+ },
+ "era": "studio",
+ "oekaki": false,
+ "origin": "United States",
+ "parents": [],
+ "story": "Robert Voit, an airline pilot in Minnesota, wrote a small converter named GIF2PCX, turned it into the $25 shareware Paint Shop, and then into Paint Shop Pro.[^1,2] Voit's company Jasc grew from 6 people in 1995 to 60 in 1998, and in 1998 version 5 brought layers.[^1,2] Corel bought Jasc in October 2004 and announced in November 2007 that it would close the Minnesota office.[^3,2] The newest edition is still PaintShop Pro 2023, updated in November 2026.[^6,7]",
+ "cites": {
+  "year": [
+   2,
+   1
+  ],
+  "origin": [
+   1,
+   4
+  ],
+  "maker": [
+   3,
+   4
+  ],
+  "platforms": [
+   6
+  ],
+  "price": [
+   6
+  ],
+  "tech": [
+   8
+  ],
+  "traction": [
+   5
+  ],
+  "strengths": [
+   8,
+   6
+  ],
+  "summary": [
+   6,
+   1
+  ]
+ },
+ "reach": [
+  {
+   "n": 20000000,
+   "unit": "users",
+   "year": 2001,
+   "text": "20 million users, according to the maker's advertising",
+   "src": [
+    5
+   ]
+  }
+ ],
+ "versions": [
+  {
+   "year": 1996,
+   "name": "4",
+   "what": "32-bit only, custom brush settings",
+   "src": [
+    2
+   ],
+   "shot": {
+    "file": "screens/paintshoppro-4-1996.webp",
+    "w": 640,
+    "h": 480,
+    "alt": "Paint Shop Pro 4 on Windows 95 with a photo of pink roses, a row of tools, and its About box in front.",
+    "by": "Screenshot from WinWorld; software by Jasc",
+    "url": "https://winworldpc.com/product/paint-shop-pro/4x",
+    "site": "winworldpc.com",
+    "how": "press",
+    "version": "version 4.14, 1997",
+    "read": "2026-12-23"
+   }
+  },
+  {
+   "year": 1998,
+   "name": "5",
+   "what": "layers, tablet pressure, and Picture Tubes",
+   "src": [
+    2
+   ],
+   "shot": {
+    "file": "screens/paintshoppro-5-1998.webp",
+    "w": 640,
+    "h": 480,
+    "alt": "Paint Shop Pro 5 on Windows with a lake scene, tools at left, color picker at right, and the Layers window.",
+    "by": "Screenshot from WinWorld; software by Jasc Software",
+    "url": "https://winworldpc.com/product/paint-shop-pro/5x",
+    "site": "winworldpc.com",
+    "how": "press",
+    "version": "version 5, 1998",
+    "read": "2026-12-23"
+   }
+  },
+  {
+   "year": 1999,
+   "name": "6",
+   "what": "vector tools",
+   "src": [
+    2
+   ],
+   "shot": {
+    "file": "screens/paintshoppro-6-1999.webp",
+    "w": 640,
+    "h": 480,
+    "alt": "Paint Shop Pro 6 on Windows with a vector drawing of an orange butterfly on a transparent background and the Window menu open.",
+    "by": "Screenshot from WinWorld; software by Jasc Software",
+    "url": "https://winworldpc.com/product/paint-shop-pro/6x",
+    "site": "winworldpc.com",
+    "how": "press",
+    "version": "version 6, 1999",
+    "read": "2026-12-23"
+   }
+  },
+  {
+   "year": 2003,
+   "name": "8",
+   "what": "new brush engine, Python scripts",
+   "src": [
+    2
+   ],
+   "shot": {
+    "file": "screens/paintshoppro-8-2003.webp",
+    "w": 450,
+    "h": 327,
+    "alt": "Jasc Paint Shop Pro 8 with a photo of a yellow poppy, and color, overview, and layer palettes down the right side.",
+    "by": "Imaging Resource; software by Jasc Software",
+    "url": "https://www.imaging-resource.com/ir-archive/software-reviews/software-review-paint-shop-pro/",
+    "site": "imaging-resource.com",
+    "how": "press",
+    "version": "version 8.1, 2004",
+    "read": "2026-12-23"
+   }
+  },
+  {
+   "year": 2005,
+   "name": "X",
+   "what": "first Corel version",
+   "src": [
+    2
+   ]
+  },
+  {
+   "year": 2006,
+   "name": "XI",
+   "what": "renamed Paint Shop Pro Photo",
+   "src": [
+    2
+   ]
+  },
+  {
+   "year": 2011,
+   "name": "X4",
+   "what": "renamed PaintShop Pro, workspaces",
+   "src": [
+    2
+   ],
+   "shot": {
+    "file": "screens/paintshoppro-x4-2011.webp",
+    "w": 844,
+    "h": 675,
+    "alt": "Corel PaintShop Pro X4 with a photo of St Paul's Cathedral, the Manage, Adjust, and Edit tabs on top, and the Selective Focus window open.",
+    "by": "Expert Reviews; software by Corel",
+    "url": "https://www.expertreviews.co.uk/technology/software-services/corel-paintshop-pro-x4-review",
+    "site": "expertreviews.co.uk",
+    "how": "press",
+    "version": "PaintShop Pro X4, 2011",
+    "read": "2026-12-23"
+   }
+  },
+  {
+   "year": 2013,
+   "name": "X6",
+   "what": "64-bit version",
+   "src": [
+    2
+   ]
+  }
+ ],
+ "icon": {
+  "file": "icons/paintshoppro.webp",
+  "url": "https://www.paintshoppro.com/",
+  "title": "App icon",
+  "site": "paintshoppro.com",
+  "read": "2026-12-23",
+  "note": "From paintshoppro.com"
+ },
+ "orgs": [
+  "Jasc Software",
+  "Corel"
+ ],
+ "byKind": "company",
+ "shot": {
+  "file": "screens/paintshoppro-4-1996.webp",
+  "w": 640,
+  "h": 480,
+  "alt": "Paint Shop Pro 4 on Windows 95 with a photo of pink roses, a row of tools, and its About box in front.",
+  "by": "Screenshot from WinWorld; software by Jasc",
+  "url": "https://winworldpc.com/product/paint-shop-pro/4x",
+  "site": "winworldpc.com",
+  "how": "press",
+  "version": "version 4.14, 1997",
+  "read": "2026-12-23"
+ },
+ "tags": {
+  "platforms": [
+   "Windows"
+  ],
+  "cost": "paid",
+  "open": "no",
+  "draw": true,
+  "ai": "no"
+ },
+ "signals": {
+  "hn": 5,
+  "wiki": 18219,
+  "day": "2026-12-23"
+ },
+ "try": [
+  {
+   "url": "https://archive.org/details/PSP311",
+   "label": "1994 version, Internet Archive",
+   "kind": "emulation",
+   "price": "free",
+   "checked": "2026-12-23"
+  },
+  {
+   "url": "https://www.paintshoppro.com/en/free-trials/",
+   "label": "Free 30-day trial",
+   "kind": "download",
+   "platform": "Windows",
+   "price": "free trial",
+   "checked": "2026-12-23"
+  },
+  {
+   "url": "https://www.paintshoppro.com/en/products/paintshop-pro/",
+   "label": "Buy from Corel",
+   "kind": "download",
+   "platform": "Windows",
+   "price": "paid",
+   "checked": "2026-12-23"
+  }
+ ],
+ "approx": [
+  "year"
+ ]
+}

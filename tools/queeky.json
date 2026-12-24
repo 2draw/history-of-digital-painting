@@ -1,0 +1,401 @@
+{
+ "id": "queeky",
+ "name": "Queeky",
+ "maker": "Philipp Hennermann",
+ "kind": "community",
+ "status": "released",
+ "url": "https://queeky.com/",
+ "platforms": "Web browser; old version used Flash",
+ "price": "Free",
+ "tech": "Flash originally; QueekyPaint is a browser app",
+ "summary": "A German drawing community with browser painting and speedpaint playback, closed in 2026 and continued as the QueekyPaint app.",
+ "strengths": "Speedpaint replay, layers, and old .qky files still open.",
+ "traction": "Unknown",
+ "lastChecked": "2026-12-23",
+ "sources": [
+  {
+   "url": "https://queeky.com/",
+   "title": "QueekyPaint: Queeky® paints again, free in your browser",
+   "by": "Philipp Hennermann",
+   "site": "Queeky",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://en.namu.wiki/w/Queeky",
+   "title": "Queeky",
+   "site": "NamuWiki",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://perishablepress.com/30-online-drawing-tools",
+   "title": "30+ Online Drawing Tools",
+   "by": "Jeff Starr",
+   "site": "Perishable Press",
+   "read": "2026-12-23"
+  },
+  {
+   "read": "2026-12-23",
+   "url": "https://web.archive.org/web/20060507212037/http://www.queeky.com/",
+   "site": "queeky.com",
+   "title": "Queeky - Draw pictures online!",
+   "by": "Queeky"
+  },
+  {
+   "url": "https://queeky.com/app/",
+   "title": "QueekyPaint",
+   "site": "Queeky",
+   "read": "2026-12-23"
+  }
+ ],
+ "year": 2005,
+ "ended": null,
+ "era": "social",
+ "oekaki": false,
+ "origin": "Germany",
+ "parents": [],
+ "story": "Philipp Hennermann's Queeky went online in 2005 with browser painting and speedpaint playback, and added accounts and a community gallery in 2007.[^1] The community closed in 2026.[^1] The painting app returned as QueekyPaint, and shared drawing moved on to MultiDraw World.[^1]",
+ "features": {
+  "browser": {
+   "v": "yes",
+   "src": [
+    1
+   ]
+  },
+  "ipad": {
+   "v": "unknown"
+  },
+  "iphone": {
+   "v": "unknown",
+   "note": "Drew by touch at phone size in Chrome; not tried on an iPhone",
+   "src": [
+    5
+   ]
+  },
+  "android": {
+   "v": "yes",
+   "note": "QueekyPaint draws by touch in the browser",
+   "src": [
+    5
+   ]
+  },
+  "desktop": {
+   "v": "unknown"
+  },
+  "offline": {
+   "v": "yes",
+   "note": "QueekyPaint",
+   "src": [
+    1
+   ]
+  },
+  "gpu": {
+   "v": "unknown"
+  },
+  "free": {
+   "v": "yes",
+   "src": [
+    1
+   ]
+  },
+  "once": {
+   "v": "no"
+  },
+  "subscription": {
+   "v": "no"
+  },
+  "opensource": {
+   "v": "unknown"
+  },
+  "noaitraining": {
+   "v": "unknown"
+  },
+  "aifeatures": {
+   "v": "unknown"
+  },
+  "noaccount": {
+   "v": "yes",
+   "note": "QueekyPaint",
+   "src": [
+    1
+   ]
+  },
+  "pigment": {
+   "v": "unknown"
+  },
+  "wetblend": {
+   "v": "unknown"
+  },
+  "watercolor": {
+   "v": "unknown"
+  },
+  "impasto": {
+   "v": "unknown"
+  },
+  "drying": {
+   "v": "unknown"
+  },
+  "ground": {
+   "v": "unknown"
+  },
+  "palette": {
+   "v": "unknown"
+  },
+  "knife": {
+   "v": "unknown"
+  },
+  "pressure": {
+   "v": "yes",
+   "note": "QueekyPaint: width and opacity",
+   "src": [
+    1
+   ]
+  },
+  "tilt": {
+   "v": "unknown"
+  },
+  "bristles": {
+   "v": "unknown"
+  },
+  "brusheditor": {
+   "v": "yes",
+   "note": "QueekyPaint brush generator",
+   "src": [
+    1
+   ]
+  },
+  "brushimport": {
+   "v": "unknown"
+  },
+  "smudge": {
+   "v": "partial",
+   "note": "Only in the old Flash app",
+   "src": [
+    1
+   ]
+  },
+  "smoothing": {
+   "v": "unknown"
+  },
+  "layers": {
+   "v": "yes",
+   "note": "Up to 16 in QueekyPaint",
+   "src": [
+    1,
+    3
+   ]
+  },
+  "infinite": {
+   "v": "unknown"
+  },
+  "vector": {
+   "v": "unknown"
+  },
+  "guides": {
+   "v": "unknown"
+  },
+  "selection": {
+   "v": "unknown"
+  },
+  "animation": {
+   "v": "unknown"
+  },
+  "blendmodes": {
+   "v": "yes",
+   "src": [
+    1
+   ]
+  },
+  "layermasks": {
+   "v": "unknown"
+  },
+  "symmetry": {
+   "v": "yes",
+   "note": "QueekyPaint",
+   "src": [
+    5
+   ]
+  },
+  "text": {
+   "v": "yes",
+   "note": "QueekyPaint",
+   "src": [
+    5
+   ]
+  },
+  "photos": {
+   "v": "yes",
+   "note": "QueekyPaint",
+   "src": [
+    5
+   ]
+  },
+  "filters": {
+   "v": "yes",
+   "note": "In the old version",
+   "src": [
+    3
+   ]
+  },
+  "undo": {
+   "v": "unknown"
+  },
+  "timelapse": {
+   "v": "partial",
+   "note": "QueekyPaint MP4 export",
+   "src": [
+    1
+   ]
+  },
+  "replay": {
+   "v": "yes",
+   "note": "Speedpaint playback",
+   "src": [
+    1
+   ]
+  },
+  "deterministic": {
+   "v": "unknown"
+  },
+  "editablestrokes": {
+   "v": "partial",
+   "note": ".qky files keep layers and strokes",
+   "src": [
+    1
+   ]
+  },
+  "psd": {
+   "v": "yes",
+   "note": "QueekyPaint exports layered PSD",
+   "src": [
+    1
+   ]
+  },
+  "agentapi": {
+   "v": "unknown"
+  },
+  "plugins": {
+   "v": "unknown"
+  },
+  "cloudsync": {
+   "v": "unknown"
+  },
+  "multiplayer": {
+   "v": "partial",
+   "note": "MultiDraw, now a separate site",
+   "src": [
+    1
+   ]
+  },
+  "gallery": {
+   "v": "partial",
+   "note": "Community gallery ended in 2026",
+   "src": [
+    1
+   ]
+  },
+  "chat": {
+   "v": "partial",
+   "note": "On its MultiDraw page"
+  },
+  "contests": {
+   "v": "yes",
+   "note": "Challenges, until 2026",
+   "src": [
+    1
+   ]
+  },
+  "game": {
+   "v": "unknown"
+  },
+  "boardpost": {
+   "v": "partial",
+   "note": "Posted to the gallery until 2026",
+   "src": [
+    1,
+    2
+   ]
+  },
+  "tones": {
+   "v": "unknown"
+  },
+  "masks": {
+   "v": "unknown"
+  }
+ },
+ "cites": {
+  "year": [
+   1,
+   4
+  ],
+  "revived": [
+   1
+  ],
+  "maker": [
+   1
+  ],
+  "platforms": [
+   1
+  ],
+  "price": [
+   1
+  ],
+  "tech": [
+   1
+  ],
+  "strengths": [
+   1
+  ],
+  "summary": [
+   1,
+   2
+  ]
+ },
+ "icon": {
+  "file": "icons/queeky.webp",
+  "url": "https://queeky.com/favicon.ico",
+  "title": "Icon",
+  "by": "Queeky",
+  "site": "queeky.com",
+  "read": "2026-12-23",
+  "note": "From queeky.com"
+ },
+ "orgs": [
+  "Philipp Hennermann"
+ ],
+ "byKind": "people",
+ "revived": 2026,
+ "revivedNote": "the painting app came back as QueekyPaint; the community did not",
+ "shot": {
+  "file": "screens/queeky.webp",
+  "w": 1280,
+  "h": 800,
+  "alt": "QueekyPaint with a house, tree, and sun on the canvas, tools on the left, and layers on the right.",
+  "url": "https://queeky.com/app/",
+  "site": "queeky.com",
+  "how": "captured",
+  "version": "the 2026 app",
+  "read": "2026-12-23"
+ },
+ "tags": {
+  "platforms": [
+   "Web"
+  ],
+  "cost": "free",
+  "open": "no",
+  "draw": true,
+  "ai": "no"
+ },
+ "signals": {
+  "hn": 0,
+  "day": "2026-12-23"
+ },
+ "try": [
+  {
+   "url": "https://queeky.com/app/",
+   "label": "QueekyPaint, the new version",
+   "kind": "browser",
+   "price": "free",
+   "checked": "2026-12-23"
+  }
+ ]
+}

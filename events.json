@@ -1,0 +1,1495 @@
+[
+ {
+  "year": 1973,
+  "title": "SuperPaint turns pixels into paint",
+  "text": "Richard Shoup’s SuperPaint showed its first picture at Xerox PARC in April 1973. People painted in color with a pen and tablet, and its pictures reached television later that decade.[^1] Alvy Ray Smith calls it the first complete 8-bit paint system.[^2]",
+  "sources": [
+   {
+    "url": "https://web.archive.org/web/20040612215245/http://accad.osu.edu/~waynec/history/PDFs/Annals_final.pdf",
+    "title": "SuperPaint: An Early Frame Buffer Graphics System",
+    "by": "Richard Shoup",
+    "site": "IEEE Annals of the History of Computing (copy at Ohio State University)",
+    "date": "2001-04",
+    "read": "2026-12-23"
+   },
+   {
+    "url": "https://web.archive.org/web/20060321195440/http://accad.osu.edu/~waynec/history/PDFs/paint.pdf",
+    "title": "Digital Paint Systems: An Anecdotal and Historical Overview",
+    "by": "Alvy Ray Smith",
+    "site": "IEEE Annals of the History of Computing (copy at Ohio State University)",
+    "date": "2001-04",
+    "read": "2026-12-23"
+   }
+  ],
+  "mark": true,
+  "tools": [
+   "superpaint"
+  ],
+  "show": "superpaint"
+ },
+ {
+  "year": 1981,
+  "title": "Paintbox takes over television graphics",
+  "text": "Quantel showed its $250,000 Paintbox, worked with a pressure-sensitive pen, at the 1981 NAB Show. Unions at first let only technicians use it, but by the mid-1980s most television graphics worldwide were made on it, according to Paintbox artist Adrian Wilson.[^1]",
+  "sources": [
+   {
+    "url": "https://www.tvtechnology.com/opinion/how-quantels-paintbox-revolutionized-tv-graphics-40-years-ago",
+    "title": "How Quantel’s Paintbox Revolutionized TV Graphics 40 Years Ago",
+    "by": "Adrian Wilson",
+    "site": "TV Tech",
+    "date": "2021-11-09",
+    "read": "2026-12-23"
+   }
+  ],
+  "tools": [
+   "paintbox"
+  ],
+  "show": "paintbox"
+ },
+ {
+  "year": 1984,
+  "title": "MacPaint makes painting part of the computer",
+  "text": "Bill Atkinson’s MacPaint arrived with the first Macintosh in January 1984.[^1] It was drawn with a mouse, and it had a lasso, a paint bucket, undo, and a close-up mode for editing single pixels.[^2]",
+  "sources": [
+   {
+    "url": "https://computerhistory.org/blog/macpaint-and-quickdraw-source-code/",
+    "title": "MacPaint and QuickDraw Source Code",
+    "by": "Leonard J. Shustek",
+    "site": "Computer History Museum",
+    "date": "2010-07-18",
+    "read": "2026-12-23"
+   },
+   {
+    "url": "https://www.folklore.org/MacPaint_Evolution.html",
+    "title": "MacPaint Evolution",
+    "by": "Andy Hertzfeld",
+    "site": "Folklore.org",
+    "date": "",
+    "read": "2026-12-23"
+   }
+  ],
+  "mark": true,
+  "tools": [
+   "macpaint"
+  ],
+  "show": "macpaint"
+ },
+ {
+  "year": 1985,
+  "title": "Deluxe Paint brings color home",
+  "text": "Electronic Arts turned its in-house tool for game art into Deluxe Paint, released for the Amiga in November 1985.[^1] It became the Amiga’s standard graphics editor,[^1] and artists used it on games including The Secret of Monkey Island and Doom.[^2]",
+  "sources": [
+   {
+    "url": "https://computerhistory.org/press-releases/dpaint-release/",
+    "title": "Computer History Museum Makes Electronic Arts DeluxePaint Source Code Available to the Public",
+    "by": "Computer History Museum",
+    "site": "Computer History Museum",
+    "date": "2015-07-22",
+    "read": "2026-12-23"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Deluxe_Paint",
+    "title": "Deluxe Paint",
+    "by": "Wikipedia contributors",
+    "site": "Wikipedia",
+    "date": "",
+    "read": "2026-12-23"
+   }
+  ],
+  "tools": [
+   "deluxepaint"
+  ],
+  "show": "deluxepaint"
+ },
+ {
+  "year": 1987,
+  "title": "Wacom’s cordless pen senses pressure",
+  "text": "Wacom’s SD Series added pressure sensitivity to its cordless pen tablets. Wacom calls it the ancestor of all its modern tablets and pen displays.[^1] Disney later used Wacom tablets in making Beauty and the Beast.[^2]",
+  "sources": [
+   {
+    "url": "https://community.wacom.com/en-us/wacom-celebrates-its-40th-anniversary/",
+    "title": "Wacom celebrates its 40th anniversary",
+    "by": "Wacom",
+    "site": "Wacom Community Blog",
+    "date": "2023-07-12",
+    "read": "2026-12-23"
+   },
+   {
+    "url": "https://tedium.co/2017/09/21/wacom-tablet-history/",
+    "title": "An Early Touchpoint",
+    "by": "Ernie Smith",
+    "site": "Tedium",
+    "date": "2017-09-21",
+    "read": "2026-12-23"
+   }
+  ],
+  "pic": {
+   "file": "screens/ev-wacom-intuos4.webp",
+   "w": 1100,
+   "h": 733,
+   "alt": "A black Wacom Intuos4 tablet with its pen lying on the drawing area.",
+   "cap": "A later Wacom tablet, the Intuos4",
+   "by": "Joe Ravi",
+   "license": "CC BY-SA 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Wacom_Intuos4_Pen_Tablet.jpg",
+   "site": "Wikimedia Commons",
+   "read": "2026-12-23"
+  }
+ },
+ {
+  "year": 1990,
+  "title": "Photoshop comes to the desktop",
+  "text": "Adobe began shipping Photoshop 1.0, written by the brothers Thomas and John Knoll, early in 1990.[^1] Creative Bloq credits it with opening professional-level image processing to the public.[^2]",
+  "sources": [
+   {
+    "url": "https://computerhistory.org/blog/adobe-photoshop-source-code/",
+    "title": "Adobe Photoshop Source Code",
+    "by": "Leonard J. Shustek",
+    "site": "Computer History Museum",
+    "date": "2013-02-13",
+    "read": "2026-12-23"
+   },
+   {
+    "url": "https://www.creativebloq.com/adobe/history-photoshop-12052724",
+    "title": "The history of Photoshop",
+    "by": "Tanya Combrinck",
+    "site": "Creative Bloq",
+    "date": "2025-02-18",
+    "read": "2026-12-23"
+   }
+  ],
+  "mark": true,
+  "tools": [
+   "photoshop"
+  ],
+  "show": "photoshop"
+ },
+ {
+  "year": 1991,
+  "title": "Painter imitates real art materials",
+  "text": "Fractal Design shipped Painter in August 1991, with pencils, felt pens, chalk, and a set of paper textures. Mark Zimmer began writing it after finding no program whose drawings looked close to traditional ones.[^1]",
+  "sources": [
+   {
+    "url": "https://www.paintboxtv.com/wp-content/uploads/2012/11/2011-05-The_Origins_of_Painter_by_Mark_Zimmer.pdf",
+    "title": "The Origins of Painter",
+    "by": "Mark Zimmer",
+    "site": "PaintboxTV",
+    "date": "2011-05",
+    "read": "2026-12-23"
+   }
+  ],
+  "tools": [
+   "painter"
+  ],
+  "show": "painter"
+ },
+ {
+  "year": 1994,
+  "title": "Layers arrive in Photoshop",
+  "text": "Photoshop 3.0 let artists separate parts of a picture and change each one independently.[^1] Creative Bloq says layers are generally considered the most important addition to Photoshop, though a rival program, Live Picture, was being developed with them too.[^2]",
+  "sources": [
+   {
+    "url": "https://blog.adobe.com/en/publish/2025/02/19/celebrating-35-years-of-creativity-community-innovation-with-adobe-photoshop",
+    "title": "Celebrating 35 years of creativity, community, and innovation with Adobe Photoshop",
+    "by": "Adobe",
+    "site": "Adobe Blog",
+    "date": "2025-02-19",
+    "read": "2026-12-23"
+   },
+   {
+    "url": "https://www.creativebloq.com/adobe/history-photoshop-12052724",
+    "title": "The history of Photoshop",
+    "by": "Tanya Combrinck",
+    "site": "Creative Bloq",
+    "date": "2025-02-18",
+    "read": "2026-12-23"
+   }
+  ],
+  "tools": [
+   "photoshop"
+  ],
+  "pic": {
+   "tool": "photoshop",
+   "file": "screens/photoshop-3_0-1994.webp",
+   "w": 640,
+   "h": 480,
+   "alt": "Adobe Photoshop 3 on Windows with a color test picture of a woman in a fruit hat, a small still life, and the new Layers palette beside the brushes and color picker.",
+   "cap": "Photoshop 3.0, 1994"
+  }
+ },
+ {
+  "year": 1996,
+  "title": "GIMP arrives as free software",
+  "text": "In February 1996 Peter Mattis announced GIMP 0.54, made with Spencer Kimball, after a beta in November 1995.[^1] It had brushes, an airbrush, and plug-ins,[^1] and its GPL license[^2] let anyone share and change it.[^3]",
+  "sources": [
+   {
+    "url": "https://www.gimp.org/about/prehistory.html",
+    "title": "How It All Started…",
+    "by": "The GIMP team",
+    "site": "GIMP",
+    "date": "",
+    "read": "2026-12-23"
+   },
+   {
+    "url": "https://www.gimp.org/about/ancient_history.html",
+    "title": "A Brief (and Ancient) History of GIMP",
+    "by": "Seth Burgess",
+    "site": "GIMP",
+    "date": "1998",
+    "read": "2026-12-23"
+   },
+   {
+    "url": "https://www.gnu.org/licenses/old-licenses/gpl-2.0.html",
+    "title": "GNU General Public License, version 2",
+    "by": "Free Software Foundation",
+    "site": "GNU",
+    "date": "1991-06",
+    "read": "2026-12-23"
+   }
+  ],
+  "tools": [
+   "gimp",
+   "krita",
+   "mypaint"
+  ],
+  "show": "gimp"
+ },
+ {
+  "year": 1997,
+  "title": "Film backdrops move from oils to pixels",
+  "text": "Painted film backdrops began shifting to digital with 1985’s Young Sherlock Holmes.[^1] Gizmodo calls a ship in Titanic (1997) the last major oil example.[^2][^3] Illustrator Craig Mullins had gone all digital for commercial work in 1994.[^4]",
+  "sources": [
+   {
+    "url": "https://vfxvoice.com/new-tools-keep-expanding-the-canvas-for-todays-matte-painters/",
+    "title": "New Tools Keep Expanding the Canvas for Today's Matte Painters",
+    "by": "Chris McGowan",
+    "site": "VFX Voice",
+    "date": "2025-10-01",
+    "read": "2026-12-23"
+   },
+   {
+    "url": "https://gizmodo.com/the-amazing-matte-paintings-from-star-wars-and-their-cr-1680372651",
+    "title": "How the Original Star Wars Trilogy Fooled Everyone With Matte Paintings",
+    "by": "Jesus Diaz",
+    "site": "Gizmodo",
+    "date": "2015-01-19",
+    "read": "2026-12-23"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Titanic_(1997_film)",
+    "title": "Titanic (1997 film)",
+    "by": "Wikipedia contributors",
+    "site": "Wikipedia",
+    "date": "",
+    "read": "2026-12-23"
+   },
+   {
+    "url": "https://marathon.bungie.org/story/CM_history.html",
+    "title": "The Marathon Art of Craig Mullins",
+    "by": "",
+    "site": "marathon.bungie.org",
+    "date": "",
+    "read": "2026-12-23"
+   }
+  ],
+  "tools": [
+   "photoshop"
+  ],
+  "pic": {
+   "file": "screens/ev-warehouse.webp",
+   "w": 389,
+   "h": 256,
+   "alt": "A vast warehouse of wooden crates stretching into the distance, painted for a film.",
+   "cap": "Raiders of the Lost Ark’s warehouse, painted on glass, 1981",
+   "by": "Michael Pangrazio, Industrial Light & Magic",
+   "license": "Fair use",
+   "url": "https://en.wikipedia.org/wiki/File:Government_Warehouse.jpg",
+   "site": "Wikipedia",
+   "read": "2026-12-23"
+  }
+ },
+ {
+  "year": 1999,
+  "title": "Draw and post on one page",
+  "text": "On December 2, 1999, poo released OekakiBBS, a Java drawing applet paired with a message board. The history site 10eastern calls it the earliest known oekaki board.[^1] By November 2001, English-language Oekaki Central had boards for beginners, realism, and contests.[^2]",
+  "sources": [
+   {
+    "url": "https://10eastern.com/oekaki-history",
+    "title": "Oekaki History",
+    "by": "",
+    "site": "10eastern",
+    "date": "",
+    "read": "2026-12-23"
+   },
+   {
+    "url": "https://web.archive.org/web/20011110113740/http://www.oekakicentral.com/",
+    "title": "Oekaki Central",
+    "by": "Oekaki Central",
+    "site": "oekakicentral.com",
+    "date": "2001-11-10",
+    "read": "2026-12-23"
+   }
+  ],
+  "mark": true,
+  "tools": [
+   "oekakibbs",
+   "paintbbs",
+   "shipainter",
+   "picturebbs",
+   "wacintaki",
+   "lascaux-sketch"
+  ],
+  "show": "oekakibbs"
+ },
+ {
+  "year": 2000,
+  "title": "deviantART opens",
+  "text": "deviantART launched on August 7, 2000, as an art community run on a music network’s platform.[^1] By January 2011 it had more than 14 million members and about 155,000 submissions a day.[^2]",
+  "sources": [
+   {
+    "url": "https://www.deviantart.com/spyed/journal/The-real-story-behind-devART-243626493",
+    "title": "The real story behind devART",
+    "by": "Angelo Sotira (spyed)",
+    "site": "DeviantArt",
+    "date": "2003-04-10",
+    "read": "2026-12-23"
+   },
+   {
+    "url": "https://www.entrepreneur.com/leadership/innovator-deviantarts-angelo-sotira/217859",
+    "title": "Innovator: DeviantART's Angelo Sotira",
+    "by": "Jennifer Wang",
+    "site": "Entrepreneur",
+    "date": "2011-01-25",
+    "read": "2026-12-23"
+   }
+  ],
+  "tools": [
+   "deviantart",
+   "deviantart-muro"
+  ],
+  "show": "deviantart"
+ },
+ {
+  "year": 2000,
+  "title": "Painting together on one canvas",
+  "text": "By September 2000 openCanvas, a free Windows paint program, let connected artists chat while painting on one canvas, and it could replay how a picture was made.[^1] Takamin, a Japanese drawing chat, dates its own opening to February 1996.[^2]",
+  "sources": [
+   {
+    "url": "https://forest.watch.impress.co.jp/article/2000/09/07/opencanvas.html",
+    "title": "ホワイトボード共有機能を備えたペイントソフト「openCanvas」v1.1 b22",
+    "by": "日沼 諭史 (Satoshi Hinuma)",
+    "site": "窓の杜 (Windows Forest)",
+    "date": "2000-09-07",
+    "read": "2026-12-23",
+    "titleEn": "openCanvas v1.1 b22, a paint program with a shared whiteboard"
+   },
+   {
+    "url": "https://legacy.takamin.com/service.html",
+    "title": "ご挨拶 (サービスの運営について)",
+    "by": "鈴木 貴路 (Takamichi Suzuki), illustream, Ltd.",
+    "site": "タカミンお絵描きチャット",
+    "date": "",
+    "read": "2026-12-23",
+    "titleEn": "Greetings (about running the service)",
+    "siteEn": "Takamin drawing chat"
+   }
+  ],
+  "tools": [
+   "opencanvas",
+   "takamin-oekaki-chat",
+   "paintchat",
+   "drawpile",
+   "aggie",
+   "magma"
+  ],
+  "show": "opencanvas"
+ },
+ {
+  "year": 2001,
+  "title": "Drawing directly on the screen",
+  "text": "Wacom announced the Cintiq, a 15-inch display drawn on with a pressure-sensitive pen, on September 17, 2001.[^1] Priced at $1,899,[^2] it was a consumer version of pen displays that in Japan had gone mainly to users such as hospitals and pizza delivery firms.[^1]",
+  "sources": [
+   {
+    "url": "https://www.itmedia.co.jp/news/0109/17/wacom.html",
+    "title": "タブレット機能付15インチTFT液晶ディスプレイ，ワコムが発売",
+    "by": "西坂真人",
+    "site": "ITmedia",
+    "date": "2001-09-17",
+    "read": "2026-12-23",
+    "titleEn": "Wacom releases a 15-inch TFT LCD with a built-in tablet"
+   },
+   {
+    "url": "https://cgpress.org/archives/hardware_news_wacom_introduces_the_cintiq_interactive_pen_display_and_intuos2_tablets.html",
+    "title": "Hardware News- Wacom introduces the Cintiq Interactive Pen Display and Intuos2 tablets",
+    "by": "Elvis Deane",
+    "site": "CG Press",
+    "date": "2001-09-26",
+    "read": "2026-12-23"
+   }
+  ],
+  "pic": {
+   "file": "screens/ev-cintiq.webp",
+   "w": 1100,
+   "h": 734,
+   "alt": "A hand draws a character with a pen directly on the screen of a Wacom Cintiq.",
+   "cap": "Drawing on a Cintiq, 2017",
+   "by": "an unknown photographer",
+   "license": "CC0",
+   "url": "https://commons.wikimedia.org/wiki/File:Wacom_Cintiq_(Pxhere-1393443).jpg",
+   "site": "Wikimedia Commons",
+   "read": "2026-12-23"
+  }
+ },
+ {
+  "year": 2007,
+  "title": "pixiv opens for illustrators",
+  "text": "pixiv opened in September 2007, built by an illustrator who wanted a Flickr for illustrations.[^1] Within about two years it had more than a million members and more than five million pictures.[^2]",
+  "sources": [
+   {
+    "url": "https://www.itmedia.co.jp/news/article/0812/25/1081225052/",
+    "title": "「変化が激しすぎるかも」――急成長「pixiv」の1年を追う",
+    "by": "宮本真希",
+    "site": "ITmedia NEWS",
+    "date": "2008-12-25",
+    "read": "2026-12-23",
+    "titleEn": "“Maybe it's changing too fast”: a year of fast-growing pixiv",
+    "byEn": "Maki Miyamoto"
+   },
+   {
+    "url": "https://internet.watch.impress.co.jp/docs/column/president/299440.html",
+    "title": "自社プロダクトを作り、成長したい ～ピクシブ代表取締役社長 片桐孝憲氏（前編）",
+    "by": "高橋 暁子",
+    "site": "INTERNET Watch",
+    "date": "2009-07-06",
+    "read": "2026-12-23",
+    "titleEn": "Growing by making our own products: Takanori Katagiri, president of pixiv, part 1",
+    "byEn": "Akiko Takahashi"
+   }
+  ],
+  "tools": [
+   "pixiv",
+   "pixiv-sketch",
+   "drawr"
+  ],
+  "show": "pixiv"
+ },
+ {
+  "year": 2009,
+  "title": "A phone painting makes a magazine cover",
+  "text": "Jorge Colombo made the June 1, 2009, cover of The New Yorker entirely in the iPhone app Brushes, in about an hour on 42nd Street.[^1] Brushes then had its best sales day so far, 2,700 copies at $4.99.[^2]",
+  "sources": [
+   {
+    "url": "https://www.engadget.com/2009-05-25-iphone-generated-artwork-featured-on-cover-of-the-new-yorker.html",
+    "title": "iPhone-generated artwork featured on cover of The New Yorker",
+    "by": "Joseph L. Flatley",
+    "site": "Engadget",
+    "date": "2009-05-25",
+    "read": "2026-12-23"
+   },
+   {
+    "url": "https://archive.nytimes.com/bits.blogs.nytimes.com/2009/05/27/new-yorker-iphone-cover-boosts-sales-for-brushes-app/",
+    "title": "New Yorker iPhone Cover Lifts Sales for Brushes App",
+    "by": "Jenna Wortham",
+    "site": "The New York Times",
+    "date": "2009-05-27",
+    "read": "2026-12-23"
+   }
+  ],
+  "tools": [
+   "brushes"
+  ],
+  "show": "brushes"
+ },
+ {
+  "year": 2010,
+  "title": "The iPad becomes a canvas",
+  "text": "Apple announced the iPad in January 2010, with a 9.7-inch touch screen and prices from $499.[^1] By that November, David Hockney was showing finger-drawn pictures on more than a dozen iPads at a Paris exhibition.[^2]",
+  "sources": [
+   {
+    "url": "https://www.apple.com/newsroom/2010/01/27Apple-Launches-iPad/",
+    "title": "Apple Launches iPad",
+    "by": "Apple",
+    "site": "Apple Newsroom",
+    "date": "2010-01-27",
+    "read": "2026-12-23"
+   },
+   {
+    "url": "https://www.bbc.com/news/technology-11666162",
+    "title": "David Hockney’s instant iPad art",
+    "by": "Colin Grant",
+    "site": "BBC News",
+    "date": "2010-11-02",
+    "read": "2026-12-23"
+   }
+  ],
+  "mark": true,
+  "tools": [
+   "brushes",
+   "procreate"
+  ],
+  "pic": {
+   "file": "screens/ev-ipad-2010.webp",
+   "w": 1100,
+   "h": 1346,
+   "alt": "The front of a first-generation iPad with its screen off.",
+   "cap": "The first iPad",
+   "by": "Evan-Amos",
+   "license": "Public domain",
+   "url": "https://commons.wikimedia.org/wiki/File:IPad-WiFi-1stGen.jpg",
+   "site": "Wikimedia Commons",
+   "read": "2026-12-23"
+  }
+ },
+ {
+  "year": 2010,
+  "title": "A paint program built on web standards",
+  "text": "On August 7, 2010, deviantART launched muro, a drawing tool built on the browser’s own canvas instead of Flash.[^1] It was free to members, with layers, multiple brushes, and pressure through Wacom’s plug-in.[^2]",
+  "sources": [
+   {
+    "url": "https://web.dev/html5-in-deviantart-muro",
+    "title": "Case Study - HTML5 in deviantART muro",
+    "by": "Mike Dewey",
+    "site": "web.dev",
+    "date": "2010-09-28",
+    "read": "2026-12-23"
+   },
+   {
+    "url": "https://prnewswire.com/news-releases/deviantart-announces-groundbreaking-html5-drawing-tool----deviantart-muro-100298909.html",
+    "title": "deviantART Announces Groundbreaking HTML5 Drawing Tool -- deviantART Muro",
+    "by": "deviantART",
+    "site": "PR Newswire",
+    "date": "2010-08-09",
+    "read": "2026-12-23"
+   }
+  ],
+  "tools": [
+   "deviantart-muro",
+   "harmony",
+   "sketchport"
+  ],
+  "show": "deviantart-muro"
+ },
+ {
+  "year": 2013,
+  "title": "Photoshop goes subscription-only",
+  "text": "In May 2013 Adobe said CS6 would be the last Creative Suite, with new versions of Photoshop offered only by subscription.[^1][^2] Almost 14,000 people signed a petition against the change in about 10 days.[^1][^2]",
+  "sources": [
+   {
+    "url": "https://www.computerworld.com/article/1410670/backlash-begins-against-adobe-s-subscription-only-plan.html",
+    "title": "Backlash begins against Adobe's subscription-only plan",
+    "by": "Gregg Keizer",
+    "site": "Computerworld",
+    "date": "2013-05-10",
+    "read": "2026-12-23"
+   },
+   {
+    "url": "https://www.cgchannel.com/2013/05/14000-petition-adobe-to-reinstate-the-creative-suites/",
+    "title": "14,000 petition Adobe to revive the Creative Suites",
+    "by": "Jim Thacker",
+    "site": "CG Channel",
+    "date": "2013-05-16",
+    "read": "2026-12-23"
+   }
+  ],
+  "tools": [
+   "photoshop",
+   "illustrator",
+   "fresco"
+  ],
+  "pic": {
+   "tool": "illustrator",
+   "file": "screens/illustrator-cc-2013.webp",
+   "w": 462,
+   "h": 346,
+   "alt": "Adobe Illustrator CC in its dark interface, with curling strokes of denim, red stitching, and coiled metal made with picture brushes on an orange background.",
+   "cap": "Illustrator CC, 2013, sold the same way"
+  }
+ },
+ {
+  "year": 2015,
+  "title": "Apple makes a pencil for the iPad",
+  "text": "Apple introduced the iPad Pro and, sold separately, the Apple Pencil, which senses pressure and tilt, on September 9, 2015.[^1] Procreate 3 followed by early November, with all 128 of its brushes designed to use both.[^2]",
+  "sources": [
+   {
+    "url": "https://www.apple.com/newsroom/2015/09/09Apple-Introduces-iPad-Pro-Featuring-Epic-12-9-inch-Retina-Display/",
+    "title": "Apple Introduces iPad Pro Featuring Epic 12.9-inch Retina Display",
+    "by": "Apple",
+    "site": "Apple Newsroom",
+    "date": "2015-09-09",
+    "read": "2026-12-23"
+   },
+   {
+    "url": "https://architosh.com/2015/11/procreate-3-now-available-with-ipad-pro-and-apple-pencil-support/",
+    "title": "Procreate 3 now available with iPad Pro and Apple Pencil support",
+    "by": "Ildiko Robledo",
+    "site": "Architosh",
+    "date": "2015-11-03",
+    "read": "2026-12-23"
+   }
+  ],
+  "mark": true,
+  "tools": [
+   "procreate"
+  ],
+  "show": "procreate"
+ },
+ {
+  "year": 2020,
+  "title": "The plug-in era ends",
+  "text": "Chrome set September 2015 for removing the plug-in system that Java used,[^1] and Adobe ended Flash support on December 31, 2020.[^2] PaintBBS NEO, an HTML5 remake of a Java drawing applet, was added to a Futaba oekaki board in January 2017.[^3]",
+  "sources": [
+   {
+    "url": "https://blog.chromium.org/2014/11/the-final-countdown-for-npapi.html",
+    "title": "The Final Countdown for NPAPI",
+    "by": "Justin Schuh",
+    "site": "Chromium Blog",
+    "date": "2014-11-24",
+    "read": "2026-12-23"
+   },
+   {
+    "url": "https://www.adobe.com/products/flashplayer/end-of-life.html",
+    "title": "Adobe Flash Player End of Life",
+    "by": "Adobe",
+    "site": "Adobe",
+    "date": "",
+    "read": "2026-12-23"
+   },
+   {
+    "url": "https://github.com/funige/neo",
+    "title": "PaintBBS NEO",
+    "by": "funige",
+    "site": "GitHub",
+    "date": "",
+    "read": "2026-12-23"
+   }
+  ],
+  "tools": [
+   "flash",
+   "paintbbs",
+   "paintbbs-neo",
+   "chickenpaint",
+   "oekakibbs"
+  ],
+  "show": "flash"
+ },
+ {
+  "year": 2022,
+  "title": "An open image generator goes public",
+  "text": "On August 22, 2022, Stability AI released Stable Diffusion,[^1] a text-to-image model people could run on their own computers with a powerful enough graphics card.[^2] Programmer Simon Willison noted it was trained on images scraped from the web without their makers’ consent.[^2]",
+  "sources": [
+   {
+    "url": "https://stability.ai/news-updates/stable-diffusion-public-release",
+    "title": "Stable Diffusion Public Release",
+    "by": "Joshua Lopez",
+    "site": "Stability AI",
+    "date": "2022-08-22",
+    "read": "2026-12-23"
+   },
+   {
+    "url": "https://simonwillison.net/2022/Aug/29/stable-diffusion/",
+    "title": "Stable Diffusion is a really big deal",
+    "by": "Simon Willison",
+    "site": "Simon Willison's Weblog",
+    "date": "2022-08-29",
+    "read": "2026-12-23"
+   }
+  ],
+  "mark": true,
+  "tools": [
+   "clipstudio",
+   "photoshop"
+  ],
+  "pic": {
+   "file": "screens/ev-sd-shrine.webp",
+   "w": 1100,
+   "h": 550,
+   "alt": "A generated picture of a Shinto shrine gate and mossy roofs in a green forest.",
+   "cap": "Made with Stable Diffusion, September 2022",
+   "by": "Benlisquare",
+   "license": "Public domain",
+   "url": "https://commons.wikimedia.org/wiki/File:Algorithmically-generated_landscape_artwork_of_forest_with_Shinto_shrine.png",
+   "site": "Wikimedia Commons",
+   "read": "2026-12-23"
+  }
+ },
+ {
+  "year": 2022,
+  "title": "Artists push back on generated images",
+  "text": "On December 2, 2022, Clip Studio Paint’s maker dropped a planned image generator three days after announcing it, citing user feedback.[^1] That month artists filled ArtStation with protest images; the site said its rules did not prohibit AI.[^2]",
+  "sources": [
+   {
+    "url": "https://www.clipstudio.net/en/news/202212/02_01/",
+    "title": "Clip Studio Paint will no longer implement an image generator function",
+    "by": "CELSYS",
+    "site": "Clip Studio Paint",
+    "date": "2022-12-02",
+    "read": "2026-12-23"
+   },
+   {
+    "url": "https://www.vice.com/en/article/artists-are-revolt-against-ai-art-on-artstation/",
+    "title": "Artists Are Revolting Against AI Art on ArtStation",
+    "by": "Chloe Xiang",
+    "site": "Vice",
+    "date": "2022-12-14",
+    "read": "2026-12-23"
+   }
+  ],
+  "tools": [
+   "clipstudio"
+  ],
+  "show": "clipstudio"
+ },
+ {
+  "year": 2023,
+  "title": "Painting apps split over generated images",
+  "text": "In May 2023 Adobe put its Firefly image generator into the Photoshop beta, saying it was trained on Adobe Stock, openly licensed, and public domain images.[^1] In August 2024 Procreate went the other way, vowing never to add generative AI.[^2]",
+  "sources": [
+   {
+    "url": "https://blog.adobe.com/en/publish/2023/05/23/photoshop-new-features-ai-contextual-presets",
+    "title": "Adobe supercharges Photoshop with Firefly Generative AI",
+    "by": "Pam Clark",
+    "site": "Adobe Blog",
+    "date": "2023-05-23",
+    "read": "2026-12-23"
+   },
+   {
+    "url": "https://techcrunch.com/2024/08/19/procreate-takes-a-stand-against-generative-ai-vows-to-never-incorporate-the-tech-into-its-products/",
+    "title": "Procreate takes a stand against generative AI, vows to never incorporate the tech into its products",
+    "by": "Aisha Malik",
+    "site": "TechCrunch",
+    "date": "2024-08-19",
+    "read": "2026-12-23"
+   }
+  ],
+  "tools": [
+   "photoshop",
+   "procreate",
+   "fresco",
+   "illustrator"
+  ],
+  "pic": {
+   "file": "screens/ev-procreate-ai.webp",
+   "w": 1100,
+   "h": 733,
+   "alt": "Procreate’s web page, with the words “AI is not our future” beside a portrait drawn on an iPad.",
+   "cap": "Procreate’s page on AI, 2026",
+   "by": "Savage Interactive",
+   "url": "https://procreate.com/ai",
+   "site": "procreate.com",
+   "how": "page",
+   "read": "2026-12-23"
+  }
+ },
+ {
+  "year": 2022,
+  "title": "AI code helpers reach programmers",
+  "text": "On June 21, 2022, GitHub made Copilot, which suggests code in the editor, generally available to individual developers.[^1] By October 2023 the Cursor editor could write code from a prompt.[^2] In January 2024 Ben Gillbanks, who had built paint tools before, said Brush Ninja’s drawing app might not have been made without AI.[^3]",
+  "sources": [
+   {
+    "date": "2022-06-21",
+    "by": "Thomas Dohmke",
+    "url": "https://github.blog/2022-06-21-github-copilot-is-generally-available-to-all-developers/",
+    "title": "GitHub Copilot is generally available to all developers",
+    "site": "The GitHub Blog",
+    "read": "2026-12-23"
+   },
+   {
+    "date": "2023-10-11",
+    "by": "Kyle Wiggers",
+    "url": "https://techcrunch.com/2023/10/11/anysphere-raises-8m-from-openai-to-build-an-ai-powered-ide/",
+    "title": "Anysphere raises $8M from OpenAI to build an AI-powered IDE",
+    "site": "TechCrunch",
+    "read": "2026-12-23"
+   },
+   {
+    "date": "2024-01-05",
+    "by": "Ben Gillbanks",
+    "url": "https://www.binarymoon.co.uk/writing/creating-with-clicks-the-story-behind-my-free-web-drawing-app/",
+    "title": "Creating with Clicks: The Story Behind My Free Web Drawing App!",
+    "site": "Binary Moon",
+    "read": "2026-12-23"
+   }
+  ],
+  "tools": [],
+  "pic": {
+   "file": "screens/ev-copilot.webp",
+   "w": 1100,
+   "h": 733,
+   "alt": "GitHub’s blog post, “GitHub Copilot is generally available to all developers.”",
+   "cap": "GitHub’s announcement, June 2022",
+   "by": "GitHub",
+   "url": "https://github.blog/2022-06-21-github-copilot-is-generally-available-to-all-developers/",
+   "site": "github.blog",
+   "how": "page",
+   "read": "2026-12-23"
+  }
+ },
+ {
+  "year": 2025,
+  "title": "Claude Code and other coding agents arrive",
+  "text": "In 2025 three companies released coding agents that run in a terminal: Anthropic’s Claude Code (preview in February,[^1] general release in May[^2]), OpenAI’s Codex CLI (April),[^3] and Google’s Gemini CLI (June).[^4]",
+  "sources": [
+   {
+    "date": "2025-02-24",
+    "by": "Anthropic",
+    "url": "https://www.anthropic.com/news/claude-3-7-sonnet",
+    "title": "Claude 3.7 Sonnet and Claude Code",
+    "site": "Anthropic",
+    "read": "2026-12-23"
+   },
+   {
+    "date": "2025-05-22",
+    "by": "Anthropic",
+    "url": "https://www.anthropic.com/news/claude-4",
+    "title": "Introducing Claude 4",
+    "site": "Anthropic",
+    "read": "2026-12-23"
+   },
+   {
+    "date": "2025-04-16",
+    "by": "Kyle Wiggers",
+    "url": "https://techcrunch.com/2025/04/16/openai-debuts-codex-cli-an-open-source-coding-tool-for-terminals/",
+    "title": "OpenAI debuts Codex CLI, an open source coding tool for terminals",
+    "site": "TechCrunch",
+    "read": "2026-12-23"
+   },
+   {
+    "date": "2025-06-25",
+    "by": "Taylor Mullen and Ryan J. Salva",
+    "url": "https://blog.google/technology/developers/introducing-gemini-cli-open-source-ai-agent/",
+    "title": "Gemini CLI: your open-source AI agent",
+    "site": "Google",
+    "read": "2026-12-23"
+   }
+  ],
+  "tools": [
+   "claude-learns-to-paint"
+  ],
+  "pic": {
+   "file": "screens/ev-claude-code.webp",
+   "w": 1100,
+   "h": 733,
+   "alt": "The Claude Code web page, with its name in large letters and a download button.",
+   "cap": "Claude Code’s page, December 2026",
+   "by": "Anthropic",
+   "url": "https://claude.com/product/claude-code",
+   "site": "claude.com",
+   "how": "page",
+   "read": "2026-12-23"
+  }
+ },
+ {
+  "year": 2025,
+  "title": "“Vibe coding” gets a name",
+  "text": "On February 2, 2025, Andrej Karpathy named “vibe coding”: telling an AI what to build and forgetting the code exists.[^1] Collins made it word of the year,[^2] and Lovable let people without technical training make apps.[^3]",
+  "sources": [
+   {
+    "date": "2025-03-05",
+    "by": "Benj Edwards",
+    "url": "https://arstechnica.com/ai/2025/03/is-vibe-coding-with-ai-gnarly-or-reckless-maybe-some-of-both/",
+    "title": "Will the future of software development run on vibes?",
+    "site": "Ars Technica",
+    "read": "2026-12-23"
+   },
+   {
+    "date": "2025-11-06",
+    "by": "",
+    "url": "https://blog.collinsdictionary.com/language-lovers/collins-word-of-the-year-2025-ai-meets-authenticity-as-society-shifts/",
+    "title": "Collins’ Word of the Year 2025: AI meets authenticity as society shifts",
+    "site": "Collins Dictionary Language Blog",
+    "read": "2026-12-23"
+   },
+   {
+    "date": "2025-05-29",
+    "by": "Reed Albergotti",
+    "url": "https://www.semafor.com/article/05/29/2025/the-hottest-new-vibe-coding-startup-lovable-is-a-sitting-duck-for-hackers",
+    "title": "The hottest new vibe coding startup may be a sitting duck for hackers",
+    "site": "Semafor",
+    "read": "2026-12-23"
+   }
+  ],
+  "mark": true,
+  "tools": [],
+  "pic": {
+   "file": "screens/ev-karpathy.webp",
+   "w": 490,
+   "h": 412,
+   "alt": "Andrej Karpathy speaking on a stage.",
+   "cap": "Andrej Karpathy",
+   "by": "Gladwin Analytics",
+   "license": "CC BY 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Andrej_Karpathy,_OpenAI.png",
+   "site": "Wikimedia Commons",
+   "read": "2026-12-23"
+  }
+ },
+ {
+  "year": 2026,
+  "title": "People build paint programs with AI agents",
+  "text": "In 2026 a GitHub user asked Claude for a watercolor simulator; in four days it added ink, pencil, and gouache,[^1] built in Claude Code.[^2] Brady Starr, a trained painter, made impasto with “an AI engineering partner.”[^3] Brandon Thomas used Claude to imitate Photoshop; Gizmodo found it glitchy but much like the original.[^4]",
+  "sources": [
+   {
+    "date": "2026-10",
+    "by": "ShinMegamiBoson",
+    "url": "https://claude-learns-to-paint.pages.dev/",
+    "title": "Claude learns to paint",
+    "site": "claude-learns-to-paint.pages.dev",
+    "read": "2026-12-23"
+   },
+   {
+    "date": "2026-10",
+    "by": "ShinMegamiBoson",
+    "url": "https://github.com/ShinMegamiBoson/claude-learns-to-paint",
+    "title": "ShinMegamiBoson/claude-learns-to-paint",
+    "site": "GitHub",
+    "read": "2026-12-23"
+   },
+   {
+    "date": "2026",
+    "by": "Brady Starr",
+    "url": "https://bradyux.com/experiments/impasto/",
+    "title": "impasto: oil paint that behaves like the real thing",
+    "site": "Brady UX",
+    "read": "2026-12-23"
+   },
+   {
+    "date": "2026-10-07",
+    "by": "Mike Pearl",
+    "url": "https://gizmodo.com/someone-vibe-coded-a-free-knockoff-of-adobe-creative-suite-2000823322",
+    "title": "Someone Vibe Coded a Free Knockoff of Adobe Creative Suite",
+    "site": "Gizmodo",
+    "read": "2026-12-23"
+   }
+  ],
+  "tools": [
+   "claude-learns-to-paint",
+   "impasto"
+  ],
+  "show": "impasto"
+ },
+ {
+  "year": 2026,
+  "title": "Krita pauses AI-written code",
+  "text": "In April 2026 a Krita user said ChatGPT had written a workable mixer brush, “fully vibe-coded” and only partly understood.[^1] That month the maintainer paused AI coding for Krita until October, citing no consensus and a likely backlash.[^2] In December the pause was extended to October 2027.[^3]",
+  "sources": [
+   {
+    "date": "2026-04-02",
+    "by": "hulmanen, halla, and others",
+    "url": "https://krita-artists.org/t/policy-on-llm-code/178248",
+    "title": "Policy on LLM code?",
+    "site": "Krita Artists",
+    "read": "2026-12-23"
+   },
+   {
+    "date": "2026-04-19",
+    "by": "Halla Rempt",
+    "url": "https://mail.kde.org/pipermail/kimageshop/2026-April/017403.html",
+    "title": "Moratorium on the use of AI for coding",
+    "site": "kimageshop mailing list (KDE)",
+    "read": "2026-12-23"
+   },
+   {
+    "date": "2026-12-15",
+    "by": "Halla Rempt",
+    "url": "https://github.com/KDE/krita/commit/ae35dad8c2d6c9624e555f7ea232b5c9c0ee01fd",
+    "title": "Extend AI moratorium",
+    "site": "GitHub",
+    "read": "2026-12-23"
+   }
+  ],
+  "tools": [
+   "krita"
+  ],
+  "show": "krita"
+ },
+ {
+  "year": 1996,
+  "title": "A drawing chat goes online",
+  "text": "In February 1996 Takamin put a shared drawing chat on the web, years before the oekaki boards, and began renting out rooms in 1997.[^1]",
+  "sources": [
+   {
+    "url": "https://legacy.takamin.com/service.html",
+    "title": "ご挨拶 (サービスの運営について)",
+    "by": "鈴木 貴路 (Takamichi Suzuki), illustream, Ltd.",
+    "site": "タカミンお絵描きチャット",
+    "read": "2026-12-23",
+    "titleEn": "Greetings (about running the service)",
+    "siteEn": "Takamin drawing chat"
+   }
+  ],
+  "theme": "oekaki",
+  "pic": {
+   "tool": "takamin-oekaki-chat",
+   "file": "screens/takamin-oekaki-chat.webp",
+   "w": 1280,
+   "h": 960,
+   "alt": "Takamin drawing chat's Classic layout with colored lines on a shared canvas, tools at left, and a chat box below.",
+   "cap": "Takamin’s chat as rebuilt, 2026"
+  }
+ },
+ {
+  "year": 1999,
+  "title": "First known oekaki board",
+  "text": "On December 2, 1999, a developer known as poo released OekakiBBS 1.00, a Java drawing applet paired with a message board.[^1]",
+  "sources": [
+   {
+    "url": "https://10eastern.com/oekaki-history",
+    "title": "Oekaki History",
+    "site": "10eastern",
+    "read": "2026-12-23"
+   }
+  ],
+  "theme": "oekaki",
+  "pic": {
+   "tool": "oekakibbs",
+   "file": "shots/oekakibbs-desk-editor.webp",
+   "alt": "OekakiBBS open on 2draw.net with its floating tool and color palettes.",
+   "cap": "OekakiBBS, as restored on 2draw.net",
+   "w": 1280,
+   "h": 800
+  }
+ },
+ {
+  "year": 2000,
+  "title": "Shi-chan’s PaintBBS arrives",
+  "text": "PaintBBS, which shares its drawing engine with PaintChat, was officially released in November 2000.[^1]",
+  "sources": [
+   {
+    "url": "https://10eastern.com/oekaki-history",
+    "title": "Oekaki History",
+    "site": "10eastern",
+    "read": "2026-12-23"
+   }
+  ],
+  "theme": "oekaki",
+  "pic": {
+   "tool": "paintbbs",
+   "file": "shots/paintbbs-desk-archive.webp",
+   "w": 960,
+   "h": 522,
+   "alt": "PaintBBS 2.20 with a sketch on the canvas and its tool and color column.",
+   "cap": "PaintBBS 2.20"
+  }
+ },
+ {
+  "year": 2001,
+  "title": "Futaba Channel opens",
+  "text": "Futaba Channel, a Japanese imageboard that came to run several oekaki boards, was set up on August 30, 2001.[^1]",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Futaba_Channel",
+    "title": "Futaba Channel",
+    "by": "Wikipedia contributors",
+    "site": "Wikipedia",
+    "read": "2026-12-23"
+   }
+  ],
+  "theme": "oekaki",
+  "pic": {
+   "file": "screens/ev-futaba-2001.webp",
+   "w": 1100,
+   "h": 919,
+   "alt": "A pink page with Futaba Channel’s name in red over columns of links to its boards.",
+   "cap": "Futaba Channel’s early front page",
+   "by": "Futaba Channel",
+   "license": "Public domain",
+   "url": "https://commons.wikimedia.org/wiki/File:2chan_main_page.png",
+   "site": "Wikimedia Commons",
+   "read": "2026-12-23"
+  }
+ },
+ {
+  "year": 2001,
+  "title": "An English oekaki community",
+  "text": "By November 2001 Oekaki Central had boards for beginners, for realism, and for contests, and hosted boards for other groups.[^1]",
+  "sources": [
+   {
+    "url": "https://web.archive.org/web/20011110113740/http://www.oekakicentral.com/",
+    "read": "2026-12-23",
+    "site": "oekakicentral.com",
+    "title": "Oekaki Central",
+    "by": "Oekaki Central"
+   }
+  ],
+  "theme": "oekaki",
+  "pic": {
+   "file": "screens/ev-oekaki-central.webp",
+   "w": 700,
+   "h": 424,
+   "alt": "Oekaki Central’s list of boards: the Main Hall, the Training Grounds, and the Mirror Room.",
+   "cap": "Oekaki Central, November 2001",
+   "by": "Oekaki Central",
+   "url": "https://web.archive.org/web/20011110113740/http://www.oekakicentral.com/",
+   "site": "Internet Archive",
+   "how": "page",
+   "read": "2026-12-23"
+  }
+ },
+ {
+  "year": 2002,
+  "title": "Boards for rent",
+  "text": "OekakiBBS took the name OekakiBBS.com in February 2002 and began renting out oekaki boards that June.[^1]",
+  "sources": [
+   {
+    "url": "https://web.archive.org/web/20041205055226/http://www.oekakibbs.com/profile.html",
+    "read": "2026-12-23",
+    "site": "oekakibbs.com",
+    "title": "OekakiBBS.com profile",
+    "by": "poo"
+   }
+  ],
+  "theme": "oekaki",
+  "pic": {
+   "tool": "oekakibbs",
+   "file": "shots/oekakibbs-desk-replay.webp",
+   "alt": "OekakiBBS on 2draw.net, replaying how a drawing was made.",
+   "cap": "OekakiBBS replaying a drawing",
+   "w": 249,
+   "h": 227
+  }
+ },
+ {
+  "year": 2002,
+  "title": "English oekaki board software",
+  "text": "OekakiPoteto, an English-language PHP board platform hosting the Japanese applets,[^1] released version 5.1.0 on December 31, 2002.[^2] Marcello Bastéa-Forte collaborated on it with RanmaGuy, and lessons from building 2draw.net went into it.[^3]",
+  "sources": [
+   {
+    "url": "https://10eastern.com/oekaki-history",
+    "title": "Oekaki History",
+    "site": "10eastern",
+    "read": "2026-12-23"
+   },
+   {
+    "url": "https://web.archive.org/web/20030220193118/http://www.suteki.nu/",
+    "read": "2026-12-23",
+    "site": "suteki.nu",
+    "title": "Suteki.nu",
+    "by": "Suteki.nu, the home of OekakiPoteto"
+   },
+   {
+    "title": "Per the author of 2draw.net, Lascaux, and JTablet",
+    "by": "Marcello Bastéa-Forte"
+   }
+  ],
+  "theme": "oekaki",
+  "pic": {
+   "tool": "wacintaki",
+   "file": "screens/wacintaki.webp",
+   "w": 777,
+   "h": 523,
+   "alt": "A Wacintaki Poteto board showing a cartoon raccoon drawing with its artist, title, drawing time, and comment.",
+   "cap": "Wacintaki Poteto, its successor, 2006"
+  }
+ },
+ {
+  "year": 2003,
+  "title": "4chan adds an oekaki board",
+  "text": "4chan added an oekaki board in October 2003.[^1]",
+  "sources": [
+   {
+    "url": "https://github.com/bibanon/bibanon/wiki/4chan-History-Timeline",
+    "title": "4chan History Timeline",
+    "by": "Bibliotheca Anonoma",
+    "site": "GitHub",
+    "read": "2026-12-23"
+   }
+  ],
+  "theme": "oekaki",
+  "pic": {
+   "tool": "tegaki",
+   "file": "shots/tegaki-desk-editor.webp",
+   "w": 1280,
+   "h": 800,
+   "alt": "Tegaki with tools on the left and colors, size, and layers on the right.",
+   "cap": "Tegaki, a later drawing tool for imageboards"
+  }
+ },
+ {
+  "year": 2004,
+  "title": "Apple introduces canvas",
+  "text": "Apple introduced the canvas element in WebKit, which later let browsers draw without plug-ins.[^1]",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Canvas_element",
+    "title": "Canvas element",
+    "by": "Wikipedia contributors",
+    "site": "Wikipedia",
+    "read": "2026-12-23"
+   }
+  ],
+  "theme": "oekaki",
+  "pic": {
+   "file": "screens/ev-dashboard.webp",
+   "w": 400,
+   "h": 250,
+   "alt": "Apple’s Dashboard with weather, calculator, clock, stock, and note widgets.",
+   "cap": "Dashboard on a Mac, an early use of canvas",
+   "by": "Apple",
+   "license": "Fair use",
+   "url": "https://en.wikipedia.org/wiki/File:Dashboard_Widgets_OS_X_El_Capitan.png",
+   "site": "Wikipedia",
+   "read": "2026-12-23"
+  }
+ },
+ {
+  "year": 2015,
+  "title": "Pointer Events becomes a standard",
+  "text": "W3C published Pointer Events as a Recommendation on February 24, 2015, covering pen input including pressure.[^1]",
+  "sources": [
+   {
+    "url": "https://www.w3.org/TR/2015/REC-pointerevents-20150224/",
+    "title": "Pointer Events",
+    "by": "Jacob Rossi and Matt Brubeck, editors",
+    "site": "W3C",
+    "date": "2015-02-24",
+    "read": "2026-12-23"
+   }
+  ],
+  "theme": "oekaki",
+  "pic": {
+   "file": "screens/ev-pointer-events.webp",
+   "w": 1000,
+   "h": 620,
+   "alt": "The first page of the W3C Recommendation for Pointer Events, dated 24 February 2015.",
+   "cap": "The standard, February 2015",
+   "by": "W3C",
+   "url": "https://www.w3.org/TR/2015/REC-pointerevents-20150224/",
+   "site": "w3.org",
+   "how": "page",
+   "read": "2026-12-23"
+  }
+ },
+ {
+  "year": 2015,
+  "title": "Chrome drops the Java plug-in",
+  "text": "Chrome set September 2015 for permanently removing NPAPI, the plug-in system that Java applets relied on.[^1]",
+  "sources": [
+   {
+    "url": "https://blog.chromium.org/2014/11/the-final-countdown-for-npapi.html",
+    "title": "The Final Countdown for NPAPI",
+    "by": "Justin Schuh",
+    "site": "Chromium Blog",
+    "date": "2014-11-24",
+    "read": "2026-12-23"
+   }
+  ],
+  "theme": "oekaki",
+  "pic": {
+   "file": "screens/ev-npapi.webp",
+   "w": 1100,
+   "h": 733,
+   "alt": "The Chromium Blog post “The Final Countdown for NPAPI.”",
+   "cap": "Chrome’s announcement, November 2014",
+   "by": "Google",
+   "url": "https://blog.chromium.org/2014/11/the-final-countdown-for-npapi.html",
+   "site": "blog.chromium.org",
+   "how": "page",
+   "read": "2026-12-23"
+  }
+ },
+ {
+  "year": 2017,
+  "title": "Futaba adopts PaintBBS NEO",
+  "text": "In January 2017 Futaba added PaintBBS NEO, an HTML5 rewrite, to one of its boards.[^1]",
+  "sources": [
+   {
+    "url": "https://github.com/funige/neo",
+    "title": "PaintBBS NEO",
+    "by": "funige",
+    "site": "GitHub",
+    "read": "2026-12-23"
+   }
+  ],
+  "theme": "oekaki",
+  "pic": {
+   "tool": "paintbbs-neo",
+   "file": "screens/paintbbs-neo.webp",
+   "w": 1280,
+   "h": 900,
+   "alt": "PaintBBS NEO on a drawing board page with a simple house, tree, and sun, and its tool and color column at right.",
+   "cap": "PaintBBS NEO, 2026"
+  }
+ },
+ {
+  "year": 2017,
+  "title": "Java deprecates the Applet API",
+  "text": "Java 9 deprecated the Applet API as browser vendors removed support for Java plug-ins.[^1]",
+  "sources": [
+   {
+    "url": "https://openjdk.org/jeps/289",
+    "title": "JEP 289: Deprecate the Applet API",
+    "site": "OpenJDK",
+    "read": "2026-12-23"
+   }
+  ],
+  "theme": "oekaki",
+  "pic": {
+   "tool": "shipainter",
+   "file": "shots/shipainter-desk-archive.webp",
+   "w": 960,
+   "h": 522,
+   "alt": "Shi-Painter 1.114 with a 2006 drawing on the canvas and its tool and color column.",
+   "cap": "Shi-Painter, a Java applet"
+  }
+ },
+ {
+  "year": 2019,
+  "title": "pixiv closes drawr",
+  "text": "drawr, pixiv’s drawing-only social site, closed on December 2, 2019 after 11 years.[^1]",
+  "sources": [
+   {
+    "url": "https://www.pixivision.net/en/a/5217",
+    "title": "Curtains fall on drawr after 11 years. Looking back on this limited, yet beloved service",
+    "by": "Torako",
+    "site": "pixivision",
+    "date": "2019-11-22",
+    "read": "2026-12-23"
+   }
+  ],
+  "theme": "oekaki",
+  "pic": {
+   "tool": "drawr",
+   "file": "screens/drawr.webp",
+   "w": 600,
+   "h": 336,
+   "alt": "drawr's front page, showing its logo and a grid of new drawings by members.",
+   "cap": "drawr in 2019, shortly before it closed"
+  }
+ },
+ {
+  "year": 2020,
+  "title": "Flash Player reaches end of life",
+  "text": "Adobe stopped supporting Flash Player after December 31, 2020.[^1]",
+  "sources": [
+   {
+    "url": "https://www.adobe.com/products/flashplayer/end-of-life.html",
+    "title": "Adobe Flash Player End of Life",
+    "by": "Adobe",
+    "site": "Adobe",
+    "read": "2026-12-23"
+   }
+  ],
+  "theme": "oekaki",
+  "pic": {
+   "tool": "flash",
+   "file": "screens/flash-cs4-2008.webp",
+   "w": 800,
+   "h": 600,
+   "alt": "Adobe Flash CS4 on a Mac with a pink jointed arm posed by orange bones, a faded copy of its earlier position, and the timeline below.",
+   "cap": "Flash CS4, 2008"
+  }
+ },
+ {
+  "year": 2023,
+  "title": "WebGPU ships in Chrome",
+  "text": "Chrome 113 made WebGPU available by default.[^1]",
+  "sources": [
+   {
+    "url": "https://developer.chrome.com/blog/webgpu-release",
+    "title": "Chrome ships WebGPU",
+    "site": "Chrome for Developers",
+    "read": "2026-12-23"
+   }
+  ],
+  "theme": "oekaki",
+  "pic": {
+   "file": "screens/ev-webgpu.webp",
+   "w": 1100,
+   "h": 733,
+   "alt": "Chrome’s blog post “Chrome ships WebGPU.”",
+   "cap": "Chrome’s announcement, 2023",
+   "by": "Google",
+   "url": "https://developer.chrome.com/blog/webgpu-release",
+   "site": "developer.chrome.com",
+   "how": "page",
+   "read": "2026-12-23"
+  }
+ },
+ {
+  "year": 2002,
+  "title": "JTablet brings pen pressure to Java applets",
+  "text": "Marcello Bastéa-Forte built JTablet, an open-source plugin that gave Java applets the pressure readings of a drawing tablet. Its first beta came out on September 6, 2002.[^1,2]",
+  "sources": [
+   {
+    "title": "Lascaux Sketch",
+    "url": "https://lascaux.studio/history/sketch/",
+    "by": "Marcello Bastéa-Forte",
+    "site": "Lascaux Studio"
+   },
+   {
+    "title": "Lascaux history",
+    "url": "https://lascaux.studio/history/",
+    "by": "Marcello Bastéa-Forte",
+    "site": "Lascaux Studio"
+   }
+  ],
+  "theme": "oekaki",
+  "pic": {
+   "tool": "lascaux-sketch",
+   "file": "shots/lascaux-desk-archive.webp",
+   "w": 960,
+   "h": 522,
+   "alt": "Lascaux Sketch with a 2007 drawing on the canvas, its history and layers on the left, and its tools on the right.",
+   "cap": "Lascaux Sketch, which used JTablet"
+  }
+ },
+ {
+  "year": 2002,
+  "title": "2draw.net opens",
+  "text": "Marcello Bastéa-Forte opened 2draw.net to the public in the first week of April 2002, after nearly three weeks of work.[^1] By June it had separate boards for drawing with OekakiBBS, PaintBBS, and typed characters.[^2]",
+  "sources": [
+   {
+    "url": "https://2draw.net/view/99/",
+    "title": "Grand Opening",
+    "by": "marcello",
+    "site": "2draw.net",
+    "read": "2026-12-23"
+   },
+   {
+    "url": "https://web.archive.org/web/20020605135221/http://cellosoft.com/2draw/",
+    "title": "2draw - welcome! (June 5, 2002)",
+    "by": "2draw.net team",
+    "site": "cellosoft.com",
+    "read": "2026-12-23"
+   }
+  ],
+  "tools": [
+   "2draw"
+  ],
+  "theme": "oekaki",
+  "show": "2draw"
+ },
+ {
+  "year": 2018,
+  "title": "CheerpJ runs Java applets without Java",
+  "text": "CheerpJ, which converts Java programs to JavaScript, had its first stable release in March 2018.[^1] On May 21, 2020, 2draw.net began using it to run its drawing applets and replays, so people no longer had to install or enable Java.[^2]",
+  "sources": [
+   {
+    "url": "https://groups.google.com/g/cheerpj-developers/c/8zhAKJFmTSs",
+    "title": "CheerpJ 1.0 is now available",
+    "by": "Stefano De Rossi",
+    "site": "CheerpJ Developers",
+    "read": "2026-12-23"
+   },
+   {
+    "url": "https://2draw.net/view/128304/",
+    "title": "Draw without Java!",
+    "by": "marcello",
+    "site": "2draw.net",
+    "read": "2026-12-23"
+   }
+  ],
+  "tools": [
+   "2draw"
+  ],
+  "theme": "oekaki",
+  "pic": {
+   "tool": "2draw",
+   "file": "screens/ev-cheerpj-2020.webp",
+   "w": 900,
+   "h": 543,
+   "alt": "A 2draw.net news post titled Draw without Java!, by marcello on May 21, 2020, saying the drawing applets now run through CheerpJ.",
+   "cap": "The 2draw.net post about it, 2020"
+  }
+ }
+]

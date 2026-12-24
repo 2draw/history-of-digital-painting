@@ -1,0 +1,382 @@
+{
+ "id": "allaprima",
+ "name": "Alla Prima",
+ "maker": "Johann Schöne (named in the imprint)",
+ "kind": "web-app",
+ "status": "released",
+ "url": "https://alla-prima.art/",
+ "platforms": "Browser; works with Apple Pencil",
+ "price": "Free, no sign-up",
+ "tech": "Browser WebGL2",
+ "summary": "A free browser oil painting simulator: squeeze paint onto a palette, mix with brush or palette knife, and paint wet into wet.",
+ "strengths": "Palette and knife mixing with real impasto in a free, no-account page.",
+ "traction": "Unknown",
+ "sources": [
+  {
+   "url": "https://alla-prima.art/",
+   "title": "Alla Prima · Oil painting simulator in your browser",
+   "site": "Alla Prima",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://alla-prima.art/impressum",
+   "title": "Impressum",
+   "by": "Johann Schöne",
+   "site": "Alla Prima",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://alla-prima.art/oil-painting-online/",
+   "title": "Oil painting online: mix and paint with oils in your browser",
+   "site": "Alla Prima",
+   "read": "2026-12-23"
+  },
+  {
+   "read": "2026-12-23",
+   "url": "https://web.archive.org/web/20250114130938/https://alla-prima.art/",
+   "site": "alla-prima.art",
+   "title": "alla-prima.art"
+  }
+ ],
+ "lastChecked": "2026-12-23",
+ "features": {
+  "browser": {
+   "v": "yes",
+   "src": [
+    1,
+    3
+   ]
+  },
+  "ipad": {
+   "v": "partial",
+   "note": "Works with Apple Pencil",
+   "src": [
+    3
+   ]
+  },
+  "iphone": {
+   "v": "yes",
+   "note": "In the browser; the maker lists phones",
+   "src": [
+    3
+   ]
+  },
+  "android": {
+   "v": "yes",
+   "note": "In the browser; the maker lists phones",
+   "src": [
+    3
+   ]
+  },
+  "desktop": {
+   "v": "unknown"
+  },
+  "offline": {
+   "v": "unknown"
+  },
+  "gpu": {
+   "v": "yes",
+   "note": "WebGL2",
+   "src": [
+    3
+   ]
+  },
+  "free": {
+   "v": "yes",
+   "note": "No sign-up",
+   "src": [
+    1,
+    3
+   ]
+  },
+  "once": {
+   "v": "unknown"
+  },
+  "subscription": {
+   "v": "unknown"
+  },
+  "opensource": {
+   "v": "unknown"
+  },
+  "noaitraining": {
+   "v": "unknown"
+  },
+  "aifeatures": {
+   "v": "unknown"
+  },
+  "noaccount": {
+   "v": "yes",
+   "src": [
+    1
+   ]
+  },
+  "pigment": {
+   "v": "yes",
+   "src": [
+    1,
+    3
+   ]
+  },
+  "wetblend": {
+   "v": "yes",
+   "src": [
+    1,
+    3
+   ]
+  },
+  "watercolor": {
+   "v": "unknown"
+  },
+  "impasto": {
+   "v": "yes",
+   "src": [
+    1,
+    3
+   ]
+  },
+  "drying": {
+   "v": "yes",
+   "src": [
+    1,
+    3
+   ]
+  },
+  "ground": {
+   "v": "unknown"
+  },
+  "palette": {
+   "v": "yes",
+   "src": [
+    1,
+    3
+   ]
+  },
+  "knife": {
+   "v": "yes",
+   "src": [
+    1,
+    3
+   ]
+  },
+  "pressure": {
+   "v": "yes",
+   "note": "Apple Pencil or another stylus",
+   "src": [
+    3
+   ]
+  },
+  "tilt": {
+   "v": "yes",
+   "src": [
+    3
+   ]
+  },
+  "bristles": {
+   "v": "unknown"
+  },
+  "brusheditor": {
+   "v": "unknown"
+  },
+  "brushimport": {
+   "v": "unknown"
+  },
+  "smudge": {
+   "v": "partial",
+   "note": "Wet paint blends under the brush; no separate smudge tool",
+   "src": [
+    3
+   ]
+  },
+  "smoothing": {
+   "v": "unknown"
+  },
+  "layers": {
+   "v": "unknown"
+  },
+  "infinite": {
+   "v": "unknown"
+  },
+  "vector": {
+   "v": "unknown"
+  },
+  "guides": {
+   "v": "unknown"
+  },
+  "selection": {
+   "v": "unknown"
+  },
+  "animation": {
+   "v": "unknown"
+  },
+  "blendmodes": {
+   "v": "unknown"
+  },
+  "layermasks": {
+   "v": "unknown"
+  },
+  "symmetry": {
+   "v": "unknown"
+  },
+  "text": {
+   "v": "unknown"
+  },
+  "photos": {
+   "v": "unknown"
+  },
+  "filters": {
+   "v": "unknown"
+  },
+  "undo": {
+   "v": "unknown"
+  },
+  "timelapse": {
+   "v": "unknown"
+  },
+  "replay": {
+   "v": "unknown"
+  },
+  "deterministic": {
+   "v": "unknown"
+  },
+  "editablestrokes": {
+   "v": "unknown"
+  },
+  "psd": {
+   "v": "unknown"
+  },
+  "agentapi": {
+   "v": "unknown"
+  },
+  "plugins": {
+   "v": "unknown"
+  },
+  "cloudsync": {
+   "v": "no",
+   "note": "Paintings stay on device",
+   "src": [
+    3
+   ]
+  },
+  "multiplayer": {
+   "v": "unknown"
+  },
+  "gallery": {
+   "v": "yes",
+   "note": "Gallery linked",
+   "src": [
+    1,
+    2
+   ]
+  },
+  "chat": {
+   "v": "unknown"
+  },
+  "contests": {
+   "v": "unknown"
+  },
+  "game": {
+   "v": "unknown"
+  },
+  "boardpost": {
+   "v": "yes",
+   "note": "Visitors submit paintings to the site gallery",
+   "src": [
+    2
+   ]
+  },
+  "tones": {
+   "v": "unknown"
+  },
+  "masks": {
+   "v": "unknown"
+  }
+ },
+ "year": 2026,
+ "yearNote": "the imprint is dated November 2026, and in January 2025 the address held an empty site",
+ "era": "browser",
+ "oekaki": false,
+ "origin": "Germany",
+ "parents": [],
+ "story": "Alla Prima is a free browser oil painting simulator with a gallery of visitor paintings.[^1,2] Its imprint is dated November 2026,[^2] and in January 2025 the address still held an empty WordPress site.[^4]",
+ "cites": {
+  "maker": [
+   2
+  ],
+  "platforms": [
+   1,
+   3
+  ],
+  "price": [
+   1,
+   3
+  ],
+  "tech": [
+   3
+  ],
+  "strengths": [
+   1,
+   3
+  ],
+  "summary": [
+   1,
+   3
+  ],
+  "year": [
+   2,
+   4
+  ]
+ },
+ "icon": {
+  "file": "icons/allaprima.webp",
+  "url": "https://alla-prima.art/icon-512.png",
+  "title": "Icon",
+  "by": "Alla Prima",
+  "site": "alla-prima.art",
+  "read": "2026-12-23",
+  "note": "From alla-prima.art"
+ },
+ "lastRelease": {
+  "date": "2026-11-30",
+  "what": "site files last changed (server date; no release notes)",
+  "src": [
+   1
+  ]
+ },
+ "orgs": [
+  "Johann Schöne"
+ ],
+ "byKind": "people",
+ "shot": {
+  "file": "screens/allaprima.webp",
+  "w": 1280,
+  "h": 800,
+  "alt": "Alla Prima's easel with a thick oil house, tree, and sun, paint tubes on the left, and brushes below.",
+  "url": "https://alla-prima.art/",
+  "site": "alla-prima.art",
+  "how": "captured",
+  "version": "December 23, 2026",
+  "read": "2026-12-23"
+ },
+ "tags": {
+  "platforms": [
+   "Web"
+  ],
+  "cost": "free",
+  "open": "unknown",
+  "draw": true,
+  "ai": "unknown"
+ },
+ "try": [
+  {
+   "url": "https://alla-prima.art/",
+   "label": "Paint in the browser",
+   "kind": "browser",
+   "platform": "Browser",
+   "price": "free",
+   "checked": "2026-12-23"
+  }
+ ],
+ "approx": [
+  "year"
+ ]
+}

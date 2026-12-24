@@ -1,0 +1,277 @@
+{
+ "id": "ascii2draw",
+ "name": "ascii2draw",
+ "maker": "Marcello Bastéa-Forte",
+ "kind": "app",
+ "status": "abandoned",
+ "url": "https://2draw.net/",
+ "platforms": "Java applet",
+ "price": "Free",
+ "tech": "Java applet; saves ASCII text",
+ "summary": "A small experimental 2draw.net applet for drawing ASCII art, never released as a finished tool.",
+ "strengths": "Drew ASCII art on a character grid instead of pixels.",
+ "traction": "unknown",
+ "lastChecked": "2026-12-23",
+ "sources": [
+  {
+   "title": "Per the author of 2draw.net, Lascaux, and JTablet",
+   "by": "Marcello Bastéa-Forte"
+  },
+  {
+   "url": "https://2draw.net/about/",
+   "title": "About 2draw.net",
+   "by": "2draw.net",
+   "site": "2draw.net",
+   "read": "2026-12-23"
+  },
+  {
+   "title": "Per the author of 2draw.net, Lascaux, and JTablet",
+   "by": "Marcello Bastéa-Forte"
+  }
+ ],
+ "year": 2003,
+ "yearNote": "from the date on 2draw.net’s source module, July 2003",
+ "ended": null,
+ "endedNote": "abandoned; end date unknown",
+ "era": "applet",
+ "oekaki": true,
+ "origin": null,
+ "parents": [],
+ "story": "ascii2draw was a test applet Marcello Bastéa-Forte made in 2003 for designing ASCII art on 2draw.net.[^1,2] It stayed an unfinished experiment, separate from the plain text form for ASCII art, and is no longer offered.[^3]",
+ "on2draw": {
+  "from": "2003",
+  "to": null,
+  "note": "hidden experiment, no longer offered"
+ },
+ "features": {
+  "browser": {
+   "v": "partial",
+   "note": "Java applet; needed the Java plug-in",
+   "src": [
+    1
+   ]
+  },
+  "ipad": {
+   "v": "no"
+  },
+  "iphone": {
+   "v": "no",
+   "note": "Java applet"
+  },
+  "android": {
+   "v": "no",
+   "note": "Java applet"
+  },
+  "desktop": {
+   "v": "no"
+  },
+  "offline": {
+   "v": "unknown"
+  },
+  "gpu": {
+   "v": "no"
+  },
+  "free": {
+   "v": "yes"
+  },
+  "once": {
+   "v": "no"
+  },
+  "subscription": {
+   "v": "no"
+  },
+  "opensource": {
+   "v": "no"
+  },
+  "noaitraining": {
+   "v": "unknown"
+  },
+  "aifeatures": {
+   "v": "no"
+  },
+  "noaccount": {
+   "v": "unknown"
+  },
+  "pigment": {
+   "v": "no"
+  },
+  "wetblend": {
+   "v": "no"
+  },
+  "watercolor": {
+   "v": "no"
+  },
+  "impasto": {
+   "v": "no"
+  },
+  "drying": {
+   "v": "no"
+  },
+  "ground": {
+   "v": "unknown"
+  },
+  "palette": {
+   "v": "no"
+  },
+  "knife": {
+   "v": "no"
+  },
+  "pressure": {
+   "v": "unknown"
+  },
+  "tilt": {
+   "v": "no"
+  },
+  "bristles": {
+   "v": "no"
+  },
+  "brusheditor": {
+   "v": "unknown"
+  },
+  "brushimport": {
+   "v": "no"
+  },
+  "smudge": {
+   "v": "no",
+   "note": "Characters on a grid, not paint"
+  },
+  "smoothing": {
+   "v": "unknown"
+  },
+  "layers": {
+   "v": "unknown"
+  },
+  "infinite": {
+   "v": "no"
+  },
+  "vector": {
+   "v": "unknown"
+  },
+  "guides": {
+   "v": "unknown"
+  },
+  "selection": {
+   "v": "unknown"
+  },
+  "animation": {
+   "v": "unknown"
+  },
+  "blendmodes": {
+   "v": "no",
+   "note": "Characters on a grid, not paint"
+  },
+  "layermasks": {
+   "v": "unknown"
+  },
+  "symmetry": {
+   "v": "unknown"
+  },
+  "text": {
+   "v": "unknown"
+  },
+  "photos": {
+   "v": "unknown"
+  },
+  "filters": {
+   "v": "unknown"
+  },
+  "undo": {
+   "v": "unknown"
+  },
+  "timelapse": {
+   "v": "unknown"
+  },
+  "replay": {
+   "v": "unknown"
+  },
+  "deterministic": {
+   "v": "unknown"
+  },
+  "editablestrokes": {
+   "v": "unknown"
+  },
+  "psd": {
+   "v": "no"
+  },
+  "agentapi": {
+   "v": "no"
+  },
+  "plugins": {
+   "v": "no"
+  },
+  "cloudsync": {
+   "v": "no"
+  },
+  "multiplayer": {
+   "v": "no"
+  },
+  "gallery": {
+   "v": "unknown"
+  },
+  "chat": {
+   "v": "unknown"
+  },
+  "contests": {
+   "v": "unknown"
+  },
+  "game": {
+   "v": "unknown"
+  },
+  "boardpost": {
+   "v": "yes",
+   "note": "submitted text, which the server also rendered as an image",
+   "src": [
+    1
+   ]
+  },
+  "tones": {
+   "v": "unknown"
+  },
+  "masks": {
+   "v": "unknown"
+  }
+ },
+ "cites": {
+  "year": [
+   1
+  ],
+  "maker": [
+   1,
+   2
+  ],
+  "platforms": [
+   1
+  ],
+  "tech": [
+   1
+  ],
+  "summary": [
+   3,
+   1
+  ],
+  "on2draw": [
+   3,
+   1
+  ]
+ },
+ "orgs": [
+  "2draw.net"
+ ],
+ "byKind": "company",
+ "tags": {
+  "platforms": [
+   "Web"
+  ],
+  "cost": "free",
+  "open": "no",
+  "draw": true,
+  "ai": "no"
+ },
+ "signals": {
+  "hn": 0,
+  "day": "2026-12-23"
+ },
+ "approx": [
+  "year"
+ ]
+}

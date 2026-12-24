@@ -1,0 +1,306 @@
+{
+ "id": "epilogue",
+ "name": "Epilogue",
+ "kind": "art site",
+ "era": "share",
+ "maker": "Chad Lockwood and the Epilogue team",
+ "orgs": [
+  "Epilogue"
+ ],
+ "byKind": "people",
+ "url": "https://epilogue.net/",
+ "status": "abandoned",
+ "year": 1998,
+ "yearNote": "domain registered December 9, 1998; the team counted its official launch as July 2000",
+ "ended": 2020,
+ "endedNote": "replaced by a farewell page by March 5, 2020",
+ "summary": "A juried online gallery for fantasy and science fiction art, where a panel of artists decided who got in.",
+ "story": "Chad Lockwood and the Epilogue team thought up the site around November 1998, feeling that existing fantasy and science fiction sites lacked quality.[^1] It officially launched in July 2000.[^1] In 2003 a jury of nine professional artists chose who got a gallery.[^2] The site used its forums to help less experienced artists improve.[^3] It also published CD-ROM collections, one of them picked by Don Maitz, Jeff Easley, and Larry Elmore.[^4] By March 2020 only a page thanking its artists, editors, and volunteers was left.[^5]",
+ "reach": [],
+ "versions": [
+  {
+   "year": 2000,
+   "name": "Launch",
+   "what": "The team counted July 2000 as the official launch, on a new host.",
+   "src": [
+    1
+   ]
+  },
+  {
+   "year": 2003,
+   "name": "CD-ROM",
+   "what": "Released a fantasy CD-ROM, sold at Dragon*Con, to promote its artists.",
+   "src": [
+    2
+   ]
+  },
+  {
+   "year": 2004,
+   "name": "Second CD-ROM",
+   "what": "New Masters of Fantasy 2004 collected nearly 300 images.",
+   "src": [
+    4
+   ]
+  }
+ ],
+ "parents": [],
+ "features": {
+  "browser": {
+   "v": "unknown"
+  },
+  "ipad": {
+   "v": "unknown"
+  },
+  "iphone": {
+   "v": "unknown"
+  },
+  "android": {
+   "v": "unknown"
+  },
+  "desktop": {
+   "v": "unknown"
+  },
+  "offline": {
+   "v": "unknown"
+  },
+  "gpu": {
+   "v": "unknown"
+  },
+  "free": {
+   "v": "unknown"
+  },
+  "once": {
+   "v": "unknown"
+  },
+  "subscription": {
+   "v": "unknown"
+  },
+  "opensource": {
+   "v": "unknown"
+  },
+  "noaitraining": {
+   "v": "unknown"
+  },
+  "aifeatures": {
+   "v": "unknown"
+  },
+  "noaccount": {
+   "v": "unknown"
+  },
+  "pigment": {
+   "v": "unknown"
+  },
+  "wetblend": {
+   "v": "unknown"
+  },
+  "watercolor": {
+   "v": "unknown"
+  },
+  "impasto": {
+   "v": "unknown"
+  },
+  "drying": {
+   "v": "unknown"
+  },
+  "ground": {
+   "v": "unknown"
+  },
+  "palette": {
+   "v": "unknown"
+  },
+  "knife": {
+   "v": "unknown"
+  },
+  "pressure": {
+   "v": "unknown"
+  },
+  "tilt": {
+   "v": "unknown"
+  },
+  "bristles": {
+   "v": "unknown"
+  },
+  "brusheditor": {
+   "v": "unknown"
+  },
+  "brushimport": {
+   "v": "unknown"
+  },
+  "smudge": {
+   "v": "unknown"
+  },
+  "smoothing": {
+   "v": "unknown"
+  },
+  "layers": {
+   "v": "unknown"
+  },
+  "infinite": {
+   "v": "unknown"
+  },
+  "vector": {
+   "v": "unknown"
+  },
+  "guides": {
+   "v": "unknown"
+  },
+  "selection": {
+   "v": "unknown"
+  },
+  "animation": {
+   "v": "unknown"
+  },
+  "blendmodes": {
+   "v": "unknown"
+  },
+  "layermasks": {
+   "v": "unknown"
+  },
+  "symmetry": {
+   "v": "unknown"
+  },
+  "text": {
+   "v": "unknown"
+  },
+  "photos": {
+   "v": "unknown"
+  },
+  "filters": {
+   "v": "unknown"
+  },
+  "undo": {
+   "v": "unknown"
+  },
+  "timelapse": {
+   "v": "unknown"
+  },
+  "replay": {
+   "v": "unknown"
+  },
+  "deterministic": {
+   "v": "unknown"
+  },
+  "editablestrokes": {
+   "v": "unknown"
+  },
+  "psd": {
+   "v": "unknown"
+  },
+  "agentapi": {
+   "v": "unknown"
+  },
+  "plugins": {
+   "v": "unknown"
+  },
+  "cloudsync": {
+   "v": "unknown"
+  },
+  "multiplayer": {
+   "v": "unknown"
+  },
+  "gallery": {
+   "v": "unknown"
+  },
+  "chat": {
+   "v": "unknown"
+  },
+  "contests": {
+   "v": "unknown"
+  },
+  "game": {
+   "v": "unknown"
+  },
+  "boardpost": {
+   "v": "unknown"
+  },
+  "tones": {
+   "v": "unknown"
+  },
+  "masks": {
+   "v": "unknown"
+  }
+ },
+ "sources": [
+  {
+   "read": "2026-12-23",
+   "title": "About Epilogue",
+   "by": "Chad Lockwood and the Epilogue team",
+   "site": "Epilogue",
+   "date": "2003-10-02",
+   "url": "https://web.archive.org/web/20031002132039/http://www.epilogue.net/about.html"
+  },
+  {
+   "read": "2026-12-23",
+   "title": "Epilogue Exposes Artists",
+   "by": "Daily Dragon Staff",
+   "site": "Daily Dragon",
+   "date": "2003-08-30",
+   "url": "https://dailydragon.dragoncon.org/2019/epilogue-exposes-artists/"
+  },
+  {
+   "read": "2026-12-23",
+   "title": "About Epilogue",
+   "by": "Epilogue",
+   "site": "Epilogue",
+   "date": "2014-03-28",
+   "url": "https://web.archive.org/web/20140328212938/http://www.epilogue.net/support/info/about-epilogue"
+  },
+  {
+   "read": "2026-12-23",
+   "title": "New Masters of Fantasy 2004",
+   "by": "Steven H Silver",
+   "site": "stevenhsilver.com",
+   "url": "https://stevenhsilver.com/newmasters.html"
+  },
+  {
+   "read": "2026-12-23",
+   "title": "Epilogue - Fantasy and Sci-fi at their best. 1998 - 2020",
+   "site": "Epilogue",
+   "date": "2020-03-05",
+   "url": "https://web.archive.org/web/20200305151806/https://epilogue.net/"
+  }
+ ],
+ "cites": {
+  "year": [
+   1,
+   3
+  ],
+  "ended": [
+   5
+  ],
+  "maker": [
+   1,
+   2
+  ],
+  "summary": [
+   2,
+   3
+  ],
+  "parents": []
+ },
+ "lastChecked": "2026-12-23",
+ "icon": {
+  "file": "icons/epilogue.webp",
+  "url": "https://web.archive.org/web/20031002132039/http://www.epilogue.net/about.html",
+  "title": "Epilogue logo",
+  "by": "Epilogue",
+  "site": "web.archive.org",
+  "date": "2003",
+  "read": "2026-12-23",
+  "note": "The O of its 2003 logo"
+ },
+ "shot": {
+  "file": "screens/epilogue.webp",
+  "w": 1200,
+  "h": 900,
+  "alt": "Epilogue closing page: a framed gray painting of a twisted tree above the logo, the years 1998 - 2020, and a thank-you.",
+  "url": "https://epilogue.net/",
+  "site": "epilogue.net",
+  "how": "captured",
+  "version": "its closing page, seen in December 2026",
+  "read": "2026-12-23"
+ },
+ "approx": [
+  "ended"
+ ]
+}

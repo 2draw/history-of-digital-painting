@@ -1,0 +1,400 @@
+{
+ "id": "sketchclub",
+ "name": "SketchClub",
+ "maker": "Jim Scott (blackpawn.com)",
+ "status": "released",
+ "url": "https://app.sketchclub.com/",
+ "platforms": "iPhone and iPad",
+ "price": "$2.99 once",
+ "tech": "Native iOS app",
+ "summary": "Drawing app with its own community: daily challenges, weekly competitions, and shared brushes.",
+ "strengths": "Pixel, vector, and procedural tools in the same app as the community that uses them.",
+ "traction": "unknown",
+ "year": 2010,
+ "yearNote": "App Store release on November 23, 2010",
+ "lastRelease": {
+  "date": "2026-11-05",
+  "what": "version 3.1.4 on the App Store",
+  "src": [
+   2
+  ]
+ },
+ "sources": [
+  {
+   "url": "https://itunes.apple.com/lookup?id=404414176",
+   "title": "SketchClub (App Store listing, iTunes lookup)",
+   "by": "Apple",
+   "site": "iTunes Search API",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://apps.apple.com/us/app/id404414176",
+   "title": "SketchClub: Draw & Paint",
+   "by": "blackpawn.com",
+   "site": "App Store",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://sites.google.com/view/ipadartist/basics/sketchclub-basics",
+   "title": "SketchClub Basics",
+   "by": "iPad Artist",
+   "site": "iPad Artist",
+   "read": "2026-12-23"
+  }
+ ],
+ "lastChecked": "2026-12-23",
+ "features": {
+  "browser": {
+   "v": "no"
+  },
+  "ipad": {
+   "v": "yes",
+   "src": [
+    1
+   ]
+  },
+  "iphone": {
+   "v": "yes",
+   "note": "Native app",
+   "src": [
+    1
+   ]
+  },
+  "android": {
+   "v": "unknown",
+   "note": "No Android app found"
+  },
+  "desktop": {
+   "v": "unknown"
+  },
+  "offline": {
+   "v": "unknown"
+  },
+  "gpu": {
+   "v": "unknown"
+  },
+  "free": {
+   "v": "no",
+   "src": [
+    1
+   ]
+  },
+  "once": {
+   "v": "yes",
+   "note": "$2.99 in the US",
+   "src": [
+    1
+   ]
+  },
+  "subscription": {
+   "v": "no",
+   "src": [
+    1
+   ]
+  },
+  "opensource": {
+   "v": "no"
+  },
+  "noaitraining": {
+   "v": "unknown"
+  },
+  "aifeatures": {
+   "v": "unknown"
+  },
+  "noaccount": {
+   "v": "unknown"
+  },
+  "pigment": {
+   "v": "unknown"
+  },
+  "wetblend": {
+   "v": "unknown"
+  },
+  "watercolor": {
+   "v": "unknown"
+  },
+  "impasto": {
+   "v": "unknown"
+  },
+  "drying": {
+   "v": "unknown"
+  },
+  "ground": {
+   "v": "unknown"
+  },
+  "palette": {
+   "v": "unknown"
+  },
+  "knife": {
+   "v": "unknown"
+  },
+  "pressure": {
+   "v": "yes",
+   "src": [
+    1
+   ]
+  },
+  "tilt": {
+   "v": "yes",
+   "src": [
+    1
+   ]
+  },
+  "bristles": {
+   "v": "partial",
+   "note": "Procedural bristles",
+   "src": [
+    1
+   ]
+  },
+  "brusheditor": {
+   "v": "yes",
+   "src": [
+    1
+   ]
+  },
+  "brushimport": {
+   "v": "unknown"
+  },
+  "smudge": {
+   "v": "yes",
+   "src": [
+    1
+   ]
+  },
+  "smoothing": {
+   "v": "yes",
+   "note": "In the Pen and Vector tools",
+   "src": [
+    1
+   ]
+  },
+  "layers": {
+   "v": "yes",
+   "note": "Hundreds",
+   "src": [
+    1
+   ]
+  },
+  "infinite": {
+   "v": "unknown"
+  },
+  "vector": {
+   "v": "yes",
+   "note": "Vector tool",
+   "src": [
+    1
+   ]
+  },
+  "guides": {
+   "v": "partial",
+   "note": "Mirror modes",
+   "src": [
+    1
+   ]
+  },
+  "selection": {
+   "v": "yes",
+   "src": [
+    1
+   ]
+  },
+  "animation": {
+   "v": "partial",
+   "note": "Animated GIF export",
+   "src": [
+    1
+   ]
+  },
+  "blendmodes": {
+   "v": "yes",
+   "src": [
+    1
+   ]
+  },
+  "layermasks": {
+   "v": "unknown"
+  },
+  "symmetry": {
+   "v": "yes",
+   "src": [
+    1
+   ]
+  },
+  "text": {
+   "v": "yes",
+   "src": [
+    1
+   ]
+  },
+  "photos": {
+   "v": "yes",
+   "src": [
+    3
+   ]
+  },
+  "filters": {
+   "v": "yes",
+   "src": [
+    1
+   ]
+  },
+  "undo": {
+   "v": "yes",
+   "note": "Kept between sessions",
+   "src": [
+    1
+   ]
+  },
+  "timelapse": {
+   "v": "yes",
+   "note": "Canvas recording",
+   "src": [
+    1
+   ]
+  },
+  "replay": {
+   "v": "unknown"
+  },
+  "deterministic": {
+   "v": "unknown"
+  },
+  "editablestrokes": {
+   "v": "unknown"
+  },
+  "psd": {
+   "v": "yes",
+   "note": "Export",
+   "src": [
+    1
+   ]
+  },
+  "agentapi": {
+   "v": "unknown"
+  },
+  "plugins": {
+   "v": "unknown"
+  },
+  "cloudsync": {
+   "v": "unknown"
+  },
+  "multiplayer": {
+   "v": "yes",
+   "note": "Community whiteboard",
+   "src": [
+    1
+   ]
+  },
+  "gallery": {
+   "v": "yes",
+   "src": [
+    1
+   ]
+  },
+  "chat": {
+   "v": "yes",
+   "src": [
+    1
+   ]
+  },
+  "contests": {
+   "v": "yes",
+   "note": "Daily challenges and weekly competitions",
+   "src": [
+    1
+   ]
+  },
+  "game": {
+   "v": "unknown"
+  },
+  "boardpost": {
+   "v": "unknown"
+  },
+  "tones": {
+   "v": "unknown"
+  },
+  "masks": {
+   "v": "unknown"
+  }
+ },
+ "story": "Jim Scott, under the name blackpawn.com, released Sketch Club on the App Store in November 2010.[^1,2] The app comes with a community that sets a new drawing challenge every day, holds competitions, and lets one artist pick up where another left off.[^1] It is still updated and has no ads or purchases inside the app.[^1,2]",
+ "cites": {
+  "year": [
+   1
+  ],
+  "maker": [
+   2
+  ],
+  "platforms": [
+   2
+  ],
+  "price": [
+   1
+  ],
+  "tech": [
+   2
+  ],
+  "summary": [
+   1
+  ],
+  "strengths": [
+   1
+  ],
+  "lastRelease": [
+   2
+  ]
+ },
+ "era": "mobile",
+ "kind": "app",
+ "oekaki": false,
+ "parents": [],
+ "icon": {
+  "file": "icons/sketchclub.webp",
+  "url": "https://apps.apple.com/us/app/sketchclub-draw-paint/id404414176",
+  "title": "App icon",
+  "by": "Jim Scott",
+  "site": "App Store",
+  "read": "2026-12-23",
+  "note": "From the App Store"
+ },
+ "orgs": [
+  "Jim Scott"
+ ],
+ "byKind": "people",
+ "shot": {
+  "file": "screens/sketchclub.webp",
+  "w": 960,
+  "h": 1280,
+  "alt": "SketchClub on iPad with its brush picker open over a painting of two cartoon children and hanging creatures.",
+  "by": "Jim Scott, App Store listing",
+  "url": "https://apps.apple.com/us/app/id404414176",
+  "site": "apps.apple.com",
+  "how": "store",
+  "version": "version 3.1.4, 2026",
+  "read": "2026-12-23"
+ },
+ "tags": {
+  "platforms": [
+   "iPhone",
+   "iPad"
+  ],
+  "cost": "paid",
+  "open": "no",
+  "draw": true,
+  "ai": "no"
+ },
+ "signals": {
+  "ios": 2632,
+  "day": "2026-12-23"
+ },
+ "try": [
+  {
+   "url": "https://apps.apple.com/us/app/sketchclub-draw-paint/id404414176",
+   "label": "App Store",
+   "kind": "store",
+   "platform": "iPhone and iPad",
+   "price": "paid",
+   "checked": "2026-12-23"
+  }
+ ]
+}

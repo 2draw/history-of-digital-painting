@@ -1,0 +1,340 @@
+{
+ "id": "drawmything",
+ "name": "Draw My Thing",
+ "maker": "OMGPOP; Zynga from March 2012; created by Charles Forman and E. J. Mablekos",
+ "kind": "web-app",
+ "status": "abandoned",
+ "url": "https://web.archive.org/web/20100903100208/http://www.omgpop.com/games/drawmything",
+ "platforms": "Web browser, on OMGPOP's site and on Facebook",
+ "price": "Free, with paid extras",
+ "tech": "Flash",
+ "summary": "A live web game in which one player had 60 seconds to draw a word and the others raced to type it.",
+ "strengths": "A responsive pencil, and little lag once a game had started.",
+ "traction": "1.8 million monthly players on Facebook in January 2011",
+ "lastChecked": "2026-12-23",
+ "sources": [
+  {
+   "url": "https://web.archive.org/web/20230301083230/https://www.nytimes.com/2012/03/26/technology/draw-something-changes-the-game-quickly-for-omgpop.html",
+   "title": "Draw Something Changes the Game Quickly for Omgpop",
+   "by": "Brian X. Chen and Jenna Wortham",
+   "site": "The New York Times",
+   "date": "2012-03-25",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://www.gamezebo.com/reviews/draw-my-thing-review/",
+   "title": "Draw My Thing Review",
+   "by": "Alicia Ashby",
+   "site": "Gamezebo",
+   "date": "2011-01-27",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://web.archive.org/web/20100903100208/http://www.omgpop.com/games/drawmything",
+   "title": "Play Fun Multiplayer Games Free At OMGPOP",
+   "by": "OMGPOP",
+   "site": "omgpop.com",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/OMGPop",
+   "title": "OMGPop",
+   "site": "Wikipedia",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://techcrunch.com/2012/02/21/omgpop-hits-1m-downloads-for-draw-something-app-locked-down-on-mobile-strategy/",
+   "title": "OMGPOP Hits 1M Downloads For Draw Something App",
+   "by": "Anthony Ha",
+   "site": "TechCrunch",
+   "date": "2012-02-21",
+   "read": "2026-12-23"
+  }
+ ],
+ "year": 2010,
+ "yearNote": "online by September 3, 2010, and probably older: a January 2011 review says it had been on OMGPOP's site for years",
+ "ended": 2013,
+ "endedNote": "shutdown: Zynga closed omgpop.com on September 30, 2013",
+ "era": "social",
+ "oekaki": false,
+ "origin": null,
+ "parents": [],
+ "story": "Charles Forman and E. J. Mablekos created Draw My Thing, OMGPOP's first drawing game.[^1] It was on the company's site by September 2010.[^3] It ran on a timer, with guesses typed into a chat room.[^1] OMGPOP based its 2012 phone game Draw Something on it.[^5] Its own site closed on September 30, 2013.[^4]",
+ "features": {
+  "browser": {
+   "v": "yes",
+   "note": "Needed Flash",
+   "src": [
+    3
+   ]
+  },
+  "ipad": {
+   "v": "unknown"
+  },
+  "iphone": {
+   "v": "no",
+   "note": "Needed Flash, which iPhones never ran"
+  },
+  "android": {
+   "v": "unknown",
+   "note": "Needed Flash"
+  },
+  "desktop": {
+   "v": "unknown"
+  },
+  "offline": {
+   "v": "unknown"
+  },
+  "gpu": {
+   "v": "unknown"
+  },
+  "free": {
+   "v": "yes",
+   "note": "With paid drawing tools",
+   "src": [
+    2
+   ]
+  },
+  "once": {
+   "v": "unknown"
+  },
+  "subscription": {
+   "v": "unknown"
+  },
+  "opensource": {
+   "v": "unknown"
+  },
+  "noaitraining": {
+   "v": "unknown"
+  },
+  "aifeatures": {
+   "v": "unknown"
+  },
+  "noaccount": {
+   "v": "unknown"
+  },
+  "pigment": {
+   "v": "unknown"
+  },
+  "wetblend": {
+   "v": "unknown"
+  },
+  "watercolor": {
+   "v": "unknown"
+  },
+  "impasto": {
+   "v": "unknown"
+  },
+  "drying": {
+   "v": "unknown"
+  },
+  "ground": {
+   "v": "unknown"
+  },
+  "palette": {
+   "v": "unknown"
+  },
+  "knife": {
+   "v": "unknown"
+  },
+  "pressure": {
+   "v": "unknown"
+  },
+  "tilt": {
+   "v": "unknown"
+  },
+  "bristles": {
+   "v": "unknown"
+  },
+  "brusheditor": {
+   "v": "unknown"
+  },
+  "brushimport": {
+   "v": "unknown"
+  },
+  "smudge": {
+   "v": "unknown"
+  },
+  "smoothing": {
+   "v": "unknown"
+  },
+  "layers": {
+   "v": "unknown"
+  },
+  "infinite": {
+   "v": "unknown"
+  },
+  "vector": {
+   "v": "unknown"
+  },
+  "guides": {
+   "v": "unknown"
+  },
+  "selection": {
+   "v": "unknown"
+  },
+  "animation": {
+   "v": "unknown"
+  },
+  "blendmodes": {
+   "v": "unknown"
+  },
+  "layermasks": {
+   "v": "unknown"
+  },
+  "symmetry": {
+   "v": "unknown"
+  },
+  "text": {
+   "v": "unknown"
+  },
+  "photos": {
+   "v": "unknown"
+  },
+  "filters": {
+   "v": "unknown"
+  },
+  "undo": {
+   "v": "unknown"
+  },
+  "timelapse": {
+   "v": "unknown"
+  },
+  "replay": {
+   "v": "unknown"
+  },
+  "deterministic": {
+   "v": "unknown"
+  },
+  "editablestrokes": {
+   "v": "unknown"
+  },
+  "psd": {
+   "v": "unknown"
+  },
+  "agentapi": {
+   "v": "unknown"
+  },
+  "plugins": {
+   "v": "unknown"
+  },
+  "cloudsync": {
+   "v": "unknown"
+  },
+  "multiplayer": {
+   "v": "partial",
+   "note": "One draws while up to six others guess live",
+   "src": [
+    2
+   ]
+  },
+  "gallery": {
+   "v": "unknown"
+  },
+  "chat": {
+   "v": "yes",
+   "note": "Guesses were typed in a chat room",
+   "src": [
+    1
+   ]
+  },
+  "contests": {
+   "v": "unknown"
+  },
+  "game": {
+   "v": "yes",
+   "src": [
+    2
+   ]
+  },
+  "boardpost": {
+   "v": "unknown"
+  },
+  "tones": {
+   "v": "unknown"
+  },
+  "masks": {
+   "v": "unknown"
+  }
+ },
+ "cites": {
+  "year": [
+   3,
+   2
+  ],
+  "ended": [
+   4
+  ],
+  "maker": [
+   1,
+   4
+  ],
+  "platforms": [
+   2,
+   3
+  ],
+  "price": [
+   2
+  ],
+  "tech": [
+   3
+  ],
+  "traction": [
+   2
+  ],
+  "summary": [
+   2
+  ],
+  "strengths": [
+   2
+  ]
+ },
+ "reach": [
+  {
+   "n": 1800000,
+   "unit": "active",
+   "year": 2011,
+   "text": "1.8 million monthly players of the Facebook version",
+   "src": [
+    2
+   ]
+  }
+ ],
+ "orgs": [
+  "OMGPOP",
+  "Zynga"
+ ],
+ "byKind": "company",
+ "icon": {
+  "file": "icons/drawmything.webp",
+  "url": "https://web.archive.org/web/20120127200848/http://www.omgpop.com/favicon.ico",
+  "title": "Site icon of OMGPOP, its maker",
+  "site": "Internet Archive",
+  "read": "2026-12-23",
+  "note": "The icon of OMGPOP, its maker, from the Internet Archive"
+ },
+ "shot": {
+  "file": "screens/drawmything.webp",
+  "w": 627,
+  "h": 480,
+  "alt": "Draw My Thing round in progress: player list, a yellow and red drawing, a 27-second timer, and power-ups to buy.",
+  "by": "Gamezebo review; game by OMGPOP",
+  "url": "https://www.gamezebo.com/reviews/draw-my-thing-review/",
+  "site": "gamezebo.com",
+  "how": "press",
+  "read": "2026-12-23"
+ },
+ "tags": {
+  "platforms": [
+   "Web"
+  ],
+  "cost": "free with paid extras",
+  "open": "no",
+  "license": "Proprietary",
+  "draw": true,
+  "ai": "no"
+ },
+ "approx": [
+  "year"
+ ]
+}

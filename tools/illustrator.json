@@ -1,0 +1,623 @@
+{
+ "id": "illustrator",
+ "name": "Adobe Illustrator",
+ "maker": "Adobe",
+ "kind": "app",
+ "status": "released",
+ "url": "https://www.adobe.com/products/illustrator.html",
+ "platforms": "macOS, Windows, and iPad; NeXT, Ultrix, IRIX, and Solaris in the early 1990s",
+ "price": "Subscription, $22.99 a month on a yearly plan",
+ "tech": "Vector paths, first built on PostScript",
+ "summary": "The professional standard for vector drawing: logos, lettering, icons, and packaging.",
+ "strengths": "Precise curves that stay sharp at any size.",
+ "traction": "Adobe calls it the industry standard, but publishes no user count for it",
+ "sources": [
+  {
+   "url": "https://blog.adobe.com/en/publish/2015/03/23/adobe-explains-it-all-illustrator",
+   "title": "Adobe Explains It All: Illustrator",
+   "by": "Adobe",
+   "site": "Adobe Blog",
+   "date": "2015-03-23",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://www.computerhistory.org/revolution/personal-computers/17/306/1233",
+   "title": "Adobe Illustrator, first version",
+   "by": "Computer History Museum",
+   "site": "Computer History Museum",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://eclecticlight.co/2025/09/06/a-brief-history-of-adobes-apps/",
+   "title": "A brief history of Adobe’s apps",
+   "site": "The Eclectic Light Company",
+   "date": "2025-09-06",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Adobe_Illustrator",
+   "title": "Adobe Illustrator",
+   "by": "Wikipedia contributors",
+   "site": "Wikipedia",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://www.adobe.com/products/illustrator/ipad.html",
+   "title": "Illustrator on the iPad | Adobe Illustrator",
+   "by": "Adobe",
+   "site": "Adobe",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://www.adobe.com/products/illustrator.html",
+   "title": "Vector Graphics Software | Adobe Illustrator",
+   "by": "Adobe",
+   "site": "Adobe",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://apps.apple.com/us/app/adobe-illustrator-graphic-art/id1018784575",
+   "title": "Adobe Illustrator: Graphic Art",
+   "by": "Adobe",
+   "site": "App Store",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://community.adobe.com/announcements-651/illustrator-2027-v31-0-automate-tasks-with-ai-assistant-create-smoother-blends-explore-new-presets-learn-with-quick-skill-guide-and-more-1653238",
+   "title": "Illustrator 2027 v31.0",
+   "by": "Harshika Verma, Adobe",
+   "site": "Adobe Community",
+   "date": "2026-11-10",
+   "read": "2026-12-23"
+  }
+ ],
+ "lastChecked": "2026-12-23",
+ "features": {
+  "browser": {
+   "v": "unknown"
+  },
+  "ipad": {
+   "v": "yes",
+   "src": [
+    5,
+    7
+   ]
+  },
+  "iphone": {
+   "v": "no",
+   "note": "The mobile app is iPad only",
+   "src": [
+    7
+   ]
+  },
+  "android": {
+   "v": "no",
+   "note": "Not among its supported systems",
+   "src": [
+    4
+   ]
+  },
+  "desktop": {
+   "v": "yes",
+   "note": "macOS and Windows",
+   "src": [
+    4
+   ]
+  },
+  "offline": {
+   "v": "yes",
+   "note": "Also on the iPad",
+   "src": [
+    5,
+    7
+   ]
+  },
+  "gpu": {
+   "v": "yes",
+   "note": "Metal rendering since 2020",
+   "src": [
+    4
+   ]
+  },
+  "free": {
+   "v": "partial",
+   "note": "Seven-day trial",
+   "src": [
+    6
+   ]
+  },
+  "once": {
+   "v": "no",
+   "note": "Subscription only since 2013",
+   "src": [
+    4
+   ]
+  },
+  "subscription": {
+   "v": "yes",
+   "note": "$22.99 a month on a yearly plan",
+   "src": [
+    6
+   ]
+  },
+  "opensource": {
+   "v": "no",
+   "note": "Proprietary",
+   "src": [
+    4
+   ]
+  },
+  "noaitraining": {
+   "v": "unknown"
+  },
+  "aifeatures": {
+   "v": "yes",
+   "note": "Text to Vector Graphic, Generative Shape Fill, and others",
+   "src": [
+    6
+   ]
+  },
+  "noaccount": {
+   "v": "partial",
+   "note": "Needs an Adobe account since 2013"
+  },
+  "pigment": {
+   "v": "unknown"
+  },
+  "wetblend": {
+   "v": "unknown"
+  },
+  "watercolor": {
+   "v": "unknown"
+  },
+  "impasto": {
+   "v": "unknown"
+  },
+  "drying": {
+   "v": "unknown"
+  },
+  "ground": {
+   "v": "unknown"
+  },
+  "palette": {
+   "v": "unknown"
+  },
+  "knife": {
+   "v": "unknown"
+  },
+  "pressure": {
+   "v": "partial",
+   "note": "Wacom tablet support since CS2",
+   "src": [
+    4
+   ]
+  },
+  "tilt": {
+   "v": "unknown"
+  },
+  "bristles": {
+   "v": "yes",
+   "note": "Bristle brush since CS5, kept as vectors",
+   "src": [
+    4
+   ]
+  },
+  "brusheditor": {
+   "v": "partial",
+   "note": "Calligraphic, scatter, art, pattern, and bristle brushes",
+   "src": [
+    4
+   ]
+  },
+  "brushimport": {
+   "v": "unknown"
+  },
+  "smudge": {
+   "v": "unknown"
+  },
+  "smoothing": {
+   "v": "yes",
+   "note": "Pencil and brush smoothing"
+  },
+  "layers": {
+   "v": "yes",
+   "note": "Since version 5",
+   "src": [
+    4
+   ]
+  },
+  "infinite": {
+   "v": "partial",
+   "note": "A larger canvas since 2020, and many artboards",
+   "src": [
+    4
+   ]
+  },
+  "vector": {
+   "v": "yes",
+   "src": [
+    1,
+    4
+   ]
+  },
+  "guides": {
+   "v": "yes",
+   "note": "Perspective grid, smart guides, and repeats",
+   "src": [
+    4,
+    7
+   ]
+  },
+  "selection": {
+   "v": "yes",
+   "note": "Free distort and Puppet Warp",
+   "src": [
+    4
+   ]
+  },
+  "animation": {
+   "v": "unknown"
+  },
+  "blendmodes": {
+   "v": "yes",
+   "note": "In the Transparency panel"
+  },
+  "layermasks": {
+   "v": "yes",
+   "note": "Clipping and opacity masks",
+   "src": [
+    4
+   ]
+  },
+  "symmetry": {
+   "v": "partial",
+   "note": "Mirror and radial repeats of finished objects",
+   "src": [
+    7
+   ]
+  },
+  "text": {
+   "v": "yes",
+   "src": [
+    5
+   ]
+  },
+  "photos": {
+   "v": "yes",
+   "src": [
+    7
+   ]
+  },
+  "filters": {
+   "v": "yes",
+   "src": [
+    4
+   ]
+  },
+  "undo": {
+   "v": "unknown"
+  },
+  "timelapse": {
+   "v": "unknown"
+  },
+  "replay": {
+   "v": "unknown"
+  },
+  "deterministic": {
+   "v": "unknown"
+  },
+  "editablestrokes": {
+   "v": "yes",
+   "note": "Strokes stay editable vector paths",
+   "src": [
+    4,
+    1
+   ]
+  },
+  "psd": {
+   "v": "yes",
+   "note": "Opens Photoshop layers; the iPad app exports PSD",
+   "src": [
+    4,
+    7
+   ]
+  },
+  "agentapi": {
+   "v": "unknown"
+  },
+  "plugins": {
+   "v": "yes",
+   "note": "Since version 7",
+   "src": [
+    4
+   ]
+  },
+  "cloudsync": {
+   "v": "yes",
+   "note": "Cloud documents",
+   "src": [
+    4,
+    7
+   ]
+  },
+  "multiplayer": {
+   "v": "unknown"
+  },
+  "gallery": {
+   "v": "partial",
+   "note": "Behance, outside the app",
+   "src": [
+    4
+   ]
+  },
+  "chat": {
+   "v": "unknown"
+  },
+  "contests": {
+   "v": "unknown"
+  },
+  "game": {
+   "v": "unknown"
+  },
+  "boardpost": {
+   "v": "unknown"
+  },
+  "tones": {
+   "v": "unknown"
+  },
+  "masks": {
+   "v": "unknown"
+  }
+ },
+ "year": 1987,
+ "yearNote": "first shipped in January, and on public sale from March 19, 1987",
+ "ended": null,
+ "era": "vector",
+ "oekaki": false,
+ "origin": null,
+ "parents": [],
+ "story": "John Warnock, a cofounder of Adobe, conceived Illustrator, and Adobe put it on sale for the Macintosh in March 1987.[^1,2] It drew with the curves of PostScript, Adobe’s printing language.[^3] The first Windows version, in 1989, flopped, the next, in 1992, was judged no match for CorelDRAW, and the Mac and Windows editions only matched from version 7 in 1997.[^4,3] It has been sold only by subscription since 2013, and there is now an iPad edition too.[^4,5]",
+ "cites": {
+  "year": [
+   1,
+   4
+  ],
+  "maker": [
+   1
+  ],
+  "platforms": [
+   4,
+   5
+  ],
+  "price": [
+   6
+  ],
+  "tech": [
+   3,
+   4
+  ],
+  "summary": [
+   1
+  ],
+  "strengths": [
+   1
+  ],
+  "traction": [
+   1
+  ]
+ },
+ "lastRelease": {
+  "date": "2026-11-10",
+  "what": "version 31.0 (Illustrator 2027)",
+  "src": [
+   8
+  ]
+ },
+ "versions": [
+  {
+   "year": 1989,
+   "name": "2.0",
+   "what": "first version for Windows",
+   "src": [
+    4
+   ]
+  },
+  {
+   "year": 1993,
+   "name": "5",
+   "what": "layers, live editing in preview",
+   "src": [
+    4
+   ]
+  },
+  {
+   "year": 1997,
+   "name": "7",
+   "what": "same interface on Mac and Windows",
+   "src": [
+    4
+   ],
+   "shot": {
+    "file": "screens/illustrator-7-1997.webp",
+    "w": 800,
+    "h": 600,
+    "alt": "Adobe Illustrator 7 on Windows with a pink and green brochure made of overlapping letters, a two-column toolbox topped by Venus, and color, stroke, and swatches palettes.",
+    "by": "Screenshot from WinWorld; software by Adobe",
+    "url": "https://winworldpc.com/product/adobe-illustrator/70",
+    "site": "winworldpc.com",
+    "how": "press",
+    "version": "version 7, 1997",
+    "read": "2026-12-23"
+   }
+  },
+  {
+   "year": 1998,
+   "name": "8",
+   "what": "pencil tool, gradient mesh, live brushes",
+   "src": [
+    4
+   ]
+  },
+  {
+   "year": 2003,
+   "name": "CS",
+   "what": "3D effects, Creative Suite name",
+   "src": [
+    4
+   ]
+  },
+  {
+   "year": 2008,
+   "name": "CS4",
+   "what": "multiple artboards, Blob Brush",
+   "src": [
+    4
+   ],
+   "shot": {
+    "file": "screens/illustrator-cs4-2008.webp",
+    "w": 584,
+    "h": 365,
+    "alt": "Adobe Illustrator CS4 on a Mac with a movie-poster drawing of a stern man in a blue hat, bullet holes, and bold lettering on red and navy.",
+    "by": "Macworld; software by Adobe",
+    "url": "https://www.macworld.com/article/192592/illustratorcs4.html",
+    "site": "macworld.com",
+    "how": "press",
+    "version": "Adobe Illustrator CS4, 2008",
+    "read": "2026-12-23"
+   }
+  },
+  {
+   "year": 2010,
+   "name": "CS5",
+   "what": "bristle brush, variable-width strokes",
+   "src": [
+    4
+   ],
+   "shot": {
+    "file": "screens/illustrator-cs5-2010.webp",
+    "w": 586,
+    "h": 341,
+    "alt": "Adobe Illustrator CS5 on a Mac with a city street corner drawn in perspective: colorful shops, a coffee sign, and pale towers under a bright blue sky.",
+    "by": "Macworld; software by Adobe",
+    "url": "https://www.macworld.com/article/204686/aics5news.html",
+    "site": "macworld.com",
+    "how": "press",
+    "version": "Adobe Illustrator CS5, 2010",
+    "read": "2026-12-23"
+   }
+  },
+  {
+   "year": 2013,
+   "name": "CC",
+   "what": "tied to Creative Cloud",
+   "src": [
+    4
+   ],
+   "shot": {
+    "file": "screens/illustrator-cc-2013.webp",
+    "w": 462,
+    "h": 346,
+    "alt": "Adobe Illustrator CC in its dark interface, with curling strokes of denim, red stitching, and coiled metal made with picture brushes on an orange background.",
+    "by": "Alphr; software by Adobe",
+    "url": "https://www.alphr.com/blogs/2013/06/18/adobe-illustrator-cc-review-first-look/",
+    "site": "alphr.com",
+    "how": "press",
+    "version": "Adobe Illustrator CC, 2013",
+    "read": "2026-12-23"
+   }
+  }
+ ],
+ "icon": {
+  "file": "icons/illustrator.webp",
+  "url": "https://commons.wikimedia.org/wiki/File:Adobe_Illustrator_CC_icon.svg",
+  "title": "App icon",
+  "site": "Wikimedia Commons",
+  "read": "2026-12-23",
+  "note": "From Wikimedia Commons"
+ },
+ "orgs": [
+  "Adobe"
+ ],
+ "byKind": "company",
+ "shot": {
+  "file": "screens/illustrator-3-1990.webp",
+  "w": 640,
+  "h": 480,
+  "alt": "Adobe Illustrator 3 on a color Macintosh previewing a detailed drawing of a red racing bicycle, with the View menu open and a single column of tools.",
+  "by": "Screenshot from WinWorld; software by Adobe",
+  "url": "https://winworldpc.com/product/adobe-illustrator/3x",
+  "site": "winworldpc.com",
+  "how": "press",
+  "version": "version 3, 1990",
+  "read": "2026-12-23"
+ },
+ "vector": true,
+ "tags": {
+  "platforms": [
+   "Mac",
+   "Windows",
+   "iPad",
+   "Other"
+  ],
+  "cost": "paid",
+  "open": "no",
+  "draw": true,
+  "ai": "no",
+  "systems": [
+   "NeXT",
+   "Ultrix",
+   "IRIX",
+   "Solaris"
+  ]
+ },
+ "signals": {
+  "ios": 38495,
+  "hn": 57,
+  "wiki": 149513,
+  "day": "2026-12-23"
+ },
+ "now": {
+  "file": "screens/illustrator.webp",
+  "w": 1280,
+  "h": 960,
+  "alt": "Adobe Illustrator on iPad with black floral lettering, tool column, precision panel, and an Apple Pencil laid over it.",
+  "by": "Adobe, App Store listing",
+  "url": "https://apps.apple.com/us/app/adobe-illustrator-graphic-art/id1018784575",
+  "site": "apps.apple.com",
+  "how": "store",
+  "version": "the iPad app, 2026",
+  "read": "2026-12-23"
+ },
+ "try": [
+  {
+   "url": "https://infinitemac.org/1992/System%207.1",
+   "label": "Illustrator 88 on Infinite Mac",
+   "kind": "emulation",
+   "price": "free",
+   "checked": "2026-12-23"
+  },
+  {
+   "url": "https://archive.org/details/illustrator1-demo",
+   "label": "1991 Windows demo, Internet Archive",
+   "kind": "emulation",
+   "price": "free",
+   "checked": "2026-12-23"
+  },
+  {
+   "url": "https://apps.apple.com/us/app/adobe-illustrator-graphic-art/id1018784575",
+   "label": "App Store",
+   "kind": "store",
+   "platform": "iPad",
+   "price": "subscription",
+   "checked": "2026-12-23"
+  },
+  {
+   "url": "https://www.adobe.com/products/illustrator/free-trial-download.html",
+   "label": "Free 7-day trial",
+   "kind": "download",
+   "platform": "Windows, Mac",
+   "price": "free trial",
+   "checked": "2026-12-23"
+  }
+ ]
+}

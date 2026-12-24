@@ -1,0 +1,326 @@
+{
+ "id": "gfxartist",
+ "name": "GFXartist",
+ "kind": "art site",
+ "era": "share",
+ "maker": "Brothers in art",
+ "orgs": [
+  "Brothers in art"
+ ],
+ "byKind": "company",
+ "url": "https://web.archive.org/web/20090804170130/http://gfxartist.com/",
+ "status": "abandoned",
+ "origin": "Netherlands",
+ "year": 2000,
+ "yearNote": "went live in March 2000, according to its About page; its team page says April 2000",
+ "ended": 2012,
+ "endedNote": "closing announced January 24, 2012; replaced by a farewell page by June 14, 2012",
+ "summary": "A Dutch community for digital artists, with member galleries, comments, tutorials, and an elite gallery filled by public vote.",
+ "story": "Brothers in art, from Hilversum in the Netherlands, put GFXartist online in March 2000 for professional and next-generation digital artists.[^1] Members posted work for comment and read tutorials and interviews, and each month a public vote decided which leading artists joined the Elite gallery.[^1] Its forum had threads for work in progress, and its news listed a weekly speedpaint.[^2] In January 2012 it announced that Brothers in art was closing and hosting would stop.[^3] By June only a farewell page was left.[^4]",
+ "reach": [
+  {
+   "n": 10914,
+   "unit": "users",
+   "year": 2003,
+   "text": "10,914 members, 45 of them elite, by the site's own count",
+   "src": [
+    6
+   ]
+  },
+  {
+   "n": 68722,
+   "unit": "users",
+   "year": 2012,
+   "text": "68,722 members, 220 of them elite, by the site's own count shortly before it closed",
+   "src": [
+    3
+   ]
+  }
+ ],
+ "versions": [
+  {
+   "year": 2011,
+   "name": "New server",
+   "what": "Moved to its first new hardware in almost four years; a July post said membership had been opened again.",
+   "src": [
+    5
+   ]
+  }
+ ],
+ "parents": [],
+ "features": {
+  "browser": {
+   "v": "unknown"
+  },
+  "ipad": {
+   "v": "unknown"
+  },
+  "iphone": {
+   "v": "unknown"
+  },
+  "android": {
+   "v": "unknown"
+  },
+  "desktop": {
+   "v": "unknown"
+  },
+  "offline": {
+   "v": "unknown"
+  },
+  "gpu": {
+   "v": "unknown"
+  },
+  "free": {
+   "v": "unknown"
+  },
+  "once": {
+   "v": "unknown"
+  },
+  "subscription": {
+   "v": "unknown"
+  },
+  "opensource": {
+   "v": "unknown"
+  },
+  "noaitraining": {
+   "v": "unknown"
+  },
+  "aifeatures": {
+   "v": "unknown"
+  },
+  "noaccount": {
+   "v": "unknown"
+  },
+  "pigment": {
+   "v": "unknown"
+  },
+  "wetblend": {
+   "v": "unknown"
+  },
+  "watercolor": {
+   "v": "unknown"
+  },
+  "impasto": {
+   "v": "unknown"
+  },
+  "drying": {
+   "v": "unknown"
+  },
+  "ground": {
+   "v": "unknown"
+  },
+  "palette": {
+   "v": "unknown"
+  },
+  "knife": {
+   "v": "unknown"
+  },
+  "pressure": {
+   "v": "unknown"
+  },
+  "tilt": {
+   "v": "unknown"
+  },
+  "bristles": {
+   "v": "unknown"
+  },
+  "brusheditor": {
+   "v": "unknown"
+  },
+  "brushimport": {
+   "v": "unknown"
+  },
+  "smudge": {
+   "v": "unknown"
+  },
+  "smoothing": {
+   "v": "unknown"
+  },
+  "layers": {
+   "v": "unknown"
+  },
+  "infinite": {
+   "v": "unknown"
+  },
+  "vector": {
+   "v": "unknown"
+  },
+  "guides": {
+   "v": "unknown"
+  },
+  "selection": {
+   "v": "unknown"
+  },
+  "animation": {
+   "v": "unknown"
+  },
+  "blendmodes": {
+   "v": "unknown"
+  },
+  "layermasks": {
+   "v": "unknown"
+  },
+  "symmetry": {
+   "v": "unknown"
+  },
+  "text": {
+   "v": "unknown"
+  },
+  "photos": {
+   "v": "unknown"
+  },
+  "filters": {
+   "v": "unknown"
+  },
+  "undo": {
+   "v": "unknown"
+  },
+  "timelapse": {
+   "v": "unknown"
+  },
+  "replay": {
+   "v": "unknown"
+  },
+  "deterministic": {
+   "v": "unknown"
+  },
+  "editablestrokes": {
+   "v": "unknown"
+  },
+  "psd": {
+   "v": "unknown"
+  },
+  "agentapi": {
+   "v": "unknown"
+  },
+  "plugins": {
+   "v": "unknown"
+  },
+  "cloudsync": {
+   "v": "unknown"
+  },
+  "multiplayer": {
+   "v": "unknown"
+  },
+  "gallery": {
+   "v": "unknown"
+  },
+  "chat": {
+   "v": "unknown"
+  },
+  "contests": {
+   "v": "unknown"
+  },
+  "game": {
+   "v": "unknown"
+  },
+  "boardpost": {
+   "v": "unknown"
+  },
+  "tones": {
+   "v": "unknown"
+  },
+  "masks": {
+   "v": "unknown"
+  }
+ },
+ "sources": [
+  {
+   "read": "2026-12-23",
+   "title": "About GFX",
+   "by": "Brothers in art",
+   "site": "GFXartist",
+   "date": "2008-01-01",
+   "url": "https://web.archive.org/web/20080101150318/http://www.gfxartist.com/about/about_gfx"
+  },
+  {
+   "read": "2026-12-23",
+   "title": "The Digital Art Community - GFXartist.com",
+   "site": "GFXartist",
+   "date": "2009-08-04",
+   "url": "https://web.archive.org/web/20090804170130/http://gfxartist.com/"
+  },
+  {
+   "read": "2026-12-23",
+   "title": "The Digital Art Community - GFXartist.com",
+   "site": "GFXartist",
+   "date": "2012-05-05",
+   "url": "https://web.archive.org/web/20120505235022/http://gfxartist.com/"
+  },
+  {
+   "read": "2026-12-23",
+   "title": "GFXartist.com | The End",
+   "site": "GFXartist",
+   "date": "2012-06-14",
+   "url": "https://web.archive.org/web/20120614062537/http://gfxartist.com/"
+  },
+  {
+   "read": "2026-12-23",
+   "title": "The Digital Art Community - GFXartist.com",
+   "site": "GFXartist",
+   "date": "2011-11-02",
+   "url": "https://web.archive.org/web/20111102220055/http://gfxartist.com/"
+  },
+  {
+   "read": "2026-12-23",
+   "title": "The Digital Art Community - GFXartist.com - Over 16,000 pages of digital expression",
+   "site": "GFXartist",
+   "date": "2003-07-24",
+   "url": "https://web.archive.org/web/20030724012112/http://gfxartist.com/"
+  },
+  {
+   "read": "2026-12-23",
+   "title": "Team GFX",
+   "by": "Brothers in art",
+   "site": "GFXartist",
+   "date": "2008-01-13",
+   "url": "https://web.archive.org/web/20080113051743/http://www.gfxartist.com/about/team_gfx"
+  }
+ ],
+ "cites": {
+  "year": [
+   1,
+   7
+  ],
+  "ended": [
+   3,
+   4
+  ],
+  "maker": [
+   1,
+   3
+  ],
+  "origin": [
+   1
+  ],
+  "summary": [
+   1
+  ],
+  "parents": []
+ },
+ "lastChecked": "2026-12-23",
+ "icon": {
+  "file": "icons/gfxartist.webp",
+  "url": "https://web.archive.org/web/20101029190549/http://gfxartist.com/favicon.ico",
+  "title": "Site icon",
+  "site": "Internet Archive",
+  "read": "2026-12-23",
+  "note": "From an archived copy of its site"
+ },
+ "signals": {
+  "hn": 0,
+  "day": "2026-12-23"
+ },
+ "shot": {
+  "file": "screens/gfxartist.webp",
+  "w": 984,
+  "h": 709,
+  "alt": "GFXartist front page: a green storybook valley banner, news headlines, and two featured member artworks.",
+  "by": "GFXartist, via the Internet Archive",
+  "url": "https://web.archive.org/web/20060405113155/http://www.gfxartist.com/",
+  "site": "web.archive.org",
+  "how": "archive",
+  "version": "its front page in April 2006",
+  "read": "2026-12-23"
+ }
+}

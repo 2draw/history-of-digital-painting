@@ -1,0 +1,639 @@
+{
+ "id": "artrage",
+ "name": "ArtRage",
+ "maker": "Ambient Design (Andy Bearsley, Matt Fox-Wilson)",
+ "kind": "app",
+ "status": "released",
+ "url": "https://www.artrage.com/",
+ "platforms": "Windows, macOS, iPhone, iPad, Android",
+ "price": "ArtRage Vitae for computers $80, on sale at $40; for phones and tablets $4.99",
+ "tech": "Native apps for each platform",
+ "summary": "Painting program built around thick oils, watercolor, and textured canvas. Made to need no digital know-how.",
+ "strengths": "Paint with body on a lit canvas, simple enough for children.",
+ "traction": "More than 30 million downloads of all its maker's products, by the maker's count of about 2015",
+ "sources": [
+  {
+   "url": "https://www.artrage.com/press-section/ambient-design/",
+   "title": "Ambient Design",
+   "by": "Ambient Design",
+   "site": "ArtRage",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://www.artrage.com/press-section/artrage-for-ipad/",
+   "title": "ArtRage for iPad",
+   "by": "Ambient Design",
+   "site": "ArtRage",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://www.scoop.co.nz/stories/SC0407/S00013.htm",
+   "title": "Van Gogh's on the Go!",
+   "by": "Microsoft New Zealand",
+   "site": "Scoop",
+   "date": "2004-07-09",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://news.microsoft.com/source/2004/12/01/microsoft-announces-winners-of-tablet-pc-developer-application-contest/",
+   "title": "Microsoft Announces Winners of Tablet PC Developer Application Contest",
+   "by": "Microsoft",
+   "site": "Microsoft",
+   "date": "2004-12-01",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://www.artrage.com/manuals/hardware/artrage-as-bundled-software/",
+   "title": "ArtRage as Bundled Software",
+   "by": "Ambient Design",
+   "site": "ArtRage",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://channellife.co.nz/story/congratulations",
+   "title": "Congratulations",
+   "by": "ChannelLife",
+   "site": "ChannelLife New Zealand",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://www.artrage.com/artrage-lite/features/",
+   "title": "Features & Upgrades",
+   "by": "Ambient Design",
+   "site": "ArtRage",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://www.artrage.com/new-in-artrage-vitae/",
+   "title": "New in ArtRage Vitae",
+   "by": "Ambient Design",
+   "site": "ArtRage",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://www.artrage.com/artrage-vitae/",
+   "title": "ArtRage Vitae",
+   "by": "Ambient Design",
+   "site": "ArtRage",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://apps.apple.com/us/app/artrage-vitae/id1532816883",
+   "title": "ArtRage Vitae",
+   "by": "Ambient Design",
+   "site": "Mac App Store",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/ArtRage",
+   "title": "ArtRage",
+   "by": "Wikipedia contributors",
+   "site": "Wikipedia",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://www.artrage.com/about-artrage-software/",
+   "title": "About ArtRage",
+   "by": "Ambient Design",
+   "site": "ArtRage",
+   "read": "2026-12-23"
+  }
+ ],
+ "lastChecked": "2026-12-23",
+ "features": {
+  "browser": {
+   "v": "no"
+  },
+  "ipad": {
+   "v": "yes",
+   "src": [
+    9
+   ]
+  },
+  "iphone": {
+   "v": "yes",
+   "note": "Native app",
+   "src": [
+    9
+   ]
+  },
+  "android": {
+   "v": "yes",
+   "note": "Native app",
+   "src": [
+    9
+   ]
+  },
+  "desktop": {
+   "v": "yes",
+   "src": [
+    8
+   ]
+  },
+  "offline": {
+   "v": "unknown"
+  },
+  "gpu": {
+   "v": "unknown"
+  },
+  "free": {
+   "v": "partial",
+   "note": "Demo",
+   "src": [
+    8
+   ]
+  },
+  "once": {
+   "v": "yes",
+   "note": "$80 list price; phones and tablets $4.99",
+   "src": [
+    8,
+    9
+   ]
+  },
+  "subscription": {
+   "v": "no"
+  },
+  "opensource": {
+   "v": "no"
+  },
+  "noaitraining": {
+   "v": "unknown"
+  },
+  "aifeatures": {
+   "v": "unknown"
+  },
+  "noaccount": {
+   "v": "unknown"
+  },
+  "pigment": {
+   "v": "yes",
+   "note": "Real Color Blending: yellow and blue make green",
+   "src": [
+    7
+   ]
+  },
+  "wetblend": {
+   "v": "yes",
+   "src": [
+    7,
+    9
+   ]
+  },
+  "watercolor": {
+   "v": "yes",
+   "note": "Wet paper and color bleed",
+   "src": [
+    7
+   ]
+  },
+  "impasto": {
+   "v": "yes",
+   "note": "Canvas lighting shows paint depth",
+   "src": [
+    7
+   ]
+  },
+  "drying": {
+   "v": "partial",
+   "note": "Insta-Dry switch",
+   "src": [
+    7
+   ]
+  },
+  "ground": {
+   "v": "yes",
+   "note": "Adjustable grain and roughness",
+   "src": [
+    7
+   ]
+  },
+  "palette": {
+   "v": "partial",
+   "note": "Pinned scraps of canvas for mixing",
+   "src": [
+    7
+   ]
+  },
+  "knife": {
+   "v": "yes",
+   "src": [
+    7
+   ]
+  },
+  "pressure": {
+   "v": "yes",
+   "src": [
+    7
+   ]
+  },
+  "tilt": {
+   "v": "yes",
+   "note": "Tilt and barrel rotation",
+   "src": [
+    7
+   ]
+  },
+  "bristles": {
+   "v": "unknown"
+  },
+  "brusheditor": {
+   "v": "yes",
+   "note": "Custom Brush Designer",
+   "src": [
+    7
+   ]
+  },
+  "brushimport": {
+   "v": "yes",
+   "note": "Brush heads from Photoshop ABR files",
+   "src": [
+    7
+   ]
+  },
+  "smudge": {
+   "v": "yes",
+   "src": [
+    11
+   ]
+  },
+  "smoothing": {
+   "v": "yes",
+   "src": [
+    2
+   ]
+  },
+  "layers": {
+   "v": "yes",
+   "src": [
+    7
+   ]
+  },
+  "infinite": {
+   "v": "no"
+  },
+  "vector": {
+   "v": "no"
+  },
+  "guides": {
+   "v": "yes",
+   "note": "Grids, perspective, symmetry, stencils",
+   "src": [
+    7
+   ]
+  },
+  "selection": {
+   "v": "yes",
+   "src": [
+    7
+   ]
+  },
+  "animation": {
+   "v": "unknown"
+  },
+  "blendmodes": {
+   "v": "yes",
+   "src": [
+    2
+   ]
+  },
+  "layermasks": {
+   "v": "partial",
+   "note": "Can lock a layer's transparency",
+   "src": [
+    7
+   ]
+  },
+  "symmetry": {
+   "v": "yes",
+   "src": [
+    7
+   ]
+  },
+  "text": {
+   "v": "yes",
+   "src": [
+    12
+   ]
+  },
+  "photos": {
+   "v": "yes",
+   "src": [
+    7
+   ]
+  },
+  "filters": {
+   "v": "yes",
+   "src": [
+    7
+   ]
+  },
+  "undo": {
+   "v": "yes",
+   "note": "Unlimited",
+   "src": [
+    7
+   ]
+  },
+  "timelapse": {
+   "v": "unknown"
+  },
+  "replay": {
+   "v": "yes",
+   "note": "Recorded scripts and actions",
+   "src": [
+    11,
+    8
+   ]
+  },
+  "deterministic": {
+   "v": "unknown"
+  },
+  "editablestrokes": {
+   "v": "unknown"
+  },
+  "psd": {
+   "v": "yes",
+   "src": [
+    7
+   ]
+  },
+  "agentapi": {
+   "v": "partial",
+   "note": "Scripts",
+   "src": [
+    8,
+    11
+   ]
+  },
+  "plugins": {
+   "v": "partial",
+   "note": "Photoshop-compatible filters",
+   "src": [
+    7
+   ]
+  },
+  "cloudsync": {
+   "v": "unknown"
+  },
+  "multiplayer": {
+   "v": "yes",
+   "note": "Shared canvas with a friend through PaintLink",
+   "src": [
+    8
+   ]
+  },
+  "gallery": {
+   "v": "partial",
+   "note": "ArtRage Galleries on its site",
+   "src": [
+    8
+   ]
+  },
+  "chat": {
+   "v": "yes",
+   "note": "In ArtRage Vitae",
+   "src": [
+    10
+   ]
+  },
+  "contests": {
+   "v": "unknown"
+  },
+  "game": {
+   "v": "unknown"
+  },
+  "boardpost": {
+   "v": "no"
+  },
+  "tones": {
+   "v": "unknown"
+  },
+  "masks": {
+   "v": "unknown"
+  }
+ },
+ "year": 2004,
+ "yearNote": "ArtRage 1, free",
+ "lastRelease": {
+  "date": "2025-03-31",
+  "what": "ArtRage Vitae 7.2.24 for macOS",
+  "src": [
+   10
+  ]
+ },
+ "era": "studio",
+ "oekaki": false,
+ "origin": "New Zealand",
+ "parents": [],
+ "story": "Andy Bearsley and Matt Fox-Wilson, formerly of MetaCreations, which made Painter, founded Ambient Design in 2000 and gave away ArtRage 1 in 2004.[^1,2] It passed 65,000 downloads in just over two months, and in December 2004 it won the $100,000 grand prize in Microsoft's Tablet PC contest, Does Your Application Think in Ink?[^3,4,1] In 2005 a version named Ink Art came with Microsoft's Experience Pack for the Tablet PC.[^5] ArtRage 2 of 2006 was the first one sold, iPad and Android editions followed in 2010 and 2014, and ArtRage Vitae of 2021 lets two friends paint on one canvas.[^1,11,8]",
+ "cites": {
+  "year": [
+   1
+  ],
+  "origin": [
+   12
+  ],
+  "maker": [
+   1
+  ],
+  "platforms": [
+   8,
+   9
+  ],
+  "price": [
+   8,
+   9
+  ],
+  "tech": [
+   8,
+   9
+  ],
+  "traction": [
+   2
+  ],
+  "strengths": [
+   7,
+   12,
+   1
+  ],
+  "summary": [
+   12,
+   9
+  ]
+ },
+ "reach": [
+  {
+   "n": 30000000,
+   "unit": "downloads",
+   "year": 2015,
+   "text": "over 30 million downloads of all its maker's products, according to the maker; undated, about 2015",
+   "src": [
+    2
+   ]
+  },
+  {
+   "n": 1000000,
+   "unit": "downloads",
+   "year": 2006,
+   "text": "over 1 million downloads of the free version, reported on December 1, 2006",
+   "src": [
+    6
+   ]
+  },
+  {
+   "n": 65000,
+   "unit": "downloads",
+   "year": 2004,
+   "text": "more than 65,000 downloads in just over two months, according to the maker and Microsoft",
+   "src": [
+    3
+   ]
+  }
+ ],
+ "versions": [
+  {
+   "year": 2006,
+   "name": "2",
+   "what": "paid Deluxe edition",
+   "src": [
+    11
+   ]
+  },
+  {
+   "year": 2009,
+   "name": "Studio",
+   "what": "Studio and Studio Pro editions",
+   "src": [
+    11
+   ]
+  },
+  {
+   "year": 2010,
+   "name": "iPad",
+   "what": "iPad version",
+   "src": [
+    11
+   ]
+  },
+  {
+   "year": 2013,
+   "name": "4",
+   "what": "new major desktop version",
+   "src": [
+    11
+   ]
+  },
+  {
+   "year": 2014,
+   "name": "Android",
+   "what": "Android version",
+   "src": [
+    11
+   ]
+  },
+  {
+   "year": 2017,
+   "name": "5",
+   "what": "new major desktop version",
+   "src": [
+    11
+   ]
+  },
+  {
+   "year": 2019,
+   "name": "6",
+   "what": "new major desktop version",
+   "src": [
+    11
+   ]
+  },
+  {
+   "year": 2021,
+   "name": "Vitae",
+   "what": "new name, desktop and mobile editions",
+   "src": [
+    11
+   ]
+  }
+ ],
+ "icon": {
+  "file": "icons/artrage.webp",
+  "url": "https://apps.apple.com/us/app/artrage/id391432693",
+  "title": "App icon",
+  "by": "Ambient Design Ltd.",
+  "site": "App Store",
+  "read": "2026-12-23",
+  "note": "From the App Store"
+ },
+ "orgs": [
+  "Ambient Design"
+ ],
+ "byKind": "company",
+ "shot": {
+  "file": "screens/artrage.webp",
+  "w": 959,
+  "h": 1280,
+  "alt": "ArtRage on iPad with a painted autumn avenue, a row of art tools at left, and a color wheel at lower right.",
+  "by": "Ambient Design Ltd. (App Store listing); art by Alex Bearne",
+  "url": "https://apps.apple.com/us/app/id391432693",
+  "site": "apps.apple.com",
+  "how": "store",
+  "version": "iPad version 2.4.0, 2018",
+  "read": "2026-12-23"
+ },
+ "tags": {
+  "platforms": [
+   "Windows",
+   "Mac",
+   "iPad",
+   "iPhone",
+   "Android"
+  ],
+  "cost": "paid",
+  "open": "no",
+  "license": "Proprietary",
+  "draw": true,
+  "ai": "no"
+ },
+ "signals": {
+  "ios": 174,
+  "wiki": 5516,
+  "hn": 1,
+  "day": "2026-12-23"
+ },
+ "try": [
+  {
+   "url": "https://apps.apple.com/us/app/artrage-vitae-mobile-painting/id1521959252",
+   "label": "App Store (ArtRage Vitae)",
+   "kind": "store",
+   "platform": "iPad, iPhone",
+   "price": "paid",
+   "checked": "2026-12-23"
+  },
+  {
+   "url": "https://play.google.com/store/apps/details?id=com.ambientdesign.artrage.vitae.playstore",
+   "label": "Google Play (ArtRage Vitae)",
+   "kind": "store",
+   "platform": "Android",
+   "price": "paid",
+   "checked": "2026-12-23"
+  },
+  {
+   "url": "https://apps.microsoft.com/detail/9njk057nfzcp",
+   "label": "Microsoft Store (ArtRage Vitae)",
+   "kind": "store",
+   "platform": "Windows",
+   "price": "paid",
+   "checked": "2026-12-23"
+  },
+  {
+   "url": "https://www.artrage.com/demos/",
+   "label": "Free ArtRage 6 demo",
+   "kind": "download",
+   "platform": "Windows, Mac",
+   "price": "free trial",
+   "checked": "2026-12-23"
+  }
+ ]
+}

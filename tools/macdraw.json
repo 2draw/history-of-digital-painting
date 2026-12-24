@@ -1,0 +1,340 @@
+{
+ "id": "macdraw",
+ "name": "MacDraw",
+ "maker": "Apple, later Claris",
+ "kind": "app",
+ "status": "abandoned",
+ "url": "https://en.wikipedia.org/wiki/MacDraw",
+ "platforms": "Classic Mac OS",
+ "price": "MacDraw II was $395",
+ "tech": "Written in Pascal",
+ "summary": "The Macintosh’s first drawing program: shapes, lines, and text that stay separate, movable objects.",
+ "strengths": "Objects can be moved and resized after they are drawn.",
+ "traction": "No sales figure found",
+ "sources": [
+  {
+   "url": "https://lowendmac.com/2014/macdraw-faq/",
+   "title": "MacDraw and ClarisDraw FAQ",
+   "by": "Dan Knight",
+   "site": "Low End Mac",
+   "date": "2014-03-16",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/MacDraw",
+   "title": "MacDraw",
+   "by": "Wikipedia contributors",
+   "site": "Wikipedia",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://www.computerhistory.org/collections/catalog/102715856",
+   "title": "MacDraw II",
+   "by": "Computer History Museum",
+   "site": "Computer History Museum",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://tidbits.com/1992/08/31/macdraw-pro-speed-comparisons/",
+   "title": "MacDraw Pro Speed Comparisons",
+   "by": "TidBITS",
+   "site": "TidBITS",
+   "read": "2026-12-23"
+  }
+ ],
+ "lastChecked": "2026-12-23",
+ "features": {
+  "browser": {
+   "v": "no"
+  },
+  "ipad": {
+   "v": "unknown"
+  },
+  "iphone": {
+   "v": "no"
+  },
+  "android": {
+   "v": "no"
+  },
+  "desktop": {
+   "v": "yes",
+   "note": "Classic Mac OS only",
+   "src": [
+    1
+   ]
+  },
+  "offline": {
+   "v": "unknown"
+  },
+  "gpu": {
+   "v": "unknown"
+  },
+  "free": {
+   "v": "unknown"
+  },
+  "once": {
+   "v": "unknown"
+  },
+  "subscription": {
+   "v": "unknown"
+  },
+  "opensource": {
+   "v": "no"
+  },
+  "noaitraining": {
+   "v": "unknown"
+  },
+  "aifeatures": {
+   "v": "unknown"
+  },
+  "noaccount": {
+   "v": "unknown"
+  },
+  "pigment": {
+   "v": "unknown"
+  },
+  "wetblend": {
+   "v": "unknown"
+  },
+  "watercolor": {
+   "v": "unknown"
+  },
+  "impasto": {
+   "v": "unknown"
+  },
+  "drying": {
+   "v": "unknown"
+  },
+  "ground": {
+   "v": "unknown"
+  },
+  "palette": {
+   "v": "unknown"
+  },
+  "knife": {
+   "v": "unknown"
+  },
+  "pressure": {
+   "v": "unknown"
+  },
+  "tilt": {
+   "v": "unknown"
+  },
+  "bristles": {
+   "v": "unknown"
+  },
+  "brusheditor": {
+   "v": "unknown"
+  },
+  "brushimport": {
+   "v": "unknown"
+  },
+  "smudge": {
+   "v": "unknown"
+  },
+  "smoothing": {
+   "v": "unknown"
+  },
+  "layers": {
+   "v": "unknown"
+  },
+  "infinite": {
+   "v": "unknown"
+  },
+  "vector": {
+   "v": "yes",
+   "src": [
+    1
+   ]
+  },
+  "guides": {
+   "v": "partial",
+   "note": "Grid",
+   "src": [
+    2
+   ]
+  },
+  "selection": {
+   "v": "unknown"
+  },
+  "animation": {
+   "v": "unknown"
+  },
+  "blendmodes": {
+   "v": "unknown"
+  },
+  "layermasks": {
+   "v": "unknown"
+  },
+  "symmetry": {
+   "v": "unknown"
+  },
+  "text": {
+   "v": "yes"
+  },
+  "photos": {
+   "v": "yes",
+   "note": "In MacDraw Pro",
+   "src": [
+    4
+   ]
+  },
+  "filters": {
+   "v": "unknown"
+  },
+  "undo": {
+   "v": "unknown"
+  },
+  "timelapse": {
+   "v": "unknown"
+  },
+  "replay": {
+   "v": "unknown"
+  },
+  "deterministic": {
+   "v": "unknown"
+  },
+  "editablestrokes": {
+   "v": "yes",
+   "note": "Drawings are vector objects",
+   "src": [
+    1
+   ]
+  },
+  "psd": {
+   "v": "unknown"
+  },
+  "agentapi": {
+   "v": "unknown"
+  },
+  "plugins": {
+   "v": "unknown"
+  },
+  "cloudsync": {
+   "v": "unknown"
+  },
+  "multiplayer": {
+   "v": "unknown"
+  },
+  "gallery": {
+   "v": "unknown"
+  },
+  "chat": {
+   "v": "unknown"
+  },
+  "contests": {
+   "v": "unknown"
+  },
+  "game": {
+   "v": "unknown"
+  },
+  "boardpost": {
+   "v": "unknown"
+  },
+  "tones": {
+   "v": "unknown"
+  },
+  "masks": {
+   "v": "unknown"
+  }
+ },
+ "year": 1984,
+ "yearNote": "with the first Macintosh",
+ "ended": 1997,
+ "endedNote": "discontinued when Apple broke up Claris; the last version, sold as ClarisDraw 1.0v4, is from 1994",
+ "era": "vector",
+ "oekaki": false,
+ "origin": null,
+ "parents": [
+  {
+   "name": "LisaDraw",
+   "year": 1983,
+   "rel": "built on"
+  }
+ ],
+ "story": "Mark Cutter wrote LisaDraw for Apple’s Lisa, then MacDraw, based on it, for the Macintosh in 1984.[^1,2] MacDraw II of 1988 was a complete rewrite that brought color, and by then the program belonged to Apple’s software company Claris.[^1,2] It became ClarisDraw in 1993, and ended in 1997 when Apple broke up Claris.[^1]",
+ "cites": {
+  "year": [
+   1,
+   2
+  ],
+  "ended": [
+   1,
+   2
+  ],
+  "maker": [
+   1,
+   2,
+   3
+  ],
+  "parents": [
+   [
+    1,
+    2
+   ]
+  ],
+  "platforms": [
+   1
+  ],
+  "price": [
+   2
+  ],
+  "tech": [
+   2
+  ],
+  "summary": [
+   1
+  ],
+  "strengths": [
+   1
+  ]
+ },
+ "icon": {
+  "file": "icons/macdraw.webp",
+  "url": "https://en.wikipedia.org/wiki/File:MacDraw-software-icon.png",
+  "title": "App icon",
+  "site": "Wikipedia",
+  "read": "2026-12-23",
+  "note": "From Wikipedia"
+ },
+ "orgs": [
+  "Apple",
+  "Claris"
+ ],
+ "byKind": "company",
+ "shot": {
+  "file": "screens/macdraw.webp",
+  "w": 499,
+  "h": 323,
+  "alt": "MacDraw on a black-and-white Macintosh with an arc, a selected rectangle, a gray circle, and the word TEXT.",
+  "by": "Low End Mac",
+  "url": "https://lowendmac.com/2014/macdraw-faq/",
+  "site": "lowendmac.com",
+  "how": "press",
+  "read": "2026-12-23"
+ },
+ "vector": true,
+ "tags": {
+  "platforms": [
+   "Mac"
+  ],
+  "cost": "paid",
+  "open": "no",
+  "draw": true,
+  "ai": "no"
+ },
+ "signals": {
+  "hn": 0,
+  "wiki": 3416,
+  "day": "2026-12-23"
+ },
+ "try": [
+  {
+   "url": "https://infinitemac.org/1991/System%206.0.8",
+   "label": "MacDraw 1.9 on Infinite Mac",
+   "kind": "emulation",
+   "price": "free",
+   "checked": "2026-12-23"
+  }
+ ]
+}

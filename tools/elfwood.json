@@ -1,0 +1,350 @@
+{
+ "id": "elfwood",
+ "name": "Elfwood",
+ "kind": "art site",
+ "era": "share",
+ "maker": "Thomas Abrahamsson",
+ "orgs": [
+  "Thomas Abrahamsson"
+ ],
+ "byKind": "people",
+ "url": "https://web.archive.org/web/20120415111400/http://www.elfwood.com/",
+ "status": "abandoned",
+ "origin": "Sweden",
+ "year": 1996,
+ "yearNote": "opened May 1, 1996, as the Lothlorien project",
+ "ended": 2017,
+ "endedNote": "still showing new pictures on March 27, 2017, in the last archived copy we found of the working gallery; Wikipedia gives 2016",
+ "summary": "A volunteer-run Swedish gallery where amateur artists and writers posted fantasy and science fiction work.",
+ "story": "Thomas Abrahamsson opened Elfwood in Sweden on May 1, 1996, with work by three amateur fantasy artists, Abrahamsson among them, and put up emailed pictures by hand.[^1] From August 1997 members managed their own galleries, and by 2003 about 100 volunteers checked every picture before it appeared.[^1] It also offered art and writing tutorials.[^3] Hosting outgrew a hobby budget, so it became a small company in 2007.[^4] The gallery was still showing new pictures in March 2017,[^5] though Wikipedia dates its closing to 2016.[^6]",
+ "reach": [
+  {
+   "n": 20000,
+   "unit": "users",
+   "year": 2003,
+   "text": "over 20,000 members and 380,000 pictures and stories, per its administrator",
+   "src": [
+    1
+   ]
+  },
+  {
+   "n": 498228,
+   "unit": "works",
+   "year": 2012,
+   "text": "498,228 pictures and 119,042 members, by the site's own count",
+   "src": [
+    3
+   ]
+  }
+ ],
+ "versions": [
+  {
+   "year": 1997,
+   "name": "Extranet",
+   "what": "Artists could manage their own galleries instead of emailing pictures to the founder.",
+   "src": [
+    1
+   ]
+  },
+  {
+   "year": 2000,
+   "name": "Review board",
+   "what": "The Elfwood Review Board was founded to keep and enforce the rules.",
+   "src": [
+    1
+   ]
+  },
+  {
+   "year": 2002,
+   "name": "Moderation",
+   "what": "Volunteer moderators began checking pictures before they were shown.",
+   "src": [
+    1
+   ]
+  },
+  {
+   "year": 2007,
+   "name": "Company",
+   "what": "The hobby site became a small company, as hosting and servers had grown too costly.",
+   "src": [
+    4
+   ]
+  }
+ ],
+ "parents": [],
+ "features": {
+  "browser": {
+   "v": "unknown"
+  },
+  "ipad": {
+   "v": "unknown"
+  },
+  "iphone": {
+   "v": "unknown"
+  },
+  "android": {
+   "v": "unknown"
+  },
+  "desktop": {
+   "v": "unknown"
+  },
+  "offline": {
+   "v": "unknown"
+  },
+  "gpu": {
+   "v": "unknown"
+  },
+  "free": {
+   "v": "unknown"
+  },
+  "once": {
+   "v": "unknown"
+  },
+  "subscription": {
+   "v": "unknown"
+  },
+  "opensource": {
+   "v": "unknown"
+  },
+  "noaitraining": {
+   "v": "unknown"
+  },
+  "aifeatures": {
+   "v": "unknown"
+  },
+  "noaccount": {
+   "v": "unknown"
+  },
+  "pigment": {
+   "v": "unknown"
+  },
+  "wetblend": {
+   "v": "unknown"
+  },
+  "watercolor": {
+   "v": "unknown"
+  },
+  "impasto": {
+   "v": "unknown"
+  },
+  "drying": {
+   "v": "unknown"
+  },
+  "ground": {
+   "v": "unknown"
+  },
+  "palette": {
+   "v": "unknown"
+  },
+  "knife": {
+   "v": "unknown"
+  },
+  "pressure": {
+   "v": "unknown"
+  },
+  "tilt": {
+   "v": "unknown"
+  },
+  "bristles": {
+   "v": "unknown"
+  },
+  "brusheditor": {
+   "v": "unknown"
+  },
+  "brushimport": {
+   "v": "unknown"
+  },
+  "smudge": {
+   "v": "unknown"
+  },
+  "smoothing": {
+   "v": "unknown"
+  },
+  "layers": {
+   "v": "unknown"
+  },
+  "infinite": {
+   "v": "unknown"
+  },
+  "vector": {
+   "v": "unknown"
+  },
+  "guides": {
+   "v": "unknown"
+  },
+  "selection": {
+   "v": "unknown"
+  },
+  "animation": {
+   "v": "unknown"
+  },
+  "blendmodes": {
+   "v": "unknown"
+  },
+  "layermasks": {
+   "v": "unknown"
+  },
+  "symmetry": {
+   "v": "unknown"
+  },
+  "text": {
+   "v": "unknown"
+  },
+  "photos": {
+   "v": "unknown"
+  },
+  "filters": {
+   "v": "unknown"
+  },
+  "undo": {
+   "v": "unknown"
+  },
+  "timelapse": {
+   "v": "unknown"
+  },
+  "replay": {
+   "v": "unknown"
+  },
+  "deterministic": {
+   "v": "unknown"
+  },
+  "editablestrokes": {
+   "v": "unknown"
+  },
+  "psd": {
+   "v": "unknown"
+  },
+  "agentapi": {
+   "v": "unknown"
+  },
+  "plugins": {
+   "v": "unknown"
+  },
+  "cloudsync": {
+   "v": "unknown"
+  },
+  "multiplayer": {
+   "v": "unknown"
+  },
+  "gallery": {
+   "v": "unknown"
+  },
+  "chat": {
+   "v": "unknown"
+  },
+  "contests": {
+   "v": "unknown"
+  },
+  "game": {
+   "v": "unknown"
+  },
+  "boardpost": {
+   "v": "unknown"
+  },
+  "tones": {
+   "v": "unknown"
+  },
+  "masks": {
+   "v": "unknown"
+  }
+ },
+ "sources": [
+  {
+   "read": "2026-12-23",
+   "title": "Exploring Elfwood With Thomas Abrahamsson & Eliza Leahy",
+   "by": "aeon",
+   "site": "Gamegrene",
+   "date": "2003-08-04",
+   "url": "http://www.gamegrene.com/node/297"
+  },
+  {
+   "read": "2026-12-23",
+   "title": "Fantasy art of Elfwood",
+   "by": "Thomas F Abrahamsson",
+   "site": "Elfwood",
+   "date": "1999-10-09",
+   "url": "https://web.archive.org/web/19991009023459/http://elfwood.lysator.liu.se/"
+  },
+  {
+   "read": "2026-12-23",
+   "title": "Elfwood - Science Fiction and Fantasy Art, FanArt & Stories",
+   "site": "Elfwood",
+   "date": "2012-04-15",
+   "url": "https://web.archive.org/web/20120415111400/http://www.elfwood.com/"
+  },
+  {
+   "read": "2026-12-23",
+   "title": "Slice of SciFi News Briefs for September 5, 2008",
+   "by": "S. K. Sloan",
+   "site": "Slice of SciFi",
+   "date": "2008-09-05",
+   "url": "http://www.sliceofscifi.com/2008/09/05/slice-of-scifi-news-briefs-for-september-5-2008/"
+  },
+  {
+   "read": "2026-12-23",
+   "title": "Elfwood Fantasy and Sci fi art",
+   "site": "Elfwood",
+   "date": "2017-03-27",
+   "url": "https://web.archive.org/web/20170327101947/http://www.elfwood.com/"
+  },
+  {
+   "read": "2026-12-23",
+   "title": "Elfwood",
+   "by": "Wikipedia contributors",
+   "site": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Elfwood"
+  }
+ ],
+ "cites": {
+  "year": [
+   1
+  ],
+  "ended": [
+   5,
+   6
+  ],
+  "maker": [
+   1,
+   2
+  ],
+  "origin": [
+   1,
+   2
+  ],
+  "summary": [
+   1
+  ],
+  "parents": []
+ },
+ "lastChecked": "2026-12-23",
+ "icon": {
+  "file": "icons/elfwood.webp",
+  "url": "https://web.archive.org/web/20090225160111/http://www.elfwood.com/",
+  "title": "Elfwood logo",
+  "by": "Elfwood",
+  "site": "web.archive.org",
+  "date": "2009-02-25",
+  "read": "2026-12-23",
+  "note": "The elf from its logo, on its 2009 home page"
+ },
+ "signals": {
+  "hn": 0,
+  "wiki": 4066,
+  "day": "2026-12-23"
+ },
+ "shot": {
+  "file": "screens/elfwood.webp",
+  "w": 1100,
+  "h": 650,
+  "alt": "Elfwood entrance page: a winged elf sits on the golden Elfwood logo above a welcome to travelers.",
+  "by": "Elfwood, via the Internet Archive",
+  "url": "https://web.archive.org/web/20030606192851/http://elfwood.lysator.liu.se/",
+  "site": "web.archive.org",
+  "how": "archive",
+  "version": "its entrance page in June 2003",
+  "read": "2026-12-23"
+ },
+ "approx": [
+  "ended"
+ ]
+}

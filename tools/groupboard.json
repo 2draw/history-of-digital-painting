@@ -1,0 +1,451 @@
+{
+ "id": "groupboard",
+ "name": "Groupboard",
+ "maker": "Groupboard (people not named)",
+ "kind": "web-app",
+ "status": "released",
+ "url": "https://www.groupboard.com/",
+ "platforms": "Web browser, iPhone, iPad, and Android",
+ "price": "Free for up to 5 people; $9.99 a month for 15, $19.99 for 50",
+ "tech": "HTML5; a Java applet at first",
+ "summary": "A shared whiteboard with chat that anyone can put on their own web page, used mostly for teaching and meetings.",
+ "strengths": "Goes on any web page in minutes, and has kept running since 1998.",
+ "traction": "More than 750,000 boards created (its own figure)",
+ "lastChecked": "2026-12-23",
+ "sources": [
+  {
+   "url": "https://www.groupboard.com/products/",
+   "title": "Groupboard Collaborative Online Whiteboard",
+   "by": "Groupboard",
+   "site": "groupboard.com",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://www.groupboard.com/products/groupboard-online-whiteboard.shtml",
+   "title": "Groupboard Product Details",
+   "by": "Groupboard",
+   "site": "groupboard.com",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://www.groupboard.com/products/comparison.shtml",
+   "title": "Groupboard Product Comparison",
+   "by": "Groupboard",
+   "site": "groupboard.com",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://www.groupboard.com/support/faq.shtml",
+   "title": "Groupboard Frequently Asked Questions",
+   "by": "Groupboard",
+   "site": "groupboard.com",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://www.groupboard.com/support/user.shtml",
+   "title": "Groupboard User Guide",
+   "by": "Groupboard",
+   "site": "groupboard.com",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://www.groupboard.com/support/newsletters/dec_2026.shtml",
+   "title": "Groupboard/Groupworld Newsletter — December 2026",
+   "by": "Groupboard",
+   "site": "groupboard.com",
+   "date": "2026-12",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://web.archive.org/web/19990421162651/http://www.groupboard.com/",
+   "title": "Groupboard",
+   "by": "Groupboard",
+   "site": "groupboard.com",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://web.archive.org/web/20071005080546/http://www.groupboard.com/",
+   "title": "Groupboard : multi-user java whiteboard, chat, message boards, games, voip and web conferencing",
+   "by": "Groupboard",
+   "site": "groupboard.com",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://en-academic.com/dic.nsf/enwiki/4125299",
+   "title": "Paint chat",
+   "by": "Wikipedia contributors",
+   "site": "en-academic.com",
+   "read": "2026-12-23"
+  }
+ ],
+ "year": 1998,
+ "yearNote": "began as an applet for one website in March 1997",
+ "ended": null,
+ "era": "social",
+ "oekaki": false,
+ "origin": null,
+ "parents": [],
+ "story": "Groupboard grew out of a Java drawing and chat applet made for the Etchinghill Studios website in March 1997, and was released under its own name in 1998.[^9] Pasting a few lines of HTML put a free whiteboard, chat, and message board on any page.[^7] Over 90,000 people had set one up by 2007,[^8] and more than 750,000 boards have been made since the start.[^1] It now runs without plug-ins, next to a paid version with more tools called Groupworld.[^2,3]",
+ "reach": [
+  {
+   "n": 750000,
+   "unit": "boards",
+   "year": 2026,
+   "text": "more than 750,000 boards created, by its own count",
+   "src": [
+    1
+   ]
+  },
+  {
+   "n": 90000,
+   "unit": "boards",
+   "year": 2007,
+   "text": "over 90,000 people had set up a board, by its own count",
+   "src": [
+    8
+   ]
+  }
+ ],
+ "lastRelease": {
+  "date": "2026-12",
+  "what": "update to Groupworld, its paid version",
+  "src": [
+   6
+  ]
+ },
+ "features": {
+  "browser": {
+   "v": "yes",
+   "src": [
+    1,
+    2
+   ]
+  },
+  "ipad": {
+   "v": "partial",
+   "note": "An app and the web version; no word on Pencil",
+   "src": [
+    4
+   ]
+  },
+  "iphone": {
+   "v": "yes",
+   "note": "An app, and the web version",
+   "src": [
+    4
+   ]
+  },
+  "android": {
+   "v": "yes",
+   "note": "An app, and the web version",
+   "src": [
+    4
+   ]
+  },
+  "desktop": {
+   "v": "unknown"
+  },
+  "offline": {
+   "v": "unknown"
+  },
+  "gpu": {
+   "v": "unknown"
+  },
+  "free": {
+   "v": "yes",
+   "note": "Up to 5 people on a board",
+   "src": [
+    2
+   ]
+  },
+  "once": {
+   "v": "unknown"
+  },
+  "subscription": {
+   "v": "yes",
+   "note": "$9.99 a month for 15 people, $19.99 for 50",
+   "src": [
+    2
+   ]
+  },
+  "opensource": {
+   "v": "unknown"
+  },
+  "noaitraining": {
+   "v": "unknown"
+  },
+  "aifeatures": {
+   "v": "unknown"
+  },
+  "noaccount": {
+   "v": "yes",
+   "src": [
+    1
+   ]
+  },
+  "pigment": {
+   "v": "unknown"
+  },
+  "wetblend": {
+   "v": "unknown"
+  },
+  "watercolor": {
+   "v": "unknown"
+  },
+  "impasto": {
+   "v": "unknown"
+  },
+  "drying": {
+   "v": "unknown"
+  },
+  "ground": {
+   "v": "unknown"
+  },
+  "palette": {
+   "v": "unknown"
+  },
+  "knife": {
+   "v": "unknown"
+  },
+  "pressure": {
+   "v": "unknown"
+  },
+  "tilt": {
+   "v": "unknown"
+  },
+  "bristles": {
+   "v": "unknown"
+  },
+  "brusheditor": {
+   "v": "unknown"
+  },
+  "brushimport": {
+   "v": "unknown"
+  },
+  "smudge": {
+   "v": "no",
+   "note": "Not in the user guide's full tool list"
+  },
+  "smoothing": {
+   "v": "unknown"
+  },
+  "layers": {
+   "v": "unknown"
+  },
+  "infinite": {
+   "v": "partial",
+   "note": "Only in Groupworld",
+   "src": [
+    3
+   ]
+  },
+  "vector": {
+   "v": "unknown"
+  },
+  "guides": {
+   "v": "unknown"
+  },
+  "selection": {
+   "v": "partial",
+   "note": "Only in Groupworld and Groupboard Designer",
+   "src": [
+    3,
+    5
+   ]
+  },
+  "animation": {
+   "v": "unknown"
+  },
+  "blendmodes": {
+   "v": "no",
+   "note": "Not in the user guide's full tool list"
+  },
+  "layermasks": {
+   "v": "no",
+   "note": "Not in the user guide's full tool list"
+  },
+  "symmetry": {
+   "v": "no",
+   "note": "Not in the user guide's full tool list"
+  },
+  "text": {
+   "v": "yes",
+   "src": [
+    5
+   ]
+  },
+  "photos": {
+   "v": "yes",
+   "note": "As a background picture",
+   "src": [
+    4
+   ]
+  },
+  "filters": {
+   "v": "no",
+   "note": "Not in the user guide's full tool list"
+  },
+  "undo": {
+   "v": "partial",
+   "note": "Only in Groupworld and Groupboard Designer",
+   "src": [
+    3,
+    5
+   ]
+  },
+  "timelapse": {
+   "v": "unknown"
+  },
+  "replay": {
+   "v": "partial",
+   "note": "Groupworld records a whole session to play back",
+   "src": [
+    3
+   ]
+  },
+  "deterministic": {
+   "v": "unknown"
+  },
+  "editablestrokes": {
+   "v": "unknown"
+  },
+  "psd": {
+   "v": "unknown"
+  },
+  "agentapi": {
+   "v": "unknown"
+  },
+  "plugins": {
+   "v": "yes",
+   "note": "Goes on other sites with an iframe; Groupworld has an API",
+   "src": [
+    2,
+    3
+   ]
+  },
+  "cloudsync": {
+   "v": "unknown"
+  },
+  "multiplayer": {
+   "v": "yes",
+   "note": "5 people free, 50 on the largest plan",
+   "src": [
+    2
+   ]
+  },
+  "gallery": {
+   "v": "unknown"
+  },
+  "chat": {
+   "v": "yes",
+   "src": [
+    2
+   ]
+  },
+  "contests": {
+   "v": "unknown"
+  },
+  "game": {
+   "v": "unknown"
+  },
+  "boardpost": {
+   "v": "unknown"
+  },
+  "tones": {
+   "v": "unknown"
+  },
+  "masks": {
+   "v": "unknown"
+  }
+ },
+ "cites": {
+  "year": [
+   2,
+   8,
+   9
+  ],
+  "platforms": [
+   4,
+   1
+  ],
+  "price": [
+   2
+  ],
+  "tech": [
+   1,
+   7
+  ],
+  "summary": [
+   2,
+   1
+  ],
+  "strengths": [
+   2,
+   8
+  ],
+  "traction": [
+   1
+  ],
+  "maker": [
+   1
+  ]
+ },
+ "icon": {
+  "file": "icons/groupboard.webp",
+  "url": "https://www.groupboard.com/",
+  "title": "App icon",
+  "site": "groupboard.com",
+  "read": "2026-12-23",
+  "note": "From groupboard.com"
+ },
+ "orgs": [
+  "Groupboard"
+ ],
+ "byKind": "company",
+ "shot": {
+  "file": "screens/groupboard.webp",
+  "w": 594,
+  "h": 446,
+  "alt": "Groupboard whiteboard with a line drawing of a wolf and red boxes around its drawing, page, zoom, and chat buttons.",
+  "by": "Groupboard user guide",
+  "url": "https://www.groupboard.com/support/user.shtml",
+  "site": "groupboard.com",
+  "how": "developer",
+  "version": "HTML5 version",
+  "read": "2026-12-23"
+ },
+ "tags": {
+  "platforms": [
+   "Web",
+   "iPhone",
+   "iPad",
+   "Android"
+  ],
+  "cost": "free with paid extras",
+  "open": "no",
+  "draw": true,
+  "ai": "no"
+ },
+ "signals": {
+  "hn": 0,
+  "day": "2026-12-23"
+ },
+ "try": [
+  {
+   "url": "https://www.groupboard.com/demo/groupboard-online-whiteboard-demo.shtml",
+   "label": "Try the live demo",
+   "kind": "browser",
+   "platform": "Browser",
+   "price": "free",
+   "checked": "2026-12-23"
+  },
+  {
+   "url": "https://www.groupboard.com/products/",
+   "label": "Create a free board",
+   "kind": "browser",
+   "platform": "Browser",
+   "price": "free",
+   "checked": "2026-12-23"
+  }
+ ]
+}

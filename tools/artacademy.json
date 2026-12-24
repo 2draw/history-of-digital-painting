@@ -1,0 +1,390 @@
+{
+ "id": "artacademy",
+ "name": "Art Academy",
+ "maker": "Nintendo; developed by Headstrong Games",
+ "kind": "app",
+ "status": "abandoned",
+ "url": "https://en.wikipedia.org/wiki/Art_Academy",
+ "platforms": "Nintendo DS (DSiWare first), 3DS, Wii U",
+ "price": "Sold as a game; the DSiWare parts cost 800 points each",
+ "tech": "Console software drawn with a stylus",
+ "summary": "Drawing and painting course on Nintendo consoles, with step-by-step lessons and a free paint mode. For beginners.",
+ "strengths": "It teaches real technique with pencils and paint that imitate the real thing.",
+ "traction": "1.90 million copies by March 2011, according to Nintendo; 2.33 million in a later industry report",
+ "sources": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Art_Academy_(video_game)",
+   "title": "Art Academy (video game)",
+   "by": "Wikipedia contributors",
+   "site": "Wikipedia",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Art_Academy",
+   "title": "Art Academy",
+   "by": "Wikipedia contributors",
+   "site": "Wikipedia",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://www.nintendo.co.jp/ir/pdf/2011/110426e.pdf",
+   "title": "Consolidated Financial Highlights, year ended March 2011",
+   "by": "Nintendo",
+   "site": "Nintendo",
+   "date": "2011-04-26",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/List_of_best-selling_Nintendo_DS_video_games",
+   "title": "List of best-selling Nintendo DS video games",
+   "by": "Wikipedia contributors",
+   "site": "Wikipedia",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://mcvuk.com/business-news/art-academy-sells-over-500k-in-uk/",
+   "title": "Art Academy sells over 500k in UK",
+   "by": "MCV",
+   "site": "MCV",
+   "date": "2012",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://en-americas-support.nintendo.com/app/answers/detail/a_id/57847/",
+   "title": "Wii U & Nintendo 3DS eShop Discontinuation Q&A",
+   "by": "Nintendo",
+   "site": "Nintendo Support",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://www.pocketgamer.com/new-art-academy/review/",
+   "title": "New Art Academy Review",
+   "by": "Pocket Gamer",
+   "site": "Pocket Gamer",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://www.nintendolife.com/news/2015/01/gallery_art_academy_masters_produce_award-winning_captain_toad_treasure_tracker_drawings",
+   "title": "Gallery: Art Academy Masters Produce Award-Winning Captain Toad: Treasure Tracker Drawings",
+   "by": "Thomas Whitehead",
+   "site": "Nintendo Life",
+   "read": "2026-12-23"
+  }
+ ],
+ "lastChecked": "2026-12-23",
+ "features": {
+  "browser": {
+   "v": "no"
+  },
+  "ipad": {
+   "v": "no"
+  },
+  "iphone": {
+   "v": "no",
+   "note": "Nintendo consoles only"
+  },
+  "android": {
+   "v": "no",
+   "note": "Nintendo consoles only"
+  },
+  "desktop": {
+   "v": "no"
+  },
+  "offline": {
+   "v": "yes"
+  },
+  "gpu": {
+   "v": "unknown"
+  },
+  "free": {
+   "v": "no"
+  },
+  "once": {
+   "v": "yes",
+   "src": [
+    1
+   ]
+  },
+  "subscription": {
+   "v": "no"
+  },
+  "opensource": {
+   "v": "no"
+  },
+  "noaitraining": {
+   "v": "unknown"
+  },
+  "aifeatures": {
+   "v": "no"
+  },
+  "noaccount": {
+   "v": "yes",
+   "note": "Sharing on Miiverse needed one"
+  },
+  "pigment": {
+   "v": "unknown"
+  },
+  "wetblend": {
+   "v": "partial",
+   "note": "Brushes with a water jar",
+   "src": [
+    1
+   ]
+  },
+  "watercolor": {
+   "v": "unknown"
+  },
+  "impasto": {
+   "v": "unknown"
+  },
+  "drying": {
+   "v": "unknown"
+  },
+  "ground": {
+   "v": "unknown"
+  },
+  "palette": {
+   "v": "yes",
+   "note": "Mixing tray",
+   "src": [
+    1
+   ]
+  },
+  "knife": {
+   "v": "unknown"
+  },
+  "pressure": {
+   "v": "no"
+  },
+  "tilt": {
+   "v": "no"
+  },
+  "bristles": {
+   "v": "unknown"
+  },
+  "brusheditor": {
+   "v": "no"
+  },
+  "brushimport": {
+   "v": "no"
+  },
+  "smudge": {
+   "v": "unknown"
+  },
+  "smoothing": {
+   "v": "unknown"
+  },
+  "layers": {
+   "v": "unknown"
+  },
+  "infinite": {
+   "v": "no"
+  },
+  "vector": {
+   "v": "no"
+  },
+  "guides": {
+   "v": "partial",
+   "note": "Grid",
+   "src": [
+    1
+   ]
+  },
+  "selection": {
+   "v": "unknown"
+  },
+  "animation": {
+   "v": "no"
+  },
+  "blendmodes": {
+   "v": "unknown"
+  },
+  "layermasks": {
+   "v": "unknown"
+  },
+  "symmetry": {
+   "v": "unknown"
+  },
+  "text": {
+   "v": "unknown"
+  },
+  "photos": {
+   "v": "partial",
+   "note": "Photos to paint from, in the 3DS version",
+   "src": [
+    7
+   ]
+  },
+  "filters": {
+   "v": "unknown"
+  },
+  "undo": {
+   "v": "unknown"
+  },
+  "timelapse": {
+   "v": "unknown"
+  },
+  "replay": {
+   "v": "no"
+  },
+  "deterministic": {
+   "v": "no"
+  },
+  "editablestrokes": {
+   "v": "no"
+  },
+  "psd": {
+   "v": "no"
+  },
+  "agentapi": {
+   "v": "no"
+  },
+  "plugins": {
+   "v": "no"
+  },
+  "cloudsync": {
+   "v": "no"
+  },
+  "multiplayer": {
+   "v": "no"
+  },
+  "gallery": {
+   "v": "partial",
+   "note": "SketchPad on Wii U shared to Miiverse",
+   "src": [
+    1,
+    2
+   ]
+  },
+  "chat": {
+   "v": "unknown"
+  },
+  "contests": {
+   "v": "yes",
+   "note": "On Miiverse, for Art Academy: SketchPad",
+   "src": [
+    8
+   ]
+  },
+  "game": {
+   "v": "unknown"
+  },
+  "boardpost": {
+   "v": "no"
+  },
+  "tones": {
+   "v": "no"
+  },
+  "masks": {
+   "v": "unknown"
+  }
+ },
+ "year": 2009,
+ "yearNote": "September 14, 2009, as DSiWare in North America",
+ "ended": 2023,
+ "endedNote": "withdrawal from sale: Nintendo ended 3DS and Wii U eShop purchases on March 27, 2023; the last game came out in May 2016",
+ "era": "console",
+ "oekaki": false,
+ "origin": null,
+ "parents": [],
+ "story": "Art Academy came out in September 2009 as two short downloads for the Nintendo DSi, made by Headstrong Games and published by Nintendo, and as a full DS cartridge in 2010.[^1] A tutor named Vince teaches each lesson with pencils, brushes, and a palette with a mixing tray, and a free paint mode is open from the start.[^1] Sequels followed on the 3DS and Wii U, with Pokémon and Disney editions, up to Disney Art Academy in May 2016.[^2] Nintendo closed the 3DS and Wii U stores to purchases in March 2023.[^6]",
+ "cites": {
+  "year": [
+   1
+  ],
+  "ended": [
+   6,
+   2
+  ],
+  "maker": [
+   1
+  ],
+  "platforms": [
+   1,
+   2
+  ],
+  "price": [
+   1
+  ],
+  "tech": [
+   1
+  ],
+  "traction": [
+   3,
+   4
+  ],
+  "strengths": [
+   1
+  ],
+  "summary": [
+   1
+  ]
+ },
+ "reach": [
+  {
+   "n": 1900000,
+   "unit": "copies",
+   "year": 2011,
+   "text": "1.90 million copies of the DS game by March 2011, according to Nintendo",
+   "src": [
+    3
+   ]
+  },
+  {
+   "n": 2330000,
+   "unit": "copies",
+   "year": 2020,
+   "text": "2.33 million copies of the DS game, by a 2020 Japanese industry report",
+   "src": [
+    4
+   ]
+  },
+  {
+   "n": 500000,
+   "unit": "copies",
+   "year": 2012,
+   "text": "more than half a million copies in the United Kingdom, confirmed by Nintendo",
+   "src": [
+    5
+   ]
+  }
+ ],
+ "icon": {
+  "file": "icons/artacademy.webp",
+  "url": "https://en.wikipedia.org/wiki/File:ArtAcademyUSBoxart.jpg",
+  "title": "Box art",
+  "site": "Wikipedia",
+  "read": "2026-12-23",
+  "note": "Box art, from Wikipedia"
+ },
+ "orgs": [
+  "Nintendo"
+ ],
+ "byKind": "company",
+ "shot": {
+  "file": "screens/artacademy.webp",
+  "w": 320,
+  "h": 480,
+  "alt": "Art Academy on both Nintendo DS screens: a teacher's advice above, a wave being painted with a stylus below.",
+  "by": "Nintendo, via WorthPlaying's review",
+  "url": "https://worthplaying.com/article/2011/1/8/reviews/79201-nds-review-art-academy/",
+  "site": "worthplaying.com",
+  "how": "press",
+  "version": "Nintendo DS version, 2011",
+  "read": "2026-12-23"
+ },
+ "tags": {
+  "platforms": [
+   "Console"
+  ],
+  "cost": "paid",
+  "open": "no",
+  "license": "Proprietary",
+  "draw": true,
+  "ai": "no"
+ },
+ "signals": {
+  "wiki": 6439,
+  "day": "2026-12-23"
+ }
+}

@@ -1,0 +1,456 @@
+{
+ "id": "tayasui",
+ "name": "Tayasui Sketches",
+ "maker": "Tayasui (Sketches SRL)",
+ "status": "released",
+ "url": "https://www.tayasui.com/",
+ "platforms": "iPad, iPhone, Android, macOS",
+ "price": "Free; Pro version $7.99 or a subscription in the US",
+ "tech": "Native mobile and Mac app",
+ "summary": "Sketching app with about 20 tools made to look like pens, pastels, and wet or dry watercolor on paper.",
+ "strengths": "Convincing pens and watercolor in an interface that hides while you draw.",
+ "traction": "More than 10 million downloads on Google Play",
+ "year": 2013,
+ "yearNote": "App Store release on June 1, 2013",
+ "lastRelease": {
+  "date": "2026-10-09",
+  "what": "version 36.9 on the App Store",
+  "src": [
+   2
+  ]
+ },
+ "reach": [
+  {
+   "n": 10000000,
+   "unit": "downloads",
+   "year": 2026,
+   "text": "10 million or more downloads on Google Play",
+   "src": [
+    3
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "url": "https://itunes.apple.com/lookup?id=641900855",
+   "title": "Tayasui Sketches (App Store listing, iTunes lookup)",
+   "by": "Apple",
+   "site": "iTunes Search API",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://apps.apple.com/us/app/id641900855",
+   "title": "Tayasui Sketches",
+   "by": "Sketches SRL",
+   "site": "App Store",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://play.google.com/store/apps/details?id=com.tayasui.sketches",
+   "title": "Tayasui Sketches",
+   "by": "Tayasui",
+   "site": "Google Play",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://www.tayasui.com/",
+   "title": "Tayasui",
+   "by": "Tayasui",
+   "site": "Tayasui",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://itunes.apple.com/lookup?id=671867510",
+   "title": "Tayasui Watercolor & Painting (App Store listing, iTunes lookup)",
+   "by": "Apple",
+   "site": "iTunes Search API",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://itunes.apple.com/lookup?id=1178074963",
+   "title": "Tayasui Sketches for Mac (Mac App Store listing, iTunes lookup)",
+   "by": "Apple",
+   "site": "iTunes Search API",
+   "date": "2026-02-03",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://tayasui.com/sketches/androidhelp",
+   "title": "Android Sketches Help",
+   "by": "Tayasui",
+   "site": "Tayasui",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://www.tayasui.com/sketches/tutorials",
+   "title": "Sketches Tutorials",
+   "by": "Tayasui",
+   "site": "Tayasui",
+   "read": "2026-12-23"
+  }
+ ],
+ "lastChecked": "2026-12-23",
+ "features": {
+  "browser": {
+   "v": "no"
+  },
+  "ipad": {
+   "v": "yes",
+   "src": [
+    2
+   ]
+  },
+  "iphone": {
+   "v": "yes",
+   "note": "Native app",
+   "src": [
+    2,
+    3
+   ]
+  },
+  "android": {
+   "v": "yes",
+   "note": "Native app",
+   "src": [
+    2,
+    3
+   ]
+  },
+  "desktop": {
+   "v": "yes",
+   "note": "macOS",
+   "src": [
+    6
+   ]
+  },
+  "offline": {
+   "v": "unknown"
+  },
+  "gpu": {
+   "v": "unknown"
+  },
+  "free": {
+   "v": "yes",
+   "src": [
+    2
+   ]
+  },
+  "once": {
+   "v": "yes",
+   "note": "Pro version, $7.99 in the US",
+   "src": [
+    2
+   ]
+  },
+  "subscription": {
+   "v": "yes",
+   "note": "Weekly, monthly, or yearly",
+   "src": [
+    2
+   ]
+  },
+  "opensource": {
+   "v": "no"
+  },
+  "noaitraining": {
+   "v": "unknown"
+  },
+  "aifeatures": {
+   "v": "unknown"
+  },
+  "noaccount": {
+   "v": "unknown"
+  },
+  "pigment": {
+   "v": "unknown"
+  },
+  "wetblend": {
+   "v": "partial",
+   "note": "Wet watercolor brushes and a smudge tool",
+   "src": [
+    2
+   ]
+  },
+  "watercolor": {
+   "v": "yes",
+   "note": "Wet and dry watercolor brushes",
+   "src": [
+    2
+   ]
+  },
+  "impasto": {
+   "v": "unknown"
+  },
+  "drying": {
+   "v": "unknown"
+  },
+  "ground": {
+   "v": "unknown"
+  },
+  "palette": {
+   "v": "unknown"
+  },
+  "knife": {
+   "v": "unknown"
+  },
+  "pressure": {
+   "v": "yes",
+   "src": [
+    2
+   ]
+  },
+  "tilt": {
+   "v": "partial",
+   "note": "Strokes follow the angle of the pen",
+   "src": [
+    3
+   ]
+  },
+  "bristles": {
+   "v": "unknown"
+  },
+  "brusheditor": {
+   "v": "yes",
+   "src": [
+    2
+   ]
+  },
+  "brushimport": {
+   "v": "unknown"
+  },
+  "smudge": {
+   "v": "yes",
+   "src": [
+    1
+   ]
+  },
+  "smoothing": {
+   "v": "unknown"
+  },
+  "layers": {
+   "v": "yes",
+   "src": [
+    2
+   ]
+  },
+  "infinite": {
+   "v": "unknown"
+  },
+  "vector": {
+   "v": "unknown"
+  },
+  "guides": {
+   "v": "yes",
+   "note": "Ruler",
+   "src": [
+    2
+   ]
+  },
+  "selection": {
+   "v": "unknown"
+  },
+  "animation": {
+   "v": "unknown"
+  },
+  "blendmodes": {
+   "v": "partial",
+   "note": "Only opaque and transparent, on Android",
+   "src": [
+    7
+   ]
+  },
+  "layermasks": {
+   "v": "partial",
+   "note": "A lock on a layer’s transparency",
+   "src": [
+    8
+   ]
+  },
+  "symmetry": {
+   "v": "yes",
+   "src": [
+    8
+   ]
+  },
+  "text": {
+   "v": "yes",
+   "src": [
+    1
+   ]
+  },
+  "photos": {
+   "v": "yes",
+   "src": [
+    1
+   ]
+  },
+  "filters": {
+   "v": "unknown"
+  },
+  "undo": {
+   "v": "unknown"
+  },
+  "timelapse": {
+   "v": "unknown"
+  },
+  "replay": {
+   "v": "unknown"
+  },
+  "deterministic": {
+   "v": "unknown"
+  },
+  "editablestrokes": {
+   "v": "unknown"
+  },
+  "psd": {
+   "v": "yes",
+   "note": "Import and export",
+   "src": [
+    2
+   ]
+  },
+  "agentapi": {
+   "v": "unknown"
+  },
+  "plugins": {
+   "v": "unknown"
+  },
+  "cloudsync": {
+   "v": "yes",
+   "src": [
+    2
+   ]
+  },
+  "multiplayer": {
+   "v": "unknown"
+  },
+  "gallery": {
+   "v": "unknown"
+  },
+  "chat": {
+   "v": "unknown"
+  },
+  "contests": {
+   "v": "unknown"
+  },
+  "game": {
+   "v": "unknown"
+  },
+  "boardpost": {
+   "v": "unknown"
+  },
+  "tones": {
+   "v": "unknown"
+  },
+  "masks": {
+   "v": "unknown"
+  }
+ },
+ "story": "Tayasui has made apps since 2008,[^4] and Sketches came out for iPhone and iPad in June 2013.[^1] The studio later wrote a version for Android,[^3,4] an edition for schools,[^4] and a separate app centered on watercolor.[^5]",
+ "cites": {
+  "year": [
+   1
+  ],
+  "maker": [
+   2,
+   4
+  ],
+  "platforms": [
+   2,
+   3,
+   6
+  ],
+  "price": [
+   2
+  ],
+  "tech": [
+   2,
+   3,
+   6
+  ],
+  "traction": [
+   3
+  ],
+  "summary": [
+   2
+  ],
+  "strengths": [
+   2
+  ],
+  "lastRelease": [
+   2
+  ]
+ },
+ "era": "mobile",
+ "kind": "app",
+ "oekaki": false,
+ "parents": [],
+ "icon": {
+  "file": "icons/tayasui.webp",
+  "url": "https://apps.apple.com/us/app/tayasui-sketches/id641900855",
+  "title": "App icon",
+  "by": "SKETCHES SRL",
+  "site": "App Store",
+  "read": "2026-12-23",
+  "note": "From the App Store"
+ },
+ "orgs": [
+  "Tayasui"
+ ],
+ "byKind": "company",
+ "shot": {
+  "file": "screens/tayasui.webp",
+  "w": 1280,
+  "h": 959,
+  "alt": "Tayasui Sketches on an iPad with a pink frosted donut, pens and brushes on the left, and layers on the right.",
+  "by": "Tayasui, App Store listing",
+  "url": "https://apps.apple.com/us/app/id641900855",
+  "site": "apps.apple.com",
+  "how": "store",
+  "version": "version 36.9, 2026",
+  "read": "2026-12-23"
+ },
+ "tags": {
+  "platforms": [
+   "iPad",
+   "iPhone",
+   "Android",
+   "Mac"
+  ],
+  "cost": "free with paid extras",
+  "open": "no",
+  "draw": true,
+  "ai": "no"
+ },
+ "signals": {
+  "ios": 56264,
+  "hn": 0,
+  "day": "2026-12-23"
+ },
+ "try": [
+  {
+   "url": "https://apps.apple.com/us/app/tayasui-sketches/id641900855",
+   "label": "App Store",
+   "kind": "store",
+   "platform": "iPad, iPhone",
+   "price": "free",
+   "checked": "2026-12-23"
+  },
+  {
+   "url": "https://play.google.com/store/apps/details?id=com.tayasui.sketches",
+   "label": "Google Play",
+   "kind": "store",
+   "platform": "Android",
+   "price": "free",
+   "checked": "2026-12-23"
+  },
+  {
+   "url": "https://apps.apple.com/us/app/tayasui-sketches/id1178074963",
+   "label": "Mac App Store",
+   "kind": "store",
+   "platform": "Mac",
+   "price": "free",
+   "checked": "2026-12-23"
+  }
+ ]
+}

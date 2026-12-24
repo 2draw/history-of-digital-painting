@@ -1,0 +1,350 @@
+[
+ {
+  "id": "browser",
+  "group": "Platform",
+  "label": "Runs in a browser",
+  "desc": "Usable as a web page with no install."
+ },
+ {
+  "id": "ipad",
+  "group": "Platform",
+  "label": "iPad",
+  "desc": "Native or well-supported iPad app with Pencil."
+ },
+ {
+  "id": "iphone",
+  "group": "Platform",
+  "label": "iPhone",
+  "desc": "You can draw with it on an iPhone, in an app or the browser."
+ },
+ {
+  "id": "android",
+  "group": "Platform",
+  "label": "Android",
+  "desc": "You can draw with it on an Android phone, in an app or the browser."
+ },
+ {
+  "id": "desktop",
+  "group": "Platform",
+  "label": "Desktop app",
+  "desc": "Native Windows, macOS or Linux app."
+ },
+ {
+  "id": "offline",
+  "group": "Platform",
+  "label": "Works offline",
+  "desc": "Draws and saves with no network."
+ },
+ {
+  "id": "gpu",
+  "group": "Platform",
+  "label": "GPU painting",
+  "desc": "Paint runs on the GPU (note which API: WebGPU, WebGL, Metal, wgpu...)."
+ },
+ {
+  "id": "free",
+  "group": "Business",
+  "label": "Free to use",
+  "desc": "Usable without paying (note limits)."
+ },
+ {
+  "id": "once",
+  "group": "Business",
+  "label": "One-time purchase",
+  "desc": "Pay once (note price)."
+ },
+ {
+  "id": "subscription",
+  "group": "Business",
+  "label": "Subscription",
+  "desc": "Recurring payment (note price)."
+ },
+ {
+  "id": "opensource",
+  "group": "Business",
+  "label": "Open source",
+  "desc": "Source published under an open license (note license)."
+ },
+ {
+  "id": "noaitraining",
+  "group": "Business",
+  "label": "No AI training promise",
+  "desc": "States that user art never trains AI models."
+ },
+ {
+  "id": "aifeatures",
+  "group": "Business",
+  "label": "Generative AI features",
+  "desc": "Ships generative AI tools (fill, upscale, generate)."
+ },
+ {
+  "id": "noaccount",
+  "group": "Business",
+  "label": "No account needed",
+  "desc": "You can open it and draw without signing up. Left blank for programs from before online accounts."
+ },
+ {
+  "id": "pigment",
+  "group": "Paint model",
+  "label": "Pigment mixing",
+  "desc": "Subtractive or Kubelka-Munk color mixing (blue + yellow = green)."
+ },
+ {
+  "id": "wetblend",
+  "group": "Paint model",
+  "label": "Wet-into-wet blending",
+  "desc": "Paint stays wet and smears into neighboring paint."
+ },
+ {
+  "id": "watercolor",
+  "group": "Paint model",
+  "label": "Watercolor simulation",
+  "desc": "Fluid flow, pooling, edge darkening, granulation."
+ },
+ {
+  "id": "impasto",
+  "group": "Paint model",
+  "label": "Impasto / paint height",
+  "desc": "Thick paint with height, lit ridges or bristle grooves."
+ },
+ {
+  "id": "drying",
+  "group": "Paint model",
+  "label": "Drying over time",
+  "desc": "Paint dries by time or a dry step, changing how it mixes."
+ },
+ {
+  "id": "ground",
+  "group": "Paint model",
+  "label": "Canvas texture",
+  "desc": "Paper or canvas grain that affects strokes."
+ },
+ {
+  "id": "palette",
+  "group": "Paint model",
+  "label": "Mixing palette",
+  "desc": "A separate palette surface to mix paint on."
+ },
+ {
+  "id": "knife",
+  "group": "Paint model",
+  "label": "Palette knife",
+  "desc": "Knife tool that scrapes or spreads paint."
+ },
+ {
+  "id": "pressure",
+  "group": "Brushes",
+  "label": "Pressure",
+  "desc": "Stylus pressure changes the stroke."
+ },
+ {
+  "id": "tilt",
+  "group": "Brushes",
+  "label": "Tilt / azimuth",
+  "desc": "Pen tilt or rotation changes the stroke."
+ },
+ {
+  "id": "bristles",
+  "group": "Brushes",
+  "label": "Bristle simulation",
+  "desc": "Individual bristles or hair marks."
+ },
+ {
+  "id": "brusheditor",
+  "group": "Brushes",
+  "label": "Brush editor",
+  "desc": "Users can make or tune their own brushes."
+ },
+ {
+  "id": "brushimport",
+  "group": "Brushes",
+  "label": "Brush import",
+  "desc": "Imports brushes from other apps (ABR, .brushset...)."
+ },
+ {
+  "id": "smudge",
+  "group": "Brushes",
+  "label": "Smudge or blend tool",
+  "desc": "A finger, smudge, or blender tool that drags the paint already there."
+ },
+ {
+  "id": "smoothing",
+  "group": "Brushes",
+  "label": "Line smoothing",
+  "desc": "Steadies or smooths a shaky line as you draw, or right after."
+ },
+ {
+  "id": "layers",
+  "group": "Canvas",
+  "label": "Layers",
+  "desc": "Multiple layers with blend modes."
+ },
+ {
+  "id": "infinite",
+  "group": "Canvas",
+  "label": "Infinite canvas",
+  "desc": "Unbounded canvas or deep zoom."
+ },
+ {
+  "id": "vector",
+  "group": "Canvas",
+  "label": "Vector shapes",
+  "desc": "Editable vector strokes or shapes."
+ },
+ {
+  "id": "guides",
+  "group": "Canvas",
+  "label": "Rulers and guides",
+  "desc": "Perspective guides, rulers, symmetry."
+ },
+ {
+  "id": "selection",
+  "group": "Canvas",
+  "label": "Selection and transform",
+  "desc": "Lasso, move, scale, warp, liquify."
+ },
+ {
+  "id": "animation",
+  "group": "Canvas",
+  "label": "Animation",
+  "desc": "Frames, onion skin, timeline."
+ },
+ {
+  "id": "blendmodes",
+  "group": "Canvas",
+  "label": "Blend modes",
+  "desc": "Layers or brushes can multiply, screen, or overlay."
+ },
+ {
+  "id": "layermasks",
+  "group": "Canvas",
+  "label": "Layer masks and clipping",
+  "desc": "Hides or limits part of a layer without erasing it, with a mask or clipping. Only a lock on its transparent areas is partial."
+ },
+ {
+  "id": "symmetry",
+  "group": "Canvas",
+  "label": "Symmetry",
+  "desc": "Mirrors or repeats your strokes as you draw."
+ },
+ {
+  "id": "text",
+  "group": "Canvas",
+  "label": "Text tool",
+  "desc": "Types words onto the picture."
+ },
+ {
+  "id": "photos",
+  "group": "Canvas",
+  "label": "Photo import",
+  "desc": "Brings a photo or picture file onto the canvas."
+ },
+ {
+  "id": "filters",
+  "group": "Canvas",
+  "label": "Filters and adjustments",
+  "desc": "Changes a finished area, such as blur, hue, or levels."
+ },
+ {
+  "id": "undo",
+  "group": "History",
+  "label": "Undo",
+  "desc": "Unlimited or deep undo."
+ },
+ {
+  "id": "timelapse",
+  "group": "History",
+  "label": "Timelapse export",
+  "desc": "Exports a video of the painting process."
+ },
+ {
+  "id": "replay",
+  "group": "History",
+  "label": "Stroke replay",
+  "desc": "Replays recorded strokes (not just a video)."
+ },
+ {
+  "id": "deterministic",
+  "group": "History",
+  "label": "Exact / deterministic replay",
+  "desc": "Replay is checked to give identical pixels."
+ },
+ {
+  "id": "editablestrokes",
+  "group": "History",
+  "label": "Strokes stored as data",
+  "desc": "Document is the stroke list, editable after the fact."
+ },
+ {
+  "id": "psd",
+  "group": "Files and APIs",
+  "label": "PSD support",
+  "desc": "Imports or exports Photoshop files."
+ },
+ {
+  "id": "agentapi",
+  "group": "Files and APIs",
+  "label": "Agent / scripting API",
+  "desc": "MCP server, CLI, or scripting so code or AI agents can paint."
+ },
+ {
+  "id": "plugins",
+  "group": "Files and APIs",
+  "label": "Plugins / SDK",
+  "desc": "Extensible by third parties, or sold as an SDK."
+ },
+ {
+  "id": "cloudsync",
+  "group": "Community",
+  "label": "Cloud sync",
+  "desc": "Syncs drawings across devices."
+ },
+ {
+  "id": "multiplayer",
+  "group": "Community",
+  "label": "Multiplayer",
+  "desc": "Several people draw on one canvas live."
+ },
+ {
+  "id": "gallery",
+  "group": "Community",
+  "label": "Community gallery",
+  "desc": "Built-in place to post and see others' art."
+ },
+ {
+  "id": "chat",
+  "group": "Community",
+  "label": "Live chat",
+  "desc": "People can talk while they draw, inside the tool or site."
+ },
+ {
+  "id": "contests",
+  "group": "Community",
+  "label": "Contests or prompts",
+  "desc": "The tool or site itself runs contests, challenges, or suggested topics."
+ },
+ {
+  "id": "game",
+  "group": "Community",
+  "label": "Drawing game",
+  "desc": "Drawing is part of a game, such as guessing or passing drawings along."
+ },
+ {
+  "id": "boardpost",
+  "group": "Oekaki",
+  "label": "Posts to a board",
+  "desc": "Opens from a board or site and posts the finished drawing straight to it."
+ },
+ {
+  "id": "tones",
+  "group": "Oekaki",
+  "label": "Screentones",
+  "desc": "Halftone or dither patterns as a tool, in the manga and oekaki tradition."
+ },
+ {
+  "id": "masks",
+  "group": "Oekaki",
+  "label": "Color masks",
+  "desc": "Protects a chosen color (or everything but it) while drawing."
+ }
+]

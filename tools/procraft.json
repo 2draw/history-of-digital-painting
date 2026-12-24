@@ -1,0 +1,447 @@
+{
+ "id": "procraft",
+ "name": "ProCraft",
+ "maker": "bearcraft-studios (GitHub org)",
+ "kind": "open-source project",
+ "status": "beta",
+ "url": "https://github.com/bearcraft-studios/procraft",
+ "platforms": "Android tablets and phones (Pocket), Windows, Linux, iPad (sideloaded .ipa)",
+ "price": "Free",
+ "tech": "Rust engine, wgpu renderer, Kotlin/Compose UI on Android, egui on desktop, SwiftUI on iPad",
+ "summary": "Open-source Procreate-style painting app with its own Rust engine and GPU renderer, imports Procreate and other apps brushes, with animation and 3D painting in progress.",
+ "strengths": "Procreate-class feature set, free and cross-platform, with many brush-format importers.",
+ "traction": "1,639 GitHub stars in two months",
+ "sources": [
+  {
+   "url": "https://github.com/bearcraft-studios/procraft",
+   "title": "ProCraft",
+   "by": "bearcraft-studios",
+   "site": "GitHub",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://api.github.com/repos/bearcraft-studios/procraft",
+   "title": "bearcraft-studios/procraft repository record",
+   "by": "bearcraft-studios",
+   "site": "GitHub API",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://github.com/bearcraft-studios/procraft/commits",
+   "title": "bearcraft-studios/procraft commits",
+   "by": "bearcraft-studios",
+   "site": "GitHub",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://api.github.com/repos/bearcraft-studios/procraft/releases",
+   "title": "bearcraft-studios/procraft releases (repository API)",
+   "site": "GitHub",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://github.com/bearcraft-studios/procraft/blob/HEAD/ATTRIBUTION.md",
+   "title": "ATTRIBUTION.md",
+   "by": "bearcraft-studios",
+   "site": "GitHub",
+   "read": "2026-12-23"
+  }
+ ],
+ "lastChecked": "2026-12-23",
+ "features": {
+  "browser": {
+   "v": "no"
+  },
+  "ipad": {
+   "v": "yes",
+   "note": "beta, sideloaded .ipa, Pencil hover/squeeze",
+   "src": [
+    1
+   ]
+  },
+  "iphone": {
+   "v": "no",
+   "note": "The Apple version is for iPad only",
+   "src": [
+    1
+   ]
+  },
+  "android": {
+   "v": "partial",
+   "note": "ProCraft Pocket for phones is in alpha",
+   "src": [
+    1
+   ]
+  },
+  "desktop": {
+   "v": "yes",
+   "src": [
+    1
+   ]
+  },
+  "offline": {
+   "v": "yes"
+  },
+  "gpu": {
+   "v": "yes",
+   "note": "wgpu",
+   "src": [
+    1
+   ]
+  },
+  "free": {
+   "v": "yes"
+  },
+  "once": {
+   "v": "unknown"
+  },
+  "subscription": {
+   "v": "unknown"
+  },
+  "opensource": {
+   "v": "yes",
+   "note": "MIT OR Apache-2.0 (README); GitHub shows Apache-2.0",
+   "src": [
+    1
+   ]
+  },
+  "noaitraining": {
+   "v": "unknown"
+  },
+  "aifeatures": {
+   "v": "unknown"
+  },
+  "noaccount": {
+   "v": "unknown"
+  },
+  "pigment": {
+   "v": "unknown"
+  },
+  "wetblend": {
+   "v": "yes",
+   "note": "wet mix in brush engine",
+   "src": [
+    1
+   ]
+  },
+  "watercolor": {
+   "v": "unknown"
+  },
+  "impasto": {
+   "v": "unknown"
+  },
+  "drying": {
+   "v": "unknown"
+  },
+  "ground": {
+   "v": "unknown"
+  },
+  "palette": {
+   "v": "unknown"
+  },
+  "knife": {
+   "v": "unknown"
+  },
+  "pressure": {
+   "v": "yes",
+   "src": [
+    1
+   ]
+  },
+  "tilt": {
+   "v": "yes",
+   "src": [
+    1
+   ]
+  },
+  "bristles": {
+   "v": "unknown"
+  },
+  "brusheditor": {
+   "v": "yes",
+   "note": "Brush Studio",
+   "src": [
+    1
+   ]
+  },
+  "brushimport": {
+   "v": "yes",
+   "note": ".abr, .kpp, .sut, .gbr, ibisPaint QR",
+   "src": [
+    1
+   ]
+  },
+  "smudge": {
+   "v": "yes",
+   "src": [
+    5
+   ]
+  },
+  "smoothing": {
+   "v": "yes",
+   "src": [
+    1
+   ]
+  },
+  "layers": {
+   "v": "yes",
+   "note": "blend modes, masks, groups, clipping",
+   "src": [
+    1
+   ]
+  },
+  "infinite": {
+   "v": "unknown"
+  },
+  "vector": {
+   "v": "partial",
+   "note": "Vector layers via plugins",
+   "src": [
+    1
+   ]
+  },
+  "guides": {
+   "v": "yes",
+   "note": "perspective, isometric, symmetry",
+   "src": [
+    1
+   ]
+  },
+  "selection": {
+   "v": "yes",
+   "note": "selection, transform, warp",
+   "src": [
+    1
+   ]
+  },
+  "animation": {
+   "v": "yes",
+   "note": "animation assist",
+   "src": [
+    1
+   ]
+  },
+  "blendmodes": {
+   "v": "yes",
+   "src": [
+    1
+   ]
+  },
+  "layermasks": {
+   "v": "yes",
+   "src": [
+    1
+   ]
+  },
+  "symmetry": {
+   "v": "yes",
+   "src": [
+    1
+   ]
+  },
+  "text": {
+   "v": "yes",
+   "src": [
+    1
+   ]
+  },
+  "photos": {
+   "v": "yes",
+   "src": [
+    1
+   ]
+  },
+  "filters": {
+   "v": "yes",
+   "src": [
+    1
+   ]
+  },
+  "undo": {
+   "v": "yes",
+   "src": [
+    1
+   ]
+  },
+  "timelapse": {
+   "v": "yes",
+   "note": "time-lapse of every artwork, MP4",
+   "src": [
+    1
+   ]
+  },
+  "replay": {
+   "v": "unknown"
+  },
+  "deterministic": {
+   "v": "unknown"
+  },
+  "editablestrokes": {
+   "v": "unknown"
+  },
+  "psd": {
+   "v": "yes",
+   "note": "import and export",
+   "src": [
+    1
+   ]
+  },
+  "agentapi": {
+   "v": "unknown"
+  },
+  "plugins": {
+   "v": "yes",
+   "note": ".procraft-plugin, WGSL filters and WASM",
+   "src": [
+    1
+   ]
+  },
+  "cloudsync": {
+   "v": "unknown"
+  },
+  "multiplayer": {
+   "v": "unknown"
+  },
+  "gallery": {
+   "v": "partial",
+   "note": "local gallery of artworks",
+   "src": [
+    1
+   ]
+  },
+  "chat": {
+   "v": "unknown"
+  },
+  "contests": {
+   "v": "unknown"
+  },
+  "game": {
+   "v": "unknown"
+  },
+  "boardpost": {
+   "v": "unknown"
+  },
+  "tones": {
+   "v": "yes",
+   "note": "Halftone adjustment, can be painted on",
+   "src": [
+    1
+   ]
+  },
+  "masks": {
+   "v": "unknown"
+  }
+ },
+ "year": 2026,
+ "yearNote": "first commit October 23, 2026",
+ "era": "mobile",
+ "oekaki": false,
+ "parents": [
+  {
+   "id": "mypaint",
+   "rel": "uses the engine of",
+   "text": "an optional built-in plugin carries MyPaint’s brush engine, ported to Rust"
+  }
+ ],
+ "story": "Bearcraft Studios started ProCraft on GitHub in October 2026.[^2] It is an open-source painting app with its own Rust engine for Android, desktop, and iPad,[^1] and it passed 1,500 stars within two months.[^1,2]",
+ "cites": {
+  "year": [
+   2
+  ],
+  "maker": [
+   1,
+   2
+  ],
+  "platforms": [
+   1
+  ],
+  "tech": [
+   1
+  ],
+  "traction": [
+   2
+  ],
+  "strengths": [
+   1
+  ],
+  "summary": [
+   1
+  ],
+  "parents": [
+   [
+    5
+   ]
+  ]
+ },
+ "icon": {
+  "file": "icons/procraft.webp",
+  "url": "https://raw.githubusercontent.com/bearcraft-studios/procraft/HEAD/assets/app-icon/procraft-512.png",
+  "title": "Icon",
+  "by": "bearcraft-studios",
+  "site": "GitHub",
+  "read": "2026-12-23",
+  "note": "From GitHub"
+ },
+ "signals": {
+  "stars": 1644,
+  "day": "2026-12-23"
+ },
+ "lastRelease": {
+  "date": "2026-12-22",
+  "what": "last change to its code",
+  "src": [
+   3
+  ]
+ },
+ "reach": [
+  {
+   "n": 31895,
+   "unit": "downloads",
+   "year": 2026,
+   "text": "31,895 downloads of one file, the Android app of version 0.0.8 beta, by GitHub’s count",
+   "src": [
+    4
+   ]
+  }
+ ],
+ "orgs": [
+  "bearcraft-studios"
+ ],
+ "byKind": "people",
+ "shot": {
+  "file": "screens/procraft.webp",
+  "w": 1280,
+  "h": 800,
+  "alt": "ProCraft with a layered sunset landscape and its brush library open on the Painting set.",
+  "by": "bearcraft-studios",
+  "url": "https://github.com/bearcraft-studios/procraft",
+  "site": "github.com",
+  "how": "free-license",
+  "license": "MIT OR Apache-2.0 (repository license)",
+  "version": "2026",
+  "read": "2026-12-23"
+ },
+ "tags": {
+  "platforms": [
+   "Android",
+   "iPad",
+   "Windows",
+   "Linux"
+  ],
+  "cost": "free",
+  "open": "yes",
+  "license": "MIT OR Apache-2.0",
+  "draw": true,
+  "ai": "unknown"
+ },
+ "try": [
+  {
+   "url": "https://github.com/bearcraft-studios/procraft/releases",
+   "label": "Free download (beta)",
+   "kind": "download",
+   "platform": "Android, Windows, Mac, Linux",
+   "price": "free",
+   "checked": "2026-12-23"
+  }
+ ]
+}

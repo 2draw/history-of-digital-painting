@@ -1,0 +1,418 @@
+{
+ "id": "kalapaint",
+ "name": "Kala Paint",
+ "maker": "Oliver (Olly) Lawson",
+ "kind": "app",
+ "status": "released",
+ "url": "https://kalapaint.app",
+ "platforms": "Windows, Linux AppImage; iPad and Android planned",
+ "price": "$79.99 one-time, 14-day full trial",
+ "tech": "GPU brush engine; native .wip format",
+ "summary": "A desktop digital painting app by an illustrator and concept artist, with natural paint mixing and impasto brushes, sold once with no subscription.",
+ "strengths": "GPU stamps stay smooth at huge sizes, with Photoshop file and brush compatibility.",
+ "traction": "Launched September 1, 2026",
+ "sources": [
+  {
+   "url": "https://kalapaint.app",
+   "title": "Kala Paint",
+   "by": "Oliver Lawson",
+   "site": "Kala Paint",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://80.lv/articles/kala-paint-new-feature-rich-software-for-digital-painting",
+   "title": "Kala Paint: New Feature-Rich Software For Digital Painting",
+   "by": "Amber Rutherford",
+   "site": "80 Level",
+   "date": "2026-09-03",
+   "read": "2026-12-23"
+  },
+  {
+   "read": "2026-12-19",
+   "title": "Posts about Kala Paint, September 1 to 22, 2026",
+   "by": "@KalaPaint",
+   "site": "X",
+   "date": "",
+   "url": "https://x.com/KalaPaint"
+  },
+  {
+   "read": "2026-12-19",
+   "title": "Impasto brushes in Kala Paint",
+   "by": "@KalaPaint",
+   "site": "X",
+   "date": "2026-12-18",
+   "url": "https://x.com/KalaPaint/status/2133981379352264908"
+  }
+ ],
+ "lastChecked": "2026-12-23",
+ "features": {
+  "browser": {
+   "v": "unknown"
+  },
+  "ipad": {
+   "v": "partial",
+   "note": "Planned",
+   "src": [
+    1,
+    2
+   ]
+  },
+  "iphone": {
+   "v": "no",
+   "note": "iPad is planned; no word of an iPhone version"
+  },
+  "android": {
+   "v": "no",
+   "note": "Planned, not out",
+   "src": [
+    1
+   ]
+  },
+  "desktop": {
+   "v": "yes",
+   "src": [
+    1
+   ]
+  },
+  "offline": {
+   "v": "unknown"
+  },
+  "gpu": {
+   "v": "yes",
+   "note": "GPU brush stamps and Liquify",
+   "src": [
+    1
+   ]
+  },
+  "free": {
+   "v": "partial",
+   "note": "14-day trial; saving PSD/.wip locked after",
+   "src": [
+    1
+   ]
+  },
+  "once": {
+   "v": "yes",
+   "note": "$79.99, 3 activations",
+   "src": [
+    1
+   ]
+  },
+  "subscription": {
+   "v": "no",
+   "src": [
+    1
+   ]
+  },
+  "opensource": {
+   "v": "unknown"
+  },
+  "noaitraining": {
+   "v": "yes",
+   "note": "No Generative AI, ever",
+   "src": [
+    1
+   ]
+  },
+  "aifeatures": {
+   "v": "no",
+   "src": [
+    1,
+    2
+   ]
+  },
+  "noaccount": {
+   "v": "unknown"
+  },
+  "pigment": {
+   "v": "yes",
+   "note": "Natural paint mixing; hue blending slider",
+   "src": [
+    1,
+    2
+   ]
+  },
+  "wetblend": {
+   "v": "unknown"
+  },
+  "watercolor": {
+   "v": "unknown"
+  },
+  "impasto": {
+   "v": "yes",
+   "note": "Impasto brushes added 2026-12-18; height/wetness/blend sliders",
+   "src": [
+    4
+   ]
+  },
+  "drying": {
+   "v": "unknown"
+  },
+  "ground": {
+   "v": "unknown"
+  },
+  "palette": {
+   "v": "unknown"
+  },
+  "knife": {
+   "v": "unknown"
+  },
+  "pressure": {
+   "v": "yes",
+   "note": "Adjustable curve",
+   "src": [
+    1
+   ]
+  },
+  "tilt": {
+   "v": "unknown"
+  },
+  "bristles": {
+   "v": "unknown"
+  },
+  "brusheditor": {
+   "v": "unknown"
+  },
+  "brushimport": {
+   "v": "yes",
+   "note": "ABR; site says about 80%, X says full",
+   "src": [
+    3
+   ]
+  },
+  "smudge": {
+   "v": "yes",
+   "src": [
+    1
+   ]
+  },
+  "smoothing": {
+   "v": "yes",
+   "src": [
+    1
+   ]
+  },
+  "layers": {
+   "v": "yes",
+   "note": "Groups, clipping, masks",
+   "src": [
+    1
+   ]
+  },
+  "infinite": {
+   "v": "unknown"
+  },
+  "vector": {
+   "v": "unknown"
+  },
+  "guides": {
+   "v": "yes",
+   "note": "Per-layer symmetry",
+   "src": [
+    1
+   ]
+  },
+  "selection": {
+   "v": "yes",
+   "note": "Mesh Warp, Liquify, color range",
+   "src": [
+    1
+   ]
+  },
+  "animation": {
+   "v": "unknown"
+  },
+  "blendmodes": {
+   "v": "yes",
+   "src": [
+    1
+   ]
+  },
+  "layermasks": {
+   "v": "yes",
+   "src": [
+    1
+   ]
+  },
+  "symmetry": {
+   "v": "yes",
+   "src": [
+    1
+   ]
+  },
+  "text": {
+   "v": "yes",
+   "note": "Basic so far",
+   "src": [
+    1
+   ]
+  },
+  "photos": {
+   "v": "unknown"
+  },
+  "filters": {
+   "v": "yes",
+   "src": [
+    1
+   ]
+  },
+  "undo": {
+   "v": "yes",
+   "src": [
+    1
+   ]
+  },
+  "timelapse": {
+   "v": "yes",
+   "src": [
+    1,
+    2
+   ]
+  },
+  "replay": {
+   "v": "unknown"
+  },
+  "deterministic": {
+   "v": "unknown"
+  },
+  "editablestrokes": {
+   "v": "unknown"
+  },
+  "psd": {
+   "v": "yes",
+   "src": [
+    1,
+    2
+   ]
+  },
+  "agentapi": {
+   "v": "unknown"
+  },
+  "plugins": {
+   "v": "unknown"
+  },
+  "cloudsync": {
+   "v": "unknown"
+  },
+  "multiplayer": {
+   "v": "unknown"
+  },
+  "gallery": {
+   "v": "unknown"
+  },
+  "chat": {
+   "v": "unknown"
+  },
+  "contests": {
+   "v": "unknown"
+  },
+  "game": {
+   "v": "unknown"
+  },
+  "boardpost": {
+   "v": "no"
+  },
+  "tones": {
+   "v": "unknown"
+  },
+  "masks": {
+   "v": "partial",
+   "note": "Quickmask and color range selection",
+   "src": [
+    1
+   ]
+  }
+ },
+ "year": 2026,
+ "yearNote": "launched September 1, 2026",
+ "era": "studio",
+ "oekaki": false,
+ "origin": "United Kingdom",
+ "parents": [],
+ "story": "Oliver Lawson, an artist and programmer based in Cambridge, built Kala Paint and launched it on September 1, 2026.[^1,2,3] It is a one-time-purchase desktop painting app with natural paint mixing, still labeled alpha.[^1,2] Impasto brushes were added that December.[^4]",
+ "cites": {
+  "year": [
+   3,
+   2
+  ],
+  "maker": [
+   1,
+   2
+  ],
+  "platforms": [
+   1
+  ],
+  "price": [
+   1
+  ],
+  "tech": [
+   1
+  ],
+  "strengths": [
+   1
+  ],
+  "summary": [
+   1,
+   2
+  ],
+  "traction": [
+   3
+  ]
+ },
+ "icon": {
+  "file": "icons/kalapaint.webp",
+  "url": "https://kalapaint.app/media/favicon.ico",
+  "title": "Icon",
+  "by": "Oliver Lawson",
+  "site": "kalapaint.app",
+  "read": "2026-12-23",
+  "note": "From kalapaint.app"
+ },
+ "lastRelease": {
+  "date": "2026-12-22",
+  "what": "version 0.1.38 (server date of the Windows installer)",
+  "src": [
+   1
+  ]
+ },
+ "orgs": [
+  "Olly Lawson"
+ ],
+ "byKind": "people",
+ "shot": {
+  "file": "screens/kalapaint.webp",
+  "w": 1280,
+  "h": 703,
+  "alt": "Kala Paint with a pink and maroon temple painting in progress, brush library at left, and floating color and layer panels.",
+  "by": "Kala Paint, developer's site",
+  "url": "https://kalapaint.app",
+  "site": "kalapaint.app",
+  "how": "developer",
+  "version": "0.1.20 (2026)",
+  "read": "2026-12-23"
+ },
+ "tags": {
+  "platforms": [
+   "Windows",
+   "Linux"
+  ],
+  "cost": "paid",
+  "open": "no",
+  "draw": true,
+  "ai": "no"
+ },
+ "signals": {
+  "hn": 1,
+  "day": "2026-12-23"
+ },
+ "try": [
+  {
+   "url": "https://kalapaint.app/",
+   "label": "Free 14-day trial",
+   "kind": "download",
+   "platform": "Windows, Linux",
+   "price": "free trial",
+   "checked": "2026-12-23"
+  }
+ ]
+}

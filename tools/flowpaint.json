@@ -1,0 +1,323 @@
+{
+ "id": "flowpaint",
+ "name": "Flowpaint",
+ "maker": "Hans Häggström (zzorn)",
+ "kind": "open-source project",
+ "status": "abandoned",
+ "url": "https://github.com/zzorn/flowpaint",
+ "platforms": "Desktop (Scala/JVM)",
+ "price": "Free",
+ "tech": "Scala on the JVM; procedural brushes",
+ "summary": "Open-source paint program focused on usability and procedural features.",
+ "strengths": "Procedural brush features.",
+ "traction": "1 star; last push 2012-06-06",
+ "sources": [
+  {
+   "url": "https://github.com/zzorn/flowpaint",
+   "title": "flowpaint: Paint program focusing on usability and procedural features",
+   "by": "zzorn",
+   "site": "GitHub",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://github.com/zzorn/flowpaint/commits/master",
+   "title": "Commits · zzorn/flowpaint",
+   "by": "zzorn",
+   "site": "GitHub",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://api.github.com/repositories/665406/commits?per_page=1&page=287",
+   "title": "First commit of zzorn/flowpaint (commits API)",
+   "by": "zzorn",
+   "site": "GitHub",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://github.com/zzorn/flowpaint/commits",
+   "title": "zzorn/flowpaint commits",
+   "by": "zzorn",
+   "site": "GitHub",
+   "read": "2026-12-23"
+  }
+ ],
+ "lastChecked": "2026-12-23",
+ "features": {
+  "browser": {
+   "v": "no"
+  },
+  "ipad": {
+   "v": "unknown"
+  },
+  "iphone": {
+   "v": "no",
+   "note": "Desktop program"
+  },
+  "android": {
+   "v": "no",
+   "note": "Desktop program"
+  },
+  "desktop": {
+   "v": "yes"
+  },
+  "offline": {
+   "v": "unknown"
+  },
+  "gpu": {
+   "v": "unknown"
+  },
+  "free": {
+   "v": "yes",
+   "src": [
+    1
+   ]
+  },
+  "once": {
+   "v": "unknown"
+  },
+  "subscription": {
+   "v": "unknown"
+  },
+  "opensource": {
+   "v": "yes",
+   "note": "GPL v2",
+   "src": [
+    1
+   ]
+  },
+  "noaitraining": {
+   "v": "unknown"
+  },
+  "aifeatures": {
+   "v": "unknown"
+  },
+  "noaccount": {
+   "v": "yes"
+  },
+  "pigment": {
+   "v": "unknown"
+  },
+  "wetblend": {
+   "v": "unknown"
+  },
+  "watercolor": {
+   "v": "unknown"
+  },
+  "impasto": {
+   "v": "unknown"
+  },
+  "drying": {
+   "v": "unknown"
+  },
+  "ground": {
+   "v": "unknown"
+  },
+  "palette": {
+   "v": "unknown"
+  },
+  "knife": {
+   "v": "unknown"
+  },
+  "pressure": {
+   "v": "unknown"
+  },
+  "tilt": {
+   "v": "unknown"
+  },
+  "bristles": {
+   "v": "unknown"
+  },
+  "brusheditor": {
+   "v": "unknown"
+  },
+  "brushimport": {
+   "v": "unknown"
+  },
+  "smudge": {
+   "v": "unknown"
+  },
+  "smoothing": {
+   "v": "unknown"
+  },
+  "layers": {
+   "v": "unknown"
+  },
+  "infinite": {
+   "v": "unknown"
+  },
+  "vector": {
+   "v": "unknown"
+  },
+  "guides": {
+   "v": "unknown"
+  },
+  "selection": {
+   "v": "unknown"
+  },
+  "animation": {
+   "v": "unknown"
+  },
+  "blendmodes": {
+   "v": "unknown"
+  },
+  "layermasks": {
+   "v": "unknown"
+  },
+  "symmetry": {
+   "v": "unknown"
+  },
+  "text": {
+   "v": "unknown"
+  },
+  "photos": {
+   "v": "unknown"
+  },
+  "filters": {
+   "v": "unknown"
+  },
+  "undo": {
+   "v": "unknown"
+  },
+  "timelapse": {
+   "v": "unknown"
+  },
+  "replay": {
+   "v": "unknown"
+  },
+  "deterministic": {
+   "v": "unknown"
+  },
+  "editablestrokes": {
+   "v": "unknown"
+  },
+  "psd": {
+   "v": "unknown"
+  },
+  "agentapi": {
+   "v": "unknown"
+  },
+  "plugins": {
+   "v": "unknown"
+  },
+  "cloudsync": {
+   "v": "unknown"
+  },
+  "multiplayer": {
+   "v": "unknown"
+  },
+  "gallery": {
+   "v": "unknown"
+  },
+  "chat": {
+   "v": "unknown"
+  },
+  "contests": {
+   "v": "unknown"
+  },
+  "game": {
+   "v": "unknown"
+  },
+  "boardpost": {
+   "v": "unknown"
+  },
+  "tones": {
+   "v": "unknown"
+  },
+  "masks": {
+   "v": "unknown"
+  }
+ },
+ "year": 2008,
+ "yearNote": "first commit November 13, 2008; no tagged release date found",
+ "ended": 2012,
+ "endedNote": "last push June 6, 2012; abandoned",
+ "era": "studio",
+ "oekaki": false,
+ "parents": [],
+ "story": "A developer known on GitHub as zzorn began Flowpaint in November 2008[^3] as a Scala paint program focused on usability and procedural features.[^1,2] The last push was in June 2012.[^2]",
+ "cites": {
+  "year": [
+   3
+  ],
+  "ended": [
+   2
+  ],
+  "maker": [
+   3,
+   1
+  ],
+  "tech": [
+   2,
+   1
+  ],
+  "strengths": [
+   1
+  ],
+  "traction": [
+   1,
+   2
+  ],
+  "summary": [
+   1
+  ],
+  "platforms": []
+ },
+ "icon": {
+  "file": "icons/flowpaint.webp",
+  "url": "https://raw.githubusercontent.com/zzorn/flowpaint/HEAD/src/main/resources/images/logo-swirl-transparent.png",
+  "title": "Icon",
+  "by": "zzorn",
+  "site": "GitHub",
+  "read": "2026-12-23",
+  "note": "From GitHub"
+ },
+ "signals": {
+  "stars": 1,
+  "day": "2026-12-23"
+ },
+ "lastRelease": {
+  "date": "2012-06-06",
+  "what": "last change to its code",
+  "src": [
+   4
+  ]
+ },
+ "orgs": [
+  "Hans Häggström"
+ ],
+ "byKind": "people",
+ "shot": {
+  "file": "screens/flowpaint.webp",
+  "w": 863,
+  "h": 733,
+  "alt": "Flowpaint 0.2 Beta window with samples of its brushes on the canvas and brush and color panels at right.",
+  "by": "Hans Häggström (zzorn), flowpaint.org",
+  "url": "https://web.archive.org/web/20100210203702/http://www.flowpaint.org/",
+  "site": "web.archive.org",
+  "how": "developer",
+  "version": "0.2 Beta",
+  "read": "2026-12-23"
+ },
+ "tags": {
+  "platforms": [
+   "Other"
+  ],
+  "cost": "free",
+  "open": "yes",
+  "license": "GPL v2",
+  "draw": true,
+  "ai": "no",
+  "systems": [
+   "Java"
+  ]
+ },
+ "try": [
+  {
+   "url": "https://github.com/zzorn/flowpaint",
+   "label": "Source code",
+   "kind": "source",
+   "price": "free",
+   "checked": "2026-12-23"
+  }
+ ]
+}

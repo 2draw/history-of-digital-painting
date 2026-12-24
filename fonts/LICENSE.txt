@@ -1,0 +1,6 @@
+The files in this folder are subsets of two fonts, made from Google Fonts and holding only the characters this site uses.
+
+DotGothic16: Copyright 2020 The DotGothic16 Project Authors (https://github.com/fontworks-fonts/DotGothic16)
+M PLUS 1p: Copyright 2016 The M+ Project Authors
+
+Both are licensed under the SIL Open Font License, Version 1.1: https://openfontlicense.org

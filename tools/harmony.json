@@ -1,0 +1,381 @@
+{
+ "id": "harmony",
+ "name": "Harmony",
+ "maker": "Mr.doob",
+ "kind": "open-source project",
+ "status": "released",
+ "url": "https://github.com/mrdoob/harmony",
+ "platforms": "Web browser",
+ "price": "Free",
+ "tech": "JavaScript, HTML5 canvas",
+ "summary": "A small procedural drawing toy with brushes that web strokes together.",
+ "strengths": "Distinctive generative brushes in very little code.",
+ "traction": "245 GitHub stars",
+ "lastChecked": "2026-12-23",
+ "sources": [
+  {
+   "url": "https://github.com/mrdoob/harmony/blob/master/changelog.txt",
+   "title": "changelog.txt",
+   "by": "mrdoob",
+   "site": "GitHub",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://experiments.withgoogle.com/harmony",
+   "title": "Harmony",
+   "by": "Mr.doob",
+   "site": "Experiments with Google",
+   "date": "2010-03",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://github.com/mrdoob/harmony",
+   "title": "Harmony, Procedural Drawing Tool",
+   "by": "mrdoob",
+   "site": "GitHub",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://www.macstories.net/reviews/harmony-html5-procedural-drawing-tool/",
+   "title": "Harmony, HTML5 Procedural Drawing Tool",
+   "by": "Federico Viticci",
+   "site": "MacStories",
+   "date": "2010-03-08",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://paulirish.com/2010/my-harmonious-background-canvas/",
+   "title": "My harmonious background canvas",
+   "by": "Paul Irish",
+   "site": "Paul Irish",
+   "date": "2010-05-17",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://github.com/JNKHunter/harmony",
+   "title": "JNKHunter/harmony",
+   "by": "JNKHunter",
+   "site": "GitHub",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://cycling74.com/forums/mr-doobs-harmony-drawing-application-ported-to-max-msp",
+   "title": "Mr. Doobs Harmony Drawing Application ported to Max MSP",
+   "by": "derhess and others",
+   "site": "Cycling '74",
+   "read": "2026-12-23"
+  },
+  {
+   "read": "2026-12-23",
+   "url": "https://web.archive.org/web/20100313175627/http://mrdoob.com/projects/harmony/",
+   "site": "mrdoob.com",
+   "title": "Harmony - Procedural drawing tool",
+   "by": "Mr.doob"
+  },
+  {
+   "url": "https://github.com/mrdoob/harmony/commits",
+   "title": "mrdoob/harmony commits",
+   "by": "mrdoob",
+   "site": "GitHub",
+   "read": "2026-12-23"
+  }
+ ],
+ "year": 2010,
+ "ended": null,
+ "era": "browser",
+ "oekaki": false,
+ "origin": null,
+ "parents": [],
+ "story": "Mr.doob published Harmony in March 2010 as an HTML5 canvas experiment with procedural brushes.[^1,2,4] Its open code was forked and ported by others, including to iPad and Max/MSP.[^6,7] After a long gap from April 2010, new revisions followed in 2023, 2024, and 2025, and its code last changed in July 2026.[^1,9]",
+ "features": {
+  "browser": {
+   "v": "yes",
+   "src": [
+    4
+   ]
+  },
+  "ipad": {
+   "v": "unknown"
+  },
+  "iphone": {
+   "v": "yes",
+   "note": "In the browser; phone support fixed in March 2010",
+   "src": [
+    1
+   ]
+  },
+  "android": {
+   "v": "yes",
+   "note": "In the browser; phone support fixed in March 2010",
+   "src": [
+    1
+   ]
+  },
+  "desktop": {
+   "v": "unknown"
+  },
+  "offline": {
+   "v": "unknown"
+  },
+  "gpu": {
+   "v": "no",
+   "note": "2D canvas"
+  },
+  "free": {
+   "v": "yes"
+  },
+  "once": {
+   "v": "no"
+  },
+  "subscription": {
+   "v": "no"
+  },
+  "opensource": {
+   "v": "yes",
+   "note": "GPL v3 or later per the repository; a 2010 post said MIT",
+   "src": [
+    3,
+    5
+   ]
+  },
+  "noaitraining": {
+   "v": "unknown"
+  },
+  "aifeatures": {
+   "v": "unknown"
+  },
+  "noaccount": {
+   "v": "yes"
+  },
+  "pigment": {
+   "v": "unknown"
+  },
+  "wetblend": {
+   "v": "unknown"
+  },
+  "watercolor": {
+   "v": "unknown"
+  },
+  "impasto": {
+   "v": "unknown"
+  },
+  "drying": {
+   "v": "unknown"
+  },
+  "ground": {
+   "v": "unknown"
+  },
+  "palette": {
+   "v": "unknown"
+  },
+  "knife": {
+   "v": "unknown"
+  },
+  "pressure": {
+   "v": "yes",
+   "note": "Wacom tablets, since April 2010",
+   "src": [
+    1
+   ]
+  },
+  "tilt": {
+   "v": "unknown"
+  },
+  "bristles": {
+   "v": "unknown"
+  },
+  "brusheditor": {
+   "v": "unknown"
+  },
+  "brushimport": {
+   "v": "unknown"
+  },
+  "smudge": {
+   "v": "no"
+  },
+  "smoothing": {
+   "v": "unknown"
+  },
+  "layers": {
+   "v": "unknown"
+  },
+  "infinite": {
+   "v": "unknown"
+  },
+  "vector": {
+   "v": "unknown"
+  },
+  "guides": {
+   "v": "unknown"
+  },
+  "selection": {
+   "v": "unknown"
+  },
+  "animation": {
+   "v": "unknown"
+  },
+  "blendmodes": {
+   "v": "partial",
+   "note": "Strokes can multiply; no layers",
+   "src": [
+    4
+   ]
+  },
+  "layermasks": {
+   "v": "no"
+  },
+  "symmetry": {
+   "v": "no"
+  },
+  "text": {
+   "v": "no"
+  },
+  "photos": {
+   "v": "no"
+  },
+  "filters": {
+   "v": "no"
+  },
+  "undo": {
+   "v": "unknown"
+  },
+  "timelapse": {
+   "v": "unknown"
+  },
+  "replay": {
+   "v": "unknown"
+  },
+  "deterministic": {
+   "v": "unknown"
+  },
+  "editablestrokes": {
+   "v": "unknown"
+  },
+  "psd": {
+   "v": "unknown"
+  },
+  "agentapi": {
+   "v": "unknown"
+  },
+  "plugins": {
+   "v": "unknown"
+  },
+  "cloudsync": {
+   "v": "unknown"
+  },
+  "multiplayer": {
+   "v": "unknown"
+  },
+  "gallery": {
+   "v": "unknown"
+  },
+  "chat": {
+   "v": "unknown"
+  },
+  "contests": {
+   "v": "unknown"
+  },
+  "game": {
+   "v": "unknown"
+  },
+  "boardpost": {
+   "v": "unknown"
+  },
+  "tones": {
+   "v": "unknown"
+  },
+  "masks": {
+   "v": "unknown"
+  }
+ },
+ "cites": {
+  "year": [
+   1,
+   2,
+   8
+  ],
+  "maker": [
+   2,
+   3
+  ],
+  "platforms": [
+   4
+  ],
+  "tech": [
+   1,
+   4
+  ],
+  "traction": [
+   3
+  ],
+  "strengths": [
+   4,
+   2
+  ],
+  "summary": [
+   2,
+   4
+  ]
+ },
+ "icon": {
+  "file": "icons/harmony.webp",
+  "url": "https://mrdoob.com/favicon.ico",
+  "title": "Mr.doob’s site icon",
+  "by": "Mr.doob",
+  "site": "mrdoob.com",
+  "read": "2026-12-23",
+  "note": "Mr.doob’s site icon, from mrdoob.com"
+ },
+ "signals": {
+  "stars": 245,
+  "day": "2026-12-23"
+ },
+ "lastRelease": {
+  "date": "2026-07-07",
+  "what": "last change to its code",
+  "src": [
+   9
+  ]
+ },
+ "orgs": [
+  "Mr.doob"
+ ],
+ "byKind": "people",
+ "shot": {
+  "file": "screens/harmony.webp",
+  "w": 1280,
+  "h": 800,
+  "alt": "Harmony in a browser with a webbed house, furry green tree and grass, and orange sun under a small toolbar.",
+  "url": "https://mrdoob.github.io/harmony/",
+  "site": "mrdoob.github.io",
+  "how": "captured",
+  "version": "December 23, 2026",
+  "read": "2026-12-23"
+ },
+ "tags": {
+  "platforms": [
+   "Web"
+  ],
+  "cost": "free",
+  "open": "yes",
+  "license": "GPL v3 or later",
+  "draw": true,
+  "ai": "no"
+ },
+ "try": [
+  {
+   "url": "https://mrdoob.github.io/harmony/",
+   "label": "Draw in the browser",
+   "kind": "browser",
+   "price": "free",
+   "checked": "2026-12-23"
+  },
+  {
+   "url": "https://github.com/mrdoob/harmony",
+   "label": "Source code",
+   "kind": "source",
+   "price": "free",
+   "checked": "2026-12-23"
+  }
+ ]
+}

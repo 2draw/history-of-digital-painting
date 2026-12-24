@@ -1,0 +1,409 @@
+{
+ "id": "hipaint",
+ "name": "HiPaint",
+ "maker": "Aige (艾戈科技, Wuhan)",
+ "status": "released",
+ "url": "https://play.google.com/store/apps/details?id=com.aige.hipaint",
+ "platforms": "Android, iPad, iPhone",
+ "price": "Free with ads and in-app purchases",
+ "tech": "Native mobile app",
+ "summary": "Full painting app for Android tablets and phones, later also on iPad and iPhone.",
+ "strengths": "A large brush studio, layer groups, and animation on Android.",
+ "traction": "More than 5 million downloads on Google Play",
+ "year": 2022,
+ "yearNote": "on Google Play since December 25, 2022, per AppGoblin; App Store on January 30, 2023",
+ "lastRelease": {
+  "date": "2026-12-16",
+  "what": "latest update on Google Play",
+  "src": [
+   1
+  ]
+ },
+ "reach": [
+  {
+   "n": 5000000,
+   "unit": "downloads",
+   "year": 2026,
+   "text": "5 million or more downloads on Google Play",
+   "src": [
+    1
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "url": "https://play.google.com/store/apps/details?id=com.aige.hipaint",
+   "title": "HiPaint: Sketch, Draw & Paint",
+   "by": "HiPaint",
+   "site": "Google Play",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://itunes.apple.com/lookup?id=1664391616",
+   "title": "HiPaint (App Store listing, iTunes lookup)",
+   "by": "Apple",
+   "site": "iTunes Search API",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://appgoblin.info/apps/com.aige.hipaint",
+   "title": "HiPaint Android Analytics",
+   "by": "AppGoblin",
+   "site": "AppGoblin",
+   "read": "2026-12-23"
+  }
+ ],
+ "lastChecked": "2026-12-23",
+ "features": {
+  "browser": {
+   "v": "no"
+  },
+  "ipad": {
+   "v": "yes",
+   "src": [
+    2
+   ]
+  },
+  "iphone": {
+   "v": "yes",
+   "note": "Native app",
+   "src": [
+    1,
+    2
+   ]
+  },
+  "android": {
+   "v": "yes",
+   "note": "Native app",
+   "src": [
+    1,
+    2
+   ]
+  },
+  "desktop": {
+   "v": "unknown"
+  },
+  "offline": {
+   "v": "unknown"
+  },
+  "gpu": {
+   "v": "unknown"
+  },
+  "free": {
+   "v": "yes",
+   "src": [
+    1
+   ]
+  },
+  "once": {
+   "v": "unknown"
+  },
+  "subscription": {
+   "v": "unknown"
+  },
+  "opensource": {
+   "v": "no"
+  },
+  "noaitraining": {
+   "v": "unknown"
+  },
+  "aifeatures": {
+   "v": "unknown"
+  },
+  "noaccount": {
+   "v": "unknown"
+  },
+  "pigment": {
+   "v": "unknown"
+  },
+  "wetblend": {
+   "v": "unknown"
+  },
+  "watercolor": {
+   "v": "unknown"
+  },
+  "impasto": {
+   "v": "unknown"
+  },
+  "drying": {
+   "v": "unknown"
+  },
+  "ground": {
+   "v": "unknown"
+  },
+  "palette": {
+   "v": "unknown"
+  },
+  "knife": {
+   "v": "unknown"
+  },
+  "pressure": {
+   "v": "yes",
+   "src": [
+    2
+   ]
+  },
+  "tilt": {
+   "v": "yes",
+   "src": [
+    2
+   ]
+  },
+  "bristles": {
+   "v": "unknown"
+  },
+  "brusheditor": {
+   "v": "yes",
+   "note": "Over 90 settings",
+   "src": [
+    2
+   ]
+  },
+  "brushimport": {
+   "v": "partial",
+   "note": "Its own brush sets",
+   "src": [
+    2
+   ]
+  },
+  "smudge": {
+   "v": "yes",
+   "src": [
+    2
+   ]
+  },
+  "smoothing": {
+   "v": "yes",
+   "src": [
+    2
+   ]
+  },
+  "layers": {
+   "v": "yes",
+   "note": "28 blend modes",
+   "src": [
+    2
+   ]
+  },
+  "infinite": {
+   "v": "unknown"
+  },
+  "vector": {
+   "v": "partial",
+   "note": "Vector tool",
+   "src": [
+    2
+   ]
+  },
+  "guides": {
+   "v": "yes",
+   "note": "Perspective, isometric, and symmetry",
+   "src": [
+    2
+   ]
+  },
+  "selection": {
+   "v": "yes",
+   "note": "Liquify",
+   "src": [
+    2
+   ]
+  },
+  "animation": {
+   "v": "yes",
+   "note": "Onion skin",
+   "src": [
+    2
+   ]
+  },
+  "blendmodes": {
+   "v": "yes",
+   "src": [
+    2
+   ]
+  },
+  "layermasks": {
+   "v": "yes",
+   "note": "Clipping masks",
+   "src": [
+    2
+   ]
+  },
+  "symmetry": {
+   "v": "yes",
+   "src": [
+    2
+   ]
+  },
+  "text": {
+   "v": "yes",
+   "src": [
+    2
+   ]
+  },
+  "photos": {
+   "v": "unknown"
+  },
+  "filters": {
+   "v": "yes",
+   "src": [
+    2
+   ]
+  },
+  "undo": {
+   "v": "unknown"
+  },
+  "timelapse": {
+   "v": "yes",
+   "note": "MP4",
+   "src": [
+    2
+   ]
+  },
+  "replay": {
+   "v": "unknown"
+  },
+  "deterministic": {
+   "v": "unknown"
+  },
+  "editablestrokes": {
+   "v": "unknown"
+  },
+  "psd": {
+   "v": "yes",
+   "note": "Export",
+   "src": [
+    2
+   ]
+  },
+  "agentapi": {
+   "v": "unknown"
+  },
+  "plugins": {
+   "v": "unknown"
+  },
+  "cloudsync": {
+   "v": "unknown"
+  },
+  "multiplayer": {
+   "v": "unknown"
+  },
+  "gallery": {
+   "v": "unknown"
+  },
+  "chat": {
+   "v": "unknown"
+  },
+  "contests": {
+   "v": "unknown"
+  },
+  "game": {
+   "v": "unknown"
+  },
+  "boardpost": {
+   "v": "unknown"
+  },
+  "tones": {
+   "v": "unknown"
+  },
+  "masks": {
+   "v": "unknown"
+  }
+ },
+ "story": "HiPaint appeared on Google Play in December 2022[^3] and on the App Store in January 2023.[^2] It has a brush studio with over 90 settings, layer groups, drawing guides, and frame-by-frame animation.[^2]",
+ "cites": {
+  "year": [
+   3
+  ],
+  "maker": [
+   2
+  ],
+  "platforms": [
+   1,
+   2
+  ],
+  "price": [
+   1
+  ],
+  "tech": [
+   1,
+   2
+  ],
+  "traction": [
+   1
+  ],
+  "summary": [
+   1,
+   2
+  ],
+  "strengths": [
+   2
+  ],
+  "lastRelease": [
+   1
+  ]
+ },
+ "era": "mobile",
+ "kind": "app",
+ "oekaki": false,
+ "parents": [],
+ "icon": {
+  "file": "icons/hipaint.webp",
+  "url": "https://apps.apple.com/us/app/hipaint-sketch-paint/id1664391616",
+  "title": "App icon",
+  "by": "Aige Technology Wuhan Co.,Ltd.",
+  "site": "App Store",
+  "read": "2026-12-23",
+  "note": "From the App Store"
+ },
+ "orgs": [
+  "Aige"
+ ],
+ "byKind": "company",
+ "shot": {
+  "file": "screens/hipaint.webp",
+  "w": 1280,
+  "h": 960,
+  "alt": "HiPaint on a tablet with a drawing of a tower above blue rooftops, with tool icons around the edges.",
+  "by": "Aige, App Store listing",
+  "url": "https://apps.apple.com/us/app/hipaint-sketch-paint/id1664391616",
+  "site": "apps.apple.com",
+  "how": "store",
+  "version": "version 6.1.12, 2026",
+  "read": "2026-12-23"
+ },
+ "tags": {
+  "platforms": [
+   "Android",
+   "iPhone",
+   "iPad"
+  ],
+  "cost": "free with paid extras",
+  "open": "no",
+  "draw": true,
+  "ai": "no"
+ },
+ "signals": {
+  "ios": 3196,
+  "hn": 0,
+  "day": "2026-12-23"
+ },
+ "try": [
+  {
+   "url": "https://apps.apple.com/us/app/hipaint-sketch-paint/id1664391616",
+   "label": "App Store",
+   "kind": "store",
+   "platform": "iPad, iPhone",
+   "price": "free",
+   "checked": "2026-12-23"
+  },
+  {
+   "url": "https://play.google.com/store/apps/details?id=com.aige.hipaint",
+   "label": "Google Play",
+   "kind": "store",
+   "platform": "Android",
+   "price": "free",
+   "checked": "2026-12-23"
+  }
+ ]
+}

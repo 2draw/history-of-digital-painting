@@ -1,0 +1,457 @@
+{
+ "id": "deluxepaint",
+ "name": "Deluxe Paint",
+ "maker": "Electronic Arts (Dan Silva)",
+ "kind": "app",
+ "status": "abandoned",
+ "url": "https://computerhistory.org/blog/electronic-arts-deluxepaint-early-source-code/",
+ "platforms": "Amiga, MS-DOS, Atari ST, and Apple IIGS",
+ "price": "$79.95 at launch, later $99.95",
+ "tech": "Bitmap painting with an indexed color palette",
+ "summary": "The standard paint and animation program of the Amiga, and a favorite of game artists.",
+ "strengths": "Brushes cut from the picture, color cycling, stencils, and animation.",
+ "traction": "The standard graphics editor on the Amiga. One essay estimates that several million European owners had access to a copy by the early 1990s, piracy included; no sales figure found",
+ "sources": [
+  {
+   "url": "https://computerhistory.org/blog/electronic-arts-deluxepaint-early-source-code/",
+   "title": "Electronic Arts DeluxePaint Early Source Code",
+   "by": "Leonard J. Shustek",
+   "site": "Computer History Museum",
+   "date": "2015-07-22",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://computerhistory.org/press-releases/dpaint-release/",
+   "title": "Computer History Museum Makes Electronic Arts DeluxePaint Source Code Available to the Public",
+   "by": "Computer History Museum",
+   "site": "Computer History Museum",
+   "date": "2015-07-22",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Deluxe_Paint",
+   "title": "Deluxe Paint",
+   "by": "Wikipedia contributors",
+   "site": "Wikipedia",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://djpimley.myzen.co.uk/documents/an-electronic-art.html",
+   "title": "An Electronic Art: Remembering Deluxe Paint on the Amiga",
+   "site": "djpimley.myzen.co.uk",
+   "date": "2020",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://discmaster.textfiles.com/view/2218/ACE%20CD%202.iso/FILES/DOCS/DPAINT5D.LHA/DeluxePaint5.doc",
+   "title": "Deluxe Paint V manual text (DeluxePaint5.doc), from the A.C.E. 2 disc",
+   "by": "Electronic Arts",
+   "site": "DiscMaster",
+   "read": "2026-12-23"
+  }
+ ],
+ "lastChecked": "2026-12-23",
+ "features": {
+  "browser": {
+   "v": "no"
+  },
+  "ipad": {
+   "v": "no"
+  },
+  "iphone": {
+   "v": "no",
+   "note": "Ended in 1995"
+  },
+  "android": {
+   "v": "no",
+   "note": "Ended in 1995"
+  },
+  "desktop": {
+   "v": "yes",
+   "note": "Amiga, MS-DOS, Atari ST, and Apple IIGS",
+   "src": [
+    1
+   ]
+  },
+  "offline": {
+   "v": "yes",
+   "note": "No network needed"
+  },
+  "gpu": {
+   "v": "no"
+  },
+  "free": {
+   "v": "no",
+   "src": [
+    1
+   ]
+  },
+  "once": {
+   "v": "yes",
+   "note": "$79.95 at launch",
+   "src": [
+    1
+   ]
+  },
+  "subscription": {
+   "v": "no"
+  },
+  "opensource": {
+   "v": "partial",
+   "note": "Source of the first version published in 2015 for non-commercial use only",
+   "src": [
+    1
+   ]
+  },
+  "noaitraining": {
+   "v": "unknown"
+  },
+  "aifeatures": {
+   "v": "no"
+  },
+  "noaccount": {
+   "v": "unknown"
+  },
+  "pigment": {
+   "v": "unknown"
+  },
+  "wetblend": {
+   "v": "unknown"
+  },
+  "watercolor": {
+   "v": "unknown"
+  },
+  "impasto": {
+   "v": "unknown"
+  },
+  "drying": {
+   "v": "unknown"
+  },
+  "ground": {
+   "v": "unknown"
+  },
+  "palette": {
+   "v": "partial",
+   "note": "A color mixer in version IV",
+   "src": [
+    3
+   ]
+  },
+  "knife": {
+   "v": "unknown"
+  },
+  "pressure": {
+   "v": "unknown"
+  },
+  "tilt": {
+   "v": "unknown"
+  },
+  "bristles": {
+   "v": "unknown"
+  },
+  "brusheditor": {
+   "v": "partial",
+   "note": "Any part of the picture can be cut out and used as a brush",
+   "src": [
+    3
+   ]
+  },
+  "brushimport": {
+   "v": "unknown"
+  },
+  "smudge": {
+   "v": "yes",
+   "src": [
+    5
+   ]
+  },
+  "smoothing": {
+   "v": "yes",
+   "note": "In version V",
+   "src": [
+    5
+   ]
+  },
+  "layers": {
+   "v": "unknown"
+  },
+  "infinite": {
+   "v": "unknown"
+  },
+  "vector": {
+   "v": "no",
+   "note": "Bitmap only",
+   "src": [
+    3
+   ]
+  },
+  "guides": {
+   "v": "partial",
+   "note": "Mirror symmetry and perspective, Atari ST version",
+   "src": [
+    3
+   ]
+  },
+  "selection": {
+   "v": "yes",
+   "note": "Box, freehand, and polygon; brushes scale and rotate",
+   "src": [
+    3
+   ]
+  },
+  "animation": {
+   "v": "yes",
+   "note": "Color cycling from version I, frames from III, light table in IV",
+   "src": [
+    3,
+    1
+   ]
+  },
+  "blendmodes": {
+   "v": "unknown"
+  },
+  "layermasks": {
+   "v": "unknown"
+  },
+  "symmetry": {
+   "v": "yes",
+   "src": [
+    3
+   ]
+  },
+  "text": {
+   "v": "yes",
+   "src": [
+    5
+   ]
+  },
+  "photos": {
+   "v": "yes",
+   "src": [
+    5
+   ]
+  },
+  "filters": {
+   "v": "unknown"
+  },
+  "undo": {
+   "v": "unknown"
+  },
+  "timelapse": {
+   "v": "unknown"
+  },
+  "replay": {
+   "v": "unknown"
+  },
+  "deterministic": {
+   "v": "unknown"
+  },
+  "editablestrokes": {
+   "v": "unknown"
+  },
+  "psd": {
+   "v": "unknown"
+  },
+  "agentapi": {
+   "v": "unknown"
+  },
+  "plugins": {
+   "v": "unknown"
+  },
+  "cloudsync": {
+   "v": "no"
+  },
+  "multiplayer": {
+   "v": "no"
+  },
+  "gallery": {
+   "v": "no"
+  },
+  "chat": {
+   "v": "unknown"
+  },
+  "contests": {
+   "v": "unknown"
+  },
+  "game": {
+   "v": "unknown"
+  },
+  "boardpost": {
+   "v": "no"
+  },
+  "tones": {
+   "v": "unknown"
+  },
+  "masks": {
+   "v": "yes",
+   "note": "Stencils protect chosen colors, from version III",
+   "src": [
+    3
+   ]
+  }
+ },
+ "year": 1985,
+ "yearNote": "November 1985",
+ "ended": 1995,
+ "endedNote": "last version, Deluxe Paint V",
+ "era": "studio",
+ "oekaki": false,
+ "origin": null,
+ "parents": [],
+ "story": "Dan Silva wrote Prism at Electronic Arts as an in-house tool for game art, and the company released it as Deluxe Paint for the Amiga in November 1985.[^1,2] It became the standard graphics program on the Amiga, and Deluxe Paint III added animation in 1989.[^1,3] Game artists used it for The Secret of Monkey Island and other games.[^3] The last version came out in the middle of the 1990s, and the Computer History Museum published the first version’s source code in 2015.[^1,3]",
+ "cites": {
+  "year": [
+   2,
+   3
+  ],
+  "ended": [
+   3
+  ],
+  "maker": [
+   1
+  ],
+  "platforms": [
+   1,
+   3
+  ],
+  "price": [
+   1
+  ],
+  "tech": [
+   3
+  ],
+  "summary": [
+   1,
+   3
+  ],
+  "strengths": [
+   3
+  ],
+  "traction": [
+   2,
+   4
+  ]
+ },
+ "endKind": "last release",
+ "versions": [
+  {
+   "year": 1986,
+   "name": "II",
+   "what": "pattern and gradient fills, perspective",
+   "src": [
+    3
+   ]
+  },
+  {
+   "year": 1988,
+   "name": "DOS",
+   "what": "version II for MS-DOS",
+   "src": [
+    3
+   ]
+  },
+  {
+   "year": 1989,
+   "name": "III",
+   "what": "cel-style animation, stencils",
+   "src": [
+    3
+   ]
+  },
+  {
+   "year": 1990,
+   "name": "ST",
+   "what": "Atari ST version",
+   "src": [
+    3
+   ]
+  },
+  {
+   "year": 1991,
+   "name": "IV",
+   "what": "4,096-color HAM mode, onion skinning",
+   "src": [
+    3
+   ]
+  },
+  {
+   "year": 1995,
+   "name": "V",
+   "what": "24-bit color",
+   "src": [
+    3
+   ]
+  }
+ ],
+ "icon": {
+  "file": "icons/deluxepaint.webp",
+  "url": "https://en.wikipedia.org/wiki/File:DPVBoxArt.png",
+  "title": "Box art",
+  "site": "Wikipedia",
+  "read": "2026-12-23",
+  "note": "Box art, from Wikipedia"
+ },
+ "orgs": [
+  "Electronic Arts"
+ ],
+ "byKind": "company",
+ "shot": {
+  "file": "screens/deluxepaint.webp",
+  "w": 640,
+  "h": 400,
+  "alt": "DeluxePaint with the King Tut sample picture, a file panel at left, and tools and color palette at right.",
+  "by": "Screenshot from WinWorld; software by Electronic Arts",
+  "url": "https://winworldpc.com/product/deluxepaint/1x",
+  "site": "winworldpc.com",
+  "how": "other",
+  "version": "DeluxePaint I v1.0 for MS-DOS (1988)",
+  "read": "2026-12-23"
+ },
+ "tags": {
+  "platforms": [
+   "Other"
+  ],
+  "cost": "paid",
+  "open": "no",
+  "license": "First version's source published in 2015 for non-commercial use only",
+  "draw": true,
+  "ai": "no",
+  "systems": [
+   "Amiga",
+   "MS-DOS",
+   "Atari ST",
+   "Apple IIGS"
+  ]
+ },
+ "signals": {
+  "hn": 20,
+  "wiki": 25568,
+  "day": "2026-12-23"
+ },
+ "try": [
+  {
+   "url": "https://archive.org/details/Deluxe_Paint_II_1987_Electronic_Arts_PAL",
+   "label": "Deluxe Paint II, Internet Archive",
+   "kind": "emulation",
+   "platform": "Browser (Amiga)",
+   "price": "free",
+   "checked": "2026-12-23"
+  },
+  {
+   "url": "https://archive.org/details/wozaday_DeluxePaint_II_IIgs",
+   "label": "Apple IIGS version, Internet Archive",
+   "kind": "emulation",
+   "platform": "Browser (Apple IIGS)",
+   "price": "free",
+   "checked": "2026-12-23"
+  },
+  {
+   "url": "https://dpaint.app/",
+   "label": "DPaint.js, a modern remake",
+   "kind": "remake",
+   "platform": "Browser",
+   "price": "free",
+   "checked": "2026-12-23"
+  }
+ ]
+}

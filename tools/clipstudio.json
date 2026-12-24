@@ -1,0 +1,659 @@
+{
+ "id": "clipstudio",
+ "name": "Clip Studio Paint",
+ "maker": "Celsys",
+ "kind": "app",
+ "status": "released",
+ "url": "https://www.clipstudio.net/en/",
+ "platforms": "Windows, macOS, iPad, iPhone, Android, ChromeOS",
+ "price": "Subscription from $0.99/month (first 3 months free); perpetual Ver. 5.0 license for Windows and macOS; Update Pass optional",
+ "tech": "Native desktop and mobile apps",
+ "summary": "Illustration, comic, and animation app for professional manga and comic artists, with a large asset store.",
+ "strengths": "Best-in-class inking, comic, and 3D reference tools with a huge asset library.",
+ "traction": "Over 60 million copies by January 2026, free trials and mobile downloads included",
+ "sources": [
+  {
+   "url": "https://www.celsys.com/en/company/history",
+   "title": "History",
+   "by": "CELSYS",
+   "site": "CELSYS",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Clip_Studio_Paint",
+   "title": "Clip Studio Paint",
+   "by": "Wikipedia contributors",
+   "site": "Wikipedia",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://www.clipstudio.net/en/purchase/",
+   "title": "Pricing & Plans",
+   "by": "CELSYS",
+   "site": "Clip Studio Paint",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://help.clip-studio.com/en-us/manual_en/180_layers/Tone_layers.htm",
+   "title": "Tone layers",
+   "by": "CELSYS",
+   "site": "Clip Studio Paint Official User Guide",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://www.celsys.com/en/topic/20260120",
+   "title": "Illustration, Comic, Webtoon, and Animation App Clip Studio Paint reaches 60 million creators worldwide",
+   "by": "CELSYS",
+   "site": "CELSYS",
+   "date": "2026-01-20",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://apps.apple.com/us/app/clip-studio-paint/id1262985592",
+   "title": "Clip Studio Paint",
+   "by": "CELSYS,Inc.",
+   "site": "App Store",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://www.celsys.com/en/topic/20221214",
+   "title": "Illustration, comic, Webtoon, & animation app Clip Studio Paint reaches 25 million creators worldwide",
+   "by": "CELSYS",
+   "site": "CELSYS",
+   "date": "2022-12-14",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://www.celsys.com/en/topic/20200716",
+   "title": "Comic, illustration & animation software Clip Studio Paint reaches 8 million creators worldwide",
+   "by": "CELSYS",
+   "site": "CELSYS",
+   "date": "2020-07-16",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://www.celsys.com/en/topic/20171129",
+   "title": "\"CLIP STUDIO PAINT\" manga, illustration and animation software's total shipments exceed 3,000,000 copies",
+   "by": "CELSYS",
+   "site": "CELSYS",
+   "date": "2017-11-29",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://www.clipstudio.net/en/dl/",
+   "title": "Download - Clip Studio Paint",
+   "by": "Celsys",
+   "site": "Clip Studio Paint",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://www.clipstudio.net/en/functional_list/",
+   "title": "List of Functions (Detailed) - Clip Studio Paint",
+   "by": "Celsys",
+   "site": "Clip Studio Paint",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://support.clip-studio.com/en-us/faq/articles/20200030",
+   "title": "How do I use the Stabilization function? - Clip Studio Official Support",
+   "by": "Celsys",
+   "site": "Clip Studio Official Support",
+   "read": "2026-12-23"
+  }
+ ],
+ "lastChecked": "2026-12-23",
+ "features": {
+  "browser": {
+   "v": "no"
+  },
+  "ipad": {
+   "v": "yes",
+   "src": [
+    2
+   ]
+  },
+  "iphone": {
+   "v": "yes",
+   "note": "Native app since December 2019",
+   "src": [
+    2
+   ]
+  },
+  "android": {
+   "v": "yes",
+   "note": "Native app since 2020",
+   "src": [
+    2
+   ]
+  },
+  "desktop": {
+   "v": "yes",
+   "src": [
+    2
+   ]
+  },
+  "offline": {
+   "v": "yes"
+  },
+  "gpu": {
+   "v": "unknown"
+  },
+  "free": {
+   "v": "partial",
+   "note": "Trial",
+   "src": [
+    3
+   ]
+  },
+  "once": {
+   "v": "yes",
+   "note": "Perpetual license (Windows, macOS)",
+   "src": [
+    3
+   ]
+  },
+  "subscription": {
+   "v": "yes",
+   "note": "From $0.99/month",
+   "src": [
+    3
+   ]
+  },
+  "opensource": {
+   "v": "no",
+   "src": [
+    2
+   ]
+  },
+  "noaitraining": {
+   "v": "unknown"
+  },
+  "aifeatures": {
+   "v": "partial",
+   "note": "Optional Clip Studio Assets AI-related features exist; not generative in core"
+  },
+  "noaccount": {
+   "v": "partial",
+   "note": "Trial needs an account for saving and all features",
+   "src": [
+    10
+   ]
+  },
+  "pigment": {
+   "v": "yes",
+   "note": "Color mixing brushes (Mixbox-style Watercolor/Oil)"
+  },
+  "wetblend": {
+   "v": "yes",
+   "note": "Blending brushes and color mixing"
+  },
+  "watercolor": {
+   "v": "partial",
+   "note": "Watercolor brushes with wet blending"
+  },
+  "impasto": {
+   "v": "partial",
+   "note": "Oil brushes with thickness"
+  },
+  "drying": {
+   "v": "no"
+  },
+  "ground": {
+   "v": "yes",
+   "note": "Paper texture"
+  },
+  "palette": {
+   "v": "partial",
+   "note": "Color mixing tool"
+  },
+  "knife": {
+   "v": "no"
+  },
+  "pressure": {
+   "v": "yes"
+  },
+  "tilt": {
+   "v": "yes"
+  },
+  "bristles": {
+   "v": "partial",
+   "note": "Brush shapes, no simulation"
+  },
+  "brusheditor": {
+   "v": "yes"
+  },
+  "brushimport": {
+   "v": "yes",
+   "note": "SUT brushes; ABR via import"
+  },
+  "smudge": {
+   "v": "yes",
+   "src": [
+    11
+   ]
+  },
+  "smoothing": {
+   "v": "yes",
+   "src": [
+    12
+   ]
+  },
+  "layers": {
+   "v": "yes",
+   "src": [
+    2
+   ]
+  },
+  "infinite": {
+   "v": "no"
+  },
+  "vector": {
+   "v": "yes",
+   "note": "Vector layers",
+   "src": [
+    2
+   ]
+  },
+  "guides": {
+   "v": "yes",
+   "note": "Rulers, perspective, symmetry",
+   "src": [
+    2
+   ]
+  },
+  "selection": {
+   "v": "yes"
+  },
+  "animation": {
+   "v": "yes",
+   "note": "Frame-by-frame in EX",
+   "src": [
+    2
+   ]
+  },
+  "blendmodes": {
+   "v": "yes",
+   "src": [
+    6
+   ]
+  },
+  "layermasks": {
+   "v": "yes",
+   "src": [
+    6
+   ]
+  },
+  "symmetry": {
+   "v": "yes",
+   "src": [
+    11
+   ]
+  },
+  "text": {
+   "v": "yes",
+   "src": [
+    6
+   ]
+  },
+  "photos": {
+   "v": "yes"
+  },
+  "filters": {
+   "v": "yes",
+   "src": [
+    6
+   ]
+  },
+  "undo": {
+   "v": "yes"
+  },
+  "timelapse": {
+   "v": "yes",
+   "note": "Timelapse recording and export"
+  },
+  "replay": {
+   "v": "partial",
+   "note": "Time-lapse video only"
+  },
+  "deterministic": {
+   "v": "no"
+  },
+  "editablestrokes": {
+   "v": "partial",
+   "note": "Vector layers only"
+  },
+  "psd": {
+   "v": "yes"
+  },
+  "agentapi": {
+   "v": "partial",
+   "note": "Plugin and scripting SDK"
+  },
+  "plugins": {
+   "v": "yes",
+   "note": "Clip Studio Plugin SDK"
+  },
+  "cloudsync": {
+   "v": "yes",
+   "note": "Clip Studio cloud, 10 GB with plans",
+   "src": [
+    3
+   ]
+  },
+  "multiplayer": {
+   "v": "no"
+  },
+  "gallery": {
+   "v": "yes",
+   "note": "Clip Studio Assets and community site",
+   "src": [
+    2,
+    3
+   ]
+  },
+  "chat": {
+   "v": "unknown"
+  },
+  "contests": {
+   "v": "yes",
+   "src": [
+    6
+   ]
+  },
+  "game": {
+   "v": "unknown"
+  },
+  "boardpost": {
+   "v": "unknown"
+  },
+  "tones": {
+   "v": "yes",
+   "note": "Tone layers and screentone materials",
+   "src": [
+    4
+   ]
+  },
+  "masks": {
+   "v": "partial",
+   "note": "Color-based selection; no dedicated color mask found"
+  }
+ },
+ "year": 2012,
+ "yearNote": "May 31, 2012; its predecessor ComicStudio dates from 2001",
+ "era": "studio",
+ "oekaki": false,
+ "origin": "Japan",
+ "parents": [
+  {
+   "name": "ComicStudio",
+   "rel": "sequel to"
+  },
+  {
+   "name": "Illust Studio",
+   "rel": "built on"
+  }
+ ],
+ "story": "Celsys of Japan released Clip Studio Paint in May 2012 as the replacement for ComicStudio, its manga production program from 2001, building on Illust Studio.[^1,2] Western editions were first sold as Manga Studio 5.[^2] It brought manga tools such as screentones together with painting, and later moved to tablets and phones.[^1,2,4]",
+ "cites": {
+  "year": [
+   1,
+   2
+  ],
+  "maker": [
+   1,
+   2
+  ],
+  "platforms": [
+   2
+  ],
+  "price": [
+   3
+  ],
+  "tech": [
+   2
+  ],
+  "traction": [
+   5
+  ],
+  "strengths": [
+   2,
+   3
+  ],
+  "summary": [
+   2,
+   3
+  ],
+  "parents": [
+   [
+    2,
+    1
+   ],
+   [
+    2
+   ]
+  ]
+ },
+ "icon": {
+  "file": "icons/clipstudio.webp",
+  "url": "https://play.google.com/store/apps/details?id=jp.co.celsys.clipstudiopaint.googleplay",
+  "title": "App icon",
+  "by": "Celsys",
+  "site": "Google Play",
+  "read": "2026-12-23",
+  "note": "From Google Play"
+ },
+ "signals": {
+  "wiki": 46360,
+  "hn": 6,
+  "ios": 15165,
+  "day": "2026-12-23"
+ },
+ "lastRelease": {
+  "date": "2026-12-04",
+  "what": "version 5.2.1 on the App Store",
+  "src": [
+   6
+  ]
+ },
+ "reach": [
+  {
+   "n": 60000000,
+   "unit": "copies",
+   "year": 2026,
+   "text": "over 60 million copies worldwide by the maker's count, free trials and mobile downloads included",
+   "src": [
+    5
+   ]
+  },
+  {
+   "n": 25000000,
+   "unit": "copies",
+   "year": 2022,
+   "text": "over 25 million copies by the maker's count, free trials included",
+   "src": [
+    7
+   ]
+  },
+  {
+   "n": 8000000,
+   "unit": "copies",
+   "year": 2020,
+   "text": "over 8 million copies by the maker's count, trials and iPad and iPhone downloads included",
+   "src": [
+    8
+   ]
+  },
+  {
+   "n": 3000000,
+   "unit": "copies",
+   "year": 2017,
+   "text": "over 3 million copies shipped by the maker's count, trial versions included",
+   "src": [
+    9
+   ]
+  }
+ ],
+ "versions": [
+  {
+   "year": 2015,
+   "name": "Animate",
+   "what": "animation features added",
+   "src": [
+    1
+   ],
+   "shot": {
+    "file": "screens/clipstudio-animate-2015.webp",
+    "w": 1280,
+    "h": 800,
+    "alt": "Clip Studio Paint EX in Japanese with a winking girl and a yellow bird being animated, the animation cels panel, and the timeline.",
+    "by": "Celsys, via Mado no Mori (Impress)",
+    "url": "https://forest.watch.impress.co.jp/docs/news/727698.html",
+    "site": "forest.watch.impress.co.jp",
+    "how": "press",
+    "version": "version 1.5.0, 2015",
+    "read": "2026-12-23"
+   }
+  },
+  {
+   "year": 2016,
+   "name": "Renamed",
+   "what": "Manga Studio name dropped in the West",
+   "src": [
+    2
+   ]
+  },
+  {
+   "year": 2017,
+   "name": "iPad",
+   "what": "iPad version",
+   "src": [
+    2
+   ],
+   "shot": {
+    "file": "screens/clipstudio-ipad-2017.webp",
+    "w": 431,
+    "h": 576,
+    "alt": "Clip Studio Paint EX for iPad in Japanese with a painting of a silver-haired woman holding a blue glass apple, and two slim tool columns at left.",
+    "by": "© 須田彩加 / © CELSYS, Inc., via PR Times and Gizmodo Japan",
+    "url": "https://www.gizmodo.jp/article/clip-studio-paint-ex-for-ipad-launch/",
+    "site": "gizmodo.jp",
+    "how": "press",
+    "version": "Clip Studio Paint iPad, 2017",
+    "read": "2026-12-23"
+   }
+  },
+  {
+   "year": 2019,
+   "name": "iPhone",
+   "what": "iPhone version",
+   "src": [
+    2
+   ]
+  },
+  {
+   "year": 2020,
+   "name": "Android",
+   "what": "Galaxy, Android, and Chromebook versions",
+   "src": [
+    1
+   ]
+  },
+  {
+   "year": 2023,
+   "name": "2.0",
+   "what": "paid upgrades for one-time licenses",
+   "src": [
+    2
+   ],
+   "shot": {
+    "file": "screens/clipstudio-2_0-2023.webp",
+    "w": 650,
+    "h": 366,
+    "alt": "Clip Studio Paint 2.0 in its dark theme with a 3D head model placed over a rough figure sketch, and the color wheel and brushes at right.",
+    "by": "Celsys (ClipStudioOfficial, Clip Studio Tips)",
+    "url": "https://tips.clip-studio.com/en-us/articles/7622",
+    "site": "tips.clip-studio.com",
+    "how": "developer",
+    "version": "version 2.0, 2023",
+    "read": "2026-12-23"
+   }
+  }
+ ],
+ "orgs": [
+  "Celsys"
+ ],
+ "byKind": "company",
+ "shot": {
+  "file": "screens/clipstudio-1-2013.webp",
+  "w": 1280,
+  "h": 720,
+  "alt": "Clip Studio Paint on a Mac in 2013 with a grinning cartoon man, manga effect lines, the material library, and the layer list.",
+  "by": "iannnnn, via Flickr and Wikimedia Commons",
+  "url": "https://commons.wikimedia.org/wiki/File:Screen_Shot_2556-11-27_at_22.49.52.png",
+  "site": "commons.wikimedia.org",
+  "how": "free-license",
+  "version": "version 1, November 2013",
+  "read": "2026-12-23",
+  "license": "CC BY 2.0"
+ },
+ "tags": {
+  "platforms": [
+   "Windows",
+   "Mac",
+   "iPad",
+   "iPhone",
+   "Android"
+  ],
+  "cost": "free with paid extras",
+  "open": "no",
+  "license": "Proprietary",
+  "draw": true,
+  "ai": "no"
+ },
+ "now": {
+  "file": "screens/clipstudio.webp",
+  "w": 1280,
+  "h": 960,
+  "alt": "Clip Studio Paint on an iPad with a painted portrait of a woman reaching toward the viewer, and a slim toolbar at left.",
+  "by": "Celsys, App Store listing",
+  "url": "https://apps.apple.com/us/app/id1262985592",
+  "site": "apps.apple.com",
+  "how": "store",
+  "version": "version 5.2.1, 2026",
+  "read": "2026-12-23"
+ },
+ "try": [
+  {
+   "url": "https://apps.apple.com/us/app/clip-studio-paint/id1262985592",
+   "label": "App Store (iPad)",
+   "kind": "store",
+   "platform": "iPad",
+   "price": "free trial",
+   "checked": "2026-12-23"
+  },
+  {
+   "url": "https://apps.apple.com/us/app/clip-studio-paint-for-iphone/id1483037022",
+   "label": "App Store (iPhone)",
+   "kind": "store",
+   "platform": "iPhone",
+   "price": "free trial",
+   "checked": "2026-12-23"
+  },
+  {
+   "url": "https://play.google.com/store/apps/details?id=jp.co.celsys.clipstudiopaint.googleplay",
+   "label": "Google Play",
+   "kind": "store",
+   "platform": "Android",
+   "price": "free trial",
+   "checked": "2026-12-23"
+  },
+  {
+   "url": "https://www.clipstudio.net/en/dl/",
+   "label": "Free trial download",
+   "kind": "download",
+   "platform": "Windows, Mac",
+   "price": "free trial",
+   "checked": "2026-12-23"
+  }
+ ]
+}

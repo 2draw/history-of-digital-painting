@@ -1,0 +1,398 @@
+{
+ "id": "lascaux-pocket",
+ "name": "Lascaux Pocket",
+ "maker": "Marcello Bastéa-Forte (2draw.net)",
+ "kind": "web-app",
+ "status": "released",
+ "url": "https://2draw.net/",
+ "platforms": "Browser; phones, tablets, and desktop",
+ "price": "Free on 2draw.net",
+ "tech": "JavaScript and TypeScript, canvas with WebGL brush dabs; .lsp input recording",
+ "summary": "2draw.net's own ink tool: smooth pens, pencil, crayon, and calligraphy with three layers and a replay of every drawing.",
+ "strengths": "Stylus feel, a phone-friendly toolbar, and a recording of the pen as the drawing format.",
+ "traction": "new in 2026",
+ "lastChecked": "2026-12-23",
+ "sources": [
+  {
+   "url": "https://2draw.net/apps/lascaux-pocket/",
+   "title": "Lascaux Pocket",
+   "by": "2draw.net",
+   "site": "2draw.net",
+   "read": "2026-12-23"
+  },
+  {
+   "title": "Per the author of 2draw.net, Lascaux, and JTablet",
+   "by": "Marcello Bastéa-Forte"
+  },
+  {
+   "url": "https://2draw.net/view/133033/",
+   "title": "Soft launch: export video, favorites, following, and more",
+   "by": "Marcello Bastéa-Forte",
+   "site": "2draw.net forums",
+   "date": "2026-11-23",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://lascaux.studio/history/",
+   "title": "History",
+   "by": "Marcello Bastéa-Forte",
+   "site": "Lascaux Studio",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://lascaux.studio/pocket/",
+   "title": "Lascaux Pocket",
+   "by": "Marcello Bastéa-Forte",
+   "site": "Lascaux Studio",
+   "read": "2026-12-23"
+  },
+  {
+   "title": "Per the author of 2draw.net, Lascaux, and JTablet",
+   "by": "Marcello Bastéa-Forte"
+  }
+ ],
+ "year": 2026,
+ "ended": null,
+ "era": "browser",
+ "oekaki": true,
+ "origin": null,
+ "parents": [
+  {
+   "id": "lascaux-sketch-2",
+   "rel": "successor to"
+  }
+ ],
+ "story": "Lascaux Pocket began in 2026 as a test of how good ink can feel in a browser, smoothing and predicting every pen sample.[^1] It and Lascaux Pro are both successors to Lascaux Sketch 2.[^5] It joined 2draw.net in November 2026 as a beta tool and opened to everyone later that month, marked early access.[^1,2,3] Each drawing is a recording of the pen, so its page can replay it stroke by stroke.[^1]",
+ "on2draw": {
+  "from": "2026-11",
+  "to": null,
+  "note": "beta in early November 2026; public with an early access label since late November"
+ },
+ "features": {
+  "browser": {
+   "v": "yes",
+   "src": [
+    1
+   ]
+  },
+  "ipad": {
+   "v": "partial"
+  },
+  "iphone": {
+   "v": "yes",
+   "note": "In the browser, with a phone layout",
+   "src": [
+    1,
+    5
+   ]
+  },
+  "android": {
+   "v": "yes",
+   "note": "In the browser, with a phone layout",
+   "src": [
+    1,
+    5
+   ]
+  },
+  "desktop": {
+   "v": "no"
+  },
+  "offline": {
+   "v": "partial",
+   "note": "autosaved on the device",
+   "src": [
+    5
+   ]
+  },
+  "gpu": {
+   "v": "partial",
+   "note": "WebGL for brush dabs",
+   "src": [
+    5,
+    6
+   ]
+  },
+  "free": {
+   "v": "yes",
+   "src": [
+    5
+   ]
+  },
+  "once": {
+   "v": "no"
+  },
+  "subscription": {
+   "v": "no"
+  },
+  "opensource": {
+   "v": "no"
+  },
+  "noaitraining": {
+   "v": "unknown"
+  },
+  "aifeatures": {
+   "v": "no"
+  },
+  "noaccount": {
+   "v": "yes",
+   "note": "Guests can draw"
+  },
+  "pigment": {
+   "v": "no"
+  },
+  "wetblend": {
+   "v": "no"
+  },
+  "watercolor": {
+   "v": "no"
+  },
+  "impasto": {
+   "v": "no"
+  },
+  "drying": {
+   "v": "no"
+  },
+  "ground": {
+   "v": "partial",
+   "note": "paper grain for pencil",
+   "src": [
+    6
+   ]
+  },
+  "palette": {
+   "v": "no"
+  },
+  "knife": {
+   "v": "no"
+  },
+  "pressure": {
+   "v": "yes",
+   "note": "also estimated from finger contact size",
+   "src": [
+    5
+   ]
+  },
+  "tilt": {
+   "v": "yes",
+   "src": [
+    5
+   ]
+  },
+  "bristles": {
+   "v": "partial",
+   "note": "crayon and charcoal bristle trails"
+  },
+  "brusheditor": {
+   "v": "partial",
+   "note": "per-tool settings only"
+  },
+  "brushimport": {
+   "v": "no"
+  },
+  "smudge": {
+   "v": "no"
+  },
+  "smoothing": {
+   "v": "yes",
+   "src": [
+    1
+   ]
+  },
+  "layers": {
+   "v": "partial",
+   "note": "three layers, no layer blend modes",
+   "src": [
+    5
+   ]
+  },
+  "infinite": {
+   "v": "no"
+  },
+  "vector": {
+   "v": "no"
+  },
+  "guides": {
+   "v": "no"
+  },
+  "selection": {
+   "v": "no"
+  },
+  "animation": {
+   "v": "no"
+  },
+  "blendmodes": {
+   "v": "no"
+  },
+  "layermasks": {
+   "v": "partial",
+   "note": "Alpha lock only",
+   "src": [
+    5
+   ]
+  },
+  "symmetry": {
+   "v": "unknown"
+  },
+  "text": {
+   "v": "no"
+  },
+  "photos": {
+   "v": "unknown"
+  },
+  "filters": {
+   "v": "unknown"
+  },
+  "undo": {
+   "v": "yes",
+   "note": "deep undo with a History view",
+   "src": [
+    5
+   ]
+  },
+  "timelapse": {
+   "v": "yes",
+   "note": "video export",
+   "src": [
+    3
+   ]
+  },
+  "replay": {
+   "v": "yes",
+   "src": [
+    1,
+    5
+   ]
+  },
+  "deterministic": {
+   "v": "partial",
+   "note": "replay designed to redraw the same pixels"
+  },
+  "editablestrokes": {
+   "v": "partial",
+   "note": "stroke recording with history revert; strokes are not editable",
+   "src": [
+    5
+   ]
+  },
+  "psd": {
+   "v": "no"
+  },
+  "agentapi": {
+   "v": "no"
+  },
+  "plugins": {
+   "v": "unknown"
+  },
+  "cloudsync": {
+   "v": "yes",
+   "note": "Cloud backups when signed in",
+   "src": [
+    5
+   ]
+  },
+  "multiplayer": {
+   "v": "no"
+  },
+  "gallery": {
+   "v": "yes",
+   "note": "posts to 2draw.net",
+   "src": [
+    5
+   ]
+  },
+  "chat": {
+   "v": "unknown"
+  },
+  "contests": {
+   "v": "unknown"
+  },
+  "game": {
+   "v": "unknown"
+  },
+  "boardpost": {
+   "v": "yes",
+   "src": [
+    1
+   ]
+  },
+  "tones": {
+   "v": "no"
+  },
+  "masks": {
+   "v": "no"
+  }
+ },
+ "cites": {
+  "year": [
+   1,
+   4
+  ],
+  "maker": [
+   1,
+   5
+  ],
+  "platforms": [
+   1,
+   5
+  ],
+  "price": [
+   5
+  ],
+  "tech": [
+   6,
+   5
+  ],
+  "strengths": [
+   5,
+   1
+  ],
+  "summary": [
+   1,
+   2
+  ],
+  "on2draw": [
+   1,
+   2,
+   3
+  ],
+  "parents": [
+   [
+    5
+   ]
+  ]
+ },
+ "icon": {
+  "file": "icons/pocket.png",
+  "url": "https://2draw.net/apps/",
+  "title": "2draw.net’s tool icons",
+  "by": "2draw.net",
+  "site": "2draw.net",
+  "read": "2026-12-23",
+  "note": "2draw.net’s own"
+ },
+ "orgs": [
+  "2draw.net"
+ ],
+ "byKind": "company",
+ "tags": {
+  "platforms": [
+   "Web"
+  ],
+  "cost": "free",
+  "open": "no",
+  "draw": true,
+  "ai": "yes",
+  "aiSrc": [
+   2
+  ]
+ },
+ "try": [
+  {
+   "url": "https://2draw.net/draw/guest/?tool=pocket",
+   "label": "On 2draw.net",
+   "kind": "browser",
+   "price": "free",
+   "checked": "2026-12-23"
+  }
+ ]
+}

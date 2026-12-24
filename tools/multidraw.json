@@ -1,0 +1,454 @@
+{
+ "id": "multidraw",
+ "name": "MultiDraw",
+ "maker": "Philipp Hennermann",
+ "kind": "web-app",
+ "status": "released",
+ "url": "https://world.multidraw.app/",
+ "platforms": "Web browser on computers, tablets, and phones",
+ "price": "Free",
+ "tech": "HTML5 since 2014 or before; strokes kept as vectors",
+ "summary": "The shared canvas of the Queeky drawing community, now a site of its own where everyone draws on one endless canvas live.",
+ "strengths": "192 pressure-sensitive brushes, shared layers, and a time-lapse of any part of the canvas.",
+ "traction": "Unknown",
+ "lastChecked": "2026-12-23",
+ "sources": [
+  {
+   "url": "https://web.archive.org/web/20081218203631/http://www.queeky.com/multidraw/",
+   "title": ":: Queeky - MultiDraw RELOADED :: Draw, Chat and Collaborate with international artists",
+   "by": "Queeky",
+   "site": "queeky.com",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://web.archive.org/web/20140702082137/http://www.queeky.com/multidraw",
+   "title": "Queeky MultiDraw HTML5 - free and easy to use multi-user drawing application (online whiteboard) for your tablet and mobile device!",
+   "by": "Queeky",
+   "site": "queeky.com",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://queeky.com/",
+   "title": "QueekyPaint: Queeky® paints again, free in your browser",
+   "by": "Philipp Hennermann",
+   "site": "Queeky",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://world.multidraw.app/",
+   "title": "MultiDraw World — Draw Together Online on One Live, Shared Canvas",
+   "by": "MultiDraw World",
+   "site": "world.multidraw.app",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://world.multidraw.app/help",
+   "title": "Help center — MultiDraw World",
+   "by": "MultiDraw World",
+   "site": "world.multidraw.app",
+   "date": "2026-11-23",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://world.multidraw.app/draw",
+   "title": "MultiDraw World | Real-Time Collaborative Canvas for Digital Artists",
+   "by": "MultiDraw World",
+   "site": "world.multidraw.app",
+   "read": "2026-12-23"
+  }
+ ],
+ "year": 2008,
+ "yearNote": "online by December 2008, then already called MultiDraw RELOADED",
+ "ended": null,
+ "era": "social",
+ "oekaki": false,
+ "origin": "Germany",
+ "parents": [
+  {
+   "id": "queeky",
+   "rel": "extends"
+  }
+ ],
+ "story": "MultiDraw was the page of the Queeky community where artists drew together and chatted, online by December 2008.[^1] By July 2014 an HTML5 version ran on phones and tablets too.[^2] When the Queeky community ended in 2026, its creator moved the shared canvas to a site of its own, MultiDraw World.[^3] It has an endless entrance canvas, canvases of your own, and SoloDraw for drawing alone.[^4]",
+ "lastRelease": {
+  "date": "2026-11-23",
+  "what": "last change to its help pages",
+  "src": [
+   5
+  ]
+ },
+ "features": {
+  "browser": {
+   "v": "yes",
+   "src": [
+    4
+   ]
+  },
+  "ipad": {
+   "v": "partial",
+   "note": "Web app; Apple Pencil pressure works",
+   "src": [
+    4
+   ]
+  },
+  "iphone": {
+   "v": "yes",
+   "note": "In the browser",
+   "src": [
+    4,
+    2
+   ]
+  },
+  "android": {
+   "v": "yes",
+   "note": "In the browser",
+   "src": [
+    4,
+    2
+   ]
+  },
+  "desktop": {
+   "v": "partial",
+   "note": "SoloDraw installs from the browser",
+   "src": [
+    4
+   ]
+  },
+  "offline": {
+   "v": "partial",
+   "note": "Only SoloDraw, its version for drawing alone",
+   "src": [
+    4
+   ]
+  },
+  "gpu": {
+   "v": "unknown"
+  },
+  "free": {
+   "v": "yes",
+   "src": [
+    4
+   ]
+  },
+  "once": {
+   "v": "no"
+  },
+  "subscription": {
+   "v": "no"
+  },
+  "opensource": {
+   "v": "unknown"
+  },
+  "noaitraining": {
+   "v": "unknown"
+  },
+  "aifeatures": {
+   "v": "unknown"
+  },
+  "noaccount": {
+   "v": "partial",
+   "note": "Only SoloDraw, its version for drawing alone",
+   "src": [
+    4
+   ]
+  },
+  "pigment": {
+   "v": "unknown"
+  },
+  "wetblend": {
+   "v": "unknown"
+  },
+  "watercolor": {
+   "v": "unknown"
+  },
+  "impasto": {
+   "v": "unknown"
+  },
+  "drying": {
+   "v": "unknown"
+  },
+  "ground": {
+   "v": "unknown"
+  },
+  "palette": {
+   "v": "unknown"
+  },
+  "knife": {
+   "v": "unknown"
+  },
+  "pressure": {
+   "v": "yes",
+   "note": "Width and opacity",
+   "src": [
+    4,
+    5
+   ]
+  },
+  "tilt": {
+   "v": "unknown"
+  },
+  "bristles": {
+   "v": "unknown"
+  },
+  "brusheditor": {
+   "v": "yes",
+   "note": "Brush generator",
+   "src": [
+    4
+   ]
+  },
+  "brushimport": {
+   "v": "unknown"
+  },
+  "smudge": {
+   "v": "no",
+   "src": [
+    5
+   ]
+  },
+  "smoothing": {
+   "v": "unknown"
+  },
+  "layers": {
+   "v": "yes",
+   "note": "Up to 16, shared; normal, multiply, and screen",
+   "src": [
+    4
+   ]
+  },
+  "infinite": {
+   "v": "yes",
+   "src": [
+    4
+   ]
+  },
+  "vector": {
+   "v": "yes",
+   "note": "SVG export; lines and shapes bend into curves",
+   "src": [
+    4,
+    5
+   ]
+  },
+  "guides": {
+   "v": "yes",
+   "note": "Symmetry, rulers, and grid",
+   "src": [
+    5
+   ]
+  },
+  "selection": {
+   "v": "yes",
+   "note": "Move, scale, and turn",
+   "src": [
+    5
+   ]
+  },
+  "animation": {
+   "v": "unknown"
+  },
+  "blendmodes": {
+   "v": "yes",
+   "note": "Normal, multiply, and screen",
+   "src": [
+    4
+   ]
+  },
+  "layermasks": {
+   "v": "no",
+   "note": "Its help lists layer locks only"
+  },
+  "symmetry": {
+   "v": "yes",
+   "src": [
+    4
+   ]
+  },
+  "text": {
+   "v": "yes",
+   "src": [
+    4
+   ]
+  },
+  "photos": {
+   "v": "partial",
+   "note": "In SoloDraw, its version for drawing alone",
+   "src": [
+    5
+   ]
+  },
+  "filters": {
+   "v": "no",
+   "note": "None in its help or old tool list"
+  },
+  "undo": {
+   "v": "yes",
+   "note": "Takes back only your own strokes",
+   "src": [
+    4
+   ]
+  },
+  "timelapse": {
+   "v": "yes",
+   "note": "MP4 of any region",
+   "src": [
+    4
+   ]
+  },
+  "replay": {
+   "v": "yes",
+   "note": "Replays a region or the screen",
+   "src": [
+    5,
+    6
+   ]
+  },
+  "deterministic": {
+   "v": "unknown"
+  },
+  "editablestrokes": {
+   "v": "yes",
+   "note": "Strokes can be selected or erased one by one",
+   "src": [
+    4,
+    5
+   ]
+  },
+  "psd": {
+   "v": "yes",
+   "note": "Export",
+   "src": [
+    6
+   ]
+  },
+  "agentapi": {
+   "v": "unknown"
+  },
+  "plugins": {
+   "v": "unknown"
+  },
+  "cloudsync": {
+   "v": "unknown"
+  },
+  "multiplayer": {
+   "v": "yes",
+   "src": [
+    4,
+    1
+   ]
+  },
+  "gallery": {
+   "v": "no",
+   "src": [
+    3
+   ]
+  },
+  "chat": {
+   "v": "partial",
+   "note": "In the Queeky versions; the 2026 site has none",
+   "src": [
+    2,
+    5
+   ]
+  },
+  "contests": {
+   "v": "unknown"
+  },
+  "game": {
+   "v": "unknown"
+  },
+  "boardpost": {
+   "v": "unknown"
+  },
+  "tones": {
+   "v": "unknown"
+  },
+  "masks": {
+   "v": "unknown"
+  }
+ },
+ "cites": {
+  "year": [
+   1
+  ],
+  "maker": [
+   3
+  ],
+  "origin": [
+   3
+  ],
+  "platforms": [
+   4
+  ],
+  "price": [
+   4
+  ],
+  "tech": [
+   2,
+   4
+  ],
+  "summary": [
+   3,
+   4
+  ],
+  "strengths": [
+   4
+  ],
+  "parents": [
+   [
+    3
+   ]
+  ]
+ },
+ "icon": {
+  "file": "icons/multidraw.webp",
+  "url": "https://world.multidraw.app/",
+  "title": "App icon",
+  "site": "world.multidraw.app",
+  "read": "2026-12-23",
+  "note": "From world.multidraw.app"
+ },
+ "orgs": [
+  "Philipp Hennermann"
+ ],
+ "byKind": "people",
+ "shot": {
+  "file": "screens/multidraw.webp",
+  "w": 1280,
+  "h": 800,
+  "alt": "SoloDraw, MultiDraw's drawing screen for one person, with a house, tree, and sun, tools on the left, and layers on the right.",
+  "url": "https://world.multidraw.app/solodraw/?lang=en",
+  "site": "world.multidraw.app",
+  "how": "captured",
+  "version": "its draw-alone mode, December 23, 2026",
+  "read": "2026-12-23"
+ },
+ "tags": {
+  "platforms": [
+   "Web"
+  ],
+  "cost": "free",
+  "open": "unknown",
+  "draw": true,
+  "ai": "no"
+ },
+ "try": [
+  {
+   "url": "https://world.multidraw.app/draw",
+   "label": "Draw in the browser",
+   "kind": "browser",
+   "price": "free",
+   "checked": "2026-12-23"
+  },
+  {
+   "url": "https://world.multidraw.app/solodraw/",
+   "label": "SoloDraw, to draw alone",
+   "kind": "browser",
+   "price": "free",
+   "checked": "2026-12-23"
+  }
+ ],
+ "approx": [
+  "year"
+ ]
+}

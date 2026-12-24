@@ -1,0 +1,332 @@
+{
+ "id": "side-7",
+ "name": "Side 7",
+ "kind": "art site",
+ "era": "share",
+ "maker": "Jason Lamey",
+ "orgs": [
+  "Side 7"
+ ],
+ "byKind": "people",
+ "url": "https://www.side7.com/",
+ "status": "released",
+ "year": 1998,
+ "yearNote": "WikiFur says it began as a BBS, dates its launch to 1992, and says it became an art gallery in late 1997 or early 1998; the earliest archived copy we found is from February 1998, and the site's own copyright line starts in 1993",
+ "ended": null,
+ "summary": "A long-running art community that gives artists free gallery space, critiques, and tutorials.",
+ "story": "Side 7 began as a bulletin board and became an art gallery around the start of 1998, according to WikiFur, which names Jason Lamey as founder.[^1] In February 1998 its front page called it \"The Anime / Furry Archives.\"[^2] Lamey, known there as Bad Karma, still runs it and writes its code.[^3] It offers novice and veteran artists free space, critiques, and tutorials.[^3] In 2004 Jason and Rebecca Lamey's nonprofit ran it, with an oekaki board for drawing together.[^4] It released a new version in December 2026.[^5]",
+ "reach": [
+  {
+   "n": 176696,
+   "unit": "works",
+   "year": 2012,
+   "text": "176,696 images and 8,206 active members, by the site's own count",
+   "src": [
+    7
+   ]
+  },
+  {
+   "n": 198940,
+   "unit": "works",
+   "year": 2026,
+   "text": "198,940 images and 10,610 active members, by the site's own count",
+   "src": [
+    5
+   ]
+  }
+ ],
+ "versions": [
+  {
+   "year": 2004,
+   "name": "Oekaki board",
+   "what": "The site was advertising its own oekaki drawing board by January 2004.",
+   "src": [
+    4
+   ]
+  },
+  {
+   "year": 2026,
+   "name": "Version 5.38",
+   "what": "Added polls to journals and forum posts.",
+   "src": [
+    6
+   ]
+  }
+ ],
+ "parents": [],
+ "features": {
+  "browser": {
+   "v": "unknown"
+  },
+  "ipad": {
+   "v": "unknown"
+  },
+  "iphone": {
+   "v": "unknown"
+  },
+  "android": {
+   "v": "unknown"
+  },
+  "desktop": {
+   "v": "unknown"
+  },
+  "offline": {
+   "v": "unknown"
+  },
+  "gpu": {
+   "v": "unknown"
+  },
+  "free": {
+   "v": "unknown"
+  },
+  "once": {
+   "v": "unknown"
+  },
+  "subscription": {
+   "v": "unknown"
+  },
+  "opensource": {
+   "v": "unknown"
+  },
+  "noaitraining": {
+   "v": "unknown"
+  },
+  "aifeatures": {
+   "v": "unknown"
+  },
+  "noaccount": {
+   "v": "unknown"
+  },
+  "pigment": {
+   "v": "unknown"
+  },
+  "wetblend": {
+   "v": "unknown"
+  },
+  "watercolor": {
+   "v": "unknown"
+  },
+  "impasto": {
+   "v": "unknown"
+  },
+  "drying": {
+   "v": "unknown"
+  },
+  "ground": {
+   "v": "unknown"
+  },
+  "palette": {
+   "v": "unknown"
+  },
+  "knife": {
+   "v": "unknown"
+  },
+  "pressure": {
+   "v": "unknown"
+  },
+  "tilt": {
+   "v": "unknown"
+  },
+  "bristles": {
+   "v": "unknown"
+  },
+  "brusheditor": {
+   "v": "unknown"
+  },
+  "brushimport": {
+   "v": "unknown"
+  },
+  "smudge": {
+   "v": "unknown"
+  },
+  "smoothing": {
+   "v": "unknown"
+  },
+  "layers": {
+   "v": "unknown"
+  },
+  "infinite": {
+   "v": "unknown"
+  },
+  "vector": {
+   "v": "unknown"
+  },
+  "guides": {
+   "v": "unknown"
+  },
+  "selection": {
+   "v": "unknown"
+  },
+  "animation": {
+   "v": "unknown"
+  },
+  "blendmodes": {
+   "v": "unknown"
+  },
+  "layermasks": {
+   "v": "unknown"
+  },
+  "symmetry": {
+   "v": "unknown"
+  },
+  "text": {
+   "v": "unknown"
+  },
+  "photos": {
+   "v": "unknown"
+  },
+  "filters": {
+   "v": "unknown"
+  },
+  "undo": {
+   "v": "unknown"
+  },
+  "timelapse": {
+   "v": "unknown"
+  },
+  "replay": {
+   "v": "unknown"
+  },
+  "deterministic": {
+   "v": "unknown"
+  },
+  "editablestrokes": {
+   "v": "unknown"
+  },
+  "psd": {
+   "v": "unknown"
+  },
+  "agentapi": {
+   "v": "unknown"
+  },
+  "plugins": {
+   "v": "unknown"
+  },
+  "cloudsync": {
+   "v": "unknown"
+  },
+  "multiplayer": {
+   "v": "unknown"
+  },
+  "gallery": {
+   "v": "unknown"
+  },
+  "chat": {
+   "v": "unknown"
+  },
+  "contests": {
+   "v": "unknown"
+  },
+  "game": {
+   "v": "unknown"
+  },
+  "boardpost": {
+   "v": "unknown"
+  },
+  "tones": {
+   "v": "unknown"
+  },
+  "masks": {
+   "v": "unknown"
+  }
+ },
+ "sources": [
+  {
+   "read": "2026-12-23",
+   "title": "Side 7",
+   "by": "WikiFur contributors",
+   "site": "WikiFur",
+   "url": "https://web.archive.org/web/20250922012911/https://en.wikifur.com/wiki/Side_7"
+  },
+  {
+   "read": "2026-12-23",
+   "title": "Side 7 - The Anime / Furry Archives",
+   "site": "Side 7",
+   "date": "1998-02-05",
+   "url": "https://web.archive.org/web/19980205074700/http://www.side7.com/"
+  },
+  {
+   "read": "2026-12-23",
+   "title": "FAQ: About Side 7",
+   "by": "Side 7",
+   "site": "Side 7",
+   "url": "https://www.side7.com/faq/1"
+  },
+  {
+   "read": "2026-12-23",
+   "title": "Side 7 - Site FAQ: Who runs Side 7?",
+   "by": "Side 7",
+   "site": "Side 7",
+   "date": "2004-01-19",
+   "url": "https://web.archive.org/web/20040119185454/http://www.side7.com/cgi-bin/S7SDB/Display.pl?act=faq&section=1&article=3"
+  },
+  {
+   "read": "2026-12-23",
+   "title": "Side 7",
+   "site": "Side 7",
+   "date": "2026-12-23",
+   "url": "https://www.side7.com/"
+  },
+  {
+   "read": "2026-12-23",
+   "title": "Changelog",
+   "by": "Side 7",
+   "site": "Side 7",
+   "url": "https://www.side7.com/changelog"
+  },
+  {
+   "read": "2026-12-23",
+   "title": "Side 7 - The Artist's Archive",
+   "site": "Side 7",
+   "date": "2012-06-05",
+   "url": "https://web.archive.org/web/20120605035218/http://www.side7.com/"
+  }
+ ],
+ "cites": {
+  "year": [
+   1,
+   2,
+   5
+  ],
+  "maker": [
+   1,
+   3
+  ],
+  "summary": [
+   3
+  ],
+  "parents": []
+ },
+ "lastChecked": "2026-12-23",
+ "icon": {
+  "file": "icons/side-7.webp",
+  "url": "https://www.side7.com/apple-touch-icon.png",
+  "title": "Site icon",
+  "site": "side7.com",
+  "read": "2026-12-23",
+  "note": "From its site"
+ },
+ "shot": {
+  "file": "screens/side-7.webp",
+  "w": 1200,
+  "h": 601,
+  "alt": "Side 7 front page: rows of small art thumbnails for the featured artist and recent submissions, with news at right.",
+  "url": "https://www.side7.com/",
+  "site": "side7.com",
+  "how": "captured",
+  "version": "its front page in December 2026",
+  "read": "2026-12-23"
+ },
+ "try": [
+  {
+   "url": "https://www.side7.com/",
+   "label": "Visit the site",
+   "kind": "browser",
+   "price": "unknown",
+   "checked": "2026-12-23"
+  }
+ ],
+ "approx": [
+  "year"
+ ]
+}

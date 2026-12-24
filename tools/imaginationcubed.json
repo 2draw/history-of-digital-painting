@@ -1,0 +1,306 @@
+{
+ "id": "imaginationcubed",
+ "name": "Imagination Cubed",
+ "maker": "General Electric",
+ "kind": "web-app",
+ "status": "abandoned",
+ "url": "https://web.archive.org/web/20100908033112/http://www.imaginationcubed.com/",
+ "platforms": "Web browser (Flash)",
+ "price": "Free",
+ "tech": "Flash with a live media server",
+ "summary": "An online whiteboard from GE that up to three people could draw on at once.",
+ "strengths": "Live shared drawing with chat in 2004.",
+ "traction": "No count found; users of the earlier Pen emailed 6 million sketches",
+ "lastChecked": "2026-12-23",
+ "sources": [
+  {
+   "url": "https://www.adweek.com/brand-marketing/ge-offers-forum-teamwork-75055/",
+   "title": "GE Offers Forum for Teamwork",
+   "by": "Adweek Staff",
+   "site": "Adweek",
+   "date": "2004-09-27",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://web.archive.org/web/20100908033112/http://www.imaginationcubed.com/",
+   "title": "Imagination Cubed",
+   "by": "GE",
+   "site": "imaginationcubed.com",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://web.archive.org/web/20130404160511/http://ww2.imaginationcubed.com/",
+   "title": "imaginationcubed.com",
+   "site": "imaginationcubed.com",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://web.archive.org/web/20110408133726/http://www.imaginationcubed.com/",
+   "title": "Imagination Cubed",
+   "by": "GE",
+   "site": "imaginationcubed.com",
+   "date": "2011-04-08",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://web.archive.org/web/20110721190815/http://www.imaginationcubed.com/",
+   "title": "imaginationcubed.com",
+   "site": "imaginationcubed.com",
+   "date": "2011-07-21",
+   "read": "2026-12-23"
+  }
+ ],
+ "year": 2004,
+ "yearNote": "September 2004",
+ "ended": 2011,
+ "endedNote": "last archived copy with the whiteboard on it, April 2011; the page had been replaced by July 2011, with no shutdown notice found",
+ "era": "social",
+ "oekaki": false,
+ "origin": null,
+ "parents": [
+  {
+   "name": "GE's Pen",
+   "rel": "sequel to"
+  }
+ ],
+ "story": "General Electric unveiled Imagination Cubed in September 2004 as the second generation of its Pen drawing page of January 2003.[^1] Pen was for one person; the new one let up to three people draw on the same page and chat.[^1] The whiteboard was still online in April 2011,[^4] its page had been replaced by that July,[^5] and the address was parked by April 2013.[^3]",
+ "features": {
+  "browser": {
+   "v": "yes",
+   "note": "Needed Flash",
+   "src": [
+    2
+   ]
+  },
+  "ipad": {
+   "v": "unknown"
+  },
+  "iphone": {
+   "v": "no",
+   "note": "Needed Flash, which the iPhone never had"
+  },
+  "android": {
+   "v": "unknown"
+  },
+  "desktop": {
+   "v": "unknown"
+  },
+  "offline": {
+   "v": "unknown"
+  },
+  "gpu": {
+   "v": "unknown"
+  },
+  "free": {
+   "v": "yes"
+  },
+  "once": {
+   "v": "unknown"
+  },
+  "subscription": {
+   "v": "unknown"
+  },
+  "opensource": {
+   "v": "unknown"
+  },
+  "noaitraining": {
+   "v": "unknown"
+  },
+  "aifeatures": {
+   "v": "unknown"
+  },
+  "noaccount": {
+   "v": "unknown"
+  },
+  "pigment": {
+   "v": "unknown"
+  },
+  "wetblend": {
+   "v": "unknown"
+  },
+  "watercolor": {
+   "v": "unknown"
+  },
+  "impasto": {
+   "v": "unknown"
+  },
+  "drying": {
+   "v": "unknown"
+  },
+  "ground": {
+   "v": "unknown"
+  },
+  "palette": {
+   "v": "unknown"
+  },
+  "knife": {
+   "v": "unknown"
+  },
+  "pressure": {
+   "v": "unknown"
+  },
+  "tilt": {
+   "v": "unknown"
+  },
+  "bristles": {
+   "v": "unknown"
+  },
+  "brusheditor": {
+   "v": "unknown"
+  },
+  "brushimport": {
+   "v": "unknown"
+  },
+  "smudge": {
+   "v": "unknown"
+  },
+  "smoothing": {
+   "v": "unknown"
+  },
+  "layers": {
+   "v": "unknown"
+  },
+  "infinite": {
+   "v": "unknown"
+  },
+  "vector": {
+   "v": "unknown"
+  },
+  "guides": {
+   "v": "unknown"
+  },
+  "selection": {
+   "v": "unknown"
+  },
+  "animation": {
+   "v": "unknown"
+  },
+  "blendmodes": {
+   "v": "unknown"
+  },
+  "layermasks": {
+   "v": "unknown"
+  },
+  "symmetry": {
+   "v": "unknown"
+  },
+  "text": {
+   "v": "unknown"
+  },
+  "photos": {
+   "v": "unknown"
+  },
+  "filters": {
+   "v": "unknown"
+  },
+  "undo": {
+   "v": "unknown"
+  },
+  "timelapse": {
+   "v": "unknown"
+  },
+  "replay": {
+   "v": "unknown"
+  },
+  "deterministic": {
+   "v": "unknown"
+  },
+  "editablestrokes": {
+   "v": "unknown"
+  },
+  "psd": {
+   "v": "unknown"
+  },
+  "agentapi": {
+   "v": "unknown"
+  },
+  "plugins": {
+   "v": "unknown"
+  },
+  "cloudsync": {
+   "v": "unknown"
+  },
+  "multiplayer": {
+   "v": "yes",
+   "note": "Up to three people",
+   "src": [
+    1
+   ]
+  },
+  "gallery": {
+   "v": "unknown"
+  },
+  "chat": {
+   "v": "yes",
+   "src": [
+    1
+   ]
+  },
+  "contests": {
+   "v": "unknown"
+  },
+  "game": {
+   "v": "unknown"
+  },
+  "boardpost": {
+   "v": "unknown"
+  },
+  "tones": {
+   "v": "unknown"
+  },
+  "masks": {
+   "v": "unknown"
+  }
+ },
+ "cites": {
+  "year": [
+   1
+  ],
+  "ended": [
+   4,
+   5,
+   3
+  ],
+  "maker": [
+   1
+  ],
+  "platforms": [
+   2
+  ],
+  "tech": [
+   2
+  ],
+  "traction": [
+   1
+  ],
+  "summary": [
+   1,
+   2
+  ],
+  "strengths": [
+   1
+  ],
+  "parents": [
+   [
+    1
+   ]
+  ]
+ },
+ "orgs": [
+  "General Electric"
+ ],
+ "byKind": "company",
+ "tags": {
+  "platforms": [
+   "Web"
+  ],
+  "cost": "free",
+  "open": "unknown",
+  "draw": true,
+  "ai": "no"
+ },
+ "signals": {
+  "hn": 0,
+  "day": "2026-12-23"
+ }
+}

@@ -1,0 +1,424 @@
+{
+ "id": "pictionary",
+ "name": "Pictionary (computer and online versions)",
+ "maker": "Domark, Broderbund, LJN, THQ, Etermax, and Mattel, by turns",
+ "kind": "app",
+ "status": "released",
+ "url": "https://apps.apple.com/us/app/pictionary-air/id1447298940",
+ "platforms": "Atari ST, Amiga, and MS-DOS (1989), NES (1990), Wii (2010), PlayStation 3 and Xbox 360 (2011), and phones (2017 and 2019)",
+ "price": "Varies; the 2017 phone game was free with ads and purchases",
+ "tech": "unknown",
+ "summary": "The official video game versions of the board game in which a team guesses a word from a drawing.",
+ "strengths": "Put the board game on home computers in 1989, with drawing tools cut down from a paint program.",
+ "traction": "Six million players of the 2017 phone game",
+ "lastChecked": "2026-12-23",
+ "sources": [
+  {
+   "url": "https://www.atarimania.com/games/atari-st-games-pictionary-10225",
+   "title": "Pictionary (Atari ST, Domark, 1989)",
+   "site": "Atarimania",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://openretro.org/amiga/pictionary",
+   "title": "Pictionary (Amiga)",
+   "site": "OpenRetro Game Database",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Pictionary_(video_game)",
+   "title": "Pictionary (video game)",
+   "site": "Wikipedia",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/UDraw_GameTablet",
+   "title": "uDraw GameTablet",
+   "site": "Wikipedia",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://www.androidauthority.com/pictionary-android-767497/",
+   "title": "The classic drawing party game Pictionary comes to Android",
+   "by": "John Callaham",
+   "site": "Android Authority",
+   "date": "2017-04-27",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://gameranx.com/updates/id/130643/article/the-most-social-mobile-app-of-2017-is-pictionary/",
+   "title": "The Most Social Mobile App of 2017 is Pictionary",
+   "by": "Katrina Filippidis",
+   "site": "Gameranx",
+   "date": "2017-12-08",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://apps.apple.com/us/app/pictionary-air/id1447298940",
+   "title": "Pictionary Air",
+   "by": "Mattel",
+   "site": "App Store",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://archive.org/details/msdos_Pictionary_-_The_Game_of_Quick_Draw_1989",
+   "title": "Pictionary: The Game of Quick Draw",
+   "by": "Internet Archive",
+   "site": "archive.org",
+   "read": "2026-12-23"
+  }
+ ],
+ "year": 1989,
+ "yearNote": "the Atari ST and Amiga versions",
+ "ended": null,
+ "lastRelease": {
+  "date": "2026-08-18",
+  "what": "Pictionary Air 6.1.4 for iPhone",
+  "src": [
+   7
+  ]
+ },
+ "era": "console",
+ "oekaki": false,
+ "origin": null,
+ "parents": [
+  {
+   "name": "Pictionary, the board game",
+   "rel": "built on"
+  }
+ ],
+ "story": "Oxford Mobius made the first computer versions we found, which Domark and Broderbund published for the Atari ST and Amiga in 1989.[^1,2] Software Creations made a different game for the NES, which LJN released in July 1990.[^3] THQ published versions for its uDraw tablet in 2010 and 2011.[^4] Etermax and Mattel put a turn-based and live version on phones in April 2017,[^5] and Mattel's Pictionary Air app was still being updated in 2026.[^7]",
+ "features": {
+  "browser": {
+   "v": "no"
+  },
+  "ipad": {
+   "v": "unknown"
+  },
+  "iphone": {
+   "v": "yes",
+   "note": "Pictionary Air app",
+   "src": [
+    7
+   ]
+  },
+  "android": {
+   "v": "yes",
+   "note": "2017 game",
+   "src": [
+    5
+   ]
+  },
+  "desktop": {
+   "v": "yes",
+   "note": "Atari ST and Amiga, 1989",
+   "src": [
+    1,
+    2
+   ]
+  },
+  "offline": {
+   "v": "unknown"
+  },
+  "gpu": {
+   "v": "unknown"
+  },
+  "free": {
+   "v": "partial",
+   "note": "2017 phone game, with ads and purchases",
+   "src": [
+    5
+   ]
+  },
+  "once": {
+   "v": "unknown"
+  },
+  "subscription": {
+   "v": "unknown"
+  },
+  "opensource": {
+   "v": "unknown"
+  },
+  "noaitraining": {
+   "v": "unknown"
+  },
+  "aifeatures": {
+   "v": "unknown"
+  },
+  "noaccount": {
+   "v": "partial",
+   "note": "Not needed in the home versions of 1989 and 1990"
+  },
+  "pigment": {
+   "v": "unknown"
+  },
+  "wetblend": {
+   "v": "unknown"
+  },
+  "watercolor": {
+   "v": "unknown"
+  },
+  "impasto": {
+   "v": "unknown"
+  },
+  "drying": {
+   "v": "unknown"
+  },
+  "ground": {
+   "v": "unknown"
+  },
+  "palette": {
+   "v": "unknown"
+  },
+  "knife": {
+   "v": "unknown"
+  },
+  "pressure": {
+   "v": "unknown"
+  },
+  "tilt": {
+   "v": "unknown"
+  },
+  "bristles": {
+   "v": "unknown"
+  },
+  "brusheditor": {
+   "v": "unknown"
+  },
+  "brushimport": {
+   "v": "unknown"
+  },
+  "smudge": {
+   "v": "unknown"
+  },
+  "smoothing": {
+   "v": "unknown"
+  },
+  "layers": {
+   "v": "unknown"
+  },
+  "infinite": {
+   "v": "unknown"
+  },
+  "vector": {
+   "v": "unknown"
+  },
+  "guides": {
+   "v": "unknown"
+  },
+  "selection": {
+   "v": "unknown"
+  },
+  "animation": {
+   "v": "unknown"
+  },
+  "blendmodes": {
+   "v": "unknown"
+  },
+  "layermasks": {
+   "v": "unknown"
+  },
+  "symmetry": {
+   "v": "unknown"
+  },
+  "text": {
+   "v": "unknown"
+  },
+  "photos": {
+   "v": "unknown"
+  },
+  "filters": {
+   "v": "unknown"
+  },
+  "undo": {
+   "v": "unknown"
+  },
+  "timelapse": {
+   "v": "unknown"
+  },
+  "replay": {
+   "v": "unknown"
+  },
+  "deterministic": {
+   "v": "unknown"
+  },
+  "editablestrokes": {
+   "v": "unknown"
+  },
+  "psd": {
+   "v": "unknown"
+  },
+  "agentapi": {
+   "v": "unknown"
+  },
+  "plugins": {
+   "v": "unknown"
+  },
+  "cloudsync": {
+   "v": "unknown"
+  },
+  "multiplayer": {
+   "v": "partial",
+   "note": "One draws while others guess",
+   "src": [
+    2
+   ]
+  },
+  "gallery": {
+   "v": "partial",
+   "note": "Feed of other players' drawings in the 2017 game",
+   "src": [
+    5
+   ]
+  },
+  "chat": {
+   "v": "unknown"
+  },
+  "contests": {
+   "v": "yes",
+   "note": "The game picks the words to draw",
+   "src": [
+    3
+   ]
+  },
+  "game": {
+   "v": "yes",
+   "src": [
+    3
+   ]
+  },
+  "boardpost": {
+   "v": "unknown"
+  },
+  "tones": {
+   "v": "unknown"
+  },
+  "masks": {
+   "v": "unknown"
+  }
+ },
+ "cites": {
+  "year": [
+   1,
+   2
+  ],
+  "maker": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   7
+  ],
+  "platforms": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   7,
+   8
+  ],
+  "price": [
+   5
+  ],
+  "traction": [
+   6
+  ],
+  "summary": [
+   2
+  ],
+  "strengths": [
+   1,
+   2
+  ],
+  "parents": [
+   [
+    2
+   ]
+  ]
+ },
+ "reach": [
+  {
+   "n": 6000000,
+   "unit": "users",
+   "year": 2017,
+   "text": "six million players of the 2017 phone game, as reported by Gameranx",
+   "src": [
+    6
+   ]
+  }
+ ],
+ "icon": {
+  "file": "icons/pictionary.webp",
+  "url": "https://apps.apple.com/us/app/pictionary-air/id1447298940",
+  "title": "App icon",
+  "site": "apps.apple.com",
+  "read": "2026-12-23",
+  "note": "From apps.apple.com"
+ },
+ "orgs": [
+  "Domark",
+  "Broderbund",
+  "LJN",
+  "THQ",
+  "Etermax",
+  "Mattel"
+ ],
+ "byKind": "company",
+ "shot": {
+  "file": "screens/pictionary.webp",
+  "w": 1280,
+  "h": 757,
+  "alt": "Three screens of the 2017 Pictionary phone game: a giraffe drawing with colors, a word card, and the game modes.",
+  "by": "Mattel, published by Android Authority",
+  "url": "https://www.androidauthority.com/pictionary-android-767497/",
+  "site": "androidauthority.com",
+  "how": "press",
+  "version": "2017 phone game",
+  "read": "2026-12-23"
+ },
+ "tags": {
+  "platforms": [
+   "Other",
+   "Console",
+   "iPhone",
+   "iPad",
+   "Android"
+  ],
+  "cost": "free",
+  "open": "unknown",
+  "draw": true,
+  "ai": "no",
+  "systems": [
+   "Atari ST",
+   "Amiga",
+   "MS-DOS"
+  ]
+ },
+ "try": [
+  {
+   "url": "https://archive.org/details/msdos_Pictionary_-_The_Game_of_Quick_Draw_1989",
+   "label": "1989 PC game, Internet Archive",
+   "kind": "emulation",
+   "price": "free",
+   "checked": "2026-12-23"
+  },
+  {
+   "url": "https://apps.apple.com/us/app/pictionary-air/id1447298940",
+   "label": "Pictionary Air, App Store",
+   "kind": "store",
+   "platform": "iPhone, iPad",
+   "price": "free",
+   "checked": "2026-12-23"
+  },
+  {
+   "url": "https://play.google.com/store/apps/details?id=com.mattel.pictionaryair",
+   "label": "Pictionary Air, Google Play",
+   "kind": "store",
+   "platform": "Android",
+   "price": "free",
+   "checked": "2026-12-23"
+  }
+ ]
+}

@@ -1,0 +1,352 @@
+{
+ "id": "letsdrawit",
+ "name": "LetsDraw.It",
+ "maker": "LazyBitsBand, the name in the address of its Android app",
+ "kind": "web-app",
+ "status": "released",
+ "url": "https://letsdraw.it/",
+ "platforms": "Web browser; an Android app from 2017",
+ "price": "Free; a premium account was offered in 2022",
+ "tech": "Runs in the browser",
+ "summary": "A set of drawing games for several players: guess the word, draw it best, or copy a picture best.",
+ "strengths": "Several games on one site, and drawings that play back step by step as lessons.",
+ "traction": "Unknown",
+ "lastChecked": "2026-12-23",
+ "sources": [
+  {
+   "url": "https://letsdraw.it/t/",
+   "title": "LetsDrawIt - platform",
+   "by": "LetsDrawIt",
+   "site": "letsdraw.it",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://letsdraw.it/",
+   "title": "LetsDrawIt / Online drawing games",
+   "by": "LetsDrawIt",
+   "site": "letsdraw.it",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://letsdraw.it/simple-draw",
+   "title": "Simple draw / LetsDrawIt",
+   "by": "LetsDrawIt",
+   "site": "letsdraw.it",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://best.letsdraw.it/",
+   "title": "Draw Best (drawing game) / LetsDrawIt",
+   "by": "LetsDrawIt",
+   "site": "letsdraw.it",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://web.archive.org/web/20221006123829/https://letsdraw.it/",
+   "title": "LetsDrawIt / Online drawing games",
+   "by": "LetsDrawIt",
+   "site": "letsdraw.it",
+   "read": "2026-12-23"
+  }
+ ],
+ "year": 2016,
+ "yearNote": "its own release list: October 2016",
+ "ended": null,
+ "era": "social",
+ "oekaki": false,
+ "origin": null,
+ "parents": [],
+ "story": "LetsDraw.It's own list of releases starts with Guess n Draw, a Pictionary-style game, in October 2016.[^1] An Android app followed in July 2017 and two more games in 2018, one for the best drawing and one for the best copy.[^1] Two tools for drawing alone came in December 2018, and a redesign in August 2021.[^1] The site was still up in December 2026.[^2]",
+ "lastRelease": {
+  "date": "2021-08",
+  "what": "redesign",
+  "src": [
+   1
+  ]
+ },
+ "features": {
+  "browser": {
+   "v": "yes",
+   "src": [
+    2
+   ]
+  },
+  "ipad": {
+   "v": "unknown"
+  },
+  "iphone": {
+   "v": "unknown"
+  },
+  "android": {
+   "v": "yes",
+   "note": "Android app from July 2017",
+   "src": [
+    1
+   ]
+  },
+  "desktop": {
+   "v": "unknown"
+  },
+  "offline": {
+   "v": "unknown"
+  },
+  "gpu": {
+   "v": "unknown"
+  },
+  "free": {
+   "v": "yes",
+   "src": [
+    1
+   ]
+  },
+  "once": {
+   "v": "unknown"
+  },
+  "subscription": {
+   "v": "unknown"
+  },
+  "opensource": {
+   "v": "unknown"
+  },
+  "noaitraining": {
+   "v": "unknown"
+  },
+  "aifeatures": {
+   "v": "unknown"
+  },
+  "noaccount": {
+   "v": "unknown"
+  },
+  "pigment": {
+   "v": "unknown"
+  },
+  "wetblend": {
+   "v": "unknown"
+  },
+  "watercolor": {
+   "v": "unknown"
+  },
+  "impasto": {
+   "v": "unknown"
+  },
+  "drying": {
+   "v": "unknown"
+  },
+  "ground": {
+   "v": "unknown"
+  },
+  "palette": {
+   "v": "unknown"
+  },
+  "knife": {
+   "v": "unknown"
+  },
+  "pressure": {
+   "v": "unknown"
+  },
+  "tilt": {
+   "v": "unknown"
+  },
+  "bristles": {
+   "v": "unknown"
+  },
+  "brusheditor": {
+   "v": "unknown"
+  },
+  "brushimport": {
+   "v": "unknown"
+  },
+  "smudge": {
+   "v": "unknown"
+  },
+  "smoothing": {
+   "v": "unknown"
+  },
+  "layers": {
+   "v": "unknown"
+  },
+  "infinite": {
+   "v": "unknown"
+  },
+  "vector": {
+   "v": "unknown"
+  },
+  "guides": {
+   "v": "unknown"
+  },
+  "selection": {
+   "v": "unknown"
+  },
+  "animation": {
+   "v": "partial",
+   "note": "Simple Draw saves a drawing as an SVG animation",
+   "src": [
+    3
+   ]
+  },
+  "blendmodes": {
+   "v": "unknown"
+  },
+  "layermasks": {
+   "v": "unknown"
+  },
+  "symmetry": {
+   "v": "unknown"
+  },
+  "text": {
+   "v": "unknown"
+  },
+  "photos": {
+   "v": "unknown"
+  },
+  "filters": {
+   "v": "unknown"
+  },
+  "undo": {
+   "v": "unknown"
+  },
+  "timelapse": {
+   "v": "unknown"
+  },
+  "replay": {
+   "v": "yes",
+   "note": "How to Draw plays other people's drawings step by step",
+   "src": [
+    2,
+    5
+   ]
+  },
+  "deterministic": {
+   "v": "unknown"
+  },
+  "editablestrokes": {
+   "v": "unknown"
+  },
+  "psd": {
+   "v": "unknown"
+  },
+  "agentapi": {
+   "v": "unknown"
+  },
+  "plugins": {
+   "v": "unknown"
+  },
+  "cloudsync": {
+   "v": "unknown"
+  },
+  "multiplayer": {
+   "v": "partial",
+   "note": "Players take turns, or draw the same word apart",
+   "src": [
+    1,
+    4
+   ]
+  },
+  "gallery": {
+   "v": "unknown"
+  },
+  "chat": {
+   "v": "unknown"
+  },
+  "contests": {
+   "v": "yes",
+   "note": "Draw Best: players rate each other on one word",
+   "src": [
+    2
+   ]
+  },
+  "game": {
+   "v": "yes",
+   "src": [
+    2
+   ]
+  },
+  "boardpost": {
+   "v": "unknown"
+  },
+  "tones": {
+   "v": "unknown"
+  },
+  "masks": {
+   "v": "unknown"
+  }
+ },
+ "cites": {
+  "year": [
+   1
+  ],
+  "platforms": [
+   2,
+   1
+  ],
+  "price": [
+   1,
+   5
+  ],
+  "tech": [
+   2
+  ],
+  "summary": [
+   1
+  ],
+  "strengths": [
+   2
+  ],
+  "maker": [
+   1
+  ]
+ },
+ "icon": {
+  "file": "icons/letsdrawit.webp",
+  "url": "https://letsdraw.it/",
+  "title": "App icon",
+  "site": "letsdraw.it",
+  "read": "2026-12-23",
+  "note": "From letsdraw.it"
+ },
+ "orgs": [
+  "LazyBitsBand"
+ ],
+ "byKind": "people",
+ "shot": {
+  "file": "screens/letsdrawit.webp",
+  "w": 1280,
+  "h": 900,
+  "alt": "LetsDraw.It Simple draw page with a house, tree, and sun drawn above a color palette and brush sizes.",
+  "url": "https://letsdraw.it/simple-draw",
+  "site": "letsdraw.it",
+  "how": "captured",
+  "version": "December 23, 2026",
+  "read": "2026-12-23"
+ },
+ "tags": {
+  "platforms": [
+   "Web",
+   "Android"
+  ],
+  "cost": "free",
+  "open": "unknown",
+  "draw": true,
+  "ai": "no"
+ },
+ "signals": {
+  "hn": 0,
+  "day": "2026-12-23"
+ },
+ "try": [
+  {
+   "url": "https://letsdraw.it/",
+   "label": "Play in the browser",
+   "kind": "browser",
+   "price": "free",
+   "checked": "2026-12-23"
+  },
+  {
+   "url": "https://letsdraw.it/simple-draw",
+   "label": "Draw alone, same site",
+   "kind": "browser",
+   "price": "free",
+   "checked": "2026-12-23"
+  }
+ ]
+}

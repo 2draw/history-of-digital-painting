@@ -1,0 +1,503 @@
+{
+ "id": "firealpaca",
+ "name": "FireAlpaca",
+ "era": "studio",
+ "maker": "PGN Inc.",
+ "status": "released",
+ "url": "https://firealpaca.com/",
+ "platforms": "Windows, macOS, Linux",
+ "price": "Free with ads; FireAlpaca SE $39.99 once",
+ "tech": "Qt; painting libraries from mdiapp",
+ "summary": "Free, light painting program for computers, popular for illustration and comics.",
+ "strengths": "Small and simple, with line stabilizing and snapping, at no cost.",
+ "traction": "23,621,143 downloads on the counter of its site in December 2026",
+ "year": 2011,
+ "yearNote": "announced on November 21, 2011",
+ "lastRelease": {
+  "date": "2026-12-21",
+  "what": "version 2.16.6",
+  "src": [
+   3
+  ]
+ },
+ "reach": [
+  {
+   "n": 23621143,
+   "unit": "downloads",
+   "year": 2026,
+   "text": "23,621,143 downloads, by the counter on its own site",
+   "src": [
+    2
+   ]
+  },
+  {
+   "n": 1900000,
+   "unit": "downloads",
+   "year": 2014,
+   "text": "more than 1.9 million downloads by November 2014, MediBang says",
+   "src": [
+    5
+   ]
+  }
+ ],
+ "parents": [
+  {
+   "name": "mdiapp",
+   "year": 2008,
+   "rel": "built on"
+  }
+ ],
+ "sources": [
+  {
+   "url": "https://mdiapp.hatenadiary.org/entry/20111121/1321866533",
+   "title": "高性能 無料ペイントツール FireAlpaca (Mac/Win両対応)",
+   "by": "MDIAPP",
+   "site": "mdiapp開発報告所",
+   "date": "2011-11-21",
+   "read": "2026-12-23",
+   "titleEn": "FireAlpaca, a powerful free paint tool for Mac and Windows",
+   "siteEn": "mdiapp development reports"
+  },
+  {
+   "url": "https://firealpaca.com/",
+   "title": "FireAlpaca: Free Digital Painting Software",
+   "by": "PGN Inc.",
+   "site": "FireAlpaca",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://firealpaca.com/download/",
+   "title": "Download",
+   "by": "PGN Inc.",
+   "site": "FireAlpaca",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://ja.wikipedia.org/wiki/FireAlpaca",
+   "title": "FireAlpaca",
+   "by": "Wikipedia contributors",
+   "site": "Wikipedia (Japanese)",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://medibangpaint.com/en/news/2014/11/ca/",
+   "title": "CloudAlpaca Released!",
+   "by": "MediBang Inc.",
+   "site": "MediBang Paint",
+   "date": "2014-11-27",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://store.steampowered.com/app/458750",
+   "title": "FireAlpaca SE",
+   "by": "PGN Inc.",
+   "site": "Steam",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://qtcoder.hatenadiary.org/entry/20120222/1329871259",
+   "title": "Qtを使ってアプリを開発しました (Mac/Win両対応)",
+   "by": "QtCoder",
+   "site": "Qtプログラミング日記",
+   "date": "2012-02-22",
+   "read": "2026-12-23",
+   "titleEn": "I built an app with Qt, for both Mac and Windows",
+   "siteEn": "Qt programming diary"
+  },
+  {
+   "url": "https://forest.watch.impress.co.jp/library/software/firealpaca/",
+   "title": "「FireAlpaca」高機能で軽快なペイント系グラフィックソフト",
+   "site": "窓の杜",
+   "read": "2026-12-23",
+   "titleEn": "FireAlpaca, a full-featured and fast paint program",
+   "siteEn": "Windows Forest"
+  },
+  {
+   "url": "https://firealpaca.net/manual/brush/brush-classification/",
+   "title": "Brush Classification | FireAlpaca Manual",
+   "by": "PGN Inc",
+   "site": "FireAlpaca Manual",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://firealpaca.net/manual/tool/tool-usage/",
+   "title": "How to use tools | FireAlpaca Manual",
+   "by": "PGN Inc",
+   "site": "FireAlpaca Manual",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://firealpaca.net/manual/layer/about-layer/",
+   "title": "What is Layer? | FireAlpaca Manual",
+   "by": "PGN Inc",
+   "site": "FireAlpaca Manual",
+   "read": "2026-12-23"
+  }
+ ],
+ "lastChecked": "2026-12-23",
+ "features": {
+  "browser": {
+   "v": "no"
+  },
+  "ipad": {
+   "v": "unknown"
+  },
+  "iphone": {
+   "v": "no",
+   "note": "Desktop only"
+  },
+  "android": {
+   "v": "no",
+   "note": "Desktop only"
+  },
+  "desktop": {
+   "v": "yes",
+   "note": "Windows, macOS, and Linux",
+   "src": [
+    3
+   ]
+  },
+  "offline": {
+   "v": "yes",
+   "src": [
+    1
+   ]
+  },
+  "gpu": {
+   "v": "unknown"
+  },
+  "free": {
+   "v": "yes",
+   "src": [
+    3
+   ]
+  },
+  "once": {
+   "v": "yes",
+   "note": "FireAlpaca SE, $39.99",
+   "src": [
+    3
+   ]
+  },
+  "subscription": {
+   "v": "no",
+   "src": [
+    6
+   ]
+  },
+  "opensource": {
+   "v": "no"
+  },
+  "noaitraining": {
+   "v": "unknown"
+  },
+  "aifeatures": {
+   "v": "unknown"
+  },
+  "noaccount": {
+   "v": "yes"
+  },
+  "pigment": {
+   "v": "unknown"
+  },
+  "wetblend": {
+   "v": "unknown"
+  },
+  "watercolor": {
+   "v": "partial",
+   "note": "Watercolor brushes",
+   "src": [
+    6
+   ]
+  },
+  "impasto": {
+   "v": "unknown"
+  },
+  "drying": {
+   "v": "unknown"
+  },
+  "ground": {
+   "v": "partial",
+   "note": "Brush textures",
+   "src": [
+    2
+   ]
+  },
+  "palette": {
+   "v": "unknown"
+  },
+  "knife": {
+   "v": "unknown"
+  },
+  "pressure": {
+   "v": "yes",
+   "src": [
+    8
+   ]
+  },
+  "tilt": {
+   "v": "unknown"
+  },
+  "bristles": {
+   "v": "unknown"
+  },
+  "brusheditor": {
+   "v": "yes",
+   "note": "Including brush scripts",
+   "src": [
+    2
+   ]
+  },
+  "brushimport": {
+   "v": "unknown"
+  },
+  "smudge": {
+   "v": "yes",
+   "src": [
+    9
+   ]
+  },
+  "smoothing": {
+   "v": "yes",
+   "src": [
+    10
+   ]
+  },
+  "layers": {
+   "v": "yes",
+   "note": "18 blend modes",
+   "src": [
+    6
+   ]
+  },
+  "infinite": {
+   "v": "unknown"
+  },
+  "vector": {
+   "v": "unknown"
+  },
+  "guides": {
+   "v": "yes",
+   "note": "Snapping and 3D perspective",
+   "src": [
+    6
+   ]
+  },
+  "selection": {
+   "v": "yes",
+   "src": [
+    6
+   ]
+  },
+  "animation": {
+   "v": "yes",
+   "note": "Onion skin",
+   "src": [
+    3
+   ]
+  },
+  "blendmodes": {
+   "v": "yes",
+   "src": [
+    3
+   ]
+  },
+  "layermasks": {
+   "v": "yes",
+   "note": "Layer masks only in the paid SE version",
+   "src": [
+    11
+   ]
+  },
+  "symmetry": {
+   "v": "yes",
+   "src": [
+    10
+   ]
+  },
+  "text": {
+   "v": "yes",
+   "src": [
+    2
+   ]
+  },
+  "photos": {
+   "v": "yes",
+   "src": [
+    3
+   ]
+  },
+  "filters": {
+   "v": "yes",
+   "src": [
+    3
+   ]
+  },
+  "undo": {
+   "v": "yes"
+  },
+  "timelapse": {
+   "v": "yes",
+   "src": [
+    6
+   ]
+  },
+  "replay": {
+   "v": "unknown"
+  },
+  "deterministic": {
+   "v": "unknown"
+  },
+  "editablestrokes": {
+   "v": "unknown"
+  },
+  "psd": {
+   "v": "yes",
+   "src": [
+    8
+   ]
+  },
+  "agentapi": {
+   "v": "partial",
+   "note": "Scripts for brushes only",
+   "src": [
+    6
+   ]
+  },
+  "plugins": {
+   "v": "unknown"
+  },
+  "cloudsync": {
+   "v": "unknown"
+  },
+  "multiplayer": {
+   "v": "unknown"
+  },
+  "gallery": {
+   "v": "unknown"
+  },
+  "chat": {
+   "v": "unknown"
+  },
+  "contests": {
+   "v": "yes",
+   "src": [
+    2
+   ]
+  },
+  "game": {
+   "v": "unknown"
+  },
+  "boardpost": {
+   "v": "unknown"
+  },
+  "tones": {
+   "v": "yes",
+   "note": "Halftone",
+   "src": [
+    2
+   ]
+  },
+  "masks": {
+   "v": "unknown"
+  }
+ },
+ "story": "The developer known as nattou.org, who had written the first openCanvas, built FireAlpaca on the libraries of an earlier manga program, mdiapp.[^4] It was announced on November 21, 2011, as a free painting tool for both Mac and Windows,[^1] and shows an advertisement when it starts.[^4] A paid edition, FireAlpaca SE, came to Steam in May 2016.[^6] MediBang Paint began in 2014 as a version of FireAlpaca with online storage.[^4]",
+ "cites": {
+  "year": [
+   1
+  ],
+  "maker": [
+   6,
+   8
+  ],
+  "parents": [
+   [
+    4
+   ]
+  ],
+  "platforms": [
+   3
+  ],
+  "price": [
+   3
+  ],
+  "tech": [
+   7,
+   4
+  ],
+  "traction": [
+   2
+  ],
+  "summary": [
+   2,
+   8
+  ],
+  "strengths": [
+   6,
+   8
+  ],
+  "lastRelease": [
+   3
+  ]
+ },
+ "kind": "app",
+ "oekaki": false,
+ "icon": {
+  "file": "icons/firealpaca.webp",
+  "url": "https://firealpaca.com/",
+  "title": "App icon",
+  "site": "firealpaca.com",
+  "read": "2026-12-23",
+  "note": "From firealpaca.com"
+ },
+ "orgs": [
+  "PGN"
+ ],
+ "byKind": "company",
+ "shot": {
+  "file": "screens/firealpaca.webp",
+  "w": 1280,
+  "h": 723,
+  "alt": "FireAlpaca with an anime character drawing, the Gradient Map dialog open, and color, brush, and layer panels.",
+  "by": "FireAlpaca SE Steam listing",
+  "url": "https://store.steampowered.com/app/458750",
+  "site": "store.steampowered.com",
+  "how": "store",
+  "version": "FireAlpaca SE",
+  "read": "2026-12-23"
+ },
+ "tags": {
+  "platforms": [
+   "Windows",
+   "Mac",
+   "Linux"
+  ],
+  "cost": "free with paid extras",
+  "open": "no",
+  "draw": true,
+  "ai": "no"
+ },
+ "signals": {
+  "hn": 0,
+  "day": "2026-12-23"
+ },
+ "try": [
+  {
+   "url": "https://store.steampowered.com/app/458750/",
+   "label": "FireAlpaca SE on Steam",
+   "kind": "store",
+   "platform": "Windows, Mac",
+   "price": "paid",
+   "checked": "2026-12-23"
+  },
+  {
+   "url": "https://firealpaca.com/download/",
+   "label": "Free download",
+   "kind": "download",
+   "platform": "Windows, Mac, Linux",
+   "price": "free",
+   "checked": "2026-12-23"
+  }
+ ]
+}

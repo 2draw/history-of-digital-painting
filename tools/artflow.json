@@ -1,0 +1,395 @@
+{
+ "id": "artflow",
+ "name": "ArtFlow",
+ "maker": "Artflow Studio (Bytestorm Software Bartłomiej Janusz)",
+ "status": "released",
+ "url": "https://play.google.com/store/apps/details?id=com.bytestorm.artflow",
+ "platforms": "Android tablets and phones",
+ "price": "Free with ads; one-time license in the app",
+ "tech": "GPU paint engine",
+ "summary": "Sketching and painting app for Android, made first for tablets and pressure pens such as the Samsung S Pen.",
+ "strengths": "Fast painting with pen pressure and palm rejection on Android.",
+ "traction": "More than 5 million downloads on Google Play",
+ "year": 2013,
+ "yearNote": "on Google Play since May 23, 2013, per AppGoblin",
+ "origin": "Poland",
+ "lastRelease": {
+  "date": "2025-07-23",
+  "what": "latest update on Google Play",
+  "src": [
+   1
+  ]
+ },
+ "reach": [
+  {
+   "n": 5000000,
+   "unit": "downloads",
+   "year": 2026,
+   "text": "5 million or more downloads on Google Play",
+   "src": [
+    1
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "url": "https://play.google.com/store/apps/details?id=com.bytestorm.artflow",
+   "title": "ArtFlow: Paint Draw Sketchbook",
+   "by": "Artflow Studio",
+   "site": "Google Play",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://appgoblin.info/apps/com.bytestorm.artflow",
+   "title": "ArtFlow: Paint Draw Sketchbook Android Analytics",
+   "by": "AppGoblin",
+   "site": "AppGoblin",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "http://artflowstudio.com/",
+   "title": "ArtFlow Studio",
+   "by": "Artflow Studio",
+   "site": "ArtFlow Studio",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://missmiraclestarfish.blogspot.com/2019/05/artflow-studio-app-review.html",
+   "title": "ArtFlow Studio App Review",
+   "by": "miracle.starfish",
+   "site": "miracle.starfish",
+   "read": "2026-12-23"
+  }
+ ],
+ "lastChecked": "2026-12-23",
+ "features": {
+  "browser": {
+   "v": "no"
+  },
+  "ipad": {
+   "v": "no",
+   "note": "Android only"
+  },
+  "iphone": {
+   "v": "no",
+   "note": "Android only"
+  },
+  "android": {
+   "v": "yes",
+   "note": "Native app; phones since 2014",
+   "src": [
+    3
+   ]
+  },
+  "desktop": {
+   "v": "unknown"
+  },
+  "offline": {
+   "v": "unknown"
+  },
+  "gpu": {
+   "v": "yes",
+   "src": [
+    1
+   ]
+  },
+  "free": {
+   "v": "partial",
+   "note": "20 tools, 3 layers, 6 undo steps",
+   "src": [
+    1
+   ]
+  },
+  "once": {
+   "v": "yes",
+   "note": "License covers all devices on an account",
+   "src": [
+    1
+   ]
+  },
+  "subscription": {
+   "v": "unknown"
+  },
+  "opensource": {
+   "v": "no"
+  },
+  "noaitraining": {
+   "v": "unknown"
+  },
+  "aifeatures": {
+   "v": "unknown"
+  },
+  "noaccount": {
+   "v": "unknown"
+  },
+  "pigment": {
+   "v": "unknown"
+  },
+  "wetblend": {
+   "v": "unknown"
+  },
+  "watercolor": {
+   "v": "unknown"
+  },
+  "impasto": {
+   "v": "unknown"
+  },
+  "drying": {
+   "v": "unknown"
+  },
+  "ground": {
+   "v": "unknown"
+  },
+  "palette": {
+   "v": "unknown"
+  },
+  "knife": {
+   "v": "unknown"
+  },
+  "pressure": {
+   "v": "yes",
+   "src": [
+    1
+   ]
+  },
+  "tilt": {
+   "v": "unknown"
+  },
+  "bristles": {
+   "v": "unknown"
+  },
+  "brusheditor": {
+   "v": "partial",
+   "note": "Brushes from imported images",
+   "src": [
+    1
+   ]
+  },
+  "brushimport": {
+   "v": "unknown"
+  },
+  "smudge": {
+   "v": "yes",
+   "src": [
+    1
+   ]
+  },
+  "smoothing": {
+   "v": "unknown"
+  },
+  "layers": {
+   "v": "yes",
+   "note": "Up to 50, depending on the device",
+   "src": [
+    1
+   ]
+  },
+  "infinite": {
+   "v": "unknown"
+  },
+  "vector": {
+   "v": "unknown"
+  },
+  "guides": {
+   "v": "yes",
+   "src": [
+    3
+   ]
+  },
+  "selection": {
+   "v": "yes",
+   "src": [
+    1
+   ]
+  },
+  "animation": {
+   "v": "unknown"
+  },
+  "blendmodes": {
+   "v": "yes",
+   "note": "On layers and on brushes",
+   "src": [
+    3,
+    4
+   ]
+  },
+  "layermasks": {
+   "v": "yes",
+   "note": "Clipping masks",
+   "src": [
+    1
+   ]
+  },
+  "symmetry": {
+   "v": "yes",
+   "src": [
+    4
+   ]
+  },
+  "text": {
+   "v": "unknown"
+  },
+  "photos": {
+   "v": "yes",
+   "src": [
+    1
+   ]
+  },
+  "filters": {
+   "v": "yes",
+   "src": [
+    1
+   ]
+  },
+  "undo": {
+   "v": "yes",
+   "note": "6 steps without a license",
+   "src": [
+    1
+   ]
+  },
+  "timelapse": {
+   "v": "unknown"
+  },
+  "replay": {
+   "v": "unknown"
+  },
+  "deterministic": {
+   "v": "unknown"
+  },
+  "editablestrokes": {
+   "v": "unknown"
+  },
+  "psd": {
+   "v": "yes",
+   "note": "Export needs a license",
+   "src": [
+    1
+   ]
+  },
+  "agentapi": {
+   "v": "unknown"
+  },
+  "plugins": {
+   "v": "unknown"
+  },
+  "cloudsync": {
+   "v": "unknown"
+  },
+  "multiplayer": {
+   "v": "unknown"
+  },
+  "gallery": {
+   "v": "partial",
+   "note": "Posts to Samsung’s PEN.UP",
+   "src": [
+    3
+   ]
+  },
+  "chat": {
+   "v": "unknown"
+  },
+  "contests": {
+   "v": "unknown"
+  },
+  "game": {
+   "v": "unknown"
+  },
+  "boardpost": {
+   "v": "unknown"
+  },
+  "tones": {
+   "v": "partial",
+   "note": "Halftone filter",
+   "src": [
+    3
+   ]
+  },
+  "masks": {
+   "v": "unknown"
+  }
+ },
+ "story": "ArtFlow has been on Google Play since May 2013.[^2] It was made for Android tablets, and got its first phone version in April 2014.[^3] ArtFlow 2, a rewrite of the interface and the paint engine, came out in March 2017, and version 2.5 brought it to phones that June.[^3] Since late 2014 it can also post pictures to Samsung’s drawing network, PEN.UP.[^3]",
+ "cites": {
+  "year": [
+   2
+  ],
+  "maker": [
+   1
+  ],
+  "platforms": [
+   1,
+   3
+  ],
+  "price": [
+   1
+  ],
+  "tech": [
+   1
+  ],
+  "traction": [
+   1
+  ],
+  "summary": [
+   1,
+   3
+  ],
+  "strengths": [
+   1
+  ],
+  "origin": [
+   1
+  ],
+  "lastRelease": [
+   1
+  ]
+ },
+ "era": "mobile",
+ "kind": "app",
+ "oekaki": false,
+ "parents": [],
+ "icon": {
+  "file": "icons/artflow.webp",
+  "url": "https://play.google.com/store/apps/details?id=com.bytestorm.artflow",
+  "title": "App icon",
+  "site": "Google Play",
+  "read": "2026-12-23",
+  "note": "From Google Play"
+ },
+ "orgs": [
+  "Artflow Studio"
+ ],
+ "byKind": "company",
+ "shot": {
+  "file": "screens/artflow.webp",
+  "w": 1280,
+  "h": 800,
+  "alt": "ArtFlow on an Android tablet: a painted portrait of a man in progress, with toolbar, color wheel, and swatches.",
+  "by": "ArtFlow Studio",
+  "url": "http://artflowstudio.com/",
+  "site": "artflowstudio.com",
+  "how": "developer",
+  "version": "2017",
+  "read": "2026-12-23"
+ },
+ "tags": {
+  "platforms": [
+   "Android"
+  ],
+  "cost": "free with paid extras",
+  "open": "no",
+  "license": "Proprietary",
+  "draw": true,
+  "ai": "no"
+ },
+ "try": [
+  {
+   "url": "https://play.google.com/store/apps/details?id=com.bytestorm.artflow",
+   "label": "Google Play",
+   "kind": "store",
+   "platform": "Android",
+   "price": "free",
+   "checked": "2026-12-23"
+  }
+ ]
+}

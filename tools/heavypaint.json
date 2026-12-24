@@ -1,0 +1,419 @@
+{
+ "id": "heavypaint",
+ "name": "Heavy Paint",
+ "maker": "HEAVYPOLY, Inc.",
+ "kind": "app",
+ "status": "released",
+ "url": "https://apps.apple.com/us/app/heavypaint/id6654887306",
+ "platforms": "iPad, iPhone (iOS 16+), Mac (Apple Silicon), Apple Vision",
+ "price": "Free; $9.99 full unlock; Gallery Sync $2.99/month or $19.99/year",
+ "tech": "Native Apple app",
+ "summary": "Raw digital painting app with unique brushes and color chaos, focused on thick oil-like paint. Aimed at painterly artists on iPad.",
+ "strengths": "Impasto and dry-brush oil brushes with paint load that responds to pressure.",
+ "traction": "73 App Store ratings, 4.1 average",
+ "sources": [
+  {
+   "url": "https://itunes.apple.com/lookup?id=1469848546",
+   "title": "HEAVYPAINT Classic (App Store lookup record)",
+   "by": "HEAVYPOLY, Inc.",
+   "site": "App Store",
+   "date": "2019-06-25",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://apps.apple.com/us/app/heavypaint/id6654887306",
+   "title": "HEAVYPAINT",
+   "by": "HEAVYPOLY, Inc.",
+   "site": "App Store",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://itunes.apple.com/lookup?id=6654887306",
+   "title": "HEAVYPAINT (App Store lookup record)",
+   "by": "HEAVYPOLY, Inc.",
+   "site": "App Store",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://play.google.com/store/apps/details?id=com.heavypoly.heavypaint",
+   "title": "HEAVYPAINT Classic",
+   "site": "Google Play",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://apps.apple.com/ca/app/heavypaint/id1469848546",
+   "title": "HEAVYPAINT Classic",
+   "by": "HEAVYPOLY",
+   "site": "App Store",
+   "read": "2026-12-23"
+  }
+ ],
+ "lastChecked": "2026-12-23",
+ "features": {
+  "browser": {
+   "v": "no"
+  },
+  "ipad": {
+   "v": "yes",
+   "src": [
+    2
+   ]
+  },
+  "iphone": {
+   "v": "yes",
+   "note": "Native app",
+   "src": [
+    2
+   ]
+  },
+  "android": {
+   "v": "yes",
+   "note": "Only the older app, HEAVYPAINT Classic",
+   "src": [
+    4
+   ]
+  },
+  "desktop": {
+   "v": "partial",
+   "note": "Mac with Apple Silicon (unverified)",
+   "src": [
+    2
+   ]
+  },
+  "offline": {
+   "v": "unknown"
+  },
+  "gpu": {
+   "v": "unknown"
+  },
+  "free": {
+   "v": "yes",
+   "note": "Free with unlock",
+   "src": [
+    2
+   ]
+  },
+  "once": {
+   "v": "yes",
+   "note": "$9.99 full unlock",
+   "src": [
+    2
+   ]
+  },
+  "subscription": {
+   "v": "yes",
+   "note": "Gallery Sync $2.99/month or $19.99/year",
+   "src": [
+    2
+   ]
+  },
+  "opensource": {
+   "v": "no"
+  },
+  "noaitraining": {
+   "v": "unknown"
+  },
+  "aifeatures": {
+   "v": "unknown"
+  },
+  "noaccount": {
+   "v": "unknown"
+  },
+  "pigment": {
+   "v": "unknown"
+  },
+  "wetblend": {
+   "v": "yes",
+   "note": "Oil brushes with paint load",
+   "src": [
+    2
+   ]
+  },
+  "watercolor": {
+   "v": "unknown"
+  },
+  "impasto": {
+   "v": "yes",
+   "note": "Impasto tools",
+   "src": [
+    2
+   ]
+  },
+  "drying": {
+   "v": "unknown"
+  },
+  "ground": {
+   "v": "yes",
+   "note": "Procedural textures"
+  },
+  "palette": {
+   "v": "unknown"
+  },
+  "knife": {
+   "v": "unknown"
+  },
+  "pressure": {
+   "v": "yes",
+   "src": [
+    2
+   ]
+  },
+  "tilt": {
+   "v": "unknown"
+  },
+  "bristles": {
+   "v": "unknown"
+  },
+  "brusheditor": {
+   "v": "partial",
+   "note": "Customizable tools",
+   "src": [
+    2
+   ]
+  },
+  "brushimport": {
+   "v": "unknown"
+  },
+  "smudge": {
+   "v": "yes",
+   "src": [
+    1
+   ]
+  },
+  "smoothing": {
+   "v": "unknown"
+  },
+  "layers": {
+   "v": "yes",
+   "note": "Layer export",
+   "src": [
+    2
+   ]
+  },
+  "infinite": {
+   "v": "unknown"
+  },
+  "vector": {
+   "v": "unknown"
+  },
+  "guides": {
+   "v": "unknown"
+  },
+  "selection": {
+   "v": "yes",
+   "note": "Lasso Fill, Liquify"
+  },
+  "animation": {
+   "v": "unknown"
+  },
+  "blendmodes": {
+   "v": "unknown"
+  },
+  "layermasks": {
+   "v": "yes",
+   "src": [
+    1
+   ]
+  },
+  "symmetry": {
+   "v": "unknown"
+  },
+  "text": {
+   "v": "unknown"
+  },
+  "photos": {
+   "v": "yes",
+   "src": [
+    5
+   ]
+  },
+  "filters": {
+   "v": "partial",
+   "note": "Blur and liquify tools",
+   "src": [
+    1,
+    3
+   ]
+  },
+  "undo": {
+   "v": "yes",
+   "note": "Undo restores paint on brush",
+   "src": [
+    2
+   ]
+  },
+  "timelapse": {
+   "v": "yes",
+   "note": "Cinematic timelapse mode",
+   "src": [
+    2
+   ]
+  },
+  "replay": {
+   "v": "unknown"
+  },
+  "deterministic": {
+   "v": "unknown"
+  },
+  "editablestrokes": {
+   "v": "unknown"
+  },
+  "psd": {
+   "v": "unknown"
+  },
+  "agentapi": {
+   "v": "unknown"
+  },
+  "plugins": {
+   "v": "unknown"
+  },
+  "cloudsync": {
+   "v": "yes",
+   "note": "Gallery Sync",
+   "src": [
+    2
+   ]
+  },
+  "multiplayer": {
+   "v": "unknown"
+  },
+  "gallery": {
+   "v": "yes",
+   "src": [
+    2
+   ]
+  },
+  "chat": {
+   "v": "unknown"
+  },
+  "contests": {
+   "v": "unknown"
+  },
+  "game": {
+   "v": "unknown"
+  },
+  "boardpost": {
+   "v": "unknown"
+  },
+  "tones": {
+   "v": "unknown"
+  },
+  "masks": {
+   "v": "unknown"
+  }
+ },
+ "year": 2019,
+ "yearNote": "the original app, now HEAVYPAINT Classic; the current one dates from October 2024",
+ "era": "mobile",
+ "oekaki": false,
+ "parents": [],
+ "story": "HEAVYPOLY released the first HEAVYPAINT, a painting app focused on pure color and shape, on the App Store in June 2019.[^1] The original was renamed HEAVYPAINT Classic in September 2024,[^1] and a new app followed in October,[^3] with a November 2024 release described as rebuilt from the ground up.[^2]",
+ "cites": {
+  "year": [
+   1
+  ],
+  "maker": [
+   1,
+   2
+  ],
+  "platforms": [
+   2
+  ],
+  "price": [
+   2
+  ],
+  "traction": [
+   2,
+   3
+  ],
+  "strengths": [
+   2
+  ],
+  "summary": [
+   2
+  ]
+ },
+ "icon": {
+  "file": "icons/heavypaint.webp",
+  "url": "https://apps.apple.com/us/app/heavypaint/id6654887306",
+  "title": "App icon",
+  "by": "HEAVYPOLY",
+  "site": "App Store",
+  "read": "2026-12-23",
+  "note": "From the App Store"
+ },
+ "signals": {
+  "ios": 74,
+  "day": "2026-12-23"
+ },
+ "lastRelease": {
+  "date": "2026-12-17",
+  "what": "version 3.3.386 on the App Store",
+  "src": [
+   2
+  ]
+ },
+ "reach": [
+  {
+   "n": 50000,
+   "unit": "downloads",
+   "year": 2026,
+   "text": "over 50,000 downloads of HEAVYPAINT Classic on Google Play",
+   "src": [
+    4
+   ]
+  }
+ ],
+ "orgs": [
+  "HEAVYPOLY"
+ ],
+ "byKind": "company",
+ "shot": {
+  "file": "screens/heavypaint.webp",
+  "w": 959,
+  "h": 1280,
+  "alt": "Heavy Paint on iPad with a loose painting of a neon-lit gas station at night and the brush settings panel open.",
+  "by": "HEAVYPOLY, Inc. (App Store listing)",
+  "url": "https://apps.apple.com/us/app/heavypaint/id6654887306",
+  "site": "apps.apple.com",
+  "how": "store",
+  "version": "3.0.20 (2024)",
+  "read": "2026-12-23"
+ },
+ "tags": {
+  "platforms": [
+   "iPhone",
+   "iPad",
+   "Android"
+  ],
+  "cost": "free with paid extras",
+  "open": "no",
+  "draw": true,
+  "ai": "no"
+ },
+ "try": [
+  {
+   "url": "https://heavypaint.com/hp3-3/",
+   "label": "Paint in the browser",
+   "kind": "browser",
+   "price": "free",
+   "checked": "2026-12-23"
+  },
+  {
+   "url": "https://apps.apple.com/us/app/heavypaint/id6654887306",
+   "label": "App Store",
+   "kind": "store",
+   "platform": "iPad, iPhone, Mac",
+   "price": "free",
+   "checked": "2026-12-23"
+  },
+  {
+   "url": "https://play.google.com/store/apps/details?id=com.HEAVYPOLY.HEAVYPAINT3",
+   "label": "Google Play",
+   "kind": "store",
+   "platform": "Android",
+   "price": "free",
+   "checked": "2026-12-23"
+  }
+ ]
+}

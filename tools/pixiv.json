@@ -1,0 +1,463 @@
+{
+ "id": "pixiv",
+ "name": "pixiv",
+ "kind": "art site",
+ "era": "share",
+ "maker": "pixiv (founded as Crooc)",
+ "orgs": [
+  "Crooc",
+  "pixiv"
+ ],
+ "byKind": "company",
+ "url": "https://www.pixiv.net/",
+ "status": "released",
+ "origin": "Japan",
+ "year": 2007,
+ "yearNote": "September 10, 2007",
+ "ended": null,
+ "summary": "A Japanese site where people post illustrations, manga, and novels, and find each other's work through tags, comments, and rankings.",
+ "story": "A programmer at Crooc who drew for a hobbyist comics circle built pixiv in 2007, thinking a Flickr for illustrations would make drawings easier to find.[^1,2] Viewers rated and commented on each picture, and rankings showed what was popular.[^2] In May 2023 several illustrators with large Twitter followings hid their pixiv work, fearing it would be used to train AI.[^3] pixiv then said it would bar repeatedly posting AI work in one artist's style.[^4] It remains in service.[^5]",
+ "reach": [
+  {
+   "n": 20000,
+   "unit": "users",
+   "year": 2007,
+   "text": "20,000 users five weeks after opening, by the maker's count",
+   "src": [
+    2
+   ]
+  },
+  {
+   "n": 5000000,
+   "unit": "users",
+   "year": 2012,
+   "text": "5 million users at its fifth anniversary, by the maker's count",
+   "src": [
+    7
+   ]
+  },
+  {
+   "n": 128000000,
+   "unit": "users",
+   "year": 2026,
+   "text": "more than 128 million registered users, by the maker's count",
+   "src": [
+    5
+   ]
+  },
+  {
+   "n": 177000000,
+   "unit": "works",
+   "year": 2026,
+   "text": "more than 177 million posted works, including novels, by the maker's count",
+   "src": [
+    5
+   ]
+  }
+ ],
+ "versions": [
+  {
+   "year": 2009,
+   "name": "Premium",
+   "what": "Added a paid membership at 525 yen a month, partly to rely less on advertising.",
+   "src": [
+    1
+   ],
+   "shot": {
+    "file": "screens/pixiv-2009.webp",
+    "w": 600,
+    "h": 447,
+    "alt": "A pixiv member's page in 2009 with a blue 'pixiv premium' badge, a points balance at the top, six new drawings, and a daily ranking.",
+    "by": "ITmedia NEWS",
+    "url": "https://www.itmedia.co.jp/news/article/0904/28/1090428035/",
+    "site": "itmedia.co.jp",
+    "how": "press",
+    "version": "April 2009",
+    "read": "2026-12-23"
+   }
+  },
+  {
+   "year": 2022,
+   "name": "AI labels",
+   "what": "Announced labels, a search filter, and separate rankings for AI-generated work, starting in late October.",
+   "src": [
+    6
+   ],
+   "shot": {
+    "file": "screens/pixiv-ai-2022.webp",
+    "w": 1100,
+    "h": 510,
+    "alt": "pixiv's October 20, 2022 notice, 'pixiv's policy on AI-generated work', listing labels, a search filter, and separate rankings.",
+    "by": "pixiv, via the Internet Archive",
+    "url": "https://web.archive.org/web/20221102133223/https://www.pixiv.net/info.php?id=8711",
+    "site": "web.archive.org",
+    "how": "archive",
+    "version": "notice of October 20, 2022",
+    "read": "2026-12-23"
+   }
+  },
+  {
+   "year": 2023,
+   "name": "AI rules",
+   "what": "Said it would prohibit repeatedly posting generated work in a particular creator's style.",
+   "src": [
+    4
+   ]
+  }
+ ],
+ "parents": [
+  {
+   "name": "Flickr",
+   "rel": "inspired by",
+   "text": "ITmedia reported that its programmer set out to make an illustration version of Flickr"
+  }
+ ],
+ "features": {
+  "browser": {
+   "v": "unknown"
+  },
+  "ipad": {
+   "v": "unknown"
+  },
+  "iphone": {
+   "v": "unknown"
+  },
+  "android": {
+   "v": "unknown"
+  },
+  "desktop": {
+   "v": "unknown"
+  },
+  "offline": {
+   "v": "unknown"
+  },
+  "gpu": {
+   "v": "unknown"
+  },
+  "free": {
+   "v": "unknown"
+  },
+  "once": {
+   "v": "unknown"
+  },
+  "subscription": {
+   "v": "unknown"
+  },
+  "opensource": {
+   "v": "unknown"
+  },
+  "noaitraining": {
+   "v": "unknown"
+  },
+  "aifeatures": {
+   "v": "unknown"
+  },
+  "noaccount": {
+   "v": "unknown"
+  },
+  "pigment": {
+   "v": "unknown"
+  },
+  "wetblend": {
+   "v": "unknown"
+  },
+  "watercolor": {
+   "v": "unknown"
+  },
+  "impasto": {
+   "v": "unknown"
+  },
+  "drying": {
+   "v": "unknown"
+  },
+  "ground": {
+   "v": "unknown"
+  },
+  "palette": {
+   "v": "unknown"
+  },
+  "knife": {
+   "v": "unknown"
+  },
+  "pressure": {
+   "v": "unknown"
+  },
+  "tilt": {
+   "v": "unknown"
+  },
+  "bristles": {
+   "v": "unknown"
+  },
+  "brusheditor": {
+   "v": "unknown"
+  },
+  "brushimport": {
+   "v": "unknown"
+  },
+  "smudge": {
+   "v": "unknown"
+  },
+  "smoothing": {
+   "v": "unknown"
+  },
+  "layers": {
+   "v": "unknown"
+  },
+  "infinite": {
+   "v": "unknown"
+  },
+  "vector": {
+   "v": "unknown"
+  },
+  "guides": {
+   "v": "unknown"
+  },
+  "selection": {
+   "v": "unknown"
+  },
+  "animation": {
+   "v": "unknown"
+  },
+  "blendmodes": {
+   "v": "unknown"
+  },
+  "layermasks": {
+   "v": "unknown"
+  },
+  "symmetry": {
+   "v": "unknown"
+  },
+  "text": {
+   "v": "unknown"
+  },
+  "photos": {
+   "v": "unknown"
+  },
+  "filters": {
+   "v": "unknown"
+  },
+  "undo": {
+   "v": "unknown"
+  },
+  "timelapse": {
+   "v": "unknown"
+  },
+  "replay": {
+   "v": "unknown"
+  },
+  "deterministic": {
+   "v": "unknown"
+  },
+  "editablestrokes": {
+   "v": "unknown"
+  },
+  "psd": {
+   "v": "unknown"
+  },
+  "agentapi": {
+   "v": "unknown"
+  },
+  "plugins": {
+   "v": "unknown"
+  },
+  "cloudsync": {
+   "v": "unknown"
+  },
+  "multiplayer": {
+   "v": "unknown"
+  },
+  "gallery": {
+   "v": "unknown"
+  },
+  "chat": {
+   "v": "unknown"
+  },
+  "contests": {
+   "v": "unknown"
+  },
+  "game": {
+   "v": "unknown"
+  },
+  "boardpost": {
+   "v": "unknown"
+  },
+  "tones": {
+   "v": "unknown"
+  },
+  "masks": {
+   "v": "unknown"
+  }
+ },
+ "sources": [
+  {
+   "read": "2026-12-23",
+   "title": "コミケのような空間をネットでも――急成長「pixiv」が描く“第2章”の青写真",
+   "by": "宮本真希",
+   "site": "ITmedia NEWS",
+   "date": "2009-04-28",
+   "url": "https://www.itmedia.co.jp/news/article/0904/28/1090428035/",
+   "titleEn": "A Comiket-like space online: fast-growing pixiv's plans for its “second chapter”",
+   "byEn": "Maki Miyamoto"
+  },
+  {
+   "read": "2026-12-23",
+   "title": "イラストを投稿・共有するSNSの「pixiv」会員数2万人・1日160万PV突破",
+   "by": "クルーク株式会社",
+   "site": "ValuePress",
+   "date": "2007-10-15",
+   "url": "https://www.value-press.com/pressrelease/18339",
+   "titleEn": "pixiv, a social network for posting and sharing illustrations, passes 20,000 members and 1.6 million page views a day",
+   "byEn": "Crooc Inc."
+  },
+  {
+   "read": "2026-12-23",
+   "title": "「pixivのイラストを非公開にしました」 フォロワー数十万の“有名絵師”から発表相次ぐ AI巡る対応に不信感",
+   "by": "吉川大貴",
+   "site": "ITmedia NEWS",
+   "date": "2023-05-08",
+   "url": "https://www.itmedia.co.jp/news/article/2305/08/1230508068/",
+   "titleEn": "“I've made my pixiv illustrations private”: well-known artists with hundreds of thousands of followers announce it one after another, distrusting how pixiv handles AI"
+  },
+  {
+   "read": "2026-12-23",
+   "title": "pixiv to tackle the issue of AI art misuse, imitation, data collection & more",
+   "by": "Amber V",
+   "site": "AUTOMATON WEST",
+   "date": "2023-05-11",
+   "url": "https://automaton-media.com/en/nongaming-news/20230511-18820/"
+  },
+  {
+   "read": "2026-12-23",
+   "title": "pixiv Celebrates Its 19th Anniversary! Over 128 Million Registered Users, with More Than 177 Million Total Posted Works!",
+   "by": "pixiv Inc.",
+   "site": "Newswire",
+   "date": "2026-09-10",
+   "url": "https://www.newswire.com/newsroom/en/computers-technology-and-internet/pixiv-celebrates-its-19th-anniversary-over-128-million-registered-users-1216853"
+  },
+  {
+   "read": "2026-12-23",
+   "title": "pixiv's policy on AI-generated work",
+   "by": "pixiv",
+   "site": "pixiv",
+   "date": "2022-10-20",
+   "url": "https://www.pixiv.net/info.php?id=8711"
+  },
+  {
+   "read": "2026-12-23",
+   "title": "Japanese Art Site pixiv Reports 5 Million Users",
+   "by": "Lynzee Loveridge",
+   "site": "Anime News Network",
+   "date": "2012-09-15",
+   "url": "https://www.animenewsnetwork.com/news/2012-09-15/japanese-art-site-pixiv-reports-5-million-users"
+  },
+  {
+   "read": "2026-12-23",
+   "title": "Pixiv",
+   "by": "Wikipedia contributors",
+   "site": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Pixiv"
+  }
+ ],
+ "cites": {
+  "year": [
+   2,
+   5
+  ],
+  "maker": [
+   2,
+   8
+  ],
+  "summary": [
+   2,
+   5
+  ],
+  "origin": [
+   2,
+   5
+  ],
+  "parents": [
+   [
+    1
+   ]
+  ]
+ },
+ "lastChecked": "2026-12-23",
+ "icon": {
+  "file": "icons/pixiv.webp",
+  "url": "https://apps.apple.com/us/app/pixiv/id337248563",
+  "title": "App icon",
+  "by": "Pixiv Inc.",
+  "site": "App Store",
+  "read": "2026-12-23",
+  "note": "From the App Store"
+ },
+ "signals": {
+  "ios": 6752,
+  "hn": 7,
+  "wiki": 82178,
+  "day": "2026-12-23"
+ },
+ "shot": {
+  "file": "screens/pixiv-2007.webp",
+  "w": 600,
+  "h": 413,
+  "alt": "pixiv in its first days: a plain white member’s page with the member’s picture on the left and six recently posted drawings of standing figures.",
+  "by": "ITmedia NEWS",
+  "url": "https://www.itmedia.co.jp/news/article/0709/14/1070914095/",
+  "site": "itmedia.co.jp",
+  "how": "press",
+  "version": "September 2007, days after launch",
+  "read": "2026-12-23"
+ },
+ "try": [
+  {
+   "url": "https://www.pixiv.net/en/",
+   "label": "The site itself",
+   "kind": "browser",
+   "price": "unknown",
+   "checked": "2026-12-23"
+  },
+  {
+   "url": "https://apps.apple.com/us/app/pixiv/id337248563",
+   "label": "App Store",
+   "kind": "store",
+   "platform": "iPhone, iPad",
+   "price": "free",
+   "checked": "2026-12-23"
+  },
+  {
+   "url": "https://play.google.com/store/apps/details?id=jp.pxv.android",
+   "label": "Google Play",
+   "kind": "store",
+   "platform": "Android",
+   "price": "free",
+   "checked": "2026-12-23"
+  }
+ ],
+ "pics": [
+  {
+   "file": "screens/pixiv.webp",
+   "w": 1100,
+   "h": 800,
+   "alt": "pixiv front page in Japanese: a sign-in panel beside popular tags and a wall of anime-style drawings.",
+   "by": "pixiv, via the Internet Archive",
+   "url": "https://web.archive.org/web/20141202062548/http://www.pixiv.net/",
+   "site": "web.archive.org",
+   "how": "archive",
+   "version": "its front page in December 2014",
+   "read": "2026-12-23"
+  },
+  {
+   "file": "screens/pixiv-2018.webp",
+   "w": 1100,
+   "h": 850,
+   "alt": "pixiv's 2018 front page: a sign-up panel over a full-screen painting of a pale-haired girl among flowers, ruins, and yellow butterflies.",
+   "by": "pixiv, via the Internet Archive; painting “メカニック・ロンド” (Mechanic Rondo) by おにねこ (Onineko)",
+   "url": "https://web.archive.org/web/20180801012420/https://www.pixiv.net/",
+   "site": "web.archive.org",
+   "how": "archive",
+   "version": "front page on August 1, 2018",
+   "read": "2026-12-23"
+  }
+ ]
+}

@@ -1,0 +1,368 @@
+{
+ "id": "mariopaint",
+ "name": "Mario Paint",
+ "maker": "Nintendo",
+ "kind": "app",
+ "status": "released",
+ "url": "https://en.wikipedia.org/wiki/Mario_Paint",
+ "platforms": "Super Nintendo",
+ "price": "Sold as a cartridge with a mouse",
+ "tech": "Super Nintendo cartridge, drawn with the Super NES Mouse",
+ "summary": "A drawing, animation, and music toy for the Super Nintendo, sold with a mouse.",
+ "strengths": "Stamps, patterns, tiny animations, and a music maker, with no computer needed.",
+ "traction": "About 2.3 million copies sold; one museum says nearly 3 million",
+ "sources": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Mario_Paint",
+   "title": "Mario Paint",
+   "by": "Wikipedia contributors",
+   "site": "Wikipedia",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://www.upi.com/Archives/1993/05/21/Nintendo-earnings-up-2-percent/5012737956800/",
+   "title": "Nintendo earnings up 2 percent",
+   "by": "UPI",
+   "site": "UPI Archives",
+   "date": "1993-05-21",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/List_of_best-selling_Super_Nintendo_Entertainment_System_video_games",
+   "title": "List of best-selling Super Nintendo Entertainment System video games",
+   "by": "Wikipedia contributors",
+   "site": "Wikipedia",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://artsandculture.google.com/asset/video-game-super-nintendo-mario-paint/iQHgqcSBjAsB8A",
+   "title": "Video game: Super Nintendo Mario Paint",
+   "by": "The Strong National Museum of Play",
+   "site": "Google Arts & Culture",
+   "read": "2026-12-23"
+  }
+ ],
+ "lastChecked": "2026-12-23",
+ "features": {
+  "browser": {
+   "v": "no"
+  },
+  "ipad": {
+   "v": "no"
+  },
+  "iphone": {
+   "v": "no"
+  },
+  "android": {
+   "v": "no"
+  },
+  "desktop": {
+   "v": "no",
+   "note": "A game console",
+   "src": [
+    1
+   ]
+  },
+  "offline": {
+   "v": "yes",
+   "note": "No network needed"
+  },
+  "gpu": {
+   "v": "no"
+  },
+  "free": {
+   "v": "no",
+   "src": [
+    1
+   ]
+  },
+  "once": {
+   "v": "yes",
+   "note": "Sold as a cartridge",
+   "src": [
+    1
+   ]
+  },
+  "subscription": {
+   "v": "no"
+  },
+  "opensource": {
+   "v": "unknown"
+  },
+  "noaitraining": {
+   "v": "unknown"
+  },
+  "aifeatures": {
+   "v": "no"
+  },
+  "noaccount": {
+   "v": "unknown"
+  },
+  "pigment": {
+   "v": "no"
+  },
+  "wetblend": {
+   "v": "no"
+  },
+  "watercolor": {
+   "v": "no"
+  },
+  "impasto": {
+   "v": "no"
+  },
+  "drying": {
+   "v": "no"
+  },
+  "ground": {
+   "v": "unknown"
+  },
+  "palette": {
+   "v": "unknown"
+  },
+  "knife": {
+   "v": "unknown"
+  },
+  "pressure": {
+   "v": "no"
+  },
+  "tilt": {
+   "v": "no"
+  },
+  "bristles": {
+   "v": "unknown"
+  },
+  "brusheditor": {
+   "v": "partial",
+   "note": "A stamp editor",
+   "src": [
+    1
+   ]
+  },
+  "brushimport": {
+   "v": "unknown"
+  },
+  "smudge": {
+   "v": "no"
+  },
+  "smoothing": {
+   "v": "no"
+  },
+  "layers": {
+   "v": "unknown"
+  },
+  "infinite": {
+   "v": "unknown"
+  },
+  "vector": {
+   "v": "unknown"
+  },
+  "guides": {
+   "v": "unknown"
+  },
+  "selection": {
+   "v": "partial",
+   "note": "Copy, paste, move, and flip",
+   "src": [
+    1
+   ]
+  },
+  "animation": {
+   "v": "yes",
+   "note": "Four, six, or nine frames",
+   "src": [
+    1
+   ]
+  },
+  "blendmodes": {
+   "v": "no"
+  },
+  "layermasks": {
+   "v": "no"
+  },
+  "symmetry": {
+   "v": "no"
+  },
+  "text": {
+   "v": "partial",
+   "note": "Letters are placed as stamps",
+   "src": [
+    1
+   ]
+  },
+  "photos": {
+   "v": "no"
+  },
+  "filters": {
+   "v": "no"
+  },
+  "undo": {
+   "v": "unknown"
+  },
+  "timelapse": {
+   "v": "unknown"
+  },
+  "replay": {
+   "v": "unknown"
+  },
+  "deterministic": {
+   "v": "unknown"
+  },
+  "editablestrokes": {
+   "v": "unknown"
+  },
+  "psd": {
+   "v": "no"
+  },
+  "agentapi": {
+   "v": "unknown"
+  },
+  "plugins": {
+   "v": "unknown"
+  },
+  "cloudsync": {
+   "v": "no"
+  },
+  "multiplayer": {
+   "v": "no"
+  },
+  "gallery": {
+   "v": "no"
+  },
+  "chat": {
+   "v": "unknown"
+  },
+  "contests": {
+   "v": "unknown"
+  },
+  "game": {
+   "v": "unknown"
+  },
+  "boardpost": {
+   "v": "no"
+  },
+  "tones": {
+   "v": "partial",
+   "note": "75 patterns",
+   "src": [
+    1
+   ]
+  },
+  "masks": {
+   "v": "unknown"
+  }
+ },
+ "year": 1992,
+ "ended": 1997,
+ "revived": 2025,
+ "revivedNote": "on the Nintendo Classics service, July 29",
+ "era": "console",
+ "oekaki": false,
+ "origin": "Japan",
+ "parents": [],
+ "story": "Nintendo released Mario Paint in Japan on July 14, 1992, and in North America that August, in a box with the Super NES Mouse.[^1] Hirofumi Matsuoka directed it, and Gunpei Yokoi produced it.[^1] It let people draw with 15 colors and 75 patterns, make short animations, and write music, but it could save only one work at a time.[^1] Mario Artist followed it in Japan in 1999, and the original returned on Nintendo Classics in July 2025.[^1]",
+ "cites": {
+  "origin": [
+   2
+  ],
+  "year": [
+   1
+  ],
+  "maker": [
+   1
+  ],
+  "platforms": [
+   1
+  ],
+  "price": [
+   1
+  ],
+  "tech": [
+   1
+  ],
+  "summary": [
+   1
+  ],
+  "strengths": [
+   1
+  ],
+  "traction": [
+   3,
+   1,
+   4
+  ],
+  "revived": [
+   1
+  ],
+  "ended": [
+   1
+  ]
+ },
+ "reach": [
+  {
+   "n": 2310000,
+   "unit": "copies",
+   "year": 2021,
+   "text": "2.31 million copies, from Japanese industry reports",
+   "src": [
+    3
+   ]
+  },
+  {
+   "n": 1000000,
+   "unit": "copies",
+   "year": 1993,
+   "text": "more than 1 million with the mouse by March 1993, according to Nintendo",
+   "src": [
+    2
+   ]
+  }
+ ],
+ "endedNote": "last version, a download for the Satellaview in Japan",
+ "icon": {
+  "file": "icons/mariopaint.webp",
+  "url": "https://en.wikipedia.org/wiki/File:Mario_paint_box.jpg",
+  "title": "Box art",
+  "site": "Wikipedia",
+  "read": "2026-12-23",
+  "note": "Box art, from Wikipedia"
+ },
+ "orgs": [
+  "Nintendo"
+ ],
+ "byKind": "company",
+ "shot": {
+  "file": "screens/mariopaint.webp",
+  "w": 1280,
+  "h": 960,
+  "alt": "Mario Paint's drawing board with a colored undersea picture, the color palette above, and drawing tools below.",
+  "by": "Nintendo (Nintendo Music thumbnail), via Super Mario Wiki",
+  "url": "https://www.mariowiki.com/File:NM_MPaint_Drawing_Board_3.png",
+  "site": "mariowiki.com",
+  "how": "other",
+  "read": "2026-12-23"
+ },
+ "tags": {
+  "platforms": [
+   "Console"
+  ],
+  "cost": "paid",
+  "open": "no",
+  "draw": true,
+  "ai": "no"
+ },
+ "signals": {
+  "hn": 14,
+  "wiki": 35581,
+  "day": "2026-12-23"
+ },
+ "try": [
+  {
+   "url": "https://www.nintendo.com/us/store/products/super-nintendo-entertainment-system-nintendo-classics-switch/",
+   "label": "Nintendo Switch Online",
+   "kind": "store",
+   "platform": "Nintendo Switch",
+   "price": "subscription",
+   "checked": "2026-12-23"
+  }
+ ]
+}

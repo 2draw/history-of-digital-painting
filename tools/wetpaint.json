@@ -1,0 +1,375 @@
+{
+ "id": "wetpaint",
+ "name": "wetpaint",
+ "maker": "bgyss (GitHub)",
+ "kind": "open-source project",
+ "status": "prototype",
+ "url": "https://github.com/bgyss/wetpaint",
+ "platforms": "Desktop (Rust) and browser via WebAssembly",
+ "price": "Free",
+ "tech": "Rust, wgpu/WGSL, egui; CPU and optional GPU fluid sim",
+ "summary": "An open-source natural-media painting engine and app that simulates watercolor, ink, oil, pastel and more, and can be driven by agents over MCP.",
+ "strengths": "Kubelka-Munk mixing plus a headless, deterministic, MCP-driven engine.",
+ "traction": "1 star, 6 commits",
+ "sources": [
+  {
+   "url": "https://api.github.com/repos/bgyss/wetpaint/commits",
+   "title": "bgyss/wetpaint first commit",
+   "by": "bgyss",
+   "site": "GitHub API",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://github.com/bgyss/wetpaint",
+   "title": "wetpaint: an open natural-media painting engine",
+   "by": "bgyss",
+   "site": "GitHub",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://github.com/bgyss/wetpaint/commits",
+   "title": "bgyss/wetpaint commits",
+   "by": "bgyss",
+   "site": "GitHub",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://github.com/bgyss/wetpaint/commit/39eb8265d689a1a12888b4be69a494b96a996ec1",
+   "title": "bgyss/wetpaint commit 39eb826",
+   "by": "Brian Gyss",
+   "site": "GitHub",
+   "date": "2026-11-02",
+   "read": "2026-12-23"
+  }
+ ],
+ "lastChecked": "2026-12-23",
+ "features": {
+  "browser": {
+   "v": "yes",
+   "note": "WebAssembly build via eframe",
+   "src": [
+    2
+   ]
+  },
+  "ipad": {
+   "v": "unknown"
+  },
+  "iphone": {
+   "v": "unknown"
+  },
+  "android": {
+   "v": "unknown"
+  },
+  "desktop": {
+   "v": "yes",
+   "src": [
+    2
+   ]
+  },
+  "offline": {
+   "v": "unknown"
+  },
+  "gpu": {
+   "v": "yes",
+   "note": "wgpu (WebGPU/WebGL)",
+   "src": [
+    2
+   ]
+  },
+  "free": {
+   "v": "yes",
+   "src": [
+    2
+   ]
+  },
+  "once": {
+   "v": "unknown"
+  },
+  "subscription": {
+   "v": "unknown"
+  },
+  "opensource": {
+   "v": "yes",
+   "note": "Apache-2.0 or MIT",
+   "src": [
+    2
+   ]
+  },
+  "noaitraining": {
+   "v": "unknown"
+  },
+  "aifeatures": {
+   "v": "unknown"
+  },
+  "noaccount": {
+   "v": "yes"
+  },
+  "pigment": {
+   "v": "yes",
+   "note": "Kubelka-Munk",
+   "src": [
+    2
+   ]
+  },
+  "wetblend": {
+   "v": "yes",
+   "src": [
+    2
+   ]
+  },
+  "watercolor": {
+   "v": "yes",
+   "src": [
+    2
+   ]
+  },
+  "impasto": {
+   "v": "unknown"
+  },
+  "drying": {
+   "v": "yes",
+   "note": "Edge darkening, granulation",
+   "src": [
+    2
+   ]
+  },
+  "ground": {
+   "v": "yes",
+   "note": "Grain textures",
+   "src": [
+    2
+   ]
+  },
+  "palette": {
+   "v": "unknown"
+  },
+  "knife": {
+   "v": "unknown"
+  },
+  "pressure": {
+   "v": "yes",
+   "note": "Pressure curves",
+   "src": [
+    2
+   ]
+  },
+  "tilt": {
+   "v": "unknown"
+  },
+  "bristles": {
+   "v": "yes",
+   "note": "Bristle brushes",
+   "src": [
+    2
+   ]
+  },
+  "brusheditor": {
+   "v": "yes",
+   "note": ".wetbrush presets",
+   "src": [
+    2
+   ]
+  },
+  "brushimport": {
+   "v": "unknown"
+  },
+  "smudge": {
+   "v": "yes",
+   "note": "Smudge and blend tools",
+   "src": [
+    2
+   ]
+  },
+  "smoothing": {
+   "v": "unknown"
+  },
+  "layers": {
+   "v": "yes",
+   "note": "Groups, clipping, masks",
+   "src": [
+    2
+   ]
+  },
+  "infinite": {
+   "v": "unknown"
+  },
+  "vector": {
+   "v": "unknown"
+  },
+  "guides": {
+   "v": "unknown"
+  },
+  "selection": {
+   "v": "unknown"
+  },
+  "animation": {
+   "v": "unknown"
+  },
+  "blendmodes": {
+   "v": "yes",
+   "src": [
+    2
+   ]
+  },
+  "layermasks": {
+   "v": "yes",
+   "note": "Masks, clipping, and masking fluid",
+   "src": [
+    2
+   ]
+  },
+  "symmetry": {
+   "v": "unknown"
+  },
+  "text": {
+   "v": "unknown"
+  },
+  "photos": {
+   "v": "yes"
+  },
+  "filters": {
+   "v": "yes",
+   "note": "Includes hue and saturation",
+   "src": [
+    2
+   ]
+  },
+  "undo": {
+   "v": "yes",
+   "src": [
+    2
+   ]
+  },
+  "timelapse": {
+   "v": "unknown"
+  },
+  "replay": {
+   "v": "unknown"
+  },
+  "deterministic": {
+   "v": "yes",
+   "note": "Headless runs advance only by step; same pixels",
+   "src": [
+    2
+   ]
+  },
+  "editablestrokes": {
+   "v": "unknown"
+  },
+  "psd": {
+   "v": "yes",
+   "note": "Layered PSD export",
+   "src": [
+    2
+   ]
+  },
+  "agentapi": {
+   "v": "yes",
+   "note": "MCP, --agent, --listen JSON",
+   "src": [
+    2
+   ]
+  },
+  "plugins": {
+   "v": "unknown"
+  },
+  "cloudsync": {
+   "v": "unknown"
+  },
+  "multiplayer": {
+   "v": "unknown"
+  },
+  "gallery": {
+   "v": "unknown"
+  },
+  "chat": {
+   "v": "unknown"
+  },
+  "contests": {
+   "v": "unknown"
+  },
+  "game": {
+   "v": "unknown"
+  },
+  "boardpost": {
+   "v": "no"
+  },
+  "tones": {
+   "v": "unknown"
+  },
+  "masks": {
+   "v": "unknown"
+  }
+ },
+ "year": 2026,
+ "yearNote": "first commit October 31, 2026",
+ "era": "browser",
+ "oekaki": false,
+ "parents": [],
+ "story": "A GitHub user, bgyss, made the first commit to wetpaint on October 31, 2026.[^1] It is a Rust natural-media painting engine and app, for desktop and browser, that agents can drive over MCP.[^2]",
+ "cites": {
+  "year": [
+   1
+  ],
+  "maker": [
+   2,
+   1
+  ],
+  "platforms": [
+   2
+  ],
+  "price": [
+   2
+  ],
+  "tech": [
+   2
+  ],
+  "traction": [
+   2
+  ],
+  "strengths": [
+   2
+  ],
+  "summary": [
+   2
+  ]
+ },
+ "signals": {
+  "stars": 1,
+  "day": "2026-12-23"
+ },
+ "lastRelease": {
+  "date": "2026-11-02",
+  "what": "last change to its code",
+  "src": [
+   3
+  ]
+ },
+ "orgs": [
+  "bgyss"
+ ],
+ "byKind": "people",
+ "tags": {
+  "platforms": [
+   "Web",
+   "Mac"
+  ],
+  "cost": "free",
+  "open": "yes",
+  "license": "MIT OR Apache-2.0",
+  "draw": true,
+  "ai": "yes",
+  "aiSrc": [
+   4
+  ]
+ },
+ "try": [
+  {
+   "url": "https://github.com/bgyss/wetpaint",
+   "label": "Source code",
+   "kind": "source",
+   "price": "free",
+   "checked": "2026-12-23"
+  }
+ ]
+}

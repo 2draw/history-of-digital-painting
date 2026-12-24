@@ -1,0 +1,378 @@
+{
+ "id": "cara",
+ "name": "Cara",
+ "kind": "art site",
+ "era": "share",
+ "maker": "Jingna Zhang and volunteers",
+ "orgs": [
+  "Cara"
+ ],
+ "byKind": "people",
+ "url": "https://cara.app/",
+ "status": "released",
+ "year": 2023,
+ "yearNote": "founded in late 2022, per TechCrunch, and opened for public testing on January 2, 2023, per Wikipedia",
+ "ended": null,
+ "summary": "A portfolio and social app for artists that filters out AI-generated images.",
+ "story": "Photographer Jingna Zhang and a small team of volunteers built Cara after ArtStation declined to ban AI images in late 2022.[^2] It combines a portfolio with a social feed, filters out AI images,[^3] and tags work NoAI.[^2] In June 2024, artists upset that Meta was training AI on public Instagram posts took it from 40,000 to 650,000 users in a week, and it was billed $96,280 for that week's hosting.[^1] In August 2026, outsiders copied millions of its images and links, and Cara began raising a legal fund.[^4]",
+ "reach": [
+  {
+   "n": 650000,
+   "unit": "users",
+   "year": 2024,
+   "text": "650,000 users in June 2024, up from 40,000 a week earlier",
+   "src": [
+    1
+   ]
+  },
+  {
+   "n": 1500000,
+   "unit": "users",
+   "year": 2026,
+   "text": "1.5 million users in August 2026, by Cara's count",
+   "src": [
+    4
+   ]
+  },
+  {
+   "n": 12000000,
+   "unit": "works",
+   "year": 2026,
+   "text": "12 million images copied in a single scrape in August 2026, by Cara's account",
+   "src": [
+    4
+   ]
+  }
+ ],
+ "versions": [
+  {
+   "year": 2023,
+   "name": "Cara Glaze",
+   "what": "From December, artists could apply Glaze, a University of Chicago tool meant to disrupt AI style copying, while uploading.",
+   "src": [
+    6,
+    5
+   ]
+  },
+  {
+   "year": 2024,
+   "name": "Meta exodus",
+   "what": "Sign-ups jumped as artists objected to Meta's use of public posts for AI training, and the site crashed under the load.",
+   "src": [
+    1,
+    5
+   ]
+  },
+  {
+   "year": 2026,
+   "name": "Scraping attacks",
+   "what": "By Cara's count, three separate scrapes took 12 million images, 9 million image links, and 123,000 images. The person behind the first one apologized and deleted the copy.",
+   "src": [
+    4
+   ]
+  }
+ ],
+ "parents": [
+  {
+   "id": "artstation",
+   "name": "ArtStation",
+   "rel": "a reaction to",
+   "text": "Jingna Zhang planned Cara after ArtStation chose not to ban AI-generated images"
+  }
+ ],
+ "features": {
+  "browser": {
+   "v": "unknown"
+  },
+  "ipad": {
+   "v": "unknown"
+  },
+  "iphone": {
+   "v": "unknown"
+  },
+  "android": {
+   "v": "unknown"
+  },
+  "desktop": {
+   "v": "unknown"
+  },
+  "offline": {
+   "v": "unknown"
+  },
+  "gpu": {
+   "v": "unknown"
+  },
+  "free": {
+   "v": "unknown"
+  },
+  "once": {
+   "v": "unknown"
+  },
+  "subscription": {
+   "v": "unknown"
+  },
+  "opensource": {
+   "v": "unknown"
+  },
+  "noaitraining": {
+   "v": "unknown"
+  },
+  "aifeatures": {
+   "v": "unknown"
+  },
+  "noaccount": {
+   "v": "unknown"
+  },
+  "pigment": {
+   "v": "unknown"
+  },
+  "wetblend": {
+   "v": "unknown"
+  },
+  "watercolor": {
+   "v": "unknown"
+  },
+  "impasto": {
+   "v": "unknown"
+  },
+  "drying": {
+   "v": "unknown"
+  },
+  "ground": {
+   "v": "unknown"
+  },
+  "palette": {
+   "v": "unknown"
+  },
+  "knife": {
+   "v": "unknown"
+  },
+  "pressure": {
+   "v": "unknown"
+  },
+  "tilt": {
+   "v": "unknown"
+  },
+  "bristles": {
+   "v": "unknown"
+  },
+  "brusheditor": {
+   "v": "unknown"
+  },
+  "brushimport": {
+   "v": "unknown"
+  },
+  "smudge": {
+   "v": "unknown"
+  },
+  "smoothing": {
+   "v": "unknown"
+  },
+  "layers": {
+   "v": "unknown"
+  },
+  "infinite": {
+   "v": "unknown"
+  },
+  "vector": {
+   "v": "unknown"
+  },
+  "guides": {
+   "v": "unknown"
+  },
+  "selection": {
+   "v": "unknown"
+  },
+  "animation": {
+   "v": "unknown"
+  },
+  "blendmodes": {
+   "v": "unknown"
+  },
+  "layermasks": {
+   "v": "unknown"
+  },
+  "symmetry": {
+   "v": "unknown"
+  },
+  "text": {
+   "v": "unknown"
+  },
+  "photos": {
+   "v": "unknown"
+  },
+  "filters": {
+   "v": "unknown"
+  },
+  "undo": {
+   "v": "unknown"
+  },
+  "timelapse": {
+   "v": "unknown"
+  },
+  "replay": {
+   "v": "unknown"
+  },
+  "deterministic": {
+   "v": "unknown"
+  },
+  "editablestrokes": {
+   "v": "unknown"
+  },
+  "psd": {
+   "v": "unknown"
+  },
+  "agentapi": {
+   "v": "unknown"
+  },
+  "plugins": {
+   "v": "unknown"
+  },
+  "cloudsync": {
+   "v": "unknown"
+  },
+  "multiplayer": {
+   "v": "unknown"
+  },
+  "gallery": {
+   "v": "unknown"
+  },
+  "chat": {
+   "v": "unknown"
+  },
+  "contests": {
+   "v": "unknown"
+  },
+  "game": {
+   "v": "unknown"
+  },
+  "boardpost": {
+   "v": "unknown"
+  },
+  "tones": {
+   "v": "unknown"
+  },
+  "masks": {
+   "v": "unknown"
+  }
+ },
+ "sources": [
+  {
+   "read": "2026-12-23",
+   "title": "A social app for creatives, Cara grew from 40k to 650k users in a week because artists are fed up with Meta's AI policies",
+   "by": "Amanda Silberling",
+   "site": "TechCrunch",
+   "date": "2024-06-06",
+   "url": "https://techcrunch.com/2024/06/06/a-social-app-for-creatives-cara-grew-from-40k-to-650k-users-in-a-week-because-artists-are-fed-up-with-metas-ai-policies/"
+  },
+  {
+   "read": "2026-12-23",
+   "title": "The rise of Cara: the anti-AI social media platform for artists",
+   "by": "Tanya Combrinck",
+   "site": "Creative Bloq",
+   "date": "2024-10-07",
+   "url": "https://www.creativebloq.com/art/digital-art/the-rise-of-cara-the-anti-ai-social-media-platform-for-artists"
+  },
+  {
+   "read": "2026-12-23",
+   "title": "About Cara",
+   "by": "Cara",
+   "site": "Cara",
+   "url": "https://blog.cara.app/about"
+  },
+  {
+   "read": "2026-12-23",
+   "title": "Scraping & Legal Fund Frequently Asked Questions",
+   "by": "Jingna Zhang",
+   "site": "Cara",
+   "date": "2026-08-27",
+   "url": "https://blog.cara.app/blog/scraping-legal-fund-faq"
+  },
+  {
+   "read": "2026-12-23",
+   "title": "Anti-AI Art Portfolio Platform Cara Reaches 300,000 Users",
+   "by": "Theodore McKenzie",
+   "site": "80 Level",
+   "date": "2024-06-03",
+   "url": "https://80.lv/articles/anti-ai-art-portfolio-platform-cara-reaches-300-000-users/"
+  },
+  {
+   "read": "2026-12-23",
+   "title": "Cara (app)",
+   "by": "Wikipedia contributors",
+   "site": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Cara_(app)"
+  }
+ ],
+ "cites": {
+  "year": [
+   1,
+   5,
+   6
+  ],
+  "maker": [
+   1,
+   2
+  ],
+  "summary": [
+   3
+  ],
+  "parents": [
+   [
+    2
+   ]
+  ]
+ },
+ "lastChecked": "2026-12-23",
+ "icon": {
+  "file": "icons/cara.webp",
+  "url": "https://apps.apple.com/us/app/cara-art-social/id6450934458",
+  "title": "App icon",
+  "by": "Cara Project, Inc.",
+  "site": "App Store",
+  "read": "2026-12-23",
+  "note": "From the App Store"
+ },
+ "signals": {
+  "ios": 773,
+  "wiki": 57331,
+  "day": "2026-12-23"
+ },
+ "shot": {
+  "file": "screens/cara.webp",
+  "w": 1280,
+  "h": 955,
+  "alt": "Cara app on a tablet: a Discover page with a grid of illustrations, including birds on a stamp and a plate of sushi.",
+  "by": "Cara Project, Inc.",
+  "url": "https://apps.apple.com/us/app/cara-art-social/id6450934458",
+  "site": "apps.apple.com",
+  "how": "developer",
+  "version": "its iPad app, about New Year 2025",
+  "read": "2026-12-23"
+ },
+ "try": [
+  {
+   "url": "https://cara.app/",
+   "label": "Visit the site",
+   "kind": "browser",
+   "price": "unknown",
+   "checked": "2026-12-23"
+  },
+  {
+   "url": "https://apps.apple.com/us/app/cara-art-social/id6450934458",
+   "label": "App Store",
+   "kind": "store",
+   "platform": "iPhone and iPad",
+   "price": "free",
+   "checked": "2026-12-23"
+  },
+  {
+   "url": "https://play.google.com/store/apps/details?id=com.caraproject.app",
+   "label": "Google Play",
+   "kind": "store",
+   "platform": "Android",
+   "price": "free",
+   "checked": "2026-12-23"
+  }
+ ]
+}

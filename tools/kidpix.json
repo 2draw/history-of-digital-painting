@@ -1,0 +1,602 @@
+{
+ "id": "kidpix",
+ "name": "Kid Pix",
+ "maker": "Craig Hickman; Broderbund, now Software MacKiev",
+ "kind": "app",
+ "status": "released",
+ "url": "https://www.mackiev.com/kidpix/index.html",
+ "platforms": "macOS, Windows, and iPad; first the classic Macintosh and MS-DOS",
+ "price": "$9.99 on the iPad; Broderbund’s 1.0 cost $59.95 in 1991",
+ "tech": "Bitmap painting with sounds",
+ "summary": "A paint program for children, full of noise, stamps, and jokes.",
+ "strengths": "Wacky brushes, talking letters, rubber stamps, and the Undo Guy.",
+ "traction": "At one time the best-selling Macintosh application. No total was published: Craig Hickman’s own first color edition sold about 100 copies, and Broderbund gave no number",
+ "sources": [
+  {
+   "url": "http://red-green-blue.com/kid-pix-the-early-years",
+   "title": "Kid Pix - The Early Years",
+   "by": "Craig Hickman",
+   "site": "Dry reading",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://hci.stanford.edu/publications/bds/3p-kidpix.html",
+   "title": "Profile 3. Kidpix",
+   "by": "Terry Winograd",
+   "site": "Bringing Design to Software",
+   "date": "1996",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://www.prnewswire.com/news-releases/software-mackiev-acquires-kid-pix-brand-from-houghton-mifflin-harcourt-131872478.html",
+   "title": "Software MacKiev Acquires Kid Pix Brand From Houghton Mifflin Harcourt",
+   "by": "Software MacKiev",
+   "site": "PR Newswire",
+   "date": "2011-10-14",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://apps.apple.com/us/app/kid-pix-5-the-steam-edition/id1249381439",
+   "title": "KID PIX 5 - The STEAM Edition",
+   "by": "Software MacKiev",
+   "site": "App Store",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Kid_Pix",
+   "title": "Kid Pix",
+   "by": "Wikipedia contributors",
+   "site": "Wikipedia",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://www.encyclopedia.com/books/politics-and-business-magazines/broderbund-software-inc",
+   "title": "Broderbund Software, Inc.",
+   "site": "Encyclopedia.com",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://itunes.apple.com/lookup?id=1249381439&country=us",
+   "title": "KID PIX 5 - The STEAM Edition (App Store record)",
+   "by": "Software MacKiev",
+   "site": "App Store",
+   "date": "2019-06-25",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://github.com/vikrum/kidpix",
+   "title": "jskidpix",
+   "by": "Vikrum",
+   "site": "GitHub",
+   "date": "2021-08-04",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://github.com/chrissotraidis/kidpad",
+   "title": "KidPad",
+   "by": "Chris Sotraidis",
+   "site": "GitHub",
+   "date": "2026-08-23",
+   "read": "2026-12-23"
+  }
+ ],
+ "lastChecked": "2026-12-23",
+ "features": {
+  "browser": {
+   "v": "unknown"
+  },
+  "ipad": {
+   "v": "yes",
+   "note": "Kid Pix 5",
+   "src": [
+    4
+   ]
+  },
+  "iphone": {
+   "v": "no",
+   "note": "The mobile app is iPad only",
+   "src": [
+    4
+   ]
+  },
+  "android": {
+   "v": "no",
+   "note": "No Android version listed"
+  },
+  "desktop": {
+   "v": "yes",
+   "note": "macOS and Windows",
+   "src": [
+    5
+   ]
+  },
+  "offline": {
+   "v": "yes",
+   "note": "The first versions needed no network"
+  },
+  "gpu": {
+   "v": "unknown"
+  },
+  "free": {
+   "v": "partial",
+   "note": "Only the first version, in 1989",
+   "src": [
+    1
+   ]
+  },
+  "once": {
+   "v": "yes",
+   "note": "$9.99 on the iPad",
+   "src": [
+    4
+   ]
+  },
+  "subscription": {
+   "v": "unknown"
+  },
+  "opensource": {
+   "v": "unknown"
+  },
+  "noaitraining": {
+   "v": "unknown"
+  },
+  "aifeatures": {
+   "v": "unknown"
+  },
+  "noaccount": {
+   "v": "unknown"
+  },
+  "pigment": {
+   "v": "unknown"
+  },
+  "wetblend": {
+   "v": "unknown"
+  },
+  "watercolor": {
+   "v": "unknown"
+  },
+  "impasto": {
+   "v": "unknown"
+  },
+  "drying": {
+   "v": "unknown"
+  },
+  "ground": {
+   "v": "unknown"
+  },
+  "palette": {
+   "v": "unknown"
+  },
+  "knife": {
+   "v": "unknown"
+  },
+  "pressure": {
+   "v": "unknown"
+  },
+  "tilt": {
+   "v": "unknown"
+  },
+  "bristles": {
+   "v": "unknown"
+  },
+  "brusheditor": {
+   "v": "unknown"
+  },
+  "brushimport": {
+   "v": "unknown"
+  },
+  "smudge": {
+   "v": "unknown"
+  },
+  "smoothing": {
+   "v": "unknown"
+  },
+  "layers": {
+   "v": "partial",
+   "note": "Kid Pix 5 moves objects between layers",
+   "src": [
+    4
+   ]
+  },
+  "infinite": {
+   "v": "unknown"
+  },
+  "vector": {
+   "v": "unknown"
+  },
+  "guides": {
+   "v": "partial",
+   "note": "Objects shrink with distance along a path",
+   "src": [
+    4
+   ]
+  },
+  "selection": {
+   "v": "partial",
+   "note": "The Moving Truck moves parts of a picture",
+   "src": [
+    5
+   ]
+  },
+  "animation": {
+   "v": "yes",
+   "note": "Slide shows, flipbooks, and moving stickers",
+   "src": [
+    4,
+    5
+   ]
+  },
+  "blendmodes": {
+   "v": "unknown"
+  },
+  "layermasks": {
+   "v": "unknown"
+  },
+  "symmetry": {
+   "v": "unknown"
+  },
+  "text": {
+   "v": "yes",
+   "src": [
+    5
+   ]
+  },
+  "photos": {
+   "v": "partial",
+   "note": "iPad version makes stickers with the camera",
+   "src": [
+    4
+   ]
+  },
+  "filters": {
+   "v": "yes",
+   "src": [
+    5
+   ]
+  },
+  "undo": {
+   "v": "yes",
+   "note": "Unlimited in Kid Pix 5; one step in the versions before 3D",
+   "src": [
+    4,
+    5
+   ]
+  },
+  "timelapse": {
+   "v": "unknown"
+  },
+  "replay": {
+   "v": "unknown"
+  },
+  "deterministic": {
+   "v": "unknown"
+  },
+  "editablestrokes": {
+   "v": "unknown"
+  },
+  "psd": {
+   "v": "unknown"
+  },
+  "agentapi": {
+   "v": "unknown"
+  },
+  "plugins": {
+   "v": "unknown"
+  },
+  "cloudsync": {
+   "v": "partial",
+   "note": "Shares to Dropbox and Google Drive",
+   "src": [
+    4
+   ]
+  },
+  "multiplayer": {
+   "v": "unknown"
+  },
+  "gallery": {
+   "v": "unknown"
+  },
+  "chat": {
+   "v": "unknown"
+  },
+  "contests": {
+   "v": "partial",
+   "note": "Suggests random drawing ideas",
+   "src": [
+    5
+   ]
+  },
+  "game": {
+   "v": "unknown"
+  },
+  "boardpost": {
+   "v": "unknown"
+  },
+  "tones": {
+   "v": "partial",
+   "note": "Pattern fills",
+   "src": [
+    5
+   ]
+  },
+  "masks": {
+   "v": "unknown"
+  }
+ },
+ "year": 1989,
+ "yearNote": "free black and white version, November 1989; Broderbund’s Kid Pix 1.0 followed in March 1991",
+ "ended": null,
+ "era": "studio",
+ "oekaki": false,
+ "origin": "United States",
+ "parents": [
+  {
+   "id": "macpaint",
+   "rel": "inspired by"
+  }
+ ],
+ "story": "In 1988 Craig Hickman’s 3-year-old son, Ben, tried MacPaint and struggled, so Hickman wrote a simpler paint program.[^1] A free black and white version came out in November 1989, and a $25 color version sold about 100 copies.[^1] Broderbund published Kid Pix 1.0 in March 1991, and it was at one time the best-selling Macintosh application.[^1,2] Software MacKiev bought the name in 2011 and sells Kid Pix 5 for computers and the iPad.[^3,4,5] Fans have since rebuilt the early version. JS Kid Pix, by a programmer who goes by Vikrum, has run in the browser since 2021.[^8] KidPad, by Chris Sotraidis, is a 2026 version written in Swift for the iPad, iPhone, and Mac, with help from AI.[^9]",
+ "cites": {
+  "origin": [
+   3,
+   1
+  ],
+  "year": [
+   1,
+   5
+  ],
+  "maker": [
+   1,
+   3
+  ],
+  "platforms": [
+   4,
+   5,
+   1
+  ],
+  "price": [
+   4,
+   5
+  ],
+  "tech": [
+   5
+  ],
+  "summary": [
+   2,
+   1
+  ],
+  "strengths": [
+   1,
+   5
+  ],
+  "traction": [
+   2,
+   1,
+   6
+  ],
+  "parents": [
+   [
+    1,
+    5
+   ]
+  ]
+ },
+ "lastRelease": {
+  "date": "2019-06-25",
+  "what": "Kid Pix 5 version 1.0 on the App Store",
+  "src": [
+   7
+  ]
+ },
+ "versions": [
+  {
+   "year": 1991,
+   "name": "1.0",
+   "what": "published by Broderbund",
+   "src": [
+    5
+   ],
+   "shot": {
+    "file": "screens/kidpix-1_0-1991.webp",
+    "w": 510,
+    "h": 382,
+    "alt": "Kid Pix on a color Macintosh with a wild picture of circles, starbursts, and a rainbow brush stroke, the tool column, and a row of rubber stamps.",
+    "by": "Macintosh Repository, screenshot of Kid Pix 1.1 by Craig Hickman and Broderbund",
+    "url": "https://www.macintoshrepository.org/1574-kid-pix-1-1",
+    "site": "macintoshrepository.org",
+    "how": "archive",
+    "version": "version 1.1, 1991",
+    "read": "2026-12-23"
+   }
+  },
+  {
+   "year": 1994,
+   "name": "Studio",
+   "what": "Kid Pix Studio and Kid Pix 2",
+   "src": [
+    5
+   ],
+   "shot": {
+    "file": "screens/kidpix-studio-1995.webp",
+    "w": 960,
+    "h": 720,
+    "alt": "Kid Pix Studio on Windows with a picture of a rainbow, sun, clouds, a red door, and brick patterns, and a row of fill patterns below.",
+    "by": "My Abandonware, screenshot of Kid Pix Studio by Broderbund",
+    "url": "https://www.myabandonware.com/game/kid-pix-studio-g51",
+    "site": "myabandonware.com",
+    "how": "archive",
+    "version": "the Windows release, 1995",
+    "read": "2026-12-23"
+   }
+  },
+  {
+   "year": 1998,
+   "name": "Deluxe",
+   "what": "Kid Pix Studio Deluxe",
+   "src": [
+    5
+   ]
+  },
+  {
+   "year": 2000,
+   "name": "3",
+   "what": "Kid Pix Deluxe 3",
+   "src": [
+    5
+   ],
+   "shot": {
+    "file": "screens/kidpix-3-2000.webp",
+    "w": 642,
+    "h": 480,
+    "alt": "Kid Pix Deluxe 3 with five yellow cartoon fish on an undersea background, inside a purple and green frame of tool buttons.",
+    "by": "My Abandonware, screenshot of Kid Pix Deluxe 3 by Broderbund",
+    "url": "https://www.myabandonware.com/game/kid-pix-deluxe-3-g54",
+    "site": "myabandonware.com",
+    "how": "archive",
+    "version": "version 3, 2000",
+    "read": "2026-12-23"
+   }
+  },
+  {
+   "year": 2004,
+   "name": "4, 3X",
+   "what": "new Deluxe 4, separate Mac edition 3X",
+   "src": [
+    5
+   ]
+  },
+  {
+   "year": 2010,
+   "name": "3D",
+   "what": "3D animation and video narration",
+   "src": [
+    5
+   ],
+   "shot": {
+    "file": "screens/kidpix-3d-2010.webp",
+    "w": 1280,
+    "h": 800,
+    "alt": "Kid Pix 3D with a blue-haired fairy following a drawn path through a garden, the words Once upon a time, and a row of 3D characters.",
+    "by": "Software MacKiev, Mac App Store listing, via iPhoneAddict",
+    "url": "https://www.iphoneaddict.fr/apps/mac/education/kid-pix-deluxe-3d.html",
+    "site": "iphoneaddict.fr",
+    "how": "press",
+    "version": "version 2.1.2 of Kid Pix Deluxe 3D, 2010",
+    "read": "2026-12-23"
+   }
+  },
+  {
+   "year": 2018,
+   "name": "5",
+   "what": "S.T.E.A.M. Edition from Software MacKiev",
+   "src": [
+    5
+   ],
+   "shot": {
+    "file": "screens/kidpix-5-2018.webp",
+    "w": 1280,
+    "h": 959,
+    "alt": "Kid Pix 5 on an iPad with a cartoon sea captain and a teacher at a whiteboard under a Back to School banner, and science stickers along the bottom.",
+    "by": "Software MacKiev, App Store listing",
+    "url": "https://apps.apple.com/us/app/kid-pix-5-the-steam-edition/id1249381439",
+    "site": "apps.apple.com",
+    "how": "store",
+    "version": "the iPad edition, 2019",
+    "read": "2026-12-23"
+   }
+  }
+ ],
+ "icon": {
+  "file": "icons/kidpix.webp",
+  "url": "https://apps.apple.com/us/app/kid-pix-5-the-steam-edition/id1249381439",
+  "title": "App icon",
+  "by": "Software MacKiev",
+  "site": "App Store",
+  "read": "2026-12-23",
+  "note": "From the App Store"
+ },
+ "orgs": [
+  "Craig Hickman",
+  "Broderbund",
+  "The Learning Company",
+  "Riverdeep",
+  "Houghton Mifflin Harcourt",
+  "Software MacKiev"
+ ],
+ "byKind": "company",
+ "shot": {
+  "file": "screens/kidpix.webp",
+  "w": 518,
+  "h": 328,
+  "alt": "The original black-and-white Kid Pix, with a smiling face drawing, a tool column, and a row of brush options.",
+  "by": "Craig Hickman, Kid Pix's creator",
+  "url": "http://red-green-blue.com/kid-pix-the-early-years/",
+  "site": "red-green-blue.com",
+  "how": "developer",
+  "version": "the original black-and-white version, about 1989",
+  "read": "2026-12-23"
+ },
+ "tags": {
+  "platforms": [
+   "Mac",
+   "Windows",
+   "iPad",
+   "Other"
+  ],
+  "cost": "paid",
+  "open": "no",
+  "draw": true,
+  "ai": "no",
+  "systems": [
+   "MS-DOS"
+  ]
+ },
+ "signals": {
+  "ios": 31,
+  "hn": 24,
+  "wiki": 76941,
+  "day": "2026-12-23"
+ },
+ "try": [
+  {
+   "url": "https://archive.org/details/kid-pix-10",
+   "label": "1989 original, Internet Archive",
+   "kind": "emulation",
+   "platform": "Browser (classic Mac)",
+   "price": "free",
+   "checked": "2026-12-23"
+  },
+  {
+   "url": "https://archive.org/details/kid-pix-11",
+   "label": "Kid Pix 1.1, Internet Archive",
+   "kind": "emulation",
+   "platform": "Browser (classic Mac)",
+   "price": "free",
+   "checked": "2026-12-23"
+  },
+  {
+   "url": "https://kidpix.app/",
+   "label": "JS Kid Pix, a fan remake",
+   "kind": "remake",
+   "platform": "Browser",
+   "price": "free",
+   "checked": "2026-12-23"
+  },
+  {
+   "url": "https://github.com/chrissotraidis/kidpad",
+   "label": "KidPad for iPad, install it yourself",
+   "kind": "download",
+   "platform": "iPad, iPhone, Mac",
+   "price": "free",
+   "checked": "2026-12-23"
+  },
+  {
+   "url": "https://apps.apple.com/us/app/kid-pix-5-the-steam-edition/id1249381439",
+   "label": "App Store: Kid Pix 5",
+   "kind": "store",
+   "platform": "iPad",
+   "price": "paid",
+   "checked": "2026-12-23"
+  }
+ ]
+}

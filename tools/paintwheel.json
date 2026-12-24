@@ -1,0 +1,383 @@
+{
+ "id": "paintwheel",
+ "name": "Paintwheel",
+ "maker": "miapritchina (GitHub user)",
+ "kind": "open-source project",
+ "status": "prototype",
+ "url": "https://github.com/miapritchina/paintwheel",
+ "platforms": "Browser, incl. iPhone/iPad Safari",
+ "price": "Free (no license file found)",
+ "tech": "WebGL2 fragment-shader passes, RGBA32F/16F ping-pong textures",
+ "summary": "Real-time wet watercolor simulator following Curtis et al. 1997, with Kubelka-Munk optics and 12 real pigments.",
+ "strengths": "Physically-based watercolor with measured pigment K/S, granulation and backruns.",
+ "traction": "1 star",
+ "sources": [
+  {
+   "url": "https://github.com/miapritchina/paintwheel",
+   "title": "paintwheel: Wet Watercolor Simulation",
+   "by": "miapritchina",
+   "site": "GitHub",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://api.github.com/repos/miapritchina/paintwheel",
+   "title": "miapritchina/paintwheel (repository API)",
+   "by": "miapritchina",
+   "site": "GitHub",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://github.com/miapritchina/paintwheel/commits",
+   "title": "miapritchina/paintwheel commits",
+   "by": "miapritchina",
+   "site": "GitHub",
+   "read": "2026-12-23"
+  }
+ ],
+ "lastChecked": "2026-12-23",
+ "features": {
+  "browser": {
+   "v": "yes",
+   "src": [
+    1
+   ]
+  },
+  "ipad": {
+   "v": "yes",
+   "note": "Apple Pencil pressure/tilt in Safari",
+   "src": [
+    1
+   ]
+  },
+  "iphone": {
+   "v": "yes",
+   "note": "In Safari",
+   "src": [
+    1
+   ]
+  },
+  "android": {
+   "v": "unknown"
+  },
+  "desktop": {
+   "v": "no"
+  },
+  "offline": {
+   "v": "unknown"
+  },
+  "gpu": {
+   "v": "yes",
+   "note": "WebGL2",
+   "src": [
+    1
+   ]
+  },
+  "free": {
+   "v": "yes"
+  },
+  "once": {
+   "v": "unknown"
+  },
+  "subscription": {
+   "v": "unknown"
+  },
+  "opensource": {
+   "v": "unknown"
+  },
+  "noaitraining": {
+   "v": "unknown"
+  },
+  "aifeatures": {
+   "v": "unknown"
+  },
+  "noaccount": {
+   "v": "yes"
+  },
+  "pigment": {
+   "v": "yes",
+   "note": "Kubelka-Munk, 12 pigments",
+   "src": [
+    1
+   ]
+  },
+  "wetblend": {
+   "v": "yes",
+   "src": [
+    1
+   ]
+  },
+  "watercolor": {
+   "v": "yes",
+   "src": [
+    1
+   ]
+  },
+  "impasto": {
+   "v": "no"
+  },
+  "drying": {
+   "v": "yes",
+   "note": "evaporation, backruns",
+   "src": [
+    1
+   ]
+  },
+  "ground": {
+   "v": "yes",
+   "note": "procedural paper height field",
+   "src": [
+    1
+   ]
+  },
+  "palette": {
+   "v": "unknown"
+  },
+  "knife": {
+   "v": "unknown"
+  },
+  "pressure": {
+   "v": "yes",
+   "src": [
+    1
+   ]
+  },
+  "tilt": {
+   "v": "yes",
+   "src": [
+    1
+   ]
+  },
+  "bristles": {
+   "v": "partial",
+   "note": "hairs run out to dry-brush",
+   "src": [
+    1
+   ]
+  },
+  "brusheditor": {
+   "v": "unknown"
+  },
+  "brushimport": {
+   "v": "unknown"
+  },
+  "smudge": {
+   "v": "unknown"
+  },
+  "smoothing": {
+   "v": "unknown"
+  },
+  "layers": {
+   "v": "unknown"
+  },
+  "infinite": {
+   "v": "unknown"
+  },
+  "vector": {
+   "v": "unknown"
+  },
+  "guides": {
+   "v": "unknown"
+  },
+  "selection": {
+   "v": "unknown"
+  },
+  "animation": {
+   "v": "unknown"
+  },
+  "blendmodes": {
+   "v": "no"
+  },
+  "layermasks": {
+   "v": "no"
+  },
+  "symmetry": {
+   "v": "no"
+  },
+  "text": {
+   "v": "no"
+  },
+  "photos": {
+   "v": "no"
+  },
+  "filters": {
+   "v": "no"
+  },
+  "undo": {
+   "v": "partial",
+   "note": "two-finger tap undo",
+   "src": [
+    1
+   ]
+  },
+  "timelapse": {
+   "v": "unknown"
+  },
+  "replay": {
+   "v": "unknown"
+  },
+  "deterministic": {
+   "v": "unknown"
+  },
+  "editablestrokes": {
+   "v": "unknown"
+  },
+  "psd": {
+   "v": "unknown"
+  },
+  "agentapi": {
+   "v": "unknown"
+  },
+  "plugins": {
+   "v": "unknown"
+  },
+  "cloudsync": {
+   "v": "unknown"
+  },
+  "multiplayer": {
+   "v": "unknown"
+  },
+  "gallery": {
+   "v": "unknown"
+  },
+  "chat": {
+   "v": "unknown"
+  },
+  "contests": {
+   "v": "unknown"
+  },
+  "game": {
+   "v": "unknown"
+  },
+  "boardpost": {
+   "v": "unknown"
+  },
+  "tones": {
+   "v": "unknown"
+  },
+  "masks": {
+   "v": "unknown"
+  }
+ },
+ "year": 2026,
+ "yearNote": "first commit July 30, 2026",
+ "era": "browser",
+ "oekaki": false,
+ "parents": [
+  {
+   "id": "fresco",
+   "rel": "inspired by"
+  },
+  {
+   "rel": "inspired by",
+   "id": "artset"
+  },
+  {
+   "id": "procreate",
+   "rel": "inspired by",
+   "text": "takes its pencil and finger controls from Procreate, Fresco, and Art Set"
+  }
+ ],
+ "story": "A GitHub user, miapritchina, started Paintwheel in July 2026.[^2] It is a browser wet watercolor simulator based on a 1997 SIGGRAPH model, with brush and workflow ideas taken from Adobe Fresco and Art Set 4.[^1]",
+ "cites": {
+  "year": [
+   2
+  ],
+  "maker": [
+   1
+  ],
+  "platforms": [
+   1
+  ],
+  "price": [
+   1,
+   2
+  ],
+  "tech": [
+   1
+  ],
+  "traction": [
+   1
+  ],
+  "strengths": [
+   1
+  ],
+  "summary": [
+   1
+  ],
+  "parents": [
+   [
+    1
+   ],
+   [
+    1
+   ],
+   [
+    1
+   ]
+  ]
+ },
+ "icon": {
+  "file": "icons/paintwheel.webp",
+  "url": "https://raw.githubusercontent.com/miapritchina/paintwheel/HEAD/icons/icon-512.png",
+  "title": "Icon",
+  "by": "miapritchina",
+  "site": "GitHub",
+  "read": "2026-12-23",
+  "note": "From GitHub"
+ },
+ "signals": {
+  "stars": 1,
+  "day": "2026-12-23"
+ },
+ "lastRelease": {
+  "date": "2026-10-22",
+  "what": "last change to its code",
+  "src": [
+   3
+  ]
+ },
+ "orgs": [
+  "miapritchina"
+ ],
+ "byKind": "people",
+ "shot": {
+  "file": "screens/paintwheel.webp",
+  "w": 1280,
+  "h": 800,
+  "alt": "Paintwheel in a browser: a watercolor house, tree, and sun on textured paper, with pigment pans and water controls below.",
+  "url": "https://miapritchina.github.io/paintwheel/",
+  "site": "miapritchina.github.io",
+  "how": "captured",
+  "version": "December 23, 2026",
+  "read": "2026-12-23"
+ },
+ "tags": {
+  "platforms": [
+   "Web"
+  ],
+  "cost": "free",
+  "open": "no",
+  "license": "No license file",
+  "draw": true,
+  "ai": "yes",
+  "aiSrc": [
+   3
+  ]
+ },
+ "try": [
+  {
+   "url": "https://miapritchina.github.io/paintwheel/",
+   "label": "Paint in the browser",
+   "kind": "browser",
+   "price": "free",
+   "checked": "2026-12-23"
+  },
+  {
+   "url": "https://github.com/miapritchina/paintwheel",
+   "label": "Source code",
+   "kind": "source",
+   "price": "free",
+   "checked": "2026-12-23"
+  }
+ ]
+}

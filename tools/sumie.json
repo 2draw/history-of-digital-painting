@@ -1,0 +1,273 @@
+{
+ "id": "sumie",
+ "name": "Sumie",
+ "maker": "Gabriel Suchowolski (microbians)",
+ "kind": "app",
+ "status": "beta",
+ "url": "https://microbians.com",
+ "platforms": "Not stated; probably browser (WebGPU)",
+ "price": "unknown",
+ "tech": "WebGPU, the maker’s own SKTCH engine (SDF renderer)",
+ "summary": "A drawing app in beta, with GPU brushes made of threads and trails, a mix of raster and vector, and infinite zoom shown in its teasers.",
+ "strengths": "Organic GPU brushes with trail controls.",
+ "traction": "unknown",
+ "sources": [
+  {
+   "url": "https://microbians.com",
+   "title": "microbians",
+   "by": "Gabriel Suchowolski",
+   "site": "microbians.com",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://github.com/microbians/bezier",
+   "title": "microbians/bezier",
+   "by": "microbians",
+   "site": "GitHub",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://github.com/microbians/sktch",
+   "title": "microbians/sktch",
+   "by": "microbians",
+   "site": "GitHub",
+   "read": "2026-12-23"
+  },
+  {
+   "read": "2026-12-19",
+   "title": "Posts about SUMIE, November 24 to December 16, 2026",
+   "by": "@microbians (Gabriel Suchowolski)",
+   "site": "X",
+   "date": "",
+   "url": "https://x.com/microbians"
+  }
+ ],
+ "lastChecked": "2026-12-23",
+ "features": {
+  "browser": {
+   "v": "unknown",
+   "note": "probably"
+  },
+  "ipad": {
+   "v": "unknown"
+  },
+  "iphone": {
+   "v": "unknown"
+  },
+  "android": {
+   "v": "unknown"
+  },
+  "desktop": {
+   "v": "unknown"
+  },
+  "offline": {
+   "v": "unknown"
+  },
+  "gpu": {
+   "v": "yes",
+   "note": "WebGPU brush shaders",
+   "src": [
+    4
+   ]
+  },
+  "free": {
+   "v": "unknown"
+  },
+  "once": {
+   "v": "unknown"
+  },
+  "subscription": {
+   "v": "unknown"
+  },
+  "opensource": {
+   "v": "unknown"
+  },
+  "noaitraining": {
+   "v": "unknown"
+  },
+  "aifeatures": {
+   "v": "unknown"
+  },
+  "noaccount": {
+   "v": "unknown"
+  },
+  "pigment": {
+   "v": "unknown"
+  },
+  "wetblend": {
+   "v": "unknown"
+  },
+  "watercolor": {
+   "v": "unknown"
+  },
+  "impasto": {
+   "v": "unknown"
+  },
+  "drying": {
+   "v": "unknown"
+  },
+  "ground": {
+   "v": "unknown"
+  },
+  "palette": {
+   "v": "unknown"
+  },
+  "knife": {
+   "v": "unknown"
+  },
+  "pressure": {
+   "v": "unknown"
+  },
+  "tilt": {
+   "v": "unknown"
+  },
+  "bristles": {
+   "v": "unknown"
+  },
+  "brusheditor": {
+   "v": "unknown"
+  },
+  "brushimport": {
+   "v": "unknown"
+  },
+  "smudge": {
+   "v": "unknown"
+  },
+  "smoothing": {
+   "v": "unknown"
+  },
+  "layers": {
+   "v": "unknown"
+  },
+  "infinite": {
+   "v": "unknown",
+   "note": "Shown in teasers; not confirmed in the beta",
+   "src": [
+    4
+   ]
+  },
+  "vector": {
+   "v": "partial",
+   "note": "raster-vector hybrid, teased"
+  },
+  "guides": {
+   "v": "unknown",
+   "note": "Shown in teasers; not confirmed in the beta"
+  },
+  "selection": {
+   "v": "unknown"
+  },
+  "animation": {
+   "v": "unknown"
+  },
+  "blendmodes": {
+   "v": "unknown"
+  },
+  "layermasks": {
+   "v": "unknown"
+  },
+  "symmetry": {
+   "v": "unknown"
+  },
+  "text": {
+   "v": "unknown"
+  },
+  "photos": {
+   "v": "unknown"
+  },
+  "filters": {
+   "v": "unknown"
+  },
+  "undo": {
+   "v": "unknown"
+  },
+  "timelapse": {
+   "v": "unknown"
+  },
+  "replay": {
+   "v": "unknown"
+  },
+  "deterministic": {
+   "v": "unknown"
+  },
+  "editablestrokes": {
+   "v": "unknown"
+  },
+  "psd": {
+   "v": "unknown"
+  },
+  "agentapi": {
+   "v": "unknown"
+  },
+  "plugins": {
+   "v": "unknown"
+  },
+  "cloudsync": {
+   "v": "unknown"
+  },
+  "multiplayer": {
+   "v": "unknown"
+  },
+  "gallery": {
+   "v": "unknown"
+  },
+  "chat": {
+   "v": "unknown"
+  },
+  "contests": {
+   "v": "unknown"
+  },
+  "game": {
+   "v": "unknown"
+  },
+  "boardpost": {
+   "v": "unknown"
+  },
+  "tones": {
+   "v": "unknown"
+  },
+  "masks": {
+   "v": "unknown"
+  }
+ },
+ "year": 2026,
+ "yearNote": "first shown November 24, 2026; 1.0 beta in December",
+ "era": "browser",
+ "oekaki": false,
+ "parents": [],
+ "story": "Gabriel Suchowolski, known as microbians, began showing Sumie on X on November 24, 2026, with tests of GPU brushes made of threads.[^4] A 1.0 beta test followed on December 8, and beta 2, with a new brush shader, on December 13.[^4] Suchowolski has also published code for variable-width Bézier strokes and a sketch canvas framework called SKTCH.[^1,2,3]",
+ "cites": {
+  "maker": [
+   1
+  ],
+  "year": [
+   4
+  ],
+  "strengths": [
+   4
+  ],
+  "summary": [
+   4
+  ]
+ },
+ "icon": {
+  "file": "icons/sumie.webp",
+  "url": "https://microbians.com/themes/microbians/assets/images/app/icon-512.png",
+  "title": "Maker’s site icon",
+  "by": "Gabriel Suchowolski",
+  "site": "microbians.com",
+  "read": "2026-12-23",
+  "note": "The maker’s site icon, from microbians.com"
+ },
+ "orgs": [
+  "Gabriel Suchowolski"
+ ],
+ "byKind": "people",
+ "tags": {
+  "platforms": [],
+  "cost": "unknown",
+  "open": "unknown",
+  "draw": true,
+  "ai": "unknown"
+ }
+}

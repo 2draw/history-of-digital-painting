@@ -1,0 +1,419 @@
+{
+ "id": "artstudio",
+ "name": "ArtStudio and Artstudio Pro",
+ "maker": "Lucky Clan",
+ "status": "released",
+ "url": "https://www.luckyclan.com/",
+ "platforms": "iPad, iPhone, macOS",
+ "price": "Free with limits; $14.99 once or $3.49 a year in the US, as listed during a half-price sale in December 2026; Mac version $19.99 on the maker’s site",
+ "tech": "The maker’s own ArtEngine, on Metal",
+ "summary": "Painting and photo editing app that brings much of a desktop image editor to the iPad and iPhone.",
+ "strengths": "Desktop-style layers, masks, and adjustments, and a deep brush editor.",
+ "traction": "unknown",
+ "year": 2010,
+ "yearNote": "the iPhone listing is dated February 10, 2010; the iPad version April 1, 2010; Artstudio Pro December 13, 2017",
+ "lastRelease": {
+  "date": "2025-10-10",
+  "what": "version 5.2.9 of Artstudio Pro on the App Store",
+  "src": [
+   2
+  ]
+ },
+ "sources": [
+  {
+   "url": "https://itunes.apple.com/lookup?id=354818333,364017607,1244142051",
+   "title": "ArtStudio, ArtStudio for iPad, and Artstudio Pro (App Store listing, iTunes lookup)",
+   "by": "Apple",
+   "site": "iTunes Search API",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://apps.apple.com/us/app/id1244142051",
+   "title": "Artstudio Pro: Draw, Paint",
+   "by": "Lucky Clan",
+   "site": "App Store",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://www.luckyclan.com/",
+   "title": "Welcome to Lucky Clan",
+   "by": "Lucky Clan",
+   "site": "Lucky Clan",
+   "read": "2026-12-23"
+  }
+ ],
+ "lastChecked": "2026-12-23",
+ "features": {
+  "browser": {
+   "v": "no"
+  },
+  "ipad": {
+   "v": "yes",
+   "src": [
+    2
+   ]
+  },
+  "iphone": {
+   "v": "yes",
+   "note": "Native app",
+   "src": [
+    2
+   ]
+  },
+  "android": {
+   "v": "no",
+   "note": "Apple devices only"
+  },
+  "desktop": {
+   "v": "yes",
+   "note": "macOS",
+   "src": [
+    3
+   ]
+  },
+  "offline": {
+   "v": "unknown"
+  },
+  "gpu": {
+   "v": "yes",
+   "note": "Metal",
+   "src": [
+    1
+   ]
+  },
+  "free": {
+   "v": "partial",
+   "note": "Saving locked, 3 layers",
+   "src": [
+    2
+   ]
+  },
+  "once": {
+   "v": "yes",
+   "note": "$14.99 lifetime license in the US, as listed during a sale in December 2026",
+   "src": [
+    2
+   ]
+  },
+  "subscription": {
+   "v": "yes",
+   "note": "$3.49 a year in the US, as listed during a sale in December 2026",
+   "src": [
+    2
+   ]
+  },
+  "opensource": {
+   "v": "no"
+  },
+  "noaitraining": {
+   "v": "unknown"
+  },
+  "aifeatures": {
+   "v": "unknown"
+  },
+  "noaccount": {
+   "v": "unknown"
+  },
+  "pigment": {
+   "v": "partial",
+   "note": "The listing claims realistic pigment blending",
+   "src": [
+    1
+   ]
+  },
+  "wetblend": {
+   "v": "yes",
+   "note": "Wet Paint tool",
+   "src": [
+    1
+   ]
+  },
+  "watercolor": {
+   "v": "partial",
+   "note": "Watercolor brushes",
+   "src": [
+    1
+   ]
+  },
+  "impasto": {
+   "v": "unknown"
+  },
+  "drying": {
+   "v": "unknown"
+  },
+  "ground": {
+   "v": "unknown"
+  },
+  "palette": {
+   "v": "unknown"
+  },
+  "knife": {
+   "v": "unknown"
+  },
+  "pressure": {
+   "v": "yes",
+   "note": "Apple Pencil",
+   "src": [
+    1
+   ]
+  },
+  "tilt": {
+   "v": "unknown"
+  },
+  "bristles": {
+   "v": "unknown"
+  },
+  "brusheditor": {
+   "v": "yes",
+   "note": "Over 100 settings",
+   "src": [
+    1
+   ]
+  },
+  "brushimport": {
+   "v": "yes",
+   "note": "ABR and TPL",
+   "src": [
+    1
+   ]
+  },
+  "smudge": {
+   "v": "yes",
+   "src": [
+    1
+   ]
+  },
+  "smoothing": {
+   "v": "unknown"
+  },
+  "layers": {
+   "v": "yes",
+   "note": "Groups, masks, and effects",
+   "src": [
+    1
+   ]
+  },
+  "infinite": {
+   "v": "unknown"
+  },
+  "vector": {
+   "v": "unknown"
+  },
+  "guides": {
+   "v": "yes",
+   "note": "Symmetry, grid, and perspective grid",
+   "src": [
+    1
+   ]
+  },
+  "selection": {
+   "v": "yes",
+   "note": "Warp and liquify",
+   "src": [
+    1
+   ]
+  },
+  "animation": {
+   "v": "yes",
+   "note": "Onion skin; exports MP4 and GIF",
+   "src": [
+    1
+   ]
+  },
+  "blendmodes": {
+   "v": "yes",
+   "src": [
+    1
+   ]
+  },
+  "layermasks": {
+   "v": "yes",
+   "note": "Clipping masks since Artstudio Pro (2017)",
+   "src": [
+    1
+   ]
+  },
+  "symmetry": {
+   "v": "yes",
+   "src": [
+    1
+   ]
+  },
+  "text": {
+   "v": "yes",
+   "src": [
+    1
+   ]
+  },
+  "photos": {
+   "v": "yes",
+   "src": [
+    1
+   ]
+  },
+  "filters": {
+   "v": "yes",
+   "src": [
+    1
+   ]
+  },
+  "undo": {
+   "v": "yes",
+   "src": [
+    1
+   ]
+  },
+  "timelapse": {
+   "v": "partial",
+   "note": "Screen recording",
+   "src": [
+    1
+   ]
+  },
+  "replay": {
+   "v": "unknown"
+  },
+  "deterministic": {
+   "v": "unknown"
+  },
+  "editablestrokes": {
+   "v": "unknown"
+  },
+  "psd": {
+   "v": "yes",
+   "src": [
+    1
+   ]
+  },
+  "agentapi": {
+   "v": "unknown"
+  },
+  "plugins": {
+   "v": "unknown"
+  },
+  "cloudsync": {
+   "v": "yes",
+   "note": "iCloud",
+   "src": [
+    1
+   ]
+  },
+  "multiplayer": {
+   "v": "unknown"
+  },
+  "gallery": {
+   "v": "unknown"
+  },
+  "chat": {
+   "v": "unknown"
+  },
+  "contests": {
+   "v": "unknown"
+  },
+  "game": {
+   "v": "unknown"
+  },
+  "boardpost": {
+   "v": "unknown"
+  },
+  "tones": {
+   "v": "unknown"
+  },
+  "masks": {
+   "v": "unknown"
+  }
+ },
+ "story": "Lucky Clan put ArtStudio on the App Store for iPhone in February 2010 and for iPad that April.[^1] A later version, redesigned from the ground up, has layers, layer masks, and 40 filters.[^1] Its successor, Artstudio Pro, came out in December 2017 on a new engine that paints on the GPU, for both iOS and macOS.[^1] The older apps had their last update in January 2019 and are now sold as legacy versions.[^1]",
+ "cites": {
+  "year": [
+   1
+  ],
+  "maker": [
+   2
+  ],
+  "platforms": [
+   2,
+   3
+  ],
+  "price": [
+   2,
+   3
+  ],
+  "tech": [
+   1
+  ],
+  "summary": [
+   1
+  ],
+  "strengths": [
+   1
+  ],
+  "lastRelease": [
+   2
+  ]
+ },
+ "era": "mobile",
+ "kind": "app",
+ "oekaki": false,
+ "parents": [],
+ "icon": {
+  "file": "icons/artstudio.webp",
+  "url": "https://apps.apple.com/us/app/artstudio-pro-draw-paint/id1244142051",
+  "title": "App icon",
+  "by": "Sylwester Los",
+  "site": "App Store",
+  "read": "2026-12-23",
+  "note": "From the App Store"
+ },
+ "orgs": [
+  "Lucky Clan"
+ ],
+ "byKind": "company",
+ "shot": {
+  "file": "screens/artstudio.webp",
+  "w": 959,
+  "h": 1280,
+  "alt": "ArtStudio for iPad with a dragon and swordswoman painting, tools on the left, and color swatches on the right.",
+  "by": "Sylwester Los (Lucky Clan), App Store listing",
+  "url": "https://apps.apple.com/us/app/id364017607",
+  "site": "apps.apple.com",
+  "how": "store",
+  "version": "ArtStudio for iPad, 2019",
+  "read": "2026-12-23"
+ },
+ "tags": {
+  "platforms": [
+   "iPad",
+   "iPhone",
+   "Mac"
+  ],
+  "cost": "free with paid extras",
+  "open": "no",
+  "license": "Proprietary",
+  "draw": true,
+  "ai": "no"
+ },
+ "signals": {
+  "ios": 4112,
+  "hn": 0,
+  "day": "2026-12-23"
+ },
+ "try": [
+  {
+   "url": "https://apps.apple.com/us/app/artstudio-pro-draw-paint/id1244142051",
+   "label": "App Store",
+   "kind": "store",
+   "platform": "iPad, iPhone",
+   "price": "free",
+   "checked": "2026-12-23"
+  },
+  {
+   "url": "https://apps.apple.com/us/app/artstudio-pro-desktop/id1313773050",
+   "label": "Mac App Store",
+   "kind": "store",
+   "platform": "Mac",
+   "price": "paid",
+   "checked": "2026-12-23"
+  }
+ ]
+}

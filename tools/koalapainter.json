@@ -1,0 +1,361 @@
+{
+ "id": "koalapainter",
+ "name": "KoalaPainter",
+ "maker": "Audio Light and Island Graphics, for Koala Technologies",
+ "kind": "app",
+ "status": "abandoned",
+ "url": "https://en.wikipedia.org/wiki/KoalaPad",
+ "platforms": "Commodore 64 and Atari 8-bit; sister programs for Apple II, IBM PC, TRS-80 Color Computer, and Commodore Plus/4",
+ "price": "Came with the KoalaPad tablet, $125 in 1983",
+ "tech": "16 colors and 16 dithered mixes on the Commodore 64",
+ "summary": "The paint program that came with the KoalaPad, a cheap touch tablet for home computers.",
+ "strengths": "Drawing with a finger or a stylus on home computers, in 1983.",
+ "traction": "Unknown; no sales figure found",
+ "sources": [
+  {
+   "url": "https://www.atarimagazines.com/compute/issue40/news_drawing_by_touch.php",
+   "title": "News & Products: Drawing By Touch",
+   "site": "COMPUTE!, issue 40",
+   "date": "1983-09",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://www.computerhistory.org/revolution/input-output/14/352/1817",
+   "title": "KoalaPad Touch Tablet",
+   "by": "Computer History Museum",
+   "site": "Computer History Museum",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/KoalaPad",
+   "title": "KoalaPad",
+   "by": "Wikipedia contributors",
+   "site": "Wikipedia",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://timexsinclair.com/blog/koalapad-comes-full-circle/",
+   "title": "The KoalaPad Comes Full Circle",
+   "by": "David Anderson",
+   "site": "Timex/Sinclair Computers",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://www.atarimagazines.com/compute/issue54/140_1_REVIEWS_KoalaPad_For_PCjr.php",
+   "title": "Reviews: KoalaPad For PCjr",
+   "by": "COMPUTE!",
+   "site": "Classic Computer Magazine Archive",
+   "read": "2026-12-23"
+  }
+ ],
+ "lastChecked": "2026-12-23",
+ "features": {
+  "browser": {
+   "v": "no"
+  },
+  "ipad": {
+   "v": "no"
+  },
+  "iphone": {
+   "v": "no"
+  },
+  "android": {
+   "v": "no"
+  },
+  "desktop": {
+   "v": "yes",
+   "note": "Home computers of the 1980s",
+   "src": [
+    3
+   ]
+  },
+  "offline": {
+   "v": "yes",
+   "note": "No network needed"
+  },
+  "gpu": {
+   "v": "no"
+  },
+  "free": {
+   "v": "no",
+   "note": "Came with a $125 tablet",
+   "src": [
+    1
+   ]
+  },
+  "once": {
+   "v": "yes",
+   "note": "$125 with the tablet",
+   "src": [
+    1
+   ]
+  },
+  "subscription": {
+   "v": "no"
+  },
+  "opensource": {
+   "v": "no",
+   "note": "Proprietary",
+   "src": [
+    3
+   ]
+  },
+  "noaitraining": {
+   "v": "unknown"
+  },
+  "aifeatures": {
+   "v": "no"
+  },
+  "noaccount": {
+   "v": "unknown"
+  },
+  "pigment": {
+   "v": "no"
+  },
+  "wetblend": {
+   "v": "unknown"
+  },
+  "watercolor": {
+   "v": "no"
+  },
+  "impasto": {
+   "v": "no"
+  },
+  "drying": {
+   "v": "no"
+  },
+  "ground": {
+   "v": "unknown"
+  },
+  "palette": {
+   "v": "unknown"
+  },
+  "knife": {
+   "v": "unknown"
+  },
+  "pressure": {
+   "v": "unknown"
+  },
+  "tilt": {
+   "v": "unknown"
+  },
+  "bristles": {
+   "v": "unknown"
+  },
+  "brusheditor": {
+   "v": "unknown"
+  },
+  "brushimport": {
+   "v": "unknown"
+  },
+  "smudge": {
+   "v": "unknown"
+  },
+  "smoothing": {
+   "v": "unknown"
+  },
+  "layers": {
+   "v": "unknown"
+  },
+  "infinite": {
+   "v": "unknown"
+  },
+  "vector": {
+   "v": "unknown"
+  },
+  "guides": {
+   "v": "unknown"
+  },
+  "selection": {
+   "v": "partial",
+   "note": "Copy and paste between two pictures",
+   "src": [
+    3
+   ]
+  },
+  "animation": {
+   "v": "unknown"
+  },
+  "blendmodes": {
+   "v": "unknown"
+  },
+  "layermasks": {
+   "v": "unknown"
+  },
+  "symmetry": {
+   "v": "yes",
+   "src": [
+    5
+   ]
+  },
+  "text": {
+   "v": "unknown"
+  },
+  "photos": {
+   "v": "unknown"
+  },
+  "filters": {
+   "v": "unknown"
+  },
+  "undo": {
+   "v": "partial",
+   "note": "One command, called Oops",
+   "src": [
+    3
+   ]
+  },
+  "timelapse": {
+   "v": "unknown"
+  },
+  "replay": {
+   "v": "unknown"
+  },
+  "deterministic": {
+   "v": "unknown"
+  },
+  "editablestrokes": {
+   "v": "unknown"
+  },
+  "psd": {
+   "v": "no"
+  },
+  "agentapi": {
+   "v": "unknown"
+  },
+  "plugins": {
+   "v": "unknown"
+  },
+  "cloudsync": {
+   "v": "no"
+  },
+  "multiplayer": {
+   "v": "no"
+  },
+  "gallery": {
+   "v": "no"
+  },
+  "chat": {
+   "v": "unknown"
+  },
+  "contests": {
+   "v": "unknown"
+  },
+  "game": {
+   "v": "unknown"
+  },
+  "boardpost": {
+   "v": "no"
+  },
+  "tones": {
+   "v": "partial",
+   "note": "16 dithered color mixes",
+   "src": [
+    3
+   ]
+  },
+  "masks": {
+   "v": "unknown"
+  }
+ },
+ "year": 1983,
+ "ended": 1984,
+ "endedNote": "last listed version, KoalaPainter II for the Commodore 64",
+ "era": "studio",
+ "oekaki": false,
+ "origin": "United States",
+ "parents": [],
+ "story": "Koala Technologies released the KoalaPad, a touch tablet drawn on with a finger or a stylus, in 1983.[^1,2,3] David Thornburg designed it as a cheap drawing tool for schools.[^3] The paint program that came with it was KoalaPainter on the Commodore 64 and Atari 8-bit computers, PC Design on the IBM PC, and Micro Illustrator, from Island Graphics, on the Apple II and in some Atari packages.[^3,1] KoalaPainter II followed for the Commodore 64 in 1984.[^3]",
+ "cites": {
+  "origin": [
+   1
+  ],
+  "year": [
+   3,
+   2
+  ],
+  "ended": [
+   3
+  ],
+  "maker": [
+   3
+  ],
+  "platforms": [
+   3
+  ],
+  "price": [
+   1
+  ],
+  "tech": [
+   3
+  ],
+  "summary": [
+   3,
+   1
+  ],
+  "strengths": [
+   1,
+   4
+  ]
+ },
+ "endKind": "last release",
+ "orgs": [
+  "Koala Technologies"
+ ],
+ "byKind": "company",
+ "shot": {
+  "file": "screens/koalapainter.webp",
+  "w": 384,
+  "h": 272,
+  "alt": "KoalaPainter menu on the Commodore 64 with picture buttons for tools, a row of brushes, and a 16-color palette.",
+  "by": "Wikipedia; program by Koala Technologies",
+  "url": "https://en.wikipedia.org/wiki/File:C64_Koala_Painter.png",
+  "site": "en.wikipedia.org",
+  "how": "encyclopedia",
+  "license": "Fair use",
+  "version": "Commodore 64 version",
+  "read": "2026-12-23"
+ },
+ "tags": {
+  "platforms": [
+   "Other"
+  ],
+  "cost": "paid",
+  "open": "no",
+  "draw": true,
+  "ai": "no",
+  "systems": [
+   "Commodore 64",
+   "Atari 8-bit",
+   "Apple II"
+  ]
+ },
+ "icon": {
+  "file": "icons/koalapainter.webp",
+  "url": "https://archive.org/details/KoalaPainterOwnersManual",
+  "title": "KoalaPainter Owner's Manual (Atari), cover",
+  "by": "Koala Technologies",
+  "site": "archive.org",
+  "read": "2026-12-23",
+  "note": "Badge on the KoalaPainter manual's cover"
+ },
+ "signals": {
+  "hn": 0,
+  "day": "2026-12-23"
+ },
+ "try": [
+  {
+   "url": "https://archive.org/details/168_Koalapainter",
+   "label": "Apple II version, Internet Archive",
+   "kind": "emulation",
+   "price": "free",
+   "checked": "2026-12-23"
+  },
+  {
+   "url": "https://archive.org/details/a2_Koala_Micro_Illustrator_The_1983_Koala",
+   "label": "Micro Illustrator, sister program",
+   "kind": "emulation",
+   "price": "free",
+   "checked": "2026-12-23"
+  }
+ ]
+}

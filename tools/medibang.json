@@ -1,0 +1,557 @@
+{
+ "id": "medibang",
+ "name": "MediBang Paint",
+ "maker": "MediBang Inc.",
+ "status": "released",
+ "url": "https://medibangpaint.com/en/",
+ "platforms": "iPad, iPhone, Android, Windows, macOS",
+ "price": "Free with ads; MediBang Premium from $2.99 in the US; paid desktop edition on Steam, $49.99",
+ "tech": "Built on FireAlpaca",
+ "summary": "Illustration and manga program for computers, tablets, and phones, with pages, tones, and fonts kept online so that work can move between devices and people.",
+ "strengths": "Comic panels, screentones, and shared projects at no cost.",
+ "traction": "More than 100 million downloads, the maker says",
+ "year": 2014,
+ "yearNote": "as CloudAlpaca for computers, November 27, 2014; tablets and phones in 2015",
+ "origin": "Japan",
+ "lastRelease": {
+  "date": "2026-12-21",
+  "what": "version 28.27.3 for iPhone",
+  "src": [
+   7
+  ]
+ },
+ "reach": [
+  {
+   "n": 100000000,
+   "unit": "downloads",
+   "year": 2026,
+   "text": "more than 100 million downloads, the maker says",
+   "src": [
+    7
+   ]
+  },
+  {
+   "n": 60000000,
+   "unit": "downloads",
+   "year": 2021,
+   "text": "60 million downloads by July 10, 2021, the maker says",
+   "src": [
+    5
+   ]
+  },
+  {
+   "n": 10000000,
+   "unit": "downloads",
+   "year": 2026,
+   "text": "10 million or more downloads on Google Play",
+   "src": [
+    6
+   ]
+  }
+ ],
+ "parents": [
+  {
+   "id": "firealpaca",
+   "rel": "built on"
+  }
+ ],
+ "sources": [
+  {
+   "url": "https://medibangpaint.com/en/news/2014/11/ca/",
+   "title": "CloudAlpaca Released!",
+   "by": "MediBang Inc.",
+   "site": "MediBang Paint",
+   "date": "2014-11-27",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://forest.watch.impress.co.jp/docs/news/678055.html",
+   "title": "MediBang、マンガ制作ソフト「CloudAlpaca」を無償公開",
+   "by": "樽井 秀人",
+   "site": "窓の杜",
+   "date": "2014-11-28",
+   "read": "2026-12-23",
+   "titleEn": "MediBang releases the manga-making program CloudAlpaca for free",
+   "siteEn": "Windows Forest",
+   "byEn": "Hideto Tarui"
+  },
+  {
+   "url": "https://forest.watch.impress.co.jp/docs/news/707489.html",
+   "title": "MediBang、無償のマンガ制作ソフト「CloudAlpaca」のAndroid版を公開",
+   "site": "窓の杜",
+   "date": "2015-06-17",
+   "read": "2026-12-23",
+   "titleEn": "MediBang releases an Android version of its free manga-making program CloudAlpaca",
+   "siteEn": "Windows Forest"
+  },
+  {
+   "url": "https://internet.watch.impress.co.jp/docs/news/711883.html",
+   "title": "メディバン、無料マンガ制作アプリ「MediBang Paint Tablet」にiPad版を追加",
+   "site": "INTERNET Watch",
+   "date": "2015-07-15",
+   "read": "2026-12-23",
+   "titleEn": "MediBang adds an iPad version of its free manga-making app MediBang Paint Tablet"
+  },
+  {
+   "url": "https://www.animenewsnetwork.com/press-release/2021-07-13/medibang-paint-the-digital-paint-program-for-illustration-and-manga-has-reached-60-million-/.175083",
+   "title": "MediBang Paint Has Reached 60 Million Downloads Worldwide",
+   "by": "MediBang Inc.",
+   "site": "Anime News Network",
+   "date": "2021-07-13",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://play.google.com/store/apps/details?id=com.medibang.android.paint.tablet",
+   "title": "MediBang Paint",
+   "by": "MediBang Inc.",
+   "site": "Google Play",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://apps.apple.com/us/app/id1031158715",
+   "title": "MediBang Paint",
+   "by": "MediBang Inc.",
+   "site": "App Store",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://store.steampowered.com/app/2485190/",
+   "title": "MediBang Paint for Desktop",
+   "by": "MediBang Inc.",
+   "site": "Steam",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://itunes.apple.com/lookup?id=1031158715",
+   "title": "MediBang Paint for iPhone (App Store listing, iTunes lookup)",
+   "by": "Apple",
+   "site": "iTunes Search API",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://medibangpaint.com/pc/releasenote/",
+   "title": "リリースノート",
+   "by": "MediBang Inc.",
+   "site": "MediBang Paint",
+   "read": "2026-12-23",
+   "titleEn": "Release notes"
+  },
+  {
+   "url": "https://medibangpaint.com/en/use/2015/03/manual2-1",
+   "title": "(1)Using Tools",
+   "by": "MediBang",
+   "site": "MediBang Paint",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://medibangpaint.com/en/tutorial/pc/layer",
+   "title": "Using Layers",
+   "by": "MediBang",
+   "site": "MediBang Paint",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://medibangpaint.com/en/use/2022/11/how-to-draw-a-lace-pattern-with-a-rotationally-symmetric-brush",
+   "title": "How to draw a lace pattern using the “Rotation symmetry edge” brush",
+   "by": "MediBang",
+   "site": "MediBang Paint",
+   "read": "2026-12-23"
+  }
+ ],
+ "lastChecked": "2026-12-23",
+ "features": {
+  "browser": {
+   "v": "no"
+  },
+  "ipad": {
+   "v": "yes",
+   "src": [
+    4
+   ]
+  },
+  "iphone": {
+   "v": "yes",
+   "src": [
+    6,
+    7
+   ]
+  },
+  "android": {
+   "v": "yes",
+   "src": [
+    6,
+    7
+   ]
+  },
+  "desktop": {
+   "v": "yes",
+   "note": "Windows and macOS",
+   "src": [
+    8
+   ]
+  },
+  "offline": {
+   "v": "unknown"
+  },
+  "gpu": {
+   "v": "unknown"
+  },
+  "free": {
+   "v": "yes",
+   "note": "With ads",
+   "src": [
+    5
+   ]
+  },
+  "once": {
+   "v": "partial",
+   "note": "Paid desktop edition on Steam",
+   "src": [
+    8
+   ]
+  },
+  "subscription": {
+   "v": "yes",
+   "note": "MediBang Premium",
+   "src": [
+    7
+   ]
+  },
+  "opensource": {
+   "v": "no"
+  },
+  "noaitraining": {
+   "v": "unknown"
+  },
+  "aifeatures": {
+   "v": "unknown"
+  },
+  "noaccount": {
+   "v": "yes",
+   "note": "Cloud features need a free account",
+   "src": [
+    9
+   ]
+  },
+  "pigment": {
+   "v": "unknown"
+  },
+  "wetblend": {
+   "v": "unknown"
+  },
+  "watercolor": {
+   "v": "partial",
+   "note": "Watercolor brushes",
+   "src": [
+    6
+   ]
+  },
+  "impasto": {
+   "v": "unknown"
+  },
+  "drying": {
+   "v": "unknown"
+  },
+  "ground": {
+   "v": "unknown"
+  },
+  "palette": {
+   "v": "unknown"
+  },
+  "knife": {
+   "v": "unknown"
+  },
+  "pressure": {
+   "v": "unknown"
+  },
+  "tilt": {
+   "v": "unknown"
+  },
+  "bristles": {
+   "v": "unknown"
+  },
+  "brusheditor": {
+   "v": "yes",
+   "src": [
+    7
+   ]
+  },
+  "brushimport": {
+   "v": "unknown"
+  },
+  "smudge": {
+   "v": "yes",
+   "src": [
+    11
+   ]
+  },
+  "smoothing": {
+   "v": "yes",
+   "src": [
+    11
+   ]
+  },
+  "layers": {
+   "v": "yes",
+   "src": [
+    10
+   ]
+  },
+  "infinite": {
+   "v": "unknown"
+  },
+  "vector": {
+   "v": "unknown"
+  },
+  "guides": {
+   "v": "yes",
+   "note": "Rulers",
+   "src": [
+    10
+   ]
+  },
+  "selection": {
+   "v": "yes",
+   "note": "Transform and lasso tools",
+   "src": [
+    10
+   ]
+  },
+  "animation": {
+   "v": "unknown"
+  },
+  "blendmodes": {
+   "v": "yes",
+   "src": [
+    12
+   ]
+  },
+  "layermasks": {
+   "v": "yes",
+   "note": "Alpha lock",
+   "src": [
+    12
+   ]
+  },
+  "symmetry": {
+   "v": "yes",
+   "note": "Through symmetry brushes",
+   "src": [
+    13
+   ]
+  },
+  "text": {
+   "v": "yes",
+   "src": [
+    11
+   ]
+  },
+  "photos": {
+   "v": "unknown"
+  },
+  "filters": {
+   "v": "yes",
+   "src": [
+    9
+   ]
+  },
+  "undo": {
+   "v": "unknown"
+  },
+  "timelapse": {
+   "v": "yes",
+   "src": [
+    7
+   ]
+  },
+  "replay": {
+   "v": "unknown"
+  },
+  "deterministic": {
+   "v": "unknown"
+  },
+  "editablestrokes": {
+   "v": "unknown"
+  },
+  "psd": {
+   "v": "yes",
+   "src": [
+    6
+   ]
+  },
+  "agentapi": {
+   "v": "unknown"
+  },
+  "plugins": {
+   "v": "unknown"
+  },
+  "cloudsync": {
+   "v": "yes",
+   "src": [
+    6,
+    7
+   ]
+  },
+  "multiplayer": {
+   "v": "partial",
+   "note": "Teams share a canvas and its pages",
+   "src": [
+    7
+   ]
+  },
+  "gallery": {
+   "v": "partial",
+   "note": "MediBang’s site publishes finished works",
+   "src": [
+    1
+   ]
+  },
+  "chat": {
+   "v": "unknown"
+  },
+  "contests": {
+   "v": "unknown"
+  },
+  "game": {
+   "v": "unknown"
+  },
+  "boardpost": {
+   "v": "unknown"
+  },
+  "tones": {
+   "v": "yes",
+   "note": "1,000 screentones",
+   "src": [
+    7
+   ]
+  },
+  "masks": {
+   "v": "unknown"
+  }
+ },
+ "story": "MediBang released CloudAlpaca for Windows and Mac on November 27, 2014, a free manga program made by adding panels, tones, and online storage to FireAlpaca.[^1,2] In June 2015 the computer version was renamed MediBang Paint Pro and an Android tablet version came out,[^3] and the iPad version followed in July.[^4] In 2021 the maker said 86 percent of its users were outside Japan.[^5]",
+ "cites": {
+  "year": [
+   1,
+   2
+  ],
+  "maker": [
+   5
+  ],
+  "parents": [
+   [
+    2
+   ]
+  ],
+  "platforms": [
+   6,
+   7,
+   8
+  ],
+  "price": [
+   6,
+   7,
+   8
+  ],
+  "tech": [
+   2
+  ],
+  "traction": [
+   7
+  ],
+  "summary": [
+   6,
+   7
+  ],
+  "strengths": [
+   6,
+   7
+  ],
+  "origin": [
+   5
+  ],
+  "lastRelease": [
+   7,
+   9
+  ]
+ },
+ "era": "mobile",
+ "kind": "app",
+ "oekaki": false,
+ "icon": {
+  "file": "icons/medibang.webp",
+  "url": "https://apps.apple.com/us/app/medibang-paint-drawing-art/id1003588804",
+  "title": "App icon",
+  "by": "MediBang inc.",
+  "site": "App Store",
+  "read": "2026-12-23",
+  "note": "From the App Store"
+ },
+ "orgs": [
+  "MediBang"
+ ],
+ "byKind": "company",
+ "shot": {
+  "file": "screens/medibang.webp",
+  "w": 1280,
+  "h": 877,
+  "alt": "MediBang Paint Pro on Windows with a yellow cartoon cat, color wheel, brush list, and layers panel.",
+  "by": "MediBang, official tutorial",
+  "url": "https://medibangpaint.com/en/tutorial/pc/layer/",
+  "site": "medibangpaint.com",
+  "how": "developer",
+  "read": "2026-12-23"
+ },
+ "tags": {
+  "platforms": [
+   "Windows",
+   "Mac",
+   "iPad",
+   "iPhone",
+   "Android"
+  ],
+  "cost": "free with paid extras",
+  "open": "no",
+  "draw": true,
+  "ai": "no"
+ },
+ "signals": {
+  "ios": 32928,
+  "hn": 0,
+  "day": "2026-12-23"
+ },
+ "try": [
+  {
+   "url": "https://apps.apple.com/us/app/medibang-paint-drawing-art/id1003588804",
+   "label": "App Store for iPad",
+   "kind": "store",
+   "platform": "iPad",
+   "price": "free",
+   "checked": "2026-12-23"
+  },
+  {
+   "url": "https://apps.apple.com/us/app/medibang-paint/id1031158715",
+   "label": "App Store for iPhone",
+   "kind": "store",
+   "platform": "iPhone",
+   "price": "free",
+   "checked": "2026-12-23"
+  },
+  {
+   "url": "https://play.google.com/store/apps/details?id=com.medibang.android.paint.tablet",
+   "label": "Google Play",
+   "kind": "store",
+   "platform": "Android",
+   "price": "free",
+   "checked": "2026-12-23"
+  },
+  {
+   "url": "https://medibangpaint.com/en/app-download/",
+   "label": "All downloads, computers too",
+   "kind": "download",
+   "platform": "Windows, Mac, iPad, iPhone, Android",
+   "price": "unknown",
+   "checked": "2026-12-23"
+  }
+ ]
+}

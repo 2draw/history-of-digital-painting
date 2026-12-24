@@ -1,0 +1,393 @@
+{
+ "id": "gartic",
+ "name": "Gartic and Gartic.io",
+ "maker": "Onrizon Social Games",
+ "kind": "web-app",
+ "status": "released",
+ "url": "https://gartic.io/",
+ "platforms": "Web browser, iOS, and Android",
+ "price": "Free with ads",
+ "tech": "unknown",
+ "summary": "A live game in which one player draws and the rest of the room types guesses.",
+ "strengths": "Themed rooms, and rooms for up to 50 friends.",
+ "traction": "More than 10 million Android downloads of Gartic.io",
+ "lastChecked": "2026-12-23",
+ "sources": [
+  {
+   "url": "https://ricedigital.co.uk/what-is-gartic-phone/",
+   "title": "What is Gartic Phone?",
+   "by": "Pete Davison",
+   "site": "Rice Digital",
+   "date": "2021-08-13",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://web.archive.org/web/20080423191530/http://www.gartic.com.br/",
+   "title": "Gartic.com",
+   "site": "gartic.com.br",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://web.archive.org/web/20110303004457/http://www.gartic.com.br/",
+   "title": "Gartic - O portal de desenhos online",
+   "site": "gartic.com.br",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://play.google.com/store/apps/details?id=io.gartic.Gartic",
+   "title": "Gartic.io - Draw, Guess, WIN",
+   "by": "Gartic",
+   "site": "Google Play",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://apps.apple.com/us/app/gartic-io/id1270393677",
+   "title": "Gartic.io",
+   "by": "Gartic",
+   "site": "App Store",
+   "read": "2026-12-23"
+  }
+ ],
+ "year": 2008,
+ "yearNote": "in Portuguese; Gartic.io followed in 2017",
+ "ended": null,
+ "lastRelease": {
+  "date": "2026-12-17",
+  "what": "Gartic.io update for Android",
+  "src": [
+   4
+  ]
+ },
+ "era": "social",
+ "oekaki": false,
+ "origin": "Brazil",
+ "parents": [],
+ "story": "The Brazilian studio Onrizon opened Gartic in 2008 as an online draw-and-guess game.[^1] In April 2008 it ran in the browser with no plug-in,[^2] and by March 2011 it also had member accounts, drawing walls, and contests.[^3] An international version, Gartic.io, followed in 2017.[^1]",
+ "features": {
+  "browser": {
+   "v": "yes",
+   "note": "No plug-in needed in 2008",
+   "src": [
+    2
+   ]
+  },
+  "ipad": {
+   "v": "yes",
+   "src": [
+    5
+   ]
+  },
+  "iphone": {
+   "v": "yes",
+   "note": "Native Gartic.io app",
+   "src": [
+    4,
+    5
+   ]
+  },
+  "android": {
+   "v": "yes",
+   "note": "Native Gartic.io app",
+   "src": [
+    4,
+    5
+   ]
+  },
+  "desktop": {
+   "v": "unknown"
+  },
+  "offline": {
+   "v": "unknown"
+  },
+  "gpu": {
+   "v": "unknown"
+  },
+  "free": {
+   "v": "yes",
+   "note": "With ads",
+   "src": [
+    4
+   ]
+  },
+  "once": {
+   "v": "unknown"
+  },
+  "subscription": {
+   "v": "unknown"
+  },
+  "opensource": {
+   "v": "unknown"
+  },
+  "noaitraining": {
+   "v": "unknown"
+  },
+  "aifeatures": {
+   "v": "unknown"
+  },
+  "noaccount": {
+   "v": "yes",
+   "note": "In 2008, a nickname was enough",
+   "src": [
+    2
+   ]
+  },
+  "pigment": {
+   "v": "unknown"
+  },
+  "wetblend": {
+   "v": "unknown"
+  },
+  "watercolor": {
+   "v": "unknown"
+  },
+  "impasto": {
+   "v": "unknown"
+  },
+  "drying": {
+   "v": "unknown"
+  },
+  "ground": {
+   "v": "unknown"
+  },
+  "palette": {
+   "v": "unknown"
+  },
+  "knife": {
+   "v": "unknown"
+  },
+  "pressure": {
+   "v": "unknown"
+  },
+  "tilt": {
+   "v": "unknown"
+  },
+  "bristles": {
+   "v": "unknown"
+  },
+  "brusheditor": {
+   "v": "unknown"
+  },
+  "brushimport": {
+   "v": "unknown"
+  },
+  "smudge": {
+   "v": "unknown"
+  },
+  "smoothing": {
+   "v": "unknown"
+  },
+  "layers": {
+   "v": "unknown"
+  },
+  "infinite": {
+   "v": "unknown"
+  },
+  "vector": {
+   "v": "unknown"
+  },
+  "guides": {
+   "v": "unknown"
+  },
+  "selection": {
+   "v": "unknown"
+  },
+  "animation": {
+   "v": "unknown"
+  },
+  "blendmodes": {
+   "v": "unknown"
+  },
+  "layermasks": {
+   "v": "unknown"
+  },
+  "symmetry": {
+   "v": "unknown"
+  },
+  "text": {
+   "v": "unknown"
+  },
+  "photos": {
+   "v": "unknown"
+  },
+  "filters": {
+   "v": "unknown"
+  },
+  "undo": {
+   "v": "unknown"
+  },
+  "timelapse": {
+   "v": "unknown"
+  },
+  "replay": {
+   "v": "unknown"
+  },
+  "deterministic": {
+   "v": "unknown"
+  },
+  "editablestrokes": {
+   "v": "unknown"
+  },
+  "psd": {
+   "v": "unknown"
+  },
+  "agentapi": {
+   "v": "unknown"
+  },
+  "plugins": {
+   "v": "unknown"
+  },
+  "cloudsync": {
+   "v": "unknown"
+  },
+  "multiplayer": {
+   "v": "partial",
+   "note": "One draws while the room guesses live",
+   "src": [
+    4
+   ]
+  },
+  "gallery": {
+   "v": "yes",
+   "note": "Drawing walls on the Brazilian site",
+   "src": [
+    3
+   ]
+  },
+  "chat": {
+   "v": "yes",
+   "note": "Removed from the Gartic.io app in 2026",
+   "src": [
+    5
+   ]
+  },
+  "contests": {
+   "v": "yes",
+   "note": "Themed challenges on the Brazilian site, 2011",
+   "src": [
+    3
+   ]
+  },
+  "game": {
+   "v": "yes",
+   "src": [
+    4
+   ]
+  },
+  "boardpost": {
+   "v": "unknown"
+  },
+  "tones": {
+   "v": "unknown"
+  },
+  "masks": {
+   "v": "unknown"
+  }
+ },
+ "cites": {
+  "year": [
+   1
+  ],
+  "maker": [
+   1
+  ],
+  "platforms": [
+   2,
+   4,
+   5
+  ],
+  "price": [
+   4
+  ],
+  "traction": [
+   4
+  ],
+  "summary": [
+   4
+  ],
+  "strengths": [
+   4
+  ],
+  "origin": [
+   1
+  ]
+ },
+ "reach": [
+  {
+   "n": 10000000,
+   "unit": "downloads",
+   "year": 2026,
+   "text": "more than 10 million downloads of Gartic.io on Google Play alone",
+   "src": [
+    4
+   ]
+  }
+ ],
+ "icon": {
+  "file": "icons/gartic.webp",
+  "url": "https://apps.apple.com/us/app/gartic-io/id1270393677",
+  "title": "App icon",
+  "by": "Gartic Publicidade Digital LTDA",
+  "site": "App Store",
+  "read": "2026-12-23",
+  "note": "From the App Store"
+ },
+ "orgs": [
+  "Onrizon Social Games"
+ ],
+ "byKind": "company",
+ "shot": {
+  "file": "screens/gartic.webp",
+  "w": 960,
+  "h": 1280,
+  "alt": "Gartic.io's drawing screen on a tablet with a purple pigeon, drawing tools, and a color palette.",
+  "by": "Gartic, App Store listing",
+  "url": "https://apps.apple.com/us/app/gartic-io/id1270393677",
+  "site": "apps.apple.com",
+  "how": "store",
+  "version": "Gartic.io, 2026",
+  "read": "2026-12-23"
+ },
+ "tags": {
+  "platforms": [
+   "Web",
+   "iPhone",
+   "iPad",
+   "Android"
+  ],
+  "cost": "free",
+  "open": "no",
+  "draw": true,
+  "ai": "no"
+ },
+ "signals": {
+  "ios": 5556,
+  "hn": 0,
+  "day": "2026-12-23"
+ },
+ "try": [
+  {
+   "url": "https://gartic.io/",
+   "label": "Play in the browser",
+   "kind": "browser",
+   "platform": "Browser",
+   "price": "free",
+   "checked": "2026-12-23"
+  },
+  {
+   "url": "https://apps.apple.com/us/app/gartic-io/id1270393677",
+   "label": "App Store",
+   "kind": "store",
+   "platform": "iPhone and iPad",
+   "price": "free",
+   "checked": "2026-12-23"
+  },
+  {
+   "url": "https://play.google.com/store/apps/details?id=io.gartic.Gartic",
+   "label": "Google Play",
+   "kind": "store",
+   "platform": "Android",
+   "price": "free",
+   "checked": "2026-12-23"
+  }
+ ]
+}

@@ -1,0 +1,405 @@
+{
+ "id": "drawful",
+ "name": "Drawful",
+ "maker": "Jackbox Games",
+ "kind": "app",
+ "status": "released",
+ "url": "https://www.jackboxgames.com/games/drawful",
+ "platforms": "Computers, consoles, and TVs, with phones or tablets for drawing",
+ "price": "Sold in The Jackbox Party Pack; Drawful 2 is $9.99",
+ "tech": "Drawing happens in each player's phone or tablet",
+ "summary": "A party game in which players draw absurd prompts on their phones and invent false titles for each other's pictures.",
+ "strengths": "Bad drawings make the game better.",
+ "traction": "No count for Drawful alone; the company expected 200 million players across its games in 2020",
+ "lastChecked": "2026-12-23",
+ "sources": [
+  {
+   "url": "https://www.jackboxgames.com/games/drawful",
+   "title": "Drawful",
+   "by": "Jackbox Games",
+   "site": "Jackbox Games",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://store.steampowered.com/app/331670/Jackbox_Party_Pack/",
+   "title": "The Jackbox Party Pack",
+   "by": "Jackbox Games",
+   "site": "Steam",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://store.steampowered.com/app/442070/Drawful_2/",
+   "title": "Drawful 2",
+   "by": "Jackbox Games",
+   "site": "Steam",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://www.jackboxgames.com/games/drawful-2",
+   "title": "Drawful 2",
+   "by": "Jackbox Games",
+   "site": "Jackbox Games",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/The_Jackbox_Party_Pack",
+   "title": "The Jackbox Party Pack",
+   "site": "Wikipedia",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://www.dualshockers.com/jackbox-games-200-million-players-bloomberg-report/",
+   "title": "Jackbox Games on Track to Hit Over 200 Million Players By the End of 2020",
+   "by": "Ryan Meitzler",
+   "site": "DualShockers",
+   "date": "2020-10-26",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://www.jackboxgames.com/how-to-play",
+   "title": "How to Play",
+   "by": "Jackbox Games",
+   "site": "Jackbox Games",
+   "read": "2026-12-23"
+  }
+ ],
+ "year": 2014,
+ "yearNote": "in The Jackbox Party Pack, November 2014",
+ "ended": null,
+ "lastRelease": {
+  "date": "2026-04-09",
+  "what": "Drawful 2 in The Jackbox Party Essentials on Netflix",
+  "src": [
+   5
+  ]
+ },
+ "era": "console",
+ "oekaki": false,
+ "origin": null,
+ "parents": [],
+ "story": "Drawful came out in November 2014 as one of five games in The Jackbox Party Pack.[^1,2] Each player drew a prompt on a phone, with no eraser.[^1] Drawful 2 followed in June 2016 with two colors and prompts written by the players.[^3,4] Drawful: Animate (2021) added two-frame animation, and Dirty Drawful (2024) added an undo button.[^5]",
+ "features": {
+  "browser": {
+   "v": "unknown"
+  },
+  "ipad": {
+   "v": "partial",
+   "note": "Tablets work as the drawing pad",
+   "src": [
+    4
+   ]
+  },
+  "iphone": {
+   "v": "yes",
+   "note": "The phone is the drawing pad; the game runs elsewhere",
+   "src": [
+    1
+   ]
+  },
+  "android": {
+   "v": "yes",
+   "note": "The phone is the drawing pad; the game runs elsewhere",
+   "src": [
+    1
+   ]
+  },
+  "desktop": {
+   "v": "yes",
+   "src": [
+    2,
+    3
+   ]
+  },
+  "offline": {
+   "v": "unknown"
+  },
+  "gpu": {
+   "v": "unknown"
+  },
+  "free": {
+   "v": "no"
+  },
+  "once": {
+   "v": "yes",
+   "note": "Drawful 2 is $9.99",
+   "src": [
+    4
+   ]
+  },
+  "subscription": {
+   "v": "unknown"
+  },
+  "opensource": {
+   "v": "unknown"
+  },
+  "noaitraining": {
+   "v": "unknown"
+  },
+  "aifeatures": {
+   "v": "unknown"
+  },
+  "noaccount": {
+   "v": "yes",
+   "note": "Players join with a room code",
+   "src": [
+    7
+   ]
+  },
+  "pigment": {
+   "v": "unknown"
+  },
+  "wetblend": {
+   "v": "unknown"
+  },
+  "watercolor": {
+   "v": "unknown"
+  },
+  "impasto": {
+   "v": "unknown"
+  },
+  "drying": {
+   "v": "unknown"
+  },
+  "ground": {
+   "v": "unknown"
+  },
+  "palette": {
+   "v": "unknown"
+  },
+  "knife": {
+   "v": "unknown"
+  },
+  "pressure": {
+   "v": "unknown"
+  },
+  "tilt": {
+   "v": "unknown"
+  },
+  "bristles": {
+   "v": "unknown"
+  },
+  "brusheditor": {
+   "v": "unknown"
+  },
+  "brushimport": {
+   "v": "unknown"
+  },
+  "smudge": {
+   "v": "unknown"
+  },
+  "smoothing": {
+   "v": "unknown"
+  },
+  "layers": {
+   "v": "unknown"
+  },
+  "infinite": {
+   "v": "unknown"
+  },
+  "vector": {
+   "v": "unknown"
+  },
+  "guides": {
+   "v": "unknown"
+  },
+  "selection": {
+   "v": "unknown"
+  },
+  "animation": {
+   "v": "partial",
+   "note": "Two frames, in Drawful: Animate",
+   "src": [
+    5
+   ]
+  },
+  "blendmodes": {
+   "v": "unknown"
+  },
+  "layermasks": {
+   "v": "unknown"
+  },
+  "symmetry": {
+   "v": "unknown"
+  },
+  "text": {
+   "v": "unknown"
+  },
+  "photos": {
+   "v": "unknown"
+  },
+  "filters": {
+   "v": "unknown"
+  },
+  "undo": {
+   "v": "partial",
+   "note": "Only in Dirty Drawful; the first game had no eraser",
+   "src": [
+    1,
+    5
+   ]
+  },
+  "timelapse": {
+   "v": "unknown"
+  },
+  "replay": {
+   "v": "unknown"
+  },
+  "deterministic": {
+   "v": "unknown"
+  },
+  "editablestrokes": {
+   "v": "unknown"
+  },
+  "psd": {
+   "v": "unknown"
+  },
+  "agentapi": {
+   "v": "unknown"
+  },
+  "plugins": {
+   "v": "unknown"
+  },
+  "cloudsync": {
+   "v": "unknown"
+  },
+  "multiplayer": {
+   "v": "partial",
+   "note": "Each player draws a separate picture",
+   "src": [
+    1
+   ]
+  },
+  "gallery": {
+   "v": "unknown"
+  },
+  "chat": {
+   "v": "unknown"
+  },
+  "contests": {
+   "v": "yes",
+   "note": "Every round gives a prompt",
+   "src": [
+    4
+   ]
+  },
+  "game": {
+   "v": "yes",
+   "src": [
+    4
+   ]
+  },
+  "boardpost": {
+   "v": "unknown"
+  },
+  "tones": {
+   "v": "unknown"
+  },
+  "masks": {
+   "v": "unknown"
+  }
+ },
+ "cites": {
+  "year": [
+   1,
+   2
+  ],
+  "maker": [
+   1
+  ],
+  "platforms": [
+   2,
+   4,
+   5
+  ],
+  "price": [
+   1,
+   4
+  ],
+  "tech": [
+   1
+  ],
+  "traction": [
+   6
+  ],
+  "summary": [
+   1
+  ],
+  "strengths": [
+   1
+  ]
+ },
+ "reach": [],
+ "icon": {
+  "file": "icons/drawful.webp",
+  "url": "https://www.jackboxgames.com/games/drawful",
+  "title": "App icon",
+  "site": "jackboxgames.com",
+  "read": "2026-12-23",
+  "note": "From jackboxgames.com"
+ },
+ "orgs": [
+  "Jackbox Games"
+ ],
+ "byKind": "company",
+ "shot": {
+  "file": "screens/drawful.webp",
+  "w": 1280,
+  "h": 720,
+  "alt": "Drawful's shared screen shows a pink drawing of a phone with a face, surrounded by five possible titles.",
+  "by": "Jackbox Games, Steam listing",
+  "url": "https://store.steampowered.com/app/331670/Jackbox_Party_Pack/",
+  "site": "store.steampowered.com",
+  "how": "store",
+  "version": "The Jackbox Party Pack",
+  "read": "2026-12-23"
+ },
+ "tags": {
+  "platforms": [
+   "Windows",
+   "Mac",
+   "Linux",
+   "iPad",
+   "Console",
+   "Other"
+  ],
+  "cost": "paid",
+  "open": "no",
+  "license": "Proprietary",
+  "draw": true,
+  "ai": "no",
+  "systems": [
+   "Apple TV",
+   "Android TV",
+   "Fire TV"
+  ]
+ },
+ "signals": {
+  "hn": 1,
+  "day": "2026-12-23"
+ },
+ "try": [
+  {
+   "url": "https://store.steampowered.com/app/331670/The_Jackbox_Party_Pack/",
+   "label": "Steam (in Party Pack 1)",
+   "kind": "store",
+   "platform": "Windows, Mac, Linux",
+   "price": "paid",
+   "checked": "2026-12-23"
+  },
+  {
+   "url": "https://store.steampowered.com/app/442070/Drawful_2/",
+   "label": "Drawful 2, its sequel",
+   "kind": "store",
+   "platform": "Windows, Mac, Linux",
+   "price": "paid",
+   "checked": "2026-12-23"
+  },
+  {
+   "url": "https://www.jackboxgames.com/games/drawful",
+   "label": "Other platforms",
+   "kind": "store",
+   "price": "paid",
+   "checked": "2026-12-23"
+  }
+ ]
+}

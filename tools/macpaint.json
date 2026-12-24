@@ -1,0 +1,398 @@
+{
+ "id": "macpaint",
+ "name": "MacPaint",
+ "maker": "Apple, later Claris",
+ "kind": "app",
+ "status": "abandoned",
+ "url": "https://computerhistory.org/blog/macpaint-and-quickdraw-source-code/",
+ "platforms": "Classic Mac OS",
+ "price": "Came with the first Macintosh computers; version 2.0 cost $125",
+ "tech": "Black and white bitmap, 576 by 720 pixels",
+ "summary": "The black and white paint program that came with the first Macintosh.",
+ "strengths": "Lasso, Paint Bucket, Fat Bits, and pattern palettes, all driven by a mouse.",
+ "traction": "Came with every Macintosh at first, about 500,000 of them by September 1985; nobody counted its users. It inspired paint programs on other computers",
+ "sources": [
+  {
+   "url": "https://computerhistory.org/blog/macpaint-and-quickdraw-source-code/",
+   "title": "MacPaint and QuickDraw Source Code",
+   "by": "Leonard J. Shustek",
+   "site": "Computer History Museum",
+   "date": "2010-07-18",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://www.folklore.org/MacPaint_Evolution.html",
+   "title": "MacPaint Evolution",
+   "by": "Andy Hertzfeld",
+   "site": "Folklore.org",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://lowendmac.com/2006/what-software-came-bundled-with-earliest-macs/",
+   "title": "What Software Came Bundled with the Earliest Macs?",
+   "by": "Andrew Conachey",
+   "site": "Low End Mac",
+   "date": "2006-01-03",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/MacPaint",
+   "title": "MacPaint",
+   "by": "Wikipedia contributors",
+   "site": "Wikipedia",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://www.macworld.com/article/670960/the-mac-in-numbers-surprising-apple-stats.html",
+   "title": "The Mac in numbers: Surprising Apple stats",
+   "by": "Ashleigh Macro",
+   "site": "Macworld",
+   "date": "2014-01-21",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://lowendmac.com/2016/macpaint-the-genesis-of-mac-artwork",
+   "title": "MacPaint: The Genesis of Mac Artwork",
+   "by": "Low End Mac",
+   "site": "Low End Mac",
+   "read": "2026-12-23"
+  }
+ ],
+ "lastChecked": "2026-12-23",
+ "features": {
+  "browser": {
+   "v": "no"
+  },
+  "ipad": {
+   "v": "no"
+  },
+  "iphone": {
+   "v": "no"
+  },
+  "android": {
+   "v": "no"
+  },
+  "desktop": {
+   "v": "yes",
+   "note": "Classic Mac OS",
+   "src": [
+    4
+   ]
+  },
+  "offline": {
+   "v": "yes",
+   "note": "No network needed"
+  },
+  "gpu": {
+   "v": "no"
+  },
+  "free": {
+   "v": "partial",
+   "note": "Came with early Macintosh computers",
+   "src": [
+    3
+   ]
+  },
+  "once": {
+   "v": "yes",
+   "note": "$125 for version 2.0",
+   "src": [
+    4
+   ]
+  },
+  "subscription": {
+   "v": "no"
+  },
+  "opensource": {
+   "v": "partial",
+   "note": "Source published in 2010 for non-commercial use only",
+   "src": [
+    1
+   ]
+  },
+  "noaitraining": {
+   "v": "unknown"
+  },
+  "aifeatures": {
+   "v": "no"
+  },
+  "noaccount": {
+   "v": "unknown"
+  },
+  "pigment": {
+   "v": "no"
+  },
+  "wetblend": {
+   "v": "no"
+  },
+  "watercolor": {
+   "v": "no"
+  },
+  "impasto": {
+   "v": "no"
+  },
+  "drying": {
+   "v": "no"
+  },
+  "ground": {
+   "v": "unknown"
+  },
+  "palette": {
+   "v": "no"
+  },
+  "knife": {
+   "v": "unknown"
+  },
+  "pressure": {
+   "v": "no"
+  },
+  "tilt": {
+   "v": "no"
+  },
+  "bristles": {
+   "v": "unknown"
+  },
+  "brusheditor": {
+   "v": "unknown"
+  },
+  "brushimport": {
+   "v": "unknown"
+  },
+  "smudge": {
+   "v": "unknown"
+  },
+  "smoothing": {
+   "v": "unknown"
+  },
+  "layers": {
+   "v": "unknown"
+  },
+  "infinite": {
+   "v": "no",
+   "note": "A fixed page of 576 by 720 pixels",
+   "src": [
+    4
+   ]
+  },
+  "vector": {
+   "v": "no",
+   "note": "Bitmap only",
+   "src": [
+    4
+   ]
+  },
+  "guides": {
+   "v": "unknown"
+  },
+  "selection": {
+   "v": "yes",
+   "note": "Rectangle and lasso",
+   "src": [
+    2,
+    1
+   ]
+  },
+  "animation": {
+   "v": "unknown"
+  },
+  "blendmodes": {
+   "v": "unknown"
+  },
+  "layermasks": {
+   "v": "unknown"
+  },
+  "symmetry": {
+   "v": "yes",
+   "src": [
+    6
+   ]
+  },
+  "text": {
+   "v": "yes",
+   "src": [
+    6
+   ]
+  },
+  "photos": {
+   "v": "unknown"
+  },
+  "filters": {
+   "v": "unknown"
+  },
+  "undo": {
+   "v": "partial",
+   "note": "One step",
+   "src": [
+    2
+   ]
+  },
+  "timelapse": {
+   "v": "unknown"
+  },
+  "replay": {
+   "v": "unknown"
+  },
+  "deterministic": {
+   "v": "unknown"
+  },
+  "editablestrokes": {
+   "v": "no",
+   "note": "Bitmap only",
+   "src": [
+    4
+   ]
+  },
+  "psd": {
+   "v": "unknown"
+  },
+  "agentapi": {
+   "v": "unknown"
+  },
+  "plugins": {
+   "v": "unknown"
+  },
+  "cloudsync": {
+   "v": "no"
+  },
+  "multiplayer": {
+   "v": "no"
+  },
+  "gallery": {
+   "v": "no"
+  },
+  "chat": {
+   "v": "unknown"
+  },
+  "contests": {
+   "v": "unknown"
+  },
+  "game": {
+   "v": "unknown"
+  },
+  "boardpost": {
+   "v": "no"
+  },
+  "tones": {
+   "v": "yes",
+   "note": "Fills and draws with black and white patterns",
+   "src": [
+    1,
+    2
+   ]
+  },
+  "masks": {
+   "v": "unknown"
+  }
+ },
+ "year": 1984,
+ "ended": 1998,
+ "endedNote": "sales ended; the last version came out in 1988",
+ "era": "studio",
+ "oekaki": false,
+ "origin": null,
+ "parents": [],
+ "story": "Bill Atkinson wrote MacPaint for the first Macintosh, starting from a sketch program for the Lisa.[^1,2] It came with the computer in January 1984, with a lasso, a Paint Bucket, and a pixel zoom called Fat Bits.[^1,3] Claris took it over and released the last version, 2.0, in 1988, and sales ended in 1998.[^1,4] The Computer History Museum published its source code in 2010.[^1]",
+ "cites": {
+  "year": [
+   1,
+   4
+  ],
+  "ended": [
+   1,
+   4
+  ],
+  "maker": [
+   1,
+   4
+  ],
+  "platforms": [
+   4
+  ],
+  "price": [
+   3,
+   4
+  ],
+  "tech": [
+   4
+  ],
+  "summary": [
+   1,
+   3
+  ],
+  "strengths": [
+   1,
+   2
+  ],
+  "traction": [
+   3,
+   4,
+   5
+  ]
+ },
+ "endKind": "withdrawn",
+ "orgs": [
+  "Apple",
+  "Claris"
+ ],
+ "byKind": "company",
+ "shot": {
+  "file": "screens/macpaint.webp",
+  "w": 511,
+  "h": 342,
+  "alt": "MacPaint in black and white showing a woman combing her long hair, with tools at left and patterns below.",
+  "by": "English Wikipedia; program by Apple",
+  "url": "https://en.wikipedia.org/wiki/File:MacpaintWP.png",
+  "site": "en.wikipedia.org",
+  "how": "encyclopedia",
+  "license": "Fair use (non-free)",
+  "read": "2026-12-23"
+ },
+ "tags": {
+  "platforms": [
+   "Mac"
+  ],
+  "cost": "paid",
+  "open": "no",
+  "license": "Source published in 2010 for non-commercial use only",
+  "draw": true,
+  "ai": "no"
+ },
+ "icon": {
+  "file": "icons/macpaint.webp",
+  "url": "https://leancrew.com/all-this/2026/07/old-icons/",
+  "title": "Old icons",
+  "by": "Apple",
+  "site": "leancrew.com",
+  "date": "2026-07-07",
+  "read": "2026-12-23",
+  "note": "Its original Macintosh icon, from an article"
+ },
+ "signals": {
+  "hn": 43,
+  "wiki": 17108,
+  "day": "2026-12-23"
+ },
+ "try": [
+  {
+   "url": "https://archive.org/details/mac_Paint_2",
+   "label": "MacPaint 1.5, Internet Archive",
+   "kind": "emulation",
+   "price": "free",
+   "checked": "2026-12-23"
+  },
+  {
+   "url": "https://jamesfriend.com.au/pce-js/",
+   "label": "Emulated Mac with MacPaint",
+   "kind": "emulation",
+   "price": "free",
+   "checked": "2026-12-23"
+  },
+  {
+   "url": "https://infinitemac.org/1988/System%206.0",
+   "label": "Infinite Mac, System 6",
+   "kind": "emulation",
+   "price": "free",
+   "checked": "2026-12-23"
+  }
+ ]
+}

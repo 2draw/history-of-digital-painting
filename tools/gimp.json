@@ -1,0 +1,665 @@
+{
+ "id": "gimp",
+ "name": "GIMP",
+ "maker": "Spencer Kimball and Peter Mattis; now the GIMP team",
+ "kind": "app",
+ "status": "released",
+ "url": "https://www.gimp.org/",
+ "platforms": "Linux, Windows, and macOS; also BSD and Solaris, and first on Unix systems such as IRIX",
+ "price": "Free",
+ "tech": "C and GTK, a toolkit first written for it; scripts in Scheme and Python",
+ "summary": "The free, open-source image editor, also used for painting.",
+ "strengths": "Free, scriptable, and full of selection and editing tools.",
+ "traction": "Version 3.2.8 was downloaded at least 3.6 million times in its first seven weeks, by the project’s own count; the team says that millions of people use it",
+ "sources": [
+  {
+   "url": "https://www.gimp.org/about/prehistory.html",
+   "title": "How It All Started…",
+   "by": "The GIMP team",
+   "site": "GIMP",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://www.gimp.org/about/ancient_history.html",
+   "title": "A Brief (and Ancient) History of GIMP",
+   "by": "Seth Burgess",
+   "site": "GIMP",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/GIMP",
+   "title": "GIMP",
+   "by": "Wikipedia contributors",
+   "site": "Wikipedia",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://www.gimp.org/release-notes/gimp-3.0.html",
+   "title": "GIMP 3.0 Release Notes",
+   "by": "The GIMP team",
+   "site": "GIMP",
+   "date": "2025-03",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://www.gimp.org/downloads/",
+   "title": "Downloads",
+   "by": "The GIMP team",
+   "site": "GIMP",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://www.gimp.org/release-notes/gimp-3.2.html",
+   "title": "GIMP 3.2 Release Notes",
+   "by": "The GIMP team",
+   "site": "GIMP",
+   "date": "2026-03",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://www.gimp.org/docs/userfaq.html",
+   "title": "Frequently Asked Questions",
+   "by": "The GIMP team",
+   "site": "GIMP",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://docs.gimp.org/3.0/en/gimp-tool-smudge.html",
+   "title": "Smudge",
+   "by": "The GIMP Documentation Team",
+   "site": "GIMP User Manual",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://docs.gimp.org/3.0/en/gimp-tool-dynamics.html",
+   "title": "Dynamics",
+   "by": "The GIMP Documentation Team",
+   "site": "GIMP User Manual",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://docs.gimp.org/3.0/en/gimp-concepts-brushes.html",
+   "title": "Brushes",
+   "by": "The GIMP Documentation Team",
+   "site": "GIMP User Manual",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://docs.gimp.org/3.0/en/gimp-symmetry-dialog.html",
+   "title": "Symmetry Painting Dialog",
+   "by": "The GIMP Documentation Team",
+   "site": "GIMP User Manual",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://docs.gimp.org/3.0/en/gimp-concepts-undo.html",
+   "title": "Undoing",
+   "by": "The GIMP Documentation Team",
+   "site": "GIMP User Manual",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://docs.gimp.org/3.0/en/gimp-tools-paint.html",
+   "title": "3. Paint Tools",
+   "by": "GIMP Documentation Team",
+   "site": "GIMP User Manual",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://docs.gimp.org/3.0/en/gimp-concepts-layer-modes.html",
+   "title": "2. Layer Modes",
+   "by": "GIMP Documentation Team",
+   "site": "GIMP User Manual",
+   "read": "2026-12-23"
+  }
+ ],
+ "lastChecked": "2026-12-23",
+ "features": {
+  "browser": {
+   "v": "no",
+   "note": "A desktop program",
+   "src": [
+    7
+   ]
+  },
+  "ipad": {
+   "v": "no",
+   "note": "A desktop program",
+   "src": [
+    7
+   ]
+  },
+  "iphone": {
+   "v": "no",
+   "note": "Desktop only",
+   "src": [
+    7
+   ]
+  },
+  "android": {
+   "v": "no",
+   "note": "Desktop only",
+   "src": [
+    7
+   ]
+  },
+  "desktop": {
+   "v": "yes",
+   "note": "Linux, Windows, and macOS",
+   "src": [
+    6
+   ]
+  },
+  "offline": {
+   "v": "yes",
+   "note": "A desktop program",
+   "src": [
+    7
+   ]
+  },
+  "gpu": {
+   "v": "no",
+   "note": "OpenCL support exists, but is off by default",
+   "src": [
+    4
+   ]
+  },
+  "free": {
+   "v": "yes",
+   "src": [
+    7
+   ]
+  },
+  "once": {
+   "v": "no",
+   "note": "Free",
+   "src": [
+    7
+   ]
+  },
+  "subscription": {
+   "v": "no",
+   "note": "Free",
+   "src": [
+    7
+   ]
+  },
+  "opensource": {
+   "v": "yes",
+   "note": "GPL",
+   "src": [
+    2,
+    7
+   ]
+  },
+  "noaitraining": {
+   "v": "unknown"
+  },
+  "aifeatures": {
+   "v": "unknown"
+  },
+  "noaccount": {
+   "v": "yes"
+  },
+  "pigment": {
+   "v": "unknown"
+  },
+  "wetblend": {
+   "v": "partial",
+   "note": "A Smudge tool can add the brush color as it smears",
+   "src": [
+    8
+   ]
+  },
+  "watercolor": {
+   "v": "unknown"
+  },
+  "impasto": {
+   "v": "unknown"
+  },
+  "drying": {
+   "v": "unknown"
+  },
+  "ground": {
+   "v": "unknown"
+  },
+  "palette": {
+   "v": "unknown"
+  },
+  "knife": {
+   "v": "unknown"
+  },
+  "pressure": {
+   "v": "yes",
+   "src": [
+    9
+   ]
+  },
+  "tilt": {
+   "v": "yes",
+   "src": [
+    9
+   ]
+  },
+  "bristles": {
+   "v": "unknown"
+  },
+  "brusheditor": {
+   "v": "yes",
+   "src": [
+    10
+   ]
+  },
+  "brushimport": {
+   "v": "unknown"
+  },
+  "smudge": {
+   "v": "yes",
+   "src": [
+    8
+   ]
+  },
+  "smoothing": {
+   "v": "yes",
+   "src": [
+    13
+   ]
+  },
+  "layers": {
+   "v": "yes",
+   "note": "Since 1.0",
+   "src": [
+    3
+   ]
+  },
+  "infinite": {
+   "v": "unknown"
+  },
+  "vector": {
+   "v": "yes",
+   "note": "Vector layers since 3.2",
+   "src": [
+    6
+   ]
+  },
+  "guides": {
+   "v": "yes",
+   "note": "Symmetry painting",
+   "src": [
+    11
+   ]
+  },
+  "selection": {
+   "v": "yes",
+   "src": [
+    3
+   ]
+  },
+  "animation": {
+   "v": "partial",
+   "note": "Through the GIMP Animation Package plug-in",
+   "src": [
+    3
+   ]
+  },
+  "blendmodes": {
+   "v": "yes",
+   "src": [
+    14
+   ]
+  },
+  "layermasks": {
+   "v": "yes",
+   "src": [
+    6
+   ]
+  },
+  "symmetry": {
+   "v": "yes",
+   "src": [
+    11
+   ]
+  },
+  "text": {
+   "v": "yes",
+   "src": [
+    3
+   ]
+  },
+  "photos": {
+   "v": "yes",
+   "src": [
+    3
+   ]
+  },
+  "filters": {
+   "v": "yes",
+   "src": [
+    1
+   ]
+  },
+  "undo": {
+   "v": "yes",
+   "note": "A history that can be stepped through",
+   "src": [
+    12
+   ]
+  },
+  "timelapse": {
+   "v": "unknown"
+  },
+  "replay": {
+   "v": "unknown"
+  },
+  "deterministic": {
+   "v": "unknown"
+  },
+  "editablestrokes": {
+   "v": "partial",
+   "note": "Vector layers only",
+   "src": [
+    6
+   ]
+  },
+  "psd": {
+   "v": "yes",
+   "note": "Imports and exports",
+   "src": [
+    4
+   ]
+  },
+  "agentapi": {
+   "v": "yes",
+   "note": "Script-Fu (Scheme) and Python",
+   "src": [
+    3
+   ]
+  },
+  "plugins": {
+   "v": "yes",
+   "src": [
+    1,
+    3
+   ]
+  },
+  "cloudsync": {
+   "v": "unknown"
+  },
+  "multiplayer": {
+   "v": "unknown"
+  },
+  "gallery": {
+   "v": "unknown"
+  },
+  "chat": {
+   "v": "unknown"
+  },
+  "contests": {
+   "v": "unknown"
+  },
+  "game": {
+   "v": "unknown"
+  },
+  "boardpost": {
+   "v": "unknown"
+  },
+  "tones": {
+   "v": "unknown"
+  },
+  "masks": {
+   "v": "partial",
+   "note": "Selections and masks, not one protected color",
+   "src": [
+    3
+   ]
+  }
+ },
+ "year": 1995,
+ "yearNote": "public beta announced November 21, 1995; version 0.54, often called the first public release, followed in early 1996",
+ "ended": null,
+ "era": "studio",
+ "oekaki": false,
+ "origin": "United States",
+ "parents": [
+  {
+   "id": "photoshop",
+   "rel": "inspired by",
+   "text": "planned as “akin to photoshop”; layers followed after its makers saw Photoshop 3.0"
+  }
+ ],
+ "story": "Spencer Kimball and Peter Mattis wrote GIMP as students at Berkeley, and announced a beta in November 1995.[^1,2] Version 0.54 followed in early 1996.[^1,2] GTK, a toolkit that other Linux programs took up, was first written for it.[^2] Version 1.0 brought layers in June 1998, and version 3.0 brought editable filters in March 2025.[^3,4]",
+ "cites": {
+  "origin": [
+   2,
+   1
+  ],
+  "year": [
+   1,
+   2
+  ],
+  "maker": [
+   1,
+   2
+  ],
+  "platforms": [
+   5,
+   6,
+   3
+  ],
+  "price": [
+   5,
+   7
+  ],
+  "tech": [
+   2,
+   3
+  ],
+  "summary": [
+   7,
+   3
+  ],
+  "strengths": [
+   7,
+   3
+  ],
+  "traction": [
+   5,
+   7
+  ],
+  "parents": [
+   [
+    1
+   ]
+  ]
+ },
+ "reach": [
+  {
+   "n": 3650333,
+   "unit": "downloads",
+   "year": 2026,
+   "text": "at least 3,650,333 downloads of version 3.2.8 between November 2 and December 23, 2026, by the project’s own count",
+   "src": [
+    5
+   ]
+  }
+ ],
+ "lastRelease": {
+  "date": "2026-11-02",
+  "what": "version 3.2.8",
+  "src": [
+   5
+  ]
+ },
+ "versions": [
+  {
+   "year": 1998,
+   "name": "1.0",
+   "what": "layers, scripting, and the XCF format",
+   "src": [
+    3
+   ]
+  },
+  {
+   "year": 2004,
+   "name": "2.0",
+   "what": "new toolkit, tabs, and docks",
+   "src": [
+    3
+   ],
+   "shot": {
+    "file": "screens/gimp-2_0-2004.webp",
+    "w": 1024,
+    "h": 768,
+    "alt": "GIMP on Windows XP in German: two sunset photos open behind a window that colors one from the other, with the toolbox on the left and docked layers and brushes on the right.",
+    "by": "The GIMP Team, gimp.org",
+    "url": "https://web.archive.org/web/20040402022925/http://gimp.org/screenshots/",
+    "site": "gimp.org",
+    "how": "press",
+    "version": "version 2.0, 2004",
+    "read": "2026-12-23"
+   }
+  },
+  {
+   "year": 2008,
+   "name": "2.6",
+   "what": "interface redesign begins, first GEGL work",
+   "src": [
+    3
+   ],
+   "shot": {
+    "file": "screens/gimp-2_6-2008.webp",
+    "w": 1280,
+    "h": 800,
+    "alt": "GIMP 2.6 on Linux with Wilber, the GIMP mascot, open in one window, a blue background in another, and tool options and layers docked at the right.",
+    "by": "The GIMP Team, gimp.org",
+    "url": "https://www.gimp.org/release-notes/gimp-2.6.html",
+    "site": "gimp.org",
+    "how": "free-license",
+    "version": "version 2.6, 2008",
+    "read": "2026-12-23",
+    "license": "CC BY-SA 4.0 (site license)"
+   }
+  },
+  {
+   "year": 2012,
+   "name": "2.8",
+   "what": "single-window mode, layer groups",
+   "src": [
+    3
+   ]
+  },
+  {
+   "year": 2018,
+   "name": "2.10",
+   "what": "new GEGL engine, better color management",
+   "src": [
+    3
+   ],
+   "shot": {
+    "file": "screens/gimp-2_10-2018.webp",
+    "w": 960,
+    "h": 587,
+    "alt": "GIMP 2.10 in its dark theme and single window, with a photo of sand dunes under storm clouds, gray icons, brushes, and layers.",
+    "by": "The GIMP Team, gimp.org",
+    "url": "https://www.gimp.org/release-notes/gimp-2.10.html",
+    "site": "gimp.org",
+    "how": "free-license",
+    "version": "version 2.10, 2018",
+    "read": "2026-12-23",
+    "license": "CC BY-SA 4.0 (site license)"
+   }
+  },
+  {
+   "year": 2025,
+   "name": "3.0",
+   "what": "non-destructive editing, GTK 3",
+   "src": [
+    3
+   ],
+   "shot": {
+    "file": "screens/gimp-3_0-2025.webp",
+    "w": 1280,
+    "h": 720,
+    "alt": "GIMP 3.0 with a cartoon scene of three marmots eating flowers in a mountain meadow, with brush settings on the left and color and layer panels on the right.",
+    "by": "Illustration by Aryeom (ZeMarmot), gimp.org",
+    "url": "https://www.gimp.org/screenshots/Screenshot-gimp-3.0-painting.jpg",
+    "site": "gimp.org",
+    "how": "free-license",
+    "version": "version 3.0, 2025",
+    "read": "2026-12-23",
+    "license": "CC BY-SA 4.0"
+   }
+  }
+ ],
+ "icon": {
+  "file": "icons/gimp.webp",
+  "url": "https://commons.wikimedia.org/wiki/File:The_GIMP_icon_-_v3.0.svg",
+  "title": "App icon",
+  "site": "Wikimedia Commons",
+  "read": "2026-12-23",
+  "note": "From Wikimedia Commons"
+ },
+ "orgs": [
+  "GIMP team"
+ ],
+ "byKind": "community",
+ "shot": {
+  "file": "screens/gimp-1_2-2001.webp",
+  "w": 1280,
+  "h": 1024,
+  "alt": "GIMP 1.2.1 on a Linux desktop: a NASA photo of an astronaut on the Moon with Wilber pasted on the flag, surrounded by separate toolbox, layers, brush, and tool option windows.",
+  "by": "Zach Beane, gimp.org",
+  "url": "https://web.archive.org/web/20030207151216/http://gimp.org/the_gimp_screenshots.html",
+  "site": "gimp.org",
+  "how": "press",
+  "version": "version 1.2.1, April 2001",
+  "read": "2026-12-23"
+ },
+ "tags": {
+  "platforms": [
+   "Linux",
+   "Windows",
+   "Mac",
+   "Other"
+  ],
+  "cost": "free",
+  "open": "yes",
+  "license": "GPL",
+  "draw": true,
+  "ai": "no",
+  "systems": [
+   "BSD",
+   "Solaris",
+   "IRIX"
+  ]
+ },
+ "signals": {
+  "stars": 6682,
+  "hn": 368,
+  "wiki": 176874,
+  "day": "2026-12-23"
+ },
+ "now": {
+  "file": "screens/gimp.webp",
+  "w": 1280,
+  "h": 720,
+  "alt": "GIMP 2.10 on Linux: a blue wallpaper with a mouse open on the canvas, with toolbox, brushes, and layers.",
+  "by": "GatoVerde95, Wikimedia Commons",
+  "url": "https://commons.wikimedia.org/wiki/File:GIMP_-_2.10.34.png",
+  "site": "commons.wikimedia.org",
+  "how": "free-license",
+  "license": "CC0",
+  "version": "2.10.34, January 2024",
+  "read": "2026-12-23"
+ },
+ "try": [
+  {
+   "url": "https://www.gimp.org/downloads/",
+   "label": "Free download",
+   "kind": "download",
+   "platform": "Windows, Mac, Linux",
+   "price": "free",
+   "checked": "2026-12-23"
+  }
+ ]
+}

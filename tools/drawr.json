@@ -1,0 +1,342 @@
+{
+ "id": "drawr",
+ "name": "drawr",
+ "maker": "pixiv",
+ "kind": "community",
+ "status": "abandoned",
+ "url": "https://www.pixivision.net/en/a/5217",
+ "platforms": "Web",
+ "price": "Free",
+ "tech": "Browser drawing tool; drawing data stored as zlib-compressed AMF3",
+ "summary": "A pixiv-run social site where every post and reply was a drawing made in a very limited in-browser tool.",
+ "strengths": "Strict limits kept the focus on freehand drawing and drawn replies.",
+ "traction": "Drawing IDs reached about 7.17 million and user IDs about 359,000 by shutdown",
+ "lastChecked": "2026-12-23",
+ "sources": [
+  {
+   "url": "https://www.pixivision.net/en/a/5217",
+   "title": "Curtains fall on drawr after 11 years. Looking back on this limited, yet beloved service",
+   "by": "Torako",
+   "site": "pixivision",
+   "date": "2019-11-22",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://wiki.archiveteam.org/index.php/Drawr",
+   "title": "Drawr",
+   "by": "Archive Team",
+   "site": "Archiveteam wiki",
+   "read": "2026-12-23"
+  },
+  {
+   "read": "2026-12-23",
+   "url": "https://web.archive.org/web/20081004114305/http://drawr.net/",
+   "site": "drawr.net",
+   "title": "[drawr] Draw on Your Emotions",
+   "by": "pixiv"
+  }
+ ],
+ "features": {
+  "browser": {
+   "v": "yes",
+   "src": [
+    1,
+    2
+   ]
+  },
+  "ipad": {
+   "v": "unknown"
+  },
+  "iphone": {
+   "v": "unknown"
+  },
+  "android": {
+   "v": "unknown"
+  },
+  "desktop": {
+   "v": "no"
+  },
+  "offline": {
+   "v": "unknown"
+  },
+  "gpu": {
+   "v": "unknown"
+  },
+  "free": {
+   "v": "yes"
+  },
+  "once": {
+   "v": "unknown"
+  },
+  "subscription": {
+   "v": "unknown"
+  },
+  "opensource": {
+   "v": "unknown"
+  },
+  "noaitraining": {
+   "v": "unknown"
+  },
+  "aifeatures": {
+   "v": "unknown"
+  },
+  "noaccount": {
+   "v": "unknown"
+  },
+  "pigment": {
+   "v": "unknown"
+  },
+  "wetblend": {
+   "v": "unknown"
+  },
+  "watercolor": {
+   "v": "unknown"
+  },
+  "impasto": {
+   "v": "unknown"
+  },
+  "drying": {
+   "v": "unknown"
+  },
+  "ground": {
+   "v": "unknown"
+  },
+  "palette": {
+   "v": "unknown"
+  },
+  "knife": {
+   "v": "unknown"
+  },
+  "pressure": {
+   "v": "unknown"
+  },
+  "tilt": {
+   "v": "unknown"
+  },
+  "bristles": {
+   "v": "unknown"
+  },
+  "brusheditor": {
+   "v": "unknown"
+  },
+  "brushimport": {
+   "v": "unknown"
+  },
+  "smudge": {
+   "v": "unknown"
+  },
+  "smoothing": {
+   "v": "unknown"
+  },
+  "layers": {
+   "v": "unknown"
+  },
+  "infinite": {
+   "v": "unknown"
+  },
+  "vector": {
+   "v": "unknown"
+  },
+  "guides": {
+   "v": "unknown"
+  },
+  "selection": {
+   "v": "unknown"
+  },
+  "animation": {
+   "v": "unknown"
+  },
+  "blendmodes": {
+   "v": "unknown"
+  },
+  "layermasks": {
+   "v": "unknown"
+  },
+  "symmetry": {
+   "v": "unknown"
+  },
+  "text": {
+   "v": "no",
+   "note": "Left out on purpose",
+   "src": [
+    1
+   ]
+  },
+  "photos": {
+   "v": "no",
+   "src": [
+    1
+   ]
+  },
+  "filters": {
+   "v": "unknown"
+  },
+  "undo": {
+   "v": "no",
+   "note": "pixivision says drawn marks could not be erased",
+   "src": [
+    1
+   ]
+  },
+  "timelapse": {
+   "v": "unknown"
+  },
+  "replay": {
+   "v": "unknown"
+  },
+  "deterministic": {
+   "v": "unknown"
+  },
+  "editablestrokes": {
+   "v": "partial",
+   "note": "drawing data files kept beside each PNG",
+   "src": [
+    2
+   ]
+  },
+  "psd": {
+   "v": "unknown"
+  },
+  "agentapi": {
+   "v": "unknown"
+  },
+  "plugins": {
+   "v": "unknown"
+  },
+  "cloudsync": {
+   "v": "unknown"
+  },
+  "multiplayer": {
+   "v": "unknown"
+  },
+  "gallery": {
+   "v": "yes",
+   "src": [
+    1
+   ]
+  },
+  "chat": {
+   "v": "unknown"
+  },
+  "contests": {
+   "v": "unknown"
+  },
+  "game": {
+   "v": "unknown"
+  },
+  "boardpost": {
+   "v": "yes",
+   "src": [
+    1
+   ]
+  },
+  "tones": {
+   "v": "unknown"
+  },
+  "masks": {
+   "v": "unknown"
+  }
+ },
+ "year": 2008,
+ "ended": 2019,
+ "endedNote": "closed December 2, 2019",
+ "era": "social",
+ "oekaki": true,
+ "origin": "Japan",
+ "parents": [
+  {
+   "id": "pixiv",
+   "rel": "same maker as",
+   "text": "run by the same company"
+  }
+ ],
+ "story": "pixiv opened drawr in October 2008 as a site for posting freehand drawings, with no text input and at first not even an eyedropper.[^1] It ran for 11 years and closed on December 2, 2019.[^1,2] Archive Team saved much of it, including the drawing data files.[^2]",
+ "cites": {
+  "year": [
+   1,
+   3
+  ],
+  "ended": [
+   1,
+   2
+  ],
+  "maker": [
+   1
+  ],
+  "platforms": [
+   2
+  ],
+  "tech": [
+   2
+  ],
+  "traction": [
+   2
+  ],
+  "strengths": [
+   1
+  ],
+  "summary": [
+   1
+  ],
+  "parents": [
+   [
+    1
+   ]
+  ]
+ },
+ "yearNote": "October 2008",
+ "reach": [
+  {
+   "n": 7040000,
+   "unit": "works",
+   "year": 2019,
+   "text": "about 7.04 million drawing numbers scanned by Archive Team before it closed, with 160,000 left",
+   "src": [
+    2
+   ]
+  }
+ ],
+ "endKind": "shutdown",
+ "orgs": [
+  "pixiv"
+ ],
+ "byKind": "company",
+ "icon": {
+  "file": "icons/drawr.webp",
+  "url": "https://web.archive.org/web/20121231232730/http://drawr.net/favicon.ico",
+  "title": "Site icon",
+  "site": "Internet Archive",
+  "read": "2026-12-23",
+  "note": "The site’s icon, from the Internet Archive"
+ },
+ "shot": {
+  "file": "screens/drawr.webp",
+  "w": 600,
+  "h": 336,
+  "alt": "drawr's front page, showing its logo and a grid of new drawings by members.",
+  "by": "pixiv, in pixivision",
+  "url": "https://www.pixivision.net/en/a/5217",
+  "site": "pixivision.net",
+  "how": "developer",
+  "version": "2019, shortly before it closed",
+  "read": "2026-12-23"
+ },
+ "tags": {
+  "platforms": [
+   "Web"
+  ],
+  "cost": "free",
+  "open": "unknown",
+  "draw": true,
+  "ai": "no"
+ },
+ "try": [
+  {
+   "url": "https://sketch.pixiv.net/",
+   "label": "pixiv Sketch, its successor",
+   "kind": "browser",
+   "price": "unknown",
+   "checked": "2026-12-23"
+  }
+ ]
+}

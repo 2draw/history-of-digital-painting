@@ -1,0 +1,431 @@
+{
+ "id": "sumopaint",
+ "name": "Sumo Paint",
+ "maker": "Sumo Apps Ltd. (Finland)",
+ "kind": "web-app",
+ "status": "released",
+ "url": "https://sumo.app/",
+ "platforms": "Web browser; downloadable version in paid tier",
+ "price": "Free core app; Sumo Pro is a subscription, listed at $9 a month in a 2026 review",
+ "tech": "Originally ActionScript (Flash), later JavaScript",
+ "summary": "A browser image editor and painting app with layers and filters, started as a free alternative to Photoshop.",
+ "strengths": "A full layered editor in the browser.",
+ "traction": "Company profile claims over 30 million users",
+ "lastChecked": "2026-12-23",
+ "sources": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Sumo_Paint",
+   "title": "Sumo Paint",
+   "by": "Wikipedia contributors",
+   "site": "Wikipedia",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://mail.kde.org/pipermail/kimageshop/2008-October/006847.html",
+   "title": "Sumo Paint",
+   "by": "LukasT",
+   "site": "kimageshop mailing list",
+   "date": "2008-10-20",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://www.cbinsights.com/company/sumoing-ltd/",
+   "title": "Sumoware - Products, Competitors, Financials, Employees, Headquarters Locations",
+   "by": "CB Insights",
+   "site": "CB Insights",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://sumo.app/",
+   "title": "Sumo - Creative tools for curious minds",
+   "by": "Sumo",
+   "site": "sumo.app",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://www.pr.com/press-release/816217",
+   "title": "New Creative Toolbox Sumo Launches; Ready to Take on Leading Creative Cloud Suite with Collaborative Community Feature",
+   "site": "PR.com",
+   "date": "2020-07-08",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://chromewebstore.google.com/detail/sumopaint-online-image-ed/dpgjihldbpodlmnjolekemlfbcajnmod",
+   "title": "Sumopaint - Online Image Editor",
+   "site": "Chrome Web Store",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://paint.sumo.app/",
+   "title": "Paint",
+   "site": "Sumo",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://fixthephoto.com/sumopaint-review.html",
+   "title": "Sumopaint Review 2026",
+   "by": "FixThePhoto",
+   "site": "fixthephoto.com",
+   "read": "2026-12-23"
+  }
+ ],
+ "year": 2008,
+ "ended": null,
+ "era": "social",
+ "oekaki": false,
+ "origin": "Finland",
+ "parents": [],
+ "story": "Sumo Paint appeared in 2008 as a free Flash image editor that ran in the browser.[^1,2] Its maker was a software house in Helsinki, Finland.[^3] It offers layers, blending options, and filters.[^1] It was later rewritten in JavaScript, and Sumo still offers it online.[^1,4]",
+ "features": {
+  "browser": {
+   "v": "yes",
+   "src": [
+    1,
+    4
+   ]
+  },
+  "ipad": {
+   "v": "unknown"
+  },
+  "iphone": {
+   "v": "unknown",
+   "note": "The web app has a phone layout; not tried on an iPhone",
+   "src": [
+    7
+   ]
+  },
+  "android": {
+   "v": "unknown",
+   "note": "The web app has a phone layout; drawing was not confirmed",
+   "src": [
+    7
+   ]
+  },
+  "desktop": {
+   "v": "partial",
+   "note": "Downloadable version in Sumo Pro",
+   "src": [
+    1
+   ]
+  },
+  "offline": {
+   "v": "unknown"
+  },
+  "gpu": {
+   "v": "unknown"
+  },
+  "free": {
+   "v": "yes",
+   "note": "Sumo Pro adds features",
+   "src": [
+    1
+   ]
+  },
+  "once": {
+   "v": "unknown"
+  },
+  "subscription": {
+   "v": "yes",
+   "note": "Sumo Pro, listed at $9 a month in a 2026 review",
+   "src": [
+    8
+   ]
+  },
+  "opensource": {
+   "v": "unknown"
+  },
+  "noaitraining": {
+   "v": "unknown"
+  },
+  "aifeatures": {
+   "v": "unknown"
+  },
+  "noaccount": {
+   "v": "unknown"
+  },
+  "pigment": {
+   "v": "unknown"
+  },
+  "wetblend": {
+   "v": "unknown"
+  },
+  "watercolor": {
+   "v": "unknown"
+  },
+  "impasto": {
+   "v": "unknown"
+  },
+  "drying": {
+   "v": "unknown"
+  },
+  "ground": {
+   "v": "unknown"
+  },
+  "palette": {
+   "v": "unknown"
+  },
+  "knife": {
+   "v": "unknown"
+  },
+  "pressure": {
+   "v": "unknown"
+  },
+  "tilt": {
+   "v": "unknown"
+  },
+  "bristles": {
+   "v": "unknown"
+  },
+  "brusheditor": {
+   "v": "unknown"
+  },
+  "brushimport": {
+   "v": "unknown"
+  },
+  "smudge": {
+   "v": "yes",
+   "src": [
+    6
+   ]
+  },
+  "smoothing": {
+   "v": "yes",
+   "src": [
+    6
+   ]
+  },
+  "layers": {
+   "v": "yes",
+   "note": "With blending options",
+   "src": [
+    1
+   ]
+  },
+  "infinite": {
+   "v": "unknown"
+  },
+  "vector": {
+   "v": "unknown"
+  },
+  "guides": {
+   "v": "unknown"
+  },
+  "selection": {
+   "v": "unknown"
+  },
+  "animation": {
+   "v": "unknown"
+  },
+  "blendmodes": {
+   "v": "yes",
+   "src": [
+    6
+   ]
+  },
+  "layermasks": {
+   "v": "yes",
+   "note": "Masks, according to a review",
+   "src": [
+    8
+   ]
+  },
+  "symmetry": {
+   "v": "yes",
+   "src": [
+    8
+   ]
+  },
+  "text": {
+   "v": "yes",
+   "src": [
+    4
+   ]
+  },
+  "photos": {
+   "v": "yes",
+   "src": [
+    8
+   ]
+  },
+  "filters": {
+   "v": "yes",
+   "src": [
+    6
+   ]
+  },
+  "undo": {
+   "v": "unknown"
+  },
+  "timelapse": {
+   "v": "unknown"
+  },
+  "replay": {
+   "v": "unknown"
+  },
+  "deterministic": {
+   "v": "unknown"
+  },
+  "editablestrokes": {
+   "v": "unknown"
+  },
+  "psd": {
+   "v": "unknown"
+  },
+  "agentapi": {
+   "v": "unknown"
+  },
+  "plugins": {
+   "v": "unknown"
+  },
+  "cloudsync": {
+   "v": "unknown"
+  },
+  "multiplayer": {
+   "v": "unknown"
+  },
+  "gallery": {
+   "v": "unknown"
+  },
+  "chat": {
+   "v": "unknown"
+  },
+  "contests": {
+   "v": "unknown"
+  },
+  "game": {
+   "v": "unknown"
+  },
+  "boardpost": {
+   "v": "unknown"
+  },
+  "tones": {
+   "v": "unknown"
+  },
+  "masks": {
+   "v": "unknown"
+  }
+ },
+ "cites": {
+  "year": [
+   1,
+   2
+  ],
+  "maker": [
+   1,
+   5
+  ],
+  "platforms": [
+   1
+  ],
+  "price": [
+   1,
+   8
+  ],
+  "tech": [
+   1
+  ],
+  "traction": [
+   3
+  ],
+  "strengths": [
+   1
+  ],
+  "summary": [
+   1
+  ]
+ },
+ "icon": {
+  "file": "icons/sumopaint.webp",
+  "url": "https://paint.sumo.app/icon.png",
+  "title": "Icon",
+  "by": "Sumo",
+  "site": "paint.sumo.app",
+  "read": "2026-12-23",
+  "note": "From paint.sumo.app"
+ },
+ "signals": {
+  "wiki": 3807,
+  "hn": 4,
+  "day": "2026-12-23"
+ },
+ "reach": [
+  {
+   "n": 30000000,
+   "unit": "users",
+   "year": 2020,
+   "text": "over 30 million unique users since 2008, by the maker's count",
+   "src": [
+    5
+   ]
+  },
+  {
+   "n": 1000000,
+   "unit": "active",
+   "year": 2020,
+   "text": "over one million active users, by the maker's count",
+   "src": [
+    5
+   ]
+  },
+  {
+   "n": 500000,
+   "unit": "users",
+   "year": 2026,
+   "text": "500,000 users of its Chrome extension, by the store’s count",
+   "src": [
+    6
+   ]
+  }
+ ],
+ "lastRelease": {
+  "date": "2022-10-13",
+  "what": "version 12.4 on the Chrome Web Store",
+  "src": [
+   6
+  ]
+ },
+ "versions": [
+  {
+   "year": 2020,
+   "name": "Sumo",
+   "what": "relaunched inside the Sumo app set",
+   "src": [
+    5
+   ]
+  }
+ ],
+ "orgs": [
+  "Sumo"
+ ],
+ "byKind": "company",
+ "shot": {
+  "file": "screens/sumopaint.webp",
+  "w": 1280,
+  "h": 900,
+  "alt": "Sumo Paint in a dark window with a simple house drawing and a row of pencils, brushes, and a spray can below.",
+  "url": "https://paint.sumo.app/",
+  "site": "paint.sumo.app",
+  "how": "captured",
+  "version": "December 23, 2026",
+  "read": "2026-12-23"
+ },
+ "tags": {
+  "platforms": [
+   "Web",
+   "iPad"
+  ],
+  "cost": "free with paid extras",
+  "open": "no",
+  "draw": true,
+  "ai": "no"
+ },
+ "try": [
+  {
+   "url": "https://paint.sumo.app/",
+   "label": "Paint in the browser",
+   "kind": "browser",
+   "price": "free",
+   "checked": "2026-12-23"
+  }
+ ]
+}

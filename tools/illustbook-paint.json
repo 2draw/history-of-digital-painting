@@ -1,0 +1,339 @@
+{
+ "id": "illustbook-paint",
+ "name": "イラブペイント (Illustbook paint)",
+ "maker": "abars (Illustbook)",
+ "kind": "open-source project",
+ "status": "abandoned",
+ "url": "https://github.com/abars/illustbook_ipad",
+ "platforms": "Flash and HTML5 versions",
+ "price": "Free",
+ "tech": "HTML5 canvas (ilbpaint); earlier Flash",
+ "summary": "The paint tool of the Illustbook drawing community, also usable standalone.",
+ "strengths": "A small HTML5 painter that runs standalone or inside a board.",
+ "traction": "unknown",
+ "lastChecked": "2026-12-23",
+ "sources": [
+  {
+   "url": "https://github.com/abars/illustbook_ipad",
+   "title": "illustbook_ipad: iPad paint tool",
+   "by": "abars",
+   "site": "GitHub",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://ja.wikipedia.org/wiki/お絵かき掲示板",
+   "title": "お絵かき掲示板",
+   "by": "Wikipedia contributors",
+   "site": "Wikipedia (Japanese)",
+   "read": "2026-12-23",
+   "titleEn": "Oekaki boards"
+  },
+  {
+   "url": "https://api.github.com/repos/abars/illustbook_ipad",
+   "title": "abars/illustbook_ipad (repository API)",
+   "by": "abars",
+   "site": "GitHub",
+   "read": "2026-12-23"
+  },
+  {
+   "read": "2026-12-23",
+   "url": "https://web.archive.org/web/20100614165805/http://www.illustbook.net/",
+   "site": "illustbook.net",
+   "title": "ILLUST BOOK - 無料レンタルお絵かき掲示板＆イラストコミュニティ",
+   "by": "ABARS",
+   "titleEn": "ILLUST BOOK: free hosted oekaki boards and illustration community"
+  },
+  {
+   "read": "2026-12-23",
+   "url": "https://web.archive.org/web/20230213212636/http://www.illustbook.net/",
+   "site": "illustbook.net",
+   "title": "イラストブックは2023/01/31を持ちましてサービスを終了しました",
+   "by": "ABARS",
+   "titleEn": "Illustbook ended its service on January 31, 2023"
+  }
+ ],
+ "features": {
+  "browser": {
+   "v": "yes",
+   "src": [
+    1
+   ]
+  },
+  "ipad": {
+   "v": "unknown"
+  },
+  "iphone": {
+   "v": "unknown"
+  },
+  "android": {
+   "v": "unknown"
+  },
+  "desktop": {
+   "v": "unknown"
+  },
+  "offline": {
+   "v": "unknown"
+  },
+  "gpu": {
+   "v": "unknown"
+  },
+  "free": {
+   "v": "yes"
+  },
+  "once": {
+   "v": "unknown"
+  },
+  "subscription": {
+   "v": "unknown"
+  },
+  "opensource": {
+   "v": "yes",
+   "note": "MIT",
+   "src": [
+    1
+   ]
+  },
+  "noaitraining": {
+   "v": "unknown"
+  },
+  "aifeatures": {
+   "v": "unknown"
+  },
+  "noaccount": {
+   "v": "unknown"
+  },
+  "pigment": {
+   "v": "unknown"
+  },
+  "wetblend": {
+   "v": "unknown"
+  },
+  "watercolor": {
+   "v": "unknown"
+  },
+  "impasto": {
+   "v": "unknown"
+  },
+  "drying": {
+   "v": "unknown"
+  },
+  "ground": {
+   "v": "unknown"
+  },
+  "palette": {
+   "v": "unknown"
+  },
+  "knife": {
+   "v": "unknown"
+  },
+  "pressure": {
+   "v": "yes",
+   "src": [
+    4
+   ]
+  },
+  "tilt": {
+   "v": "unknown"
+  },
+  "bristles": {
+   "v": "unknown"
+  },
+  "brusheditor": {
+   "v": "unknown"
+  },
+  "brushimport": {
+   "v": "unknown"
+  },
+  "smudge": {
+   "v": "unknown"
+  },
+  "smoothing": {
+   "v": "yes",
+   "note": "HTML5 version fits curves to each stroke"
+  },
+  "layers": {
+   "v": "yes",
+   "src": [
+    4
+   ]
+  },
+  "infinite": {
+   "v": "unknown"
+  },
+  "vector": {
+   "v": "unknown"
+  },
+  "guides": {
+   "v": "unknown"
+  },
+  "selection": {
+   "v": "unknown"
+  },
+  "animation": {
+   "v": "unknown"
+  },
+  "blendmodes": {
+   "v": "unknown"
+  },
+  "layermasks": {
+   "v": "unknown"
+  },
+  "symmetry": {
+   "v": "unknown"
+  },
+  "text": {
+   "v": "unknown"
+  },
+  "photos": {
+   "v": "yes",
+   "note": "HTML5 version"
+  },
+  "filters": {
+   "v": "unknown"
+  },
+  "undo": {
+   "v": "unknown"
+  },
+  "timelapse": {
+   "v": "unknown"
+  },
+  "replay": {
+   "v": "unknown"
+  },
+  "deterministic": {
+   "v": "unknown"
+  },
+  "editablestrokes": {
+   "v": "unknown"
+  },
+  "psd": {
+   "v": "unknown"
+  },
+  "agentapi": {
+   "v": "unknown"
+  },
+  "plugins": {
+   "v": "unknown"
+  },
+  "cloudsync": {
+   "v": "unknown"
+  },
+  "multiplayer": {
+   "v": "unknown"
+  },
+  "gallery": {
+   "v": "unknown"
+  },
+  "chat": {
+   "v": "yes",
+   "note": "Shared drawing rooms with text chat"
+  },
+  "contests": {
+   "v": "unknown"
+  },
+  "game": {
+   "v": "unknown"
+  },
+  "boardpost": {
+   "v": "yes",
+   "src": [
+    1,
+    2
+   ]
+  },
+  "tones": {
+   "v": "unknown"
+  },
+  "masks": {
+   "v": "unknown"
+  }
+ },
+ "year": 2010,
+ "yearNote": "online by June 2010; the HTML5 source repository dates from 2012",
+ "ended": 2023,
+ "endedNote": "service ended January 31, 2023",
+ "era": "browser",
+ "oekaki": true,
+ "origin": null,
+ "parents": [],
+ "story": "Illustbook was running by June 2010 as a free service that rented out oekaki boards, with layers and pen pressure in its drawing tool.[^4] The tool came in Flash and HTML5 versions,[^2] and the HTML5 source was published on GitHub, in a repository created in 2012, under the MIT license.[^1,3] The service ended on January 31, 2023.[^5]",
+ "cites": {
+  "year": [
+   4
+  ],
+  "ended": [
+   5
+  ],
+  "maker": [
+   1
+  ],
+  "platforms": [
+   2
+  ],
+  "tech": [
+   1,
+   2
+  ],
+  "strengths": [
+   1
+  ],
+  "summary": [
+   2,
+   1
+  ]
+ },
+ "endKind": "shutdown",
+ "orgs": [
+  "abars"
+ ],
+ "byKind": "people",
+ "shot": {
+  "file": "screens/illustbook-paint.webp",
+  "w": 634,
+  "h": 917,
+  "alt": "Illustbook's HTML5 paint tool with an empty white canvas and a dark toolbar of pens, erasers, size, and opacity.",
+  "by": "abars, illustbook project",
+  "url": "https://github.com/abars/illustbook_ipad",
+  "site": "github.com",
+  "how": "free-license",
+  "license": "MIT (illustbook repository)",
+  "version": "HTML5 version",
+  "read": "2026-12-23"
+ },
+ "tags": {
+  "platforms": [
+   "Web"
+  ],
+  "cost": "free",
+  "open": "yes",
+  "license": "MIT",
+  "draw": true,
+  "ai": "no"
+ },
+ "icon": {
+  "file": "icons/illustbook-paint.webp",
+  "url": "https://web.archive.org/web/20100614165805/http://www.illustbook.net/",
+  "title": "Illustbook title banner",
+  "by": "Illustbook",
+  "site": "web.archive.org",
+  "date": "2014",
+  "read": "2026-12-23",
+  "note": "Illustbook's title badge, from its site banner"
+ },
+ "signals": {
+  "stars": 3,
+  "day": "2026-12-23"
+ },
+ "try": [
+  {
+   "url": "https://github.com/abars/illustbook_ipad",
+   "label": "HTML5 version, source code",
+   "kind": "source",
+   "price": "free",
+   "checked": "2026-12-23"
+  }
+ ],
+ "approx": [
+  "year"
+ ]
+}

@@ -1,0 +1,409 @@
+{
+ "id": "artset",
+ "name": "Art Set",
+ "maker": "LOFOPI",
+ "status": "released",
+ "url": "https://apps.apple.com/us/app/id1418530800",
+ "platforms": "iPad",
+ "price": "Free; $12.99 once unlocks everything in the US",
+ "tech": "Native iPad app; version 4 is written in Metal",
+ "summary": "Painting app that imitates a box of real art materials, with thick oil paint and flowing watercolor. It suits beginners as well as Apple Pencil users.",
+ "strengths": "Oil paint with visible thickness and watercolor that runs, wets, and dries.",
+ "traction": "unknown",
+ "year": 2011,
+ "yearNote": "the first Art Set, App Store release on October 7, 2011; Art Set 4 on September 2, 2018",
+ "lastRelease": {
+  "date": "2023-11-16",
+  "what": "version 1.6.9 of Art Set 4 on the App Store",
+  "src": [
+   3
+  ]
+ },
+ "sources": [
+  {
+   "url": "https://itunes.apple.com/lookup?id=469918702,1418530800",
+   "title": "Art Set and Art Set 4 (App Store listing, iTunes lookup)",
+   "by": "Apple",
+   "site": "iTunes Search API",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://apps.apple.com/us/app/id469918702",
+   "title": "Art Set",
+   "by": "LOFOPI",
+   "site": "App Store",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://apps.apple.com/us/app/id1418530800",
+   "title": "Art Set 4",
+   "by": "LOFOPI",
+   "site": "App Store",
+   "read": "2026-12-23"
+  }
+ ],
+ "lastChecked": "2026-12-23",
+ "features": {
+  "browser": {
+   "v": "no"
+  },
+  "ipad": {
+   "v": "yes",
+   "src": [
+    3
+   ]
+  },
+  "iphone": {
+   "v": "partial",
+   "note": "Early Pocket Edition only; Art Set 4 is iPad only",
+   "src": [
+    2
+   ]
+  },
+  "android": {
+   "v": "no",
+   "note": "Apple devices only"
+  },
+  "desktop": {
+   "v": "unknown"
+  },
+  "offline": {
+   "v": "unknown"
+  },
+  "gpu": {
+   "v": "yes",
+   "note": "Metal",
+   "src": [
+    1
+   ]
+  },
+  "free": {
+   "v": "yes",
+   "note": "Basic tools",
+   "src": [
+    1
+   ]
+  },
+  "once": {
+   "v": "yes",
+   "note": "$12.99 in the US",
+   "src": [
+    3
+   ]
+  },
+  "subscription": {
+   "v": "no",
+   "src": [
+    3
+   ]
+  },
+  "opensource": {
+   "v": "no"
+  },
+  "noaitraining": {
+   "v": "unknown"
+  },
+  "aifeatures": {
+   "v": "unknown"
+  },
+  "noaccount": {
+   "v": "unknown"
+  },
+  "pigment": {
+   "v": "unknown"
+  },
+  "wetblend": {
+   "v": "yes",
+   "src": [
+    1
+   ]
+  },
+  "watercolor": {
+   "v": "yes",
+   "note": "Fluid simulation",
+   "src": [
+    1
+   ]
+  },
+  "impasto": {
+   "v": "yes",
+   "note": "Oil paint in 3D",
+   "src": [
+    1
+   ]
+  },
+  "drying": {
+   "v": "yes",
+   "note": "Tracks wet areas; dry when needed",
+   "src": [
+    1
+   ]
+  },
+  "ground": {
+   "v": "yes",
+   "note": "Papers and canvases",
+   "src": [
+    1
+   ]
+  },
+  "palette": {
+   "v": "unknown"
+  },
+  "knife": {
+   "v": "unknown"
+  },
+  "pressure": {
+   "v": "yes",
+   "note": "Apple Pencil",
+   "src": [
+    1
+   ]
+  },
+  "tilt": {
+   "v": "unknown"
+  },
+  "bristles": {
+   "v": "unknown"
+  },
+  "brusheditor": {
+   "v": "partial",
+   "note": "Size, opacity, flow, grain, and loading",
+   "src": [
+    1
+   ]
+  },
+  "brushimport": {
+   "v": "unknown"
+  },
+  "smudge": {
+   "v": "yes",
+   "note": "Five blending tools",
+   "src": [
+    1
+   ]
+  },
+  "smoothing": {
+   "v": "yes",
+   "note": "The Slow Draw setting in Art Set 4",
+   "src": [
+    1
+   ]
+  },
+  "layers": {
+   "v": "yes",
+   "note": "Paid upgrade",
+   "src": [
+    1
+   ]
+  },
+  "infinite": {
+   "v": "unknown"
+  },
+  "vector": {
+   "v": "unknown"
+  },
+  "guides": {
+   "v": "partial",
+   "note": "Symmetry",
+   "src": [
+    1
+   ]
+  },
+  "selection": {
+   "v": "partial",
+   "note": "Move, rotate, and scale layers",
+   "src": [
+    1
+   ]
+  },
+  "animation": {
+   "v": "unknown"
+  },
+  "blendmodes": {
+   "v": "yes",
+   "note": "Paid upgrade in Art Set 4",
+   "src": [
+    1
+   ]
+  },
+  "layermasks": {
+   "v": "yes",
+   "note": "Paid upgrade in Art Set 4",
+   "src": [
+    1
+   ]
+  },
+  "symmetry": {
+   "v": "yes",
+   "note": "Paid upgrade in Art Set 4",
+   "src": [
+    1
+   ]
+  },
+  "text": {
+   "v": "unknown"
+  },
+  "photos": {
+   "v": "yes",
+   "src": [
+    1
+   ]
+  },
+  "filters": {
+   "v": "yes",
+   "note": "Most need the paid upgrade in Art Set 4",
+   "src": [
+    1
+   ]
+  },
+  "undo": {
+   "v": "unknown"
+  },
+  "timelapse": {
+   "v": "yes",
+   "src": [
+    1
+   ]
+  },
+  "replay": {
+   "v": "unknown"
+  },
+  "deterministic": {
+   "v": "unknown"
+  },
+  "editablestrokes": {
+   "v": "unknown"
+  },
+  "psd": {
+   "v": "yes",
+   "note": "Export",
+   "src": [
+    1
+   ]
+  },
+  "agentapi": {
+   "v": "unknown"
+  },
+  "plugins": {
+   "v": "unknown"
+  },
+  "cloudsync": {
+   "v": "unknown"
+  },
+  "multiplayer": {
+   "v": "unknown"
+  },
+  "gallery": {
+   "v": "unknown"
+  },
+  "chat": {
+   "v": "unknown"
+  },
+  "contests": {
+   "v": "unknown"
+  },
+  "game": {
+   "v": "unknown"
+  },
+  "boardpost": {
+   "v": "unknown"
+  },
+  "tones": {
+   "v": "unknown"
+  },
+  "masks": {
+   "v": "unknown"
+  }
+ },
+ "story": "LOFOPI released Art Set for iPad in October 2011, with crayons, pastels, and thick oil paint laid out like a real box of materials.[^1,2] Art Set 4, rewritten from scratch, came out in September 2018 with simulated watercolor, layers, and a canvas that remembers where it is wet.[^1,3]",
+ "cites": {
+  "year": [
+   1
+  ],
+  "maker": [
+   3
+  ],
+  "platforms": [
+   3
+  ],
+  "price": [
+   1,
+   3
+  ],
+  "tech": [
+   1
+  ],
+  "summary": [
+   1,
+   2
+  ],
+  "strengths": [
+   1
+  ],
+  "lastRelease": [
+   3
+  ]
+ },
+ "era": "mobile",
+ "kind": "app",
+ "oekaki": false,
+ "parents": [],
+ "icon": {
+  "file": "icons/artset.webp",
+  "url": "https://apps.apple.com/us/app/art-set-4/id1418530800",
+  "title": "App icon",
+  "by": "Lofopi Ltd",
+  "site": "App Store",
+  "read": "2026-12-23",
+  "note": "From the App Store"
+ },
+ "orgs": [
+  "LOFOPI"
+ ],
+ "byKind": "company",
+ "shot": {
+  "file": "screens/artset.webp",
+  "w": 1280,
+  "h": 960,
+  "alt": "Art Set on iPad with an open wooden drawer of turquoise art tools beside a furry owl drawn on red paper.",
+  "by": "LOFOPI, App Store listing",
+  "url": "https://apps.apple.com/us/app/id469918702",
+  "site": "apps.apple.com",
+  "how": "store",
+  "version": "version 2.61, 2018",
+  "read": "2026-12-23"
+ },
+ "tags": {
+  "platforms": [
+   "iPad",
+   "iPhone"
+  ],
+  "cost": "free with paid extras",
+  "open": "no",
+  "license": "Proprietary",
+  "draw": true,
+  "ai": "no"
+ },
+ "signals": {
+  "ios": 29150,
+  "day": "2026-12-23"
+ },
+ "try": [
+  {
+   "url": "https://apps.apple.com/us/app/art-set-4/id1418530800",
+   "label": "App Store: Art Set 4",
+   "kind": "store",
+   "platform": "iPad",
+   "price": "free",
+   "checked": "2026-12-23"
+  },
+  {
+   "url": "https://apps.apple.com/us/app/art-set/id469918702",
+   "label": "App Store: original Art Set",
+   "kind": "store",
+   "platform": "iPad",
+   "price": "paid",
+   "checked": "2026-12-23"
+  }
+ ]
+}

@@ -1,0 +1,323 @@
+{
+ "id": "conceptart-org",
+ "name": "ConceptArt.org",
+ "kind": "art site",
+ "era": "share",
+ "maker": "Andrew Jones and Jason Manley",
+ "orgs": [
+  "Andrew Jones and Jason Manley"
+ ],
+ "byKind": "people",
+ "url": "https://web.archive.org/web/20120604010720/http://www.conceptart.org/forums/",
+ "status": "abandoned",
+ "year": 2002,
+ "yearNote": "forum online by August 2002; a former member later recalled 2003",
+ "ended": 2019,
+ "endedNote": "the forum was still up in June 2019, and former members spoke of it as closed in February 2020",
+ "summary": "A forum where beginners and working game and film artists posted sketchbooks, asked for critique, and taught each other.",
+ "story": "Andrew Jones and Jason Manley founded ConceptArt.org in 2002 as a nonprofit.[^1] On its forum, beginners and working artists kept public sketchbooks, asked for critique,[^4,5] and entered contests such as Thunderdome.[^2,3] It wanted to share art teaching with people who could not afford private schools.[^3] Membership grew from 331 in August 2002 to 367,712 in June 2012.[^2,4] In 2020, after it had closed, former members recalled professionals leaving for social media, money trouble, and friction between users and the owner.[^6]",
+ "reach": [
+  {
+   "n": 331,
+   "unit": "users",
+   "year": 2002,
+   "text": "331 forum members in August 2002",
+   "src": [
+    2
+   ]
+  },
+  {
+   "n": 367712,
+   "unit": "users",
+   "year": 2012,
+   "text": "367,712 forum members in June 2012",
+   "src": [
+    4
+   ]
+  }
+ ],
+ "versions": [
+  {
+   "year": 2004,
+   "name": "Version 2.0",
+   "what": "Opened a new main page with a gallery and artist showcase",
+   "src": [
+    3
+   ]
+  }
+ ],
+ "parents": [],
+ "features": {
+  "browser": {
+   "v": "unknown"
+  },
+  "ipad": {
+   "v": "unknown"
+  },
+  "iphone": {
+   "v": "unknown"
+  },
+  "android": {
+   "v": "unknown"
+  },
+  "desktop": {
+   "v": "unknown"
+  },
+  "offline": {
+   "v": "unknown"
+  },
+  "gpu": {
+   "v": "unknown"
+  },
+  "free": {
+   "v": "unknown"
+  },
+  "once": {
+   "v": "unknown"
+  },
+  "subscription": {
+   "v": "unknown"
+  },
+  "opensource": {
+   "v": "unknown"
+  },
+  "noaitraining": {
+   "v": "unknown"
+  },
+  "aifeatures": {
+   "v": "unknown"
+  },
+  "noaccount": {
+   "v": "unknown"
+  },
+  "pigment": {
+   "v": "unknown"
+  },
+  "wetblend": {
+   "v": "unknown"
+  },
+  "watercolor": {
+   "v": "unknown"
+  },
+  "impasto": {
+   "v": "unknown"
+  },
+  "drying": {
+   "v": "unknown"
+  },
+  "ground": {
+   "v": "unknown"
+  },
+  "palette": {
+   "v": "unknown"
+  },
+  "knife": {
+   "v": "unknown"
+  },
+  "pressure": {
+   "v": "unknown"
+  },
+  "tilt": {
+   "v": "unknown"
+  },
+  "bristles": {
+   "v": "unknown"
+  },
+  "brusheditor": {
+   "v": "unknown"
+  },
+  "brushimport": {
+   "v": "unknown"
+  },
+  "smudge": {
+   "v": "unknown"
+  },
+  "smoothing": {
+   "v": "unknown"
+  },
+  "layers": {
+   "v": "unknown"
+  },
+  "infinite": {
+   "v": "unknown"
+  },
+  "vector": {
+   "v": "unknown"
+  },
+  "guides": {
+   "v": "unknown"
+  },
+  "selection": {
+   "v": "unknown"
+  },
+  "animation": {
+   "v": "unknown"
+  },
+  "blendmodes": {
+   "v": "unknown"
+  },
+  "layermasks": {
+   "v": "unknown"
+  },
+  "symmetry": {
+   "v": "unknown"
+  },
+  "text": {
+   "v": "unknown"
+  },
+  "photos": {
+   "v": "unknown"
+  },
+  "filters": {
+   "v": "unknown"
+  },
+  "undo": {
+   "v": "unknown"
+  },
+  "timelapse": {
+   "v": "unknown"
+  },
+  "replay": {
+   "v": "unknown"
+  },
+  "deterministic": {
+   "v": "unknown"
+  },
+  "editablestrokes": {
+   "v": "unknown"
+  },
+  "psd": {
+   "v": "unknown"
+  },
+  "agentapi": {
+   "v": "unknown"
+  },
+  "plugins": {
+   "v": "unknown"
+  },
+  "cloudsync": {
+   "v": "unknown"
+  },
+  "multiplayer": {
+   "v": "unknown"
+  },
+  "gallery": {
+   "v": "unknown"
+  },
+  "chat": {
+   "v": "unknown"
+  },
+  "contests": {
+   "v": "unknown"
+  },
+  "game": {
+   "v": "unknown"
+  },
+  "boardpost": {
+   "v": "unknown"
+  },
+  "tones": {
+   "v": "unknown"
+  },
+  "masks": {
+   "v": "unknown"
+  }
+ },
+ "sources": [
+  {
+   "read": "2026-12-23",
+   "title": "How to promote your art online",
+   "site": "Creative Bloq",
+   "date": "2015-03-12",
+   "url": "https://www.creativebloq.com/career/promote-art-online-31514434"
+  },
+  {
+   "read": "2026-12-23",
+   "title": "Conceptart.org Forums",
+   "by": "ConceptArt.org",
+   "site": "conceptart.org",
+   "date": "2002-08-11",
+   "url": "https://web.archive.org/web/20020811022257/http://www.conceptart.org/forums/"
+  },
+  {
+   "read": "2026-12-23",
+   "title": "ConceptArt.org version 2.0",
+   "by": "ConceptArt.org",
+   "site": "conceptart.org",
+   "date": "2004-08-02",
+   "url": "https://web.archive.org/web/20040802054210/http://conceptart.org/"
+  },
+  {
+   "read": "2026-12-23",
+   "title": "ConceptArt.org forums",
+   "by": "ConceptArt.org",
+   "site": "conceptart.org",
+   "date": "2012-06-04",
+   "url": "https://web.archive.org/web/20120604010720/http://www.conceptart.org/forums/"
+  },
+  {
+   "read": "2026-12-23",
+   "title": "ConceptArt.org: Art Forums",
+   "by": "ConceptArt.org",
+   "site": "conceptart.org",
+   "date": "2019-06-13",
+   "url": "https://web.archive.org/web/20190613175702/http://www.conceptart.org/forums"
+  },
+  {
+   "read": "2026-12-23",
+   "title": "Does anybody remember conceptart.org?",
+   "by": "OpenGameArt members",
+   "site": "OpenGameArt.org",
+   "date": "2020-02-13",
+   "url": "https://opengameart.org/node/109795"
+  }
+ ],
+ "cites": {
+  "year": [
+   1,
+   2
+  ],
+  "ended": [
+   5,
+   6
+  ],
+  "maker": [
+   1
+  ],
+  "summary": [
+   3,
+   4,
+   5
+  ],
+  "parents": []
+ },
+ "lastChecked": "2026-12-23",
+ "icon": {
+  "file": "icons/conceptart-org.webp",
+  "url": "https://web.archive.org/web/20130109035449/http://www.conceptart.org/favicon.ico",
+  "title": "Site icon",
+  "site": "Internet Archive",
+  "read": "2026-12-23",
+  "note": "From an archived copy of its site"
+ },
+ "signals": {
+  "hn": 0,
+  "day": "2026-12-23"
+ },
+ "shot": {
+  "file": "screens/conceptart-org.webp",
+  "w": 865,
+  "h": 612,
+  "alt": "ConceptArt.org front page: three rows of painted faces and creatures above a banner for a creature sculpting DVD.",
+  "by": "ConceptArt.org, via the Internet Archive",
+  "url": "https://web.archive.org/web/20070528180823/http://www.conceptart.org/",
+  "site": "web.archive.org",
+  "how": "archive",
+  "version": "its front page in May 2007",
+  "read": "2026-12-23"
+ },
+ "approx": [
+  "year",
+  "ended"
+ ]
+}

@@ -1,0 +1,502 @@
+{
+ "id": "pixiv-sketch",
+ "name": "pixiv Sketch",
+ "maker": "pixiv",
+ "kind": "web-app",
+ "status": "released",
+ "url": "https://sketch.pixiv.net/",
+ "platforms": "Web, iOS, Android",
+ "price": "Free",
+ "tech": "Web and native apps",
+ "summary": "pixiv's casual drawing network for posting doodles and work in progress, drawn on the site or in the app.",
+ "strengths": "Drafts save to the server while drawing and can be continued on another device.",
+ "traction": "Over 10 million users, per its App Store page",
+ "lastChecked": "2026-12-23",
+ "sources": [
+  {
+   "url": "https://www.pixiv.co.jp/news/press-release/article/3801/",
+   "title": "pixiv、お絵かきアプリ「pixiv Sketch」をリリース",
+   "by": "ピクシブ株式会社",
+   "site": "pixiv",
+   "date": "2015-06-29",
+   "read": "2026-12-23",
+   "titleEn": "pixiv releases the drawing app pixiv Sketch",
+   "byEn": "pixiv Inc."
+  },
+  {
+   "url": "https://internet.watch.impress.co.jp/docs/news/709433.html",
+   "title": "ピクシブ、お絵かきアプリ「pixiv Sketch」、iOS端末やPCブラウザーで利用可能",
+   "by": "株式会社インプレス",
+   "site": "INTERNET Watch",
+   "date": "2015-06-30",
+   "read": "2026-12-23",
+   "titleEn": "pixiv's drawing app pixiv Sketch, available on iOS and in desktop browsers",
+   "byEn": "Impress Corporation"
+  },
+  {
+   "url": "https://apps.apple.com/jp/app/pixiv-sketch/id991334925",
+   "title": "pixiv Sketch",
+   "by": "Pixiv Inc.",
+   "site": "App Store",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://www.pixiv.net/info.php?id=6585",
+   "title": "pixiv Sketch's Draw feature just got better, even on Android!",
+   "by": "pixiv",
+   "site": "pixiv",
+   "date": "2021-01-29",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://ja.wikipedia.org/wiki/お絵かき掲示板",
+   "title": "お絵かき掲示板",
+   "by": "Wikipedia contributors",
+   "site": "Wikipedia (Japanese)",
+   "read": "2026-12-23",
+   "titleEn": "Oekaki boards"
+  },
+  {
+   "url": "https://apps.apple.com/us/app/pixiv-sketch/id991334925",
+   "title": "pixiv Sketch",
+   "by": "Pixiv Inc.",
+   "site": "App Store",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://www.inside-games.jp/release/prtimes/20260629/293753.html",
+   "title": "お絵かきコミュニケーションアプリ「pixiv Sketch」がサービス開始から11周年！記念イラスト投稿企画「ピクスケ学園祭を盛り上げよう！」を開催！",
+   "site": "Inside / PR TIMES",
+   "date": "2026-06-29",
+   "read": "2026-12-23",
+   "titleEn": "The social drawing app pixiv Sketch turns 11 and holds an anniversary illustration event, “Let's liven up the Pikusuke school festival!”"
+  },
+  {
+   "url": "https://play.google.com/store/apps/details?id=jp.pxv.android.sketch",
+   "title": "pixiv Sketch",
+   "site": "Google Play",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://www.pixivision.net/en/a/5217",
+   "title": "Curtains fall on drawr after 11 years. Looking back on this limited, yet beloved service",
+   "by": "pixivision",
+   "site": "pixivision",
+   "date": "2019-11-22",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://www.pixivision.net/en/a/5719",
+   "title": "pixiv Sketch新ドロー機能をリリース！ 作家の描き下ろしイラスト＆体験動画を公開中",
+   "by": "pixivision",
+   "site": "pixivision",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://www.pixivision.net/en/a/1858",
+   "title": "Video: Drawing Challenge! 99's \"Kaitemita\"!",
+   "by": "pixivision",
+   "site": "pixivision",
+   "read": "2026-12-23"
+  }
+ ],
+ "features": {
+  "browser": {
+   "v": "yes",
+   "src": [
+    1,
+    4
+   ]
+  },
+  "ipad": {
+   "v": "yes",
+   "src": [
+    1,
+    4
+   ]
+  },
+  "iphone": {
+   "v": "yes",
+   "note": "Native app",
+   "src": [
+    1,
+    4
+   ]
+  },
+  "android": {
+   "v": "yes",
+   "note": "Native app",
+   "src": [
+    1,
+    4
+   ]
+  },
+  "desktop": {
+   "v": "unknown"
+  },
+  "offline": {
+   "v": "unknown"
+  },
+  "gpu": {
+   "v": "unknown"
+  },
+  "free": {
+   "v": "yes",
+   "src": [
+    3
+   ]
+  },
+  "once": {
+   "v": "unknown"
+  },
+  "subscription": {
+   "v": "unknown"
+  },
+  "opensource": {
+   "v": "unknown"
+  },
+  "noaitraining": {
+   "v": "unknown"
+  },
+  "aifeatures": {
+   "v": "yes",
+   "note": "AI auto-coloring per the store listing",
+   "src": [
+    3
+   ]
+  },
+  "noaccount": {
+   "v": "partial",
+   "note": "Some features need a pixiv account",
+   "src": [
+    6
+   ]
+  },
+  "pigment": {
+   "v": "unknown"
+  },
+  "wetblend": {
+   "v": "unknown"
+  },
+  "watercolor": {
+   "v": "unknown"
+  },
+  "impasto": {
+   "v": "unknown"
+  },
+  "drying": {
+   "v": "unknown"
+  },
+  "ground": {
+   "v": "unknown"
+  },
+  "palette": {
+   "v": "unknown"
+  },
+  "knife": {
+   "v": "unknown"
+  },
+  "pressure": {
+   "v": "unknown"
+  },
+  "tilt": {
+   "v": "unknown"
+  },
+  "bristles": {
+   "v": "unknown"
+  },
+  "brusheditor": {
+   "v": "unknown"
+  },
+  "brushimport": {
+   "v": "unknown"
+  },
+  "smudge": {
+   "v": "yes",
+   "note": "Finger tool, since 2020",
+   "src": [
+    10
+   ]
+  },
+  "smoothing": {
+   "v": "unknown"
+  },
+  "layers": {
+   "v": "unknown"
+  },
+  "infinite": {
+   "v": "unknown"
+  },
+  "vector": {
+   "v": "unknown"
+  },
+  "guides": {
+   "v": "unknown"
+  },
+  "selection": {
+   "v": "unknown"
+  },
+  "animation": {
+   "v": "unknown"
+  },
+  "blendmodes": {
+   "v": "yes",
+   "src": [
+    11
+   ]
+  },
+  "layermasks": {
+   "v": "yes",
+   "note": "Clipping",
+   "src": [
+    10
+   ]
+  },
+  "symmetry": {
+   "v": "unknown"
+  },
+  "text": {
+   "v": "unknown"
+  },
+  "photos": {
+   "v": "yes",
+   "note": "Draw over a photo of a paper sketch",
+   "src": [
+    1
+   ]
+  },
+  "filters": {
+   "v": "yes",
+   "note": "Color correction",
+   "src": [
+    4
+   ]
+  },
+  "undo": {
+   "v": "unknown"
+  },
+  "timelapse": {
+   "v": "unknown"
+  },
+  "replay": {
+   "v": "unknown"
+  },
+  "deterministic": {
+   "v": "unknown"
+  },
+  "editablestrokes": {
+   "v": "unknown"
+  },
+  "psd": {
+   "v": "unknown"
+  },
+  "agentapi": {
+   "v": "unknown"
+  },
+  "plugins": {
+   "v": "unknown"
+  },
+  "cloudsync": {
+   "v": "yes",
+   "src": [
+    1,
+    2
+   ]
+  },
+  "multiplayer": {
+   "v": "unknown"
+  },
+  "gallery": {
+   "v": "yes",
+   "src": [
+    1
+   ]
+  },
+  "chat": {
+   "v": "unknown"
+  },
+  "contests": {
+   "v": "yes",
+   "note": "Daily themes and official contests",
+   "src": [
+    3
+   ]
+  },
+  "game": {
+   "v": "unknown"
+  },
+  "boardpost": {
+   "v": "yes",
+   "note": "draws and posts in place",
+   "src": [
+    1
+   ]
+  },
+  "tones": {
+   "v": "unknown"
+  },
+  "masks": {
+   "v": "unknown"
+  }
+ },
+ "year": 2015,
+ "ended": null,
+ "era": "social",
+ "oekaki": false,
+ "origin": "Japan",
+ "parents": [
+  {
+   "id": "drawr",
+   "rel": "same maker as",
+   "text": "pixiv closed drawr in 2019 and let members move their drawings here"
+  },
+  {
+   "id": "pixiv",
+   "rel": "same maker as",
+   "text": "run by the same company"
+  }
+ ],
+ "story": "pixiv released pixiv Sketch for the web and iOS on June 29, 2015 as a place to share doodles and unfinished drawings.[^1,2] It later added live streaming of drawing sessions[^4] and AI auto-coloring.[^3] It remains in service.[^3]",
+ "cites": {
+  "year": [
+   1,
+   2
+  ],
+  "maker": [
+   1,
+   2
+  ],
+  "platforms": [
+   1,
+   4
+  ],
+  "price": [
+   3
+  ],
+  "tech": [
+   1,
+   4
+  ],
+  "strengths": [
+   1,
+   2
+  ],
+  "summary": [
+   1
+  ],
+  "traction": [
+   3
+  ],
+  "parents": [
+   [
+    9
+   ],
+   [
+    1,
+    2
+   ]
+  ]
+ },
+ "icon": {
+  "file": "icons/pixiv-sketch.webp",
+  "url": "https://apps.apple.com/jp/app/pixiv-sketch/id991334925",
+  "title": "App icon",
+  "by": "pixiv",
+  "site": "App Store",
+  "read": "2026-12-23",
+  "note": "From the App Store"
+ },
+ "signals": {
+  "hn": 0,
+  "ios": 215,
+  "day": "2026-12-23"
+ },
+ "lastRelease": {
+  "date": "2026-12-14",
+  "what": "version 7.20.0 on the App Store",
+  "src": [
+   6
+  ]
+ },
+ "reach": [
+  {
+   "n": 11600000,
+   "unit": "users",
+   "year": 2026,
+   "text": "about 11.6 million registered users, by the maker's count",
+   "src": [
+    7
+   ]
+  },
+  {
+   "n": 11700000,
+   "unit": "works",
+   "year": 2026,
+   "text": "about 11.7 million posts in eleven years, by the maker's count",
+   "src": [
+    7
+   ]
+  },
+  {
+   "n": 500000,
+   "unit": "downloads",
+   "year": 2026,
+   "text": "over 500,000 downloads on Google Play",
+   "src": [
+    8
+   ]
+  }
+ ],
+ "orgs": [
+  "pixiv"
+ ],
+ "byKind": "company",
+ "shot": {
+  "file": "screens/pixiv-sketch.webp",
+  "w": 1280,
+  "h": 800,
+  "alt": "Pixiv Sketch's drawing page with a crayon-like house, tree, and sun, and tools and colors down the left side.",
+  "url": "https://sketch.pixiv.net/draw",
+  "site": "sketch.pixiv.net",
+  "how": "captured",
+  "version": "December 23, 2026",
+  "read": "2026-12-23"
+ },
+ "tags": {
+  "platforms": [
+   "Web",
+   "iPhone",
+   "iPad",
+   "Android"
+  ],
+  "cost": "free",
+  "open": "no",
+  "draw": true,
+  "ai": "no"
+ },
+ "try": [
+  {
+   "url": "https://sketch.pixiv.net/draw",
+   "label": "Draw in the browser",
+   "kind": "browser",
+   "price": "free",
+   "checked": "2026-12-23"
+  },
+  {
+   "url": "https://apps.apple.com/us/app/pixiv-sketch/id991334925",
+   "label": "App Store",
+   "kind": "store",
+   "platform": "iPhone and iPad",
+   "price": "free",
+   "checked": "2026-12-23"
+  },
+  {
+   "url": "https://play.google.com/store/apps/details?id=jp.pxv.android.sketch",
+   "label": "Google Play",
+   "kind": "store",
+   "platform": "Android",
+   "price": "free",
+   "checked": "2026-12-23"
+  }
+ ]
+}

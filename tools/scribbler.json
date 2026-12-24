@@ -1,0 +1,307 @@
+{
+ "id": "scribbler",
+ "name": "Scribbler",
+ "maker": "Ze Frank",
+ "kind": "web-app",
+ "status": "released",
+ "url": "https://zefrank.com/scribbler/",
+ "platforms": "Web browser",
+ "price": "Free",
+ "tech": "Flash at first; the page now draws on an HTML canvas",
+ "summary": "A drawing toy that turns a simple line drawing into a dense scribbled one.",
+ "strengths": "A few lines are enough to get a finished-looking picture.",
+ "traction": "unknown",
+ "lastChecked": "2026-12-23",
+ "sources": [
+  {
+   "url": "https://www.zefrank.com/scribbler/",
+   "title": "ZEFRANK.COM (SCRIBBLER)",
+   "by": "Ze Frank",
+   "site": "zefrank.com",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://web.archive.org/web/20040202063417/http://www.zefrank.com/scribbler/",
+   "title": "Scribbler",
+   "by": "Ze Frank",
+   "site": "zefrank.com",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://hackaday.com/2005/08/09/scribbler-bot/",
+   "title": "Scribbler Bot",
+   "by": "Eliot",
+   "site": "Hackaday",
+   "date": "2005-08-09",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://quasimondo.com/2010/02/25/scribblertoo/",
+   "title": "ScribblerToo (2010)",
+   "by": "Mario Klingemann",
+   "site": "Quasimondo",
+   "date": "2010-02-25",
+   "read": "2026-12-23"
+  }
+ ],
+ "year": 2003,
+ "yearNote": "the maker's page says 2003; Mario Klingemann's page says 2004",
+ "ended": null,
+ "era": "browser",
+ "oekaki": false,
+ "origin": null,
+ "parents": [],
+ "story": "Ze Frank made Scribbler in 2003 as a Flash toy.[^1,2] It reworked a simple line drawing into a more complex one with a set of algorithms.[^3] It inspired the Scribbler Bot, a drawing machine shown in August 2005,[^3] and Mario Klingemann's 2010 remix, ScribblerToo.[^4] The page now runs without Flash.[^1]",
+ "features": {
+  "browser": {
+   "v": "yes",
+   "src": [
+    1
+   ]
+  },
+  "ipad": {
+   "v": "unknown"
+  },
+  "iphone": {
+   "v": "yes",
+   "note": "The page has a phone layout and asks you to draw with a finger",
+   "src": [
+    1
+   ]
+  },
+  "android": {
+   "v": "yes",
+   "note": "The page has a phone layout and asks you to draw with a finger",
+   "src": [
+    1
+   ]
+  },
+  "desktop": {
+   "v": "unknown"
+  },
+  "offline": {
+   "v": "unknown"
+  },
+  "gpu": {
+   "v": "unknown"
+  },
+  "free": {
+   "v": "yes"
+  },
+  "once": {
+   "v": "unknown"
+  },
+  "subscription": {
+   "v": "unknown"
+  },
+  "opensource": {
+   "v": "unknown"
+  },
+  "noaitraining": {
+   "v": "unknown"
+  },
+  "aifeatures": {
+   "v": "unknown"
+  },
+  "noaccount": {
+   "v": "yes"
+  },
+  "pigment": {
+   "v": "unknown"
+  },
+  "wetblend": {
+   "v": "unknown"
+  },
+  "watercolor": {
+   "v": "unknown"
+  },
+  "impasto": {
+   "v": "unknown"
+  },
+  "drying": {
+   "v": "unknown"
+  },
+  "ground": {
+   "v": "unknown"
+  },
+  "palette": {
+   "v": "unknown"
+  },
+  "knife": {
+   "v": "unknown"
+  },
+  "pressure": {
+   "v": "unknown"
+  },
+  "tilt": {
+   "v": "unknown"
+  },
+  "bristles": {
+   "v": "unknown"
+  },
+  "brusheditor": {
+   "v": "unknown"
+  },
+  "brushimport": {
+   "v": "unknown"
+  },
+  "smudge": {
+   "v": "unknown"
+  },
+  "smoothing": {
+   "v": "unknown"
+  },
+  "layers": {
+   "v": "unknown"
+  },
+  "infinite": {
+   "v": "unknown"
+  },
+  "vector": {
+   "v": "unknown"
+  },
+  "guides": {
+   "v": "unknown"
+  },
+  "selection": {
+   "v": "unknown"
+  },
+  "animation": {
+   "v": "unknown"
+  },
+  "blendmodes": {
+   "v": "unknown"
+  },
+  "layermasks": {
+   "v": "unknown"
+  },
+  "symmetry": {
+   "v": "unknown"
+  },
+  "text": {
+   "v": "unknown"
+  },
+  "photos": {
+   "v": "unknown"
+  },
+  "filters": {
+   "v": "unknown"
+  },
+  "undo": {
+   "v": "unknown"
+  },
+  "timelapse": {
+   "v": "unknown"
+  },
+  "replay": {
+   "v": "unknown"
+  },
+  "deterministic": {
+   "v": "unknown"
+  },
+  "editablestrokes": {
+   "v": "unknown"
+  },
+  "psd": {
+   "v": "unknown"
+  },
+  "agentapi": {
+   "v": "unknown"
+  },
+  "plugins": {
+   "v": "unknown"
+  },
+  "cloudsync": {
+   "v": "unknown"
+  },
+  "multiplayer": {
+   "v": "unknown"
+  },
+  "gallery": {
+   "v": "unknown"
+  },
+  "chat": {
+   "v": "unknown"
+  },
+  "contests": {
+   "v": "unknown"
+  },
+  "game": {
+   "v": "unknown"
+  },
+  "boardpost": {
+   "v": "unknown"
+  },
+  "tones": {
+   "v": "unknown"
+  },
+  "masks": {
+   "v": "unknown"
+  }
+ },
+ "cites": {
+  "year": [
+   1
+  ],
+  "maker": [
+   1
+  ],
+  "platforms": [
+   1
+  ],
+  "tech": [
+   1,
+   2
+  ],
+  "summary": [
+   3
+  ],
+  "strengths": [
+   3
+  ]
+ },
+ "icon": {
+  "file": "icons/scribbler.webp",
+  "url": "https://www.zefrank.com/scribbler/",
+  "title": "App icon",
+  "site": "zefrank.com",
+  "read": "2026-12-23",
+  "note": "From zefrank.com"
+ },
+ "orgs": [
+  "Ze Frank"
+ ],
+ "byKind": "people",
+ "shot": {
+  "file": "screens/scribbler.webp",
+  "w": 1280,
+  "h": 800,
+  "alt": "The Scribbler turning a simple house, tree, and sun into blue and green scribbles, with color and line settings at left.",
+  "url": "https://zefrank.com/scribbler/",
+  "site": "zefrank.com",
+  "how": "captured",
+  "version": "December 23, 2026",
+  "read": "2026-12-23"
+ },
+ "tags": {
+  "platforms": [
+   "Web"
+  ],
+  "cost": "free",
+  "open": "unknown",
+  "draw": true,
+  "ai": "no"
+ },
+ "try": [
+  {
+   "url": "https://zefrank.com/scribbler/",
+   "label": "Draw in the browser",
+   "kind": "browser",
+   "price": "free",
+   "checked": "2026-12-23"
+  }
+ ],
+ "approx": [
+  "year"
+ ]
+}

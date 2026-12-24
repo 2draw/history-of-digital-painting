@@ -1,0 +1,345 @@
+{
+ "id": "skribbl",
+ "name": "skribbl.io",
+ "maker": "ticedev",
+ "kind": "web-app",
+ "status": "released",
+ "url": "https://skribbl.io/",
+ "platforms": "Web browser, phones included",
+ "price": "Free",
+ "tech": "Runs in the browser",
+ "summary": "A free drawing and guessing game: each round one player draws a word and the others type guesses.",
+ "strengths": "Private rooms with custom words, in many languages.",
+ "traction": "27,913 votes on CrazyGames, one of the sites that carry it",
+ "lastChecked": "2026-12-23",
+ "sources": [
+  {
+   "url": "https://web.archive.org/web/20170216053750/http://skribbl.io/",
+   "title": "skribbl.io",
+   "by": "skribbl.io",
+   "site": "skribbl.io",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://web.archive.org/web/20220301005325/https://skribbl.io/",
+   "title": "skribbl - Free Multiplayer Drawing & Guessing Game",
+   "by": "ticedev",
+   "site": "skribbl.io",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://skribbl.io/",
+   "title": "skribbl - Free Multiplayer Drawing & Guessing Game",
+   "by": "skribbl.io",
+   "site": "skribbl.io",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://www.crazygames.com/game/skribblio",
+   "title": "Skribbl io ✍️ Play on CrazyGames",
+   "by": "CrazyGames",
+   "site": "CrazyGames",
+   "read": "2026-12-23"
+  }
+ ],
+ "year": 2017,
+ "yearNote": "online by February 16, 2017",
+ "ended": null,
+ "era": "social",
+ "oekaki": false,
+ "origin": null,
+ "parents": [],
+ "story": "skribbl.io was online by February 2017 as a free drawing and guessing game with private rooms.[^1] It is made by ticedev.[^2,4] Private rooms grew to 12 players,[^2] and a redesign on November 9, 2022, added phone support, an undo button, and rooms for up to 20.[^3]",
+ "lastRelease": {
+  "date": "2022-11-09",
+  "what": "redesign, the last news on its front page",
+  "src": [
+   3
+  ]
+ },
+ "features": {
+  "browser": {
+   "v": "yes",
+   "src": [
+    1,
+    3
+   ]
+  },
+  "ipad": {
+   "v": "unknown"
+  },
+  "iphone": {
+   "v": "yes",
+   "note": "In the browser, since November 2022",
+   "src": [
+    3
+   ]
+  },
+  "android": {
+   "v": "yes",
+   "note": "In the browser, since November 2022",
+   "src": [
+    3
+   ]
+  },
+  "desktop": {
+   "v": "unknown"
+  },
+  "offline": {
+   "v": "unknown"
+  },
+  "gpu": {
+   "v": "unknown"
+  },
+  "free": {
+   "v": "yes",
+   "src": [
+    1
+   ]
+  },
+  "once": {
+   "v": "unknown"
+  },
+  "subscription": {
+   "v": "unknown"
+  },
+  "opensource": {
+   "v": "unknown"
+  },
+  "noaitraining": {
+   "v": "unknown"
+  },
+  "aifeatures": {
+   "v": "unknown"
+  },
+  "noaccount": {
+   "v": "yes"
+  },
+  "pigment": {
+   "v": "unknown"
+  },
+  "wetblend": {
+   "v": "unknown"
+  },
+  "watercolor": {
+   "v": "unknown"
+  },
+  "impasto": {
+   "v": "unknown"
+  },
+  "drying": {
+   "v": "unknown"
+  },
+  "ground": {
+   "v": "unknown"
+  },
+  "palette": {
+   "v": "unknown"
+  },
+  "knife": {
+   "v": "unknown"
+  },
+  "pressure": {
+   "v": "partial",
+   "note": "Experimental",
+   "src": [
+    3
+   ]
+  },
+  "tilt": {
+   "v": "unknown"
+  },
+  "bristles": {
+   "v": "unknown"
+  },
+  "brusheditor": {
+   "v": "unknown"
+  },
+  "brushimport": {
+   "v": "unknown"
+  },
+  "smudge": {
+   "v": "unknown"
+  },
+  "smoothing": {
+   "v": "unknown"
+  },
+  "layers": {
+   "v": "unknown"
+  },
+  "infinite": {
+   "v": "unknown"
+  },
+  "vector": {
+   "v": "unknown"
+  },
+  "guides": {
+   "v": "unknown"
+  },
+  "selection": {
+   "v": "unknown"
+  },
+  "animation": {
+   "v": "unknown"
+  },
+  "blendmodes": {
+   "v": "unknown"
+  },
+  "layermasks": {
+   "v": "unknown"
+  },
+  "symmetry": {
+   "v": "unknown"
+  },
+  "text": {
+   "v": "unknown"
+  },
+  "photos": {
+   "v": "unknown"
+  },
+  "filters": {
+   "v": "unknown"
+  },
+  "undo": {
+   "v": "yes",
+   "src": [
+    3
+   ]
+  },
+  "timelapse": {
+   "v": "unknown"
+  },
+  "replay": {
+   "v": "unknown"
+  },
+  "deterministic": {
+   "v": "unknown"
+  },
+  "editablestrokes": {
+   "v": "unknown"
+  },
+  "psd": {
+   "v": "unknown"
+  },
+  "agentapi": {
+   "v": "unknown"
+  },
+  "plugins": {
+   "v": "unknown"
+  },
+  "cloudsync": {
+   "v": "unknown"
+  },
+  "multiplayer": {
+   "v": "partial",
+   "note": "One draws while the others watch and guess",
+   "src": [
+    3,
+    1
+   ]
+  },
+  "gallery": {
+   "v": "unknown"
+  },
+  "chat": {
+   "v": "yes",
+   "note": "Guesses are typed in the chat",
+   "src": [
+    4
+   ]
+  },
+  "contests": {
+   "v": "unknown"
+  },
+  "game": {
+   "v": "yes",
+   "src": [
+    3
+   ]
+  },
+  "boardpost": {
+   "v": "unknown"
+  },
+  "tones": {
+   "v": "unknown"
+  },
+  "masks": {
+   "v": "unknown"
+  }
+ },
+ "cites": {
+  "year": [
+   1,
+   4
+  ],
+  "maker": [
+   2,
+   4
+  ],
+  "platforms": [
+   3
+  ],
+  "price": [
+   1
+  ],
+  "summary": [
+   1,
+   3
+  ],
+  "strengths": [
+   2
+  ],
+  "traction": [
+   4
+  ]
+ },
+ "icon": {
+  "file": "icons/skribbl.webp",
+  "url": "https://skribbl.io/",
+  "title": "App icon",
+  "site": "skribbl.io",
+  "read": "2026-12-23",
+  "note": "From skribbl.io"
+ },
+ "orgs": [
+  "ticedev"
+ ],
+ "byKind": "people",
+ "shot": {
+  "file": "screens/skribbl.webp",
+  "w": 1280,
+  "h": 800,
+  "alt": "A skribbl.io round: a house, tree, and sun drawn on the canvas, with player list, timer, colors, and chat box.",
+  "url": "https://skribbl.io/",
+  "site": "skribbl.io",
+  "how": "captured",
+  "version": "December 23, 2026",
+  "read": "2026-12-23"
+ },
+ "tags": {
+  "platforms": [
+   "Web"
+  ],
+  "cost": "free",
+  "open": "no",
+  "draw": true,
+  "ai": "no"
+ },
+ "signals": {
+  "hn": 2,
+  "day": "2026-12-23"
+ },
+ "try": [
+  {
+   "url": "https://skribbl.io/",
+   "label": "Play in the browser",
+   "kind": "browser",
+   "platform": "Browser",
+   "price": "free",
+   "checked": "2026-12-23"
+  }
+ ],
+ "approx": [
+  "year"
+ ]
+}

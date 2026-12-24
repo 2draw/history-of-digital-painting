@@ -1,0 +1,274 @@
+{
+ "id": "bbspainter",
+ "name": "BBSPainter",
+ "maker": "ハルマンX (harumanx)",
+ "kind": "app",
+ "status": "abandoned",
+ "url": "https://10eastern.com/oekaki-history",
+ "platforms": "Web browser (Java applet)",
+ "price": "Unknown",
+ "tech": "Java applet",
+ "summary": "An early Japanese oekaki applet made to bolt onto ordinary message-board scripts.",
+ "strengths": "Worked with existing boards; one edition published its source.",
+ "traction": "Unknown",
+ "lastChecked": "2026-12-23",
+ "sources": [
+  {
+   "url": "https://10eastern.com/oekaki-history",
+   "title": "Oekaki History",
+   "by": "10eastern",
+   "site": "10eastern",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://ja.wikipedia.org/wiki/%E3%81%8A%E7%B5%B5%E3%81%8B%E3%81%8D%E6%8E%B2%E7%A4%BA%E6%9D%BF",
+   "title": "お絵かき掲示板",
+   "by": "Wikipedia contributors",
+   "site": "Wikipedia",
+   "read": "2026-12-23",
+   "titleEn": "Oekaki boards"
+  }
+ ],
+ "year": 2000,
+ "ended": 2002,
+ "endedNote": "last release found: BBSPainter 2, February 6, 2002",
+ "era": "applet",
+ "oekaki": true,
+ "origin": null,
+ "parents": [],
+ "story": "ハルマンX (harumanx) released BBSPainter on September 30, 2000.[^1] It was a Java drawing applet made to bolt onto ordinary message-board scripts.[^1,2] A GeoCities edition came with its Java source under the GPL, in files dated August 2001.[^1] BBSPainter 2, a rewrite with layers, has a build date of February 2002.[^1]",
+ "features": {
+  "browser": {
+   "v": "unknown"
+  },
+  "ipad": {
+   "v": "unknown"
+  },
+  "iphone": {
+   "v": "no",
+   "note": "Java applet, ended in 2002"
+  },
+  "android": {
+   "v": "no",
+   "note": "Java applet, ended in 2002"
+  },
+  "desktop": {
+   "v": "unknown"
+  },
+  "offline": {
+   "v": "unknown"
+  },
+  "gpu": {
+   "v": "unknown"
+  },
+  "free": {
+   "v": "unknown"
+  },
+  "once": {
+   "v": "unknown"
+  },
+  "subscription": {
+   "v": "unknown"
+  },
+  "opensource": {
+   "v": "partial",
+   "note": "GPL source for the BBSPainterGEO edition only",
+   "src": [
+    1
+   ]
+  },
+  "noaitraining": {
+   "v": "unknown"
+  },
+  "aifeatures": {
+   "v": "unknown"
+  },
+  "noaccount": {
+   "v": "unknown"
+  },
+  "pigment": {
+   "v": "unknown"
+  },
+  "wetblend": {
+   "v": "unknown"
+  },
+  "watercolor": {
+   "v": "unknown"
+  },
+  "impasto": {
+   "v": "unknown"
+  },
+  "drying": {
+   "v": "unknown"
+  },
+  "ground": {
+   "v": "unknown"
+  },
+  "palette": {
+   "v": "unknown"
+  },
+  "knife": {
+   "v": "unknown"
+  },
+  "pressure": {
+   "v": "unknown"
+  },
+  "tilt": {
+   "v": "unknown"
+  },
+  "bristles": {
+   "v": "unknown"
+  },
+  "brusheditor": {
+   "v": "unknown"
+  },
+  "brushimport": {
+   "v": "unknown"
+  },
+  "smudge": {
+   "v": "unknown"
+  },
+  "smoothing": {
+   "v": "unknown"
+  },
+  "layers": {
+   "v": "yes",
+   "note": "Real layer model in BBSPainter 2",
+   "src": [
+    1
+   ]
+  },
+  "infinite": {
+   "v": "unknown"
+  },
+  "vector": {
+   "v": "unknown"
+  },
+  "guides": {
+   "v": "unknown"
+  },
+  "selection": {
+   "v": "unknown"
+  },
+  "animation": {
+   "v": "unknown"
+  },
+  "blendmodes": {
+   "v": "unknown"
+  },
+  "layermasks": {
+   "v": "unknown"
+  },
+  "symmetry": {
+   "v": "unknown"
+  },
+  "text": {
+   "v": "unknown"
+  },
+  "photos": {
+   "v": "unknown"
+  },
+  "filters": {
+   "v": "unknown"
+  },
+  "undo": {
+   "v": "unknown"
+  },
+  "timelapse": {
+   "v": "unknown"
+  },
+  "replay": {
+   "v": "unknown"
+  },
+  "deterministic": {
+   "v": "unknown"
+  },
+  "editablestrokes": {
+   "v": "unknown"
+  },
+  "psd": {
+   "v": "unknown"
+  },
+  "agentapi": {
+   "v": "unknown"
+  },
+  "plugins": {
+   "v": "unknown"
+  },
+  "cloudsync": {
+   "v": "unknown"
+  },
+  "multiplayer": {
+   "v": "unknown"
+  },
+  "gallery": {
+   "v": "unknown"
+  },
+  "chat": {
+   "v": "unknown"
+  },
+  "contests": {
+   "v": "unknown"
+  },
+  "game": {
+   "v": "unknown"
+  },
+  "boardpost": {
+   "v": "yes",
+   "src": [
+    2,
+    1
+   ]
+  },
+  "tones": {
+   "v": "unknown"
+  },
+  "masks": {
+   "v": "unknown"
+  }
+ },
+ "cites": {
+  "year": [
+   1
+  ],
+  "ended": [
+   1
+  ],
+  "maker": [
+   1
+  ],
+  "platforms": [
+   2,
+   1
+  ],
+  "tech": [
+   2,
+   1
+  ],
+  "strengths": [
+   1
+  ],
+  "summary": [
+   1,
+   2
+  ]
+ },
+ "endKind": "last release",
+ "orgs": [
+  "ハルマンX (harumanx)"
+ ],
+ "byKind": "people",
+ "tags": {
+  "platforms": [
+   "Web"
+  ],
+  "cost": "unknown",
+  "open": "no",
+  "license": "GPL for the BBSPainterGEO edition only",
+  "draw": true,
+  "ai": "no"
+ },
+ "approx": [
+  "ended"
+ ]
+}

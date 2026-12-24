@@ -1,0 +1,364 @@
+{
+ "id": "miiverse",
+ "name": "Miiverse (drawing posts)",
+ "maker": "Nintendo and Hatena",
+ "kind": "community",
+ "status": "abandoned",
+ "url": "https://en.wikipedia.org/wiki/Miiverse",
+ "platforms": "Wii U, Nintendo 3DS, web viewing",
+ "price": "Free",
+ "tech": "Console service",
+ "summary": "Nintendo's social network, where handwritten and drawn posts sat beside text and screenshots.",
+ "strengths": "Drawing posts straight from the game console to game communities.",
+ "traction": "Unknown",
+ "lastChecked": "2026-12-23",
+ "sources": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Miiverse",
+   "title": "Miiverse",
+   "by": "Wikipedia contributors",
+   "site": "Wikipedia",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://en-americas-support.nintendo.com/app/answers/detail/a_id/27329",
+   "title": "Miiverse Service Discontinuation FAQ",
+   "by": "Nintendo",
+   "site": "Nintendo Support",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://gamedeveloper.com/business/nintendo-is-wiping-out-the-miiverse-in-november",
+   "title": "Nintendo is wiping out the Miiverse in November",
+   "by": "Chris Kerr",
+   "site": "Game Developer",
+   "date": "2017-08-29",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://www.engadget.com/2018-01-03-archiverse-miiverse-archive.html",
+   "title": "Nintendo's Miiverse lives on in a giant internet archive",
+   "site": "Engadget",
+   "date": "2018-01-04",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://iwataasks.nintendo.com/interviews/wiiu/miiverse/0/1/",
+   "title": "Iwata Asks, Miiverse: The Producers, 2. Two Layers of Service",
+   "by": "Satoru Iwata, with Junya Kondo and Kiyoshi Mizuki",
+   "site": "Nintendo",
+   "date": "2012",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://www.nintendolife.com/news/2015/01/gallery_art_academy_masters_produce_award-winning_captain_toad_treasure_tracker_drawings",
+   "title": "Gallery: Art Academy Masters Produce Award-Winning Captain Toad: Treasure Tracker Drawings",
+   "by": "Thomas Whitehead",
+   "site": "Nintendo Life",
+   "read": "2026-12-23"
+  }
+ ],
+ "year": 2012,
+ "ended": 2017,
+ "endedNote": "closed November 7, 2017 (Pacific time)",
+ "era": "console",
+ "oekaki": false,
+ "origin": null,
+ "parents": [
+  {
+   "id": "flipnote",
+   "rel": "inspired by",
+   "text": "Hatena’s president says Flipnote Studio inspired the proposal"
+  }
+ ],
+ "story": "Nintendo and Hatena created Miiverse, which launched with the Wii U on November 18, 2012.[^1] Players could share handwritten messages and drawings in communities for particular games.[^1] An unofficial archive of most posts holds about 72 million drawings.[^1] The whole service closed in November 2017.[^2]",
+ "features": {
+  "browser": {
+   "v": "partial",
+   "note": "Web portal from 2013",
+   "src": [
+    1
+   ]
+  },
+  "ipad": {
+   "v": "unknown"
+  },
+  "iphone": {
+   "v": "no",
+   "note": "Drawn posts came from the consoles; the web was for viewing"
+  },
+  "android": {
+   "v": "no",
+   "note": "Drawn posts came from the consoles; the web was for viewing"
+  },
+  "desktop": {
+   "v": "no"
+  },
+  "offline": {
+   "v": "unknown"
+  },
+  "gpu": {
+   "v": "unknown"
+  },
+  "free": {
+   "v": "yes"
+  },
+  "once": {
+   "v": "unknown"
+  },
+  "subscription": {
+   "v": "no"
+  },
+  "opensource": {
+   "v": "unknown"
+  },
+  "noaitraining": {
+   "v": "unknown"
+  },
+  "aifeatures": {
+   "v": "unknown"
+  },
+  "noaccount": {
+   "v": "no",
+   "note": "Came with a Nintendo Network ID",
+   "src": [
+    1
+   ]
+  },
+  "pigment": {
+   "v": "unknown"
+  },
+  "wetblend": {
+   "v": "unknown"
+  },
+  "watercolor": {
+   "v": "unknown"
+  },
+  "impasto": {
+   "v": "unknown"
+  },
+  "drying": {
+   "v": "unknown"
+  },
+  "ground": {
+   "v": "unknown"
+  },
+  "palette": {
+   "v": "unknown"
+  },
+  "knife": {
+   "v": "unknown"
+  },
+  "pressure": {
+   "v": "unknown"
+  },
+  "tilt": {
+   "v": "unknown"
+  },
+  "bristles": {
+   "v": "unknown"
+  },
+  "brusheditor": {
+   "v": "unknown"
+  },
+  "brushimport": {
+   "v": "unknown"
+  },
+  "smudge": {
+   "v": "unknown"
+  },
+  "smoothing": {
+   "v": "unknown"
+  },
+  "layers": {
+   "v": "unknown"
+  },
+  "infinite": {
+   "v": "unknown"
+  },
+  "vector": {
+   "v": "unknown"
+  },
+  "guides": {
+   "v": "unknown"
+  },
+  "selection": {
+   "v": "unknown"
+  },
+  "animation": {
+   "v": "unknown"
+  },
+  "blendmodes": {
+   "v": "unknown"
+  },
+  "layermasks": {
+   "v": "unknown"
+  },
+  "symmetry": {
+   "v": "unknown"
+  },
+  "text": {
+   "v": "unknown"
+  },
+  "photos": {
+   "v": "unknown"
+  },
+  "filters": {
+   "v": "unknown"
+  },
+  "undo": {
+   "v": "unknown"
+  },
+  "timelapse": {
+   "v": "unknown"
+  },
+  "replay": {
+   "v": "unknown"
+  },
+  "deterministic": {
+   "v": "unknown"
+  },
+  "editablestrokes": {
+   "v": "unknown"
+  },
+  "psd": {
+   "v": "unknown"
+  },
+  "agentapi": {
+   "v": "unknown"
+  },
+  "plugins": {
+   "v": "unknown"
+  },
+  "cloudsync": {
+   "v": "unknown"
+  },
+  "multiplayer": {
+   "v": "unknown"
+  },
+  "gallery": {
+   "v": "yes",
+   "src": [
+    1
+   ]
+  },
+  "chat": {
+   "v": "unknown"
+  },
+  "contests": {
+   "v": "yes",
+   "note": "Art contests in its Art Academy community",
+   "src": [
+    6
+   ]
+  },
+  "game": {
+   "v": "unknown"
+  },
+  "boardpost": {
+   "v": "yes",
+   "note": "Drawings posted to communities",
+   "src": [
+    1
+   ]
+  },
+  "tones": {
+   "v": "unknown"
+  },
+  "masks": {
+   "v": "unknown"
+  }
+ },
+ "cites": {
+  "year": [
+   1,
+   2
+  ],
+  "ended": [
+   2,
+   1,
+   3
+  ],
+  "maker": [
+   1
+  ],
+  "platforms": [
+   1
+  ],
+  "tech": [
+   1
+  ],
+  "strengths": [
+   1
+  ],
+  "summary": [
+   1
+  ],
+  "parents": [
+   [
+    5
+   ]
+  ]
+ },
+ "icon": {
+  "file": "icons/miiverse.webp",
+  "url": "https://commons.wikimedia.org/wiki/File:Miiverse_logo.svg",
+  "title": "Icon",
+  "by": "Nintendo",
+  "site": "Wikimedia Commons",
+  "read": "2026-12-23",
+  "note": "From Wikimedia Commons"
+ },
+ "signals": {
+  "hn": 8,
+  "day": "2026-12-23",
+  "wiki": 20587
+ },
+ "reach": [
+  {
+   "n": 72000000,
+   "unit": "works",
+   "year": 2018,
+   "text": "about 72 million drawings in an unofficial archive of its posts",
+   "src": [
+    4
+   ]
+  },
+  {
+   "n": 8278693,
+   "unit": "users",
+   "year": 2018,
+   "text": "8,278,693 user profiles in that archive",
+   "src": [
+    4
+   ]
+  }
+ ],
+ "endKind": "shutdown",
+ "orgs": [
+  "Hatena",
+  "Nintendo"
+ ],
+ "byKind": "company",
+ "shot": {
+  "file": "screens/miiverse.webp",
+  "w": 1280,
+  "h": 720,
+  "alt": "A Miiverse post on Wii U: a black pen drawing of a Super Nintendo and controller, with Yeah and Comment buttons.",
+  "by": "Nintendo Life (service by Nintendo)",
+  "url": "https://www.nintendolife.com/news/2012/12/feature_taking_off_to_the_miiverse",
+  "site": "nintendolife.com",
+  "how": "press",
+  "version": "Wii U, 2012",
+  "read": "2026-12-23"
+ },
+ "tags": {
+  "platforms": [
+   "Console"
+  ],
+  "cost": "free",
+  "open": "no",
+  "draw": true,
+  "ai": "no"
+ }
+}

@@ -1,0 +1,308 @@
+{
+ "id": "drawball",
+ "name": "Drawball",
+ "maker": "unknown",
+ "kind": "community",
+ "status": "abandoned",
+ "url": "https://knowyourmeme.com/memes/sites/drawball",
+ "platforms": "Web browser (Flash)",
+ "price": "Free",
+ "tech": "Flash",
+ "summary": "A shared graffiti board shaped like a ball, on which anyone could draw a little at a time.",
+ "strengths": "Playback showed the whole canvas changing over time.",
+ "traction": "unknown",
+ "lastChecked": "2026-12-23",
+ "sources": [
+  {
+   "url": "https://knowyourmeme.com/memes/sites/drawball",
+   "title": "Drawball",
+   "by": "Olivia Gulin",
+   "site": "Know Your Meme",
+   "date": "2011-06-13",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://www.neatorama.com/2007/02/17/worlds-largest-community-drawing-experiment",
+   "title": "World's Largest Community Drawing Experiment?",
+   "site": "Neatorama",
+   "date": "2007-02-17",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://web.archive.org/web/20060115025844/http://www.drawball.com/",
+   "title": "drawball.com",
+   "site": "drawball.com",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://web.archive.org/web/20180531040008/http://www.drawball.com/",
+   "title": "drawball.com",
+   "site": "drawball.com",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://web.archive.org/web/20250424034317/http://drawball.com/",
+   "title": "drawball.com",
+   "site": "drawball.com",
+   "read": "2026-12-23"
+  }
+ ],
+ "year": 2005,
+ "ended": 2018,
+ "endedNote": "last capture we read with the drawing board on it, May 2018; no shutdown notice found, and the address now leads to another game",
+ "era": "social",
+ "oekaki": false,
+ "origin": null,
+ "parents": [],
+ "story": "Drawball started in 2005 as a shared art project and turned into a contest between online communities for space on the ball.[^1] Each visitor could cover about one ten-thousandth of it a day.[^2] The first ball was later locked to approved artists, and a second one stayed open to everyone.[^1] By April 2025 the drawing board was gone from the address.[^5]",
+ "features": {
+  "browser": {
+   "v": "yes",
+   "note": "Needed Flash",
+   "src": [
+    4
+   ]
+  },
+  "ipad": {
+   "v": "unknown"
+  },
+  "iphone": {
+   "v": "no",
+   "note": "Needed Flash, which iPhones never ran"
+  },
+  "android": {
+   "v": "unknown",
+   "note": "Needed Flash"
+  },
+  "desktop": {
+   "v": "unknown"
+  },
+  "offline": {
+   "v": "unknown"
+  },
+  "gpu": {
+   "v": "unknown"
+  },
+  "free": {
+   "v": "yes"
+  },
+  "once": {
+   "v": "unknown"
+  },
+  "subscription": {
+   "v": "unknown"
+  },
+  "opensource": {
+   "v": "unknown"
+  },
+  "noaitraining": {
+   "v": "unknown"
+  },
+  "aifeatures": {
+   "v": "unknown"
+  },
+  "noaccount": {
+   "v": "partial",
+   "note": "The second ball; the first needed approval",
+   "src": [
+    1
+   ]
+  },
+  "pigment": {
+   "v": "unknown"
+  },
+  "wetblend": {
+   "v": "unknown"
+  },
+  "watercolor": {
+   "v": "unknown"
+  },
+  "impasto": {
+   "v": "unknown"
+  },
+  "drying": {
+   "v": "unknown"
+  },
+  "ground": {
+   "v": "unknown"
+  },
+  "palette": {
+   "v": "unknown"
+  },
+  "knife": {
+   "v": "unknown"
+  },
+  "pressure": {
+   "v": "unknown"
+  },
+  "tilt": {
+   "v": "unknown"
+  },
+  "bristles": {
+   "v": "unknown"
+  },
+  "brusheditor": {
+   "v": "unknown"
+  },
+  "brushimport": {
+   "v": "unknown"
+  },
+  "smudge": {
+   "v": "unknown"
+  },
+  "smoothing": {
+   "v": "unknown"
+  },
+  "layers": {
+   "v": "unknown"
+  },
+  "infinite": {
+   "v": "unknown"
+  },
+  "vector": {
+   "v": "unknown"
+  },
+  "guides": {
+   "v": "unknown"
+  },
+  "selection": {
+   "v": "unknown"
+  },
+  "animation": {
+   "v": "unknown"
+  },
+  "blendmodes": {
+   "v": "unknown"
+  },
+  "layermasks": {
+   "v": "unknown"
+  },
+  "symmetry": {
+   "v": "unknown"
+  },
+  "text": {
+   "v": "unknown"
+  },
+  "photos": {
+   "v": "unknown"
+  },
+  "filters": {
+   "v": "unknown"
+  },
+  "undo": {
+   "v": "unknown"
+  },
+  "timelapse": {
+   "v": "unknown"
+  },
+  "replay": {
+   "v": "partial",
+   "note": "Playback of the canvas in 40-hour steps, and of featured drawings",
+   "src": [
+    1
+   ]
+  },
+  "deterministic": {
+   "v": "unknown"
+  },
+  "editablestrokes": {
+   "v": "unknown"
+  },
+  "psd": {
+   "v": "unknown"
+  },
+  "agentapi": {
+   "v": "unknown"
+  },
+  "plugins": {
+   "v": "unknown"
+  },
+  "cloudsync": {
+   "v": "unknown"
+  },
+  "multiplayer": {
+   "v": "partial",
+   "note": "Everyone shares one canvas",
+   "src": [
+    1
+   ]
+  },
+  "gallery": {
+   "v": "yes",
+   "note": "Hall of fame",
+   "src": [
+    1
+   ]
+  },
+  "chat": {
+   "v": "unknown"
+  },
+  "contests": {
+   "v": "unknown"
+  },
+  "game": {
+   "v": "unknown"
+  },
+  "boardpost": {
+   "v": "unknown"
+  },
+  "tones": {
+   "v": "unknown"
+  },
+  "masks": {
+   "v": "unknown"
+  }
+ },
+ "cites": {
+  "year": [
+   1
+  ],
+  "ended": [
+   4,
+   5
+  ],
+  "platforms": [
+   4
+  ],
+  "tech": [
+   4
+  ],
+  "summary": [
+   2,
+   3
+  ],
+  "strengths": [
+   1
+  ]
+ },
+ "orgs": [],
+ "byKind": "unknown",
+ "shot": {
+  "file": "screens/drawball.webp",
+  "w": 670,
+  "h": 670,
+  "alt": "The whole Drawball, a circle packed with thousands of small overlapping doodles, with a zoom label at lower left.",
+  "by": "Know Your Meme (user upload)",
+  "url": "https://knowyourmeme.com/memes/sites/drawball",
+  "site": "knowyourmeme.com",
+  "how": "press",
+  "version": "about 2011",
+  "read": "2026-12-23"
+ },
+ "tags": {
+  "platforms": [
+   "Web"
+  ],
+  "cost": "free",
+  "open": "unknown",
+  "draw": true,
+  "ai": "no"
+ },
+ "signals": {
+  "hn": 1,
+  "day": "2026-12-23"
+ },
+ "approx": [
+  "ended"
+ ]
+}

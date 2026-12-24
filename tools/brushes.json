@@ -1,0 +1,486 @@
+{
+ "id": "brushes",
+ "name": "Brushes",
+ "maker": "Steve Sprang (later as Taptrix); Envoza since 2018",
+ "status": "released",
+ "url": "https://apps.apple.com/us/app/id1168117279",
+ "platforms": "iPhone and iPad",
+ "price": "$4.99 in 2009; version 3 free with a $0.99 upgrade; version 4 is $3.99",
+ "tech": "Native iOS app; the source of version 3 is public",
+ "summary": "Finger-painting app from the first summer of the App Store, known for a New Yorker cover and for David Hockney’s phone and tablet pictures.",
+ "strengths": "Simple tools and a recording of every painting that could be played back.",
+ "traction": "Around 40,000 copies sold by May 2009",
+ "year": 2008,
+ "yearNote": "the App Store in August 2008; the listing of Brushes 4 says 2009",
+ "ended": 2015,
+ "endedNote": "Brushes 3 was withdrawn from the App Store",
+ "revived": 2018,
+ "revivedNote": "Brushes 4, by Envoza, continues it",
+ "lastRelease": {
+  "date": "2026-10-23",
+  "what": "version 4.3.0 on the App Store",
+  "src": [
+   3
+  ]
+ },
+ "reach": [
+  {
+   "n": 40000,
+   "unit": "copies",
+   "year": 2009,
+   "text": "around 40,000 copies sold by May 2009, the maker says",
+   "src": [
+    1
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "url": "https://archive.nytimes.com/bits.blogs.nytimes.com/2009/05/27/new-yorker-iphone-cover-boosts-sales-for-brushes-app/",
+   "title": "New Yorker iPhone Cover Lifts Sales for Brushes App",
+   "by": "Jenna Wortham",
+   "site": "The New York Times",
+   "date": "2009-05-27",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://www.edibleapple.com/2009/06/01/brushes-app-sees-boom-in-sales-after-profile-in-the-new-yorker/",
+   "title": "“Brushes” app sees boom in sales after profile in The New Yorker",
+   "site": "Edible Apple",
+   "date": "2009-06-01",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://apps.apple.com/us/app/id1168117279",
+   "title": "Brushes",
+   "by": "Envoza",
+   "site": "App Store",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://www.engadget.com/2009-05-25-iphone-generated-artwork-featured-on-cover-of-the-new-yorker.html",
+   "title": "iPhone-generated artwork featured on cover of The New Yorker",
+   "site": "Engadget",
+   "date": "2009-05-25",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://www.nybooks.com/articles/2009/10/22/david-hockneys-iphone-passion/",
+   "title": "David Hockney’s iPhone Passion",
+   "by": "Lawrence Weschler",
+   "site": "The New York Review of Books",
+   "date": "2009-10-22",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://www.bbc.com/news/technology-11666162",
+   "title": "David Hockney’s instant iPad art",
+   "by": "Colin Grant",
+   "site": "BBC News",
+   "date": "2010-11-02",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://www.adweek.com/performance-marketing/brushes-3-offers-minimalist-paint-tools-for-the-iphone-5-era/",
+   "title": "Brushes 3 offers minimalist paint tools for the iPhone 5 era",
+   "by": "Pete Davison",
+   "site": "Adweek",
+   "date": "2012-09-20",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://github.com/sprang/Brushes",
+   "title": "Brushes",
+   "by": "Steve Sprang",
+   "site": "GitHub",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://apps.apple.com/us/app/id932089074",
+   "title": "Brushes Redux",
+   "by": "Christoffer Hoel",
+   "site": "App Store",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://itunes.apple.com/lookup?id=1168117279",
+   "title": "Brushes (App Store listing, iTunes lookup)",
+   "by": "Apple",
+   "site": "iTunes Search API",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://gizmodo.com/june-1st-new-yorker-cover-drawn-entirely-on-the-iphone-5268926",
+   "title": "June 1st New Yorker Cover Drawn Entirely on the iPhone",
+   "by": "John Herrman",
+   "site": "Gizmodo",
+   "date": "2009-05-25",
+   "read": "2026-12-23"
+  }
+ ],
+ "lastChecked": "2026-12-23",
+ "features": {
+  "browser": {
+   "v": "no"
+  },
+  "ipad": {
+   "v": "yes",
+   "src": [
+    3
+   ]
+  },
+  "iphone": {
+   "v": "yes",
+   "note": "Native app",
+   "src": [
+    3
+   ]
+  },
+  "android": {
+   "v": "no",
+   "note": "iPhone and iPad only"
+  },
+  "desktop": {
+   "v": "unknown"
+  },
+  "offline": {
+   "v": "unknown"
+  },
+  "gpu": {
+   "v": "yes",
+   "note": "OpenGL in Brushes Redux",
+   "src": [
+    9
+   ]
+  },
+  "free": {
+   "v": "partial",
+   "note": "Version 3 was free",
+   "src": [
+    7
+   ]
+  },
+  "once": {
+   "v": "yes",
+   "note": "$3.99",
+   "src": [
+    10
+   ]
+  },
+  "subscription": {
+   "v": "unknown"
+  },
+  "opensource": {
+   "v": "partial",
+   "note": "Version 3 only, Mozilla Public License 2.0",
+   "src": [
+    8
+   ]
+  },
+  "noaitraining": {
+   "v": "unknown"
+  },
+  "aifeatures": {
+   "v": "unknown"
+  },
+  "noaccount": {
+   "v": "unknown"
+  },
+  "pigment": {
+   "v": "unknown"
+  },
+  "wetblend": {
+   "v": "unknown"
+  },
+  "watercolor": {
+   "v": "unknown"
+  },
+  "impasto": {
+   "v": "unknown"
+  },
+  "drying": {
+   "v": "unknown"
+  },
+  "ground": {
+   "v": "unknown"
+  },
+  "palette": {
+   "v": "unknown"
+  },
+  "knife": {
+   "v": "unknown"
+  },
+  "pressure": {
+   "v": "yes",
+   "note": "Pressure curve for Apple Pencil",
+   "src": [
+    3
+   ]
+  },
+  "tilt": {
+   "v": "unknown"
+  },
+  "bristles": {
+   "v": "unknown"
+  },
+  "brusheditor": {
+   "v": "yes",
+   "src": [
+    3
+   ]
+  },
+  "brushimport": {
+   "v": "unknown"
+  },
+  "smudge": {
+   "v": "no"
+  },
+  "smoothing": {
+   "v": "unknown"
+  },
+  "layers": {
+   "v": "yes",
+   "note": "With blend modes",
+   "src": [
+    3
+   ]
+  },
+  "infinite": {
+   "v": "unknown"
+  },
+  "vector": {
+   "v": "unknown"
+  },
+  "guides": {
+   "v": "unknown"
+  },
+  "selection": {
+   "v": "partial",
+   "note": "Transforms whole layers",
+   "src": [
+    3
+   ]
+  },
+  "animation": {
+   "v": "unknown"
+  },
+  "blendmodes": {
+   "v": "yes",
+   "src": [
+    10
+   ]
+  },
+  "layermasks": {
+   "v": "partial",
+   "note": "Alpha lock",
+   "src": [
+    10
+   ]
+  },
+  "symmetry": {
+   "v": "unknown"
+  },
+  "text": {
+   "v": "no"
+  },
+  "photos": {
+   "v": "yes",
+   "src": [
+    10
+   ]
+  },
+  "filters": {
+   "v": "partial",
+   "note": "Color adjustments for a whole layer",
+   "src": [
+    10
+   ]
+  },
+  "undo": {
+   "v": "yes",
+   "note": "Unlimited",
+   "src": [
+    3
+   ]
+  },
+  "timelapse": {
+   "v": "unknown"
+  },
+  "replay": {
+   "v": "partial",
+   "note": "A desktop viewer in 2009, and in the app in Brushes Redux",
+   "src": [
+    9,
+    11
+   ]
+  },
+  "deterministic": {
+   "v": "unknown"
+  },
+  "editablestrokes": {
+   "v": "unknown"
+  },
+  "psd": {
+   "v": "partial",
+   "note": "Export in Brushes Redux",
+   "src": [
+    9
+   ]
+  },
+  "agentapi": {
+   "v": "unknown"
+  },
+  "plugins": {
+   "v": "unknown"
+  },
+  "cloudsync": {
+   "v": "partial",
+   "note": "Import and export through cloud drives",
+   "src": [
+    3
+   ]
+  },
+  "multiplayer": {
+   "v": "unknown"
+  },
+  "gallery": {
+   "v": "unknown"
+  },
+  "chat": {
+   "v": "unknown"
+  },
+  "contests": {
+   "v": "unknown"
+  },
+  "game": {
+   "v": "unknown"
+  },
+  "boardpost": {
+   "v": "unknown"
+  },
+  "tones": {
+   "v": "unknown"
+  },
+  "masks": {
+   "v": "unknown"
+  }
+ },
+ "story": "Steve Sprang left Apple in March 2008 to write iPhone software, and released Brushes in August of that year.[^1,2] Jorge Colombo drew the June 1, 2009, cover of The New Yorker in it,[^4] and David Hockney painted with it on an iPhone and then on an iPad.[^5,6] Sprang published the source of the app in 2013,[^8] and Brushes 3 left the App Store in 2015.[^3] Envoza took over the name and released Brushes 4 in 2018.[^3,10]",
+ "cites": {
+  "year": [
+   1,
+   2,
+   3
+  ],
+  "ended": [
+   3
+  ],
+  "revived": [
+   3,
+   10
+  ],
+  "maker": [
+   1,
+   7,
+   3
+  ],
+  "platforms": [
+   3
+  ],
+  "price": [
+   1,
+   7,
+   10
+  ],
+  "tech": [
+   8
+  ],
+  "traction": [
+   1
+  ],
+  "summary": [
+   4,
+   5,
+   6
+  ],
+  "strengths": [
+   7,
+   11
+  ],
+  "lastRelease": [
+   3
+  ]
+ },
+ "era": "mobile",
+ "kind": "app",
+ "oekaki": false,
+ "parents": [],
+ "icon": {
+  "file": "icons/brushes.webp",
+  "url": "https://apps.apple.com/us/app/brushes/id1168117279",
+  "title": "App icon",
+  "by": "Envoza Ltd",
+  "site": "App Store",
+  "read": "2026-12-23",
+  "note": "From the App Store"
+ },
+ "orgs": [
+  "Steve Sprang",
+  "Envoza"
+ ],
+ "byKind": "people",
+ "shot": {
+  "file": "screens/brushes.webp",
+  "w": 140,
+  "h": 297,
+  "alt": "The Brushes app on an early iPhone, showing a painted red apple above a row of tool buttons.",
+  "by": "Brushes developer's site (brushesapp.com), via the Internet Archive",
+  "url": "https://web.archive.org/web/20100105112244/http://brushesapp.com/",
+  "site": "web.archive.org",
+  "how": "archive",
+  "version": "2010",
+  "read": "2026-12-23"
+ },
+ "tags": {
+  "platforms": [
+   "iPhone",
+   "iPad"
+  ],
+  "cost": "paid",
+  "open": "yes",
+  "license": "MPL-2.0 (Steve Sprang's app, version 3); version 4 by Envoza is closed",
+  "draw": true,
+  "ai": "no"
+ },
+ "signals": {
+  "stars": 1754,
+  "ios": 180,
+  "day": "2026-12-23"
+ },
+ "try": [
+  {
+   "url": "https://apps.apple.com/us/app/brushes-redux/id932089074",
+   "label": "Brushes Redux, free remake",
+   "kind": "remake",
+   "platform": "iPad, iPhone",
+   "price": "free",
+   "checked": "2026-12-23"
+  },
+  {
+   "url": "https://apps.apple.com/us/app/brushes/id1168117279",
+   "label": "App Store (Brushes 4)",
+   "kind": "store",
+   "platform": "iPad, iPhone",
+   "price": "paid",
+   "checked": "2026-12-23"
+  },
+  {
+   "url": "https://github.com/sprang/Brushes",
+   "label": "Source of Brushes 3",
+   "kind": "source",
+   "platform": "iPad, iPhone",
+   "price": "free",
+   "checked": "2026-12-23"
+  }
+ ]
+}

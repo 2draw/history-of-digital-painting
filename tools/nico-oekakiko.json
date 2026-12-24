@@ -1,0 +1,380 @@
+{
+ "id": "nico-oekakiko",
+ "name": "お絵カキコ (Niconico Oekakiko)",
+ "maker": "Mirai Kensaku Brazil (未来検索ブラジル); now Dwango",
+ "kind": "community",
+ "status": "released",
+ "url": "https://ja.wikipedia.org/wiki/ニコニコ大百科",
+ "platforms": "Web (HTML5; earlier Flash)",
+ "price": "Free",
+ "tech": "HTML5 since 2017, after a Flash version",
+ "summary": "The drawing feature of Niconico Pedia's article boards, where pictures can be posted and drawn over by others.",
+ "strengths": "Any posted picture can be used as the base for a new one.",
+ "traction": "95,411 drawings by January 2011",
+ "lastChecked": "2026-12-23",
+ "sources": [
+  {
+   "url": "https://ja.wikipedia.org/wiki/ニコニコ大百科",
+   "title": "ニコニコ大百科",
+   "by": "Wikipedia contributors",
+   "site": "Wikipedia",
+   "read": "2026-12-23",
+   "titleEn": "Niconico Pedia"
+  },
+  {
+   "url": "https://ja.wikipedia.org/wiki/お絵かき掲示板",
+   "title": "お絵かき掲示板",
+   "by": "Wikipedia contributors",
+   "site": "Wikipedia",
+   "read": "2026-12-23",
+   "titleEn": "Oekaki boards"
+  },
+  {
+   "read": "2026-12-23",
+   "url": "https://web.archive.org/web/20080517035907/http://dic.nicovideo.jp/",
+   "site": "dic.nicovideo.jp",
+   "title": "トップページ - ニコニコ大百科",
+   "by": "ニコニコ大百科",
+   "titleEn": "Front page, Niconico Pedia",
+   "byEn": "Niconico Pedia"
+  },
+  {
+   "read": "2026-12-23",
+   "url": "https://web.archive.org/web/20220318101311/https://dic.nicovideo.jp/a/axnos%20paint",
+   "site": "ニコニコ大百科",
+   "title": "AXNOS Paintとは",
+   "by": "Niconico Pedia contributors",
+   "titleEn": "What is AXNOS Paint?",
+   "siteEn": "Niconico Pedia"
+  },
+  {
+   "read": "2026-12-23",
+   "url": "https://web.archive.org/web/20110106233811/http://dic.nicovideo.jp/oekaki/",
+   "site": "dic.nicovideo.jp",
+   "title": "お絵カキコ page",
+   "by": "ニコニコ大百科",
+   "titleEn": "Oekakiko page",
+   "byEn": "Niconico Pedia"
+  },
+  {
+   "url": "https://web.archive.org/web/20260101023645/https://dic.nicovideo.jp/",
+   "title": "ニコニコ大百科",
+   "site": "ニコニコ大百科 (Wayback Machine)",
+   "date": "2026-01-01",
+   "read": "2026-12-23",
+   "titleEn": "Niconico Pedia",
+   "siteEn": "Niconico Pedia"
+  },
+  {
+   "url": "https://blog.nicovideo.jp/niconews/143004.html",
+   "title": "Flashのサポート終了におけるFlash版お絵カキコ・Flash版ピコカキコ廃止につきまして",
+   "by": "Dwango",
+   "site": "ニコニコインフォ",
+   "date": "2020-11-10",
+   "read": "2026-12-23",
+   "titleEn": "On retiring the Flash versions of Oekakiko and Pikokakiko as Flash support ends",
+   "siteEn": "Niconico Info"
+  },
+  {
+   "url": "https://dic.nicovideo.jp/t/a/%E3%81%8A%E7%B5%B5%E3%82%AB%E3%82%AD%E3%82%B3",
+   "title": "お絵カキコ",
+   "site": "Niconico Pedia",
+   "read": "2026-12-23",
+   "titleEn": "Oekakiko"
+  }
+ ],
+ "features": {
+  "browser": {
+   "v": "yes",
+   "src": [
+    1,
+    2
+   ]
+  },
+  "ipad": {
+   "v": "unknown"
+  },
+  "iphone": {
+   "v": "yes",
+   "note": "HTML5 version works on smartphones; systems not named",
+   "src": [
+    8
+   ]
+  },
+  "android": {
+   "v": "yes",
+   "note": "HTML5 version works on smartphones; systems not named",
+   "src": [
+    8
+   ]
+  },
+  "desktop": {
+   "v": "unknown"
+  },
+  "offline": {
+   "v": "unknown"
+  },
+  "gpu": {
+   "v": "unknown"
+  },
+  "free": {
+   "v": "yes"
+  },
+  "once": {
+   "v": "unknown"
+  },
+  "subscription": {
+   "v": "unknown"
+  },
+  "opensource": {
+   "v": "unknown"
+  },
+  "noaitraining": {
+   "v": "unknown"
+  },
+  "aifeatures": {
+   "v": "unknown"
+  },
+  "noaccount": {
+   "v": "no",
+   "note": "Posting to a board needs a Niconico account",
+   "src": [
+    1
+   ]
+  },
+  "pigment": {
+   "v": "unknown"
+  },
+  "wetblend": {
+   "v": "unknown"
+  },
+  "watercolor": {
+   "v": "unknown"
+  },
+  "impasto": {
+   "v": "unknown"
+  },
+  "drying": {
+   "v": "unknown"
+  },
+  "ground": {
+   "v": "unknown"
+  },
+  "palette": {
+   "v": "unknown"
+  },
+  "knife": {
+   "v": "unknown"
+  },
+  "pressure": {
+   "v": "unknown"
+  },
+  "tilt": {
+   "v": "unknown"
+  },
+  "bristles": {
+   "v": "unknown"
+  },
+  "brusheditor": {
+   "v": "unknown"
+  },
+  "brushimport": {
+   "v": "unknown"
+  },
+  "smudge": {
+   "v": "unknown"
+  },
+  "smoothing": {
+   "v": "unknown"
+  },
+  "layers": {
+   "v": "unknown"
+  },
+  "infinite": {
+   "v": "unknown"
+  },
+  "vector": {
+   "v": "unknown"
+  },
+  "guides": {
+   "v": "unknown"
+  },
+  "selection": {
+   "v": "unknown"
+  },
+  "animation": {
+   "v": "unknown"
+  },
+  "blendmodes": {
+   "v": "no",
+   "note": "The HTML5 version has no layers",
+   "src": [
+    4
+   ]
+  },
+  "layermasks": {
+   "v": "unknown"
+  },
+  "symmetry": {
+   "v": "unknown"
+  },
+  "text": {
+   "v": "unknown"
+  },
+  "photos": {
+   "v": "unknown"
+  },
+  "filters": {
+   "v": "unknown"
+  },
+  "undo": {
+   "v": "unknown"
+  },
+  "timelapse": {
+   "v": "unknown"
+  },
+  "replay": {
+   "v": "no",
+   "note": "playback was lost with the Flash version",
+   "src": [
+    1
+   ]
+  },
+  "deterministic": {
+   "v": "unknown"
+  },
+  "editablestrokes": {
+   "v": "unknown"
+  },
+  "psd": {
+   "v": "unknown"
+  },
+  "agentapi": {
+   "v": "unknown"
+  },
+  "plugins": {
+   "v": "unknown"
+  },
+  "cloudsync": {
+   "v": "unknown"
+  },
+  "multiplayer": {
+   "v": "unknown"
+  },
+  "gallery": {
+   "v": "yes",
+   "src": [
+    1
+   ]
+  },
+  "chat": {
+   "v": "unknown"
+  },
+  "contests": {
+   "v": "yes",
+   "note": "Such as a farewell to the Flash version, 2020",
+   "src": [
+    7
+   ]
+  },
+  "game": {
+   "v": "unknown"
+  },
+  "boardpost": {
+   "v": "yes",
+   "src": [
+    1
+   ]
+  },
+  "tones": {
+   "v": "unknown"
+  },
+  "masks": {
+   "v": "unknown"
+  }
+ },
+ "year": 2008,
+ "yearNote": "on the front page by May 17, 2008",
+ "ended": null,
+ "era": "social",
+ "oekaki": true,
+ "origin": "Japan",
+ "parents": [],
+ "story": "Niconico Pedia already listed new お絵カキコ (Oekakiko) drawings on its front page in May 2008, days after opening.[^1,3] Readers draw and post pictures on an article’s board and build on earlier ones,[^1] and by January 2011 had made about 95,000 of them.[^5] The Flash version also played back how a picture was drawn.[^1] An HTML5 version has been offered since 2017;[^4] playback ended with Flash.[^1]",
+ "cites": {
+  "maker": [
+   1,
+   3,
+   6
+  ],
+  "platforms": [
+   1
+  ],
+  "strengths": [
+   1
+  ],
+  "summary": [
+   1,
+   2
+  ],
+  "year": [
+   3
+  ],
+  "traction": [
+   5
+  ],
+  "tech": [
+   4,
+   1
+  ]
+ },
+ "icon": {
+  "file": "icons/nico-oekakiko.webp",
+  "url": "https://commons.wikimedia.org/wiki/File:Niconico(2020).svg",
+  "title": "Icon",
+  "by": "Niconico",
+  "site": "Wikimedia Commons",
+  "read": "2026-12-23",
+  "note": "From Wikimedia Commons"
+ },
+ "reach": [
+  {
+   "n": 242675,
+   "unit": "works",
+   "year": 2026,
+   "text": "242,675 drawings on its page counter in January 2026",
+   "src": [
+    6
+   ]
+  },
+  {
+   "n": 95411,
+   "unit": "works",
+   "year": 2011,
+   "text": "95,411 drawings on its page counter in January 2011",
+   "src": [
+    5
+   ]
+  }
+ ],
+ "lastRelease": {
+  "date": "2020-12-08",
+  "what": "Flash version set to be retired; HTML5 version kept",
+  "src": [
+   7
+  ]
+ },
+ "orgs": [
+  "Niconico"
+ ],
+ "byKind": "company",
+ "tags": {
+  "platforms": [
+   "Web"
+  ],
+  "cost": "free",
+  "open": "unknown",
+  "draw": true,
+  "ai": "no"
+ }
+}

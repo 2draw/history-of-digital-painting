@@ -1,0 +1,485 @@
+{
+ "id": "piskel",
+ "name": "Piskel",
+ "maker": "Julian Descottes and contributors",
+ "kind": "open-source project",
+ "status": "released",
+ "url": "https://www.piskelapp.com/",
+ "platforms": "Browser; offline desktop builds",
+ "price": "Free (ads on piskelapp.com)",
+ "tech": "JavaScript, HTML, CSS; GIF, PNG, and .piskel files",
+ "summary": "A free pixel art and sprite animation editor with frames, layers, onion skin, and live preview.",
+ "strengths": "Simple, focused sprite animation with a live preview.",
+ "traction": "13093 GitHub stars",
+ "lastChecked": "2026-12-23",
+ "sources": [
+  {
+   "url": "https://github.com/piskelapp/piskel/commit/c14a8ff08d314419f86df101ea6c44c789d23c14",
+   "title": "Initial commit",
+   "by": "Julian Descottes",
+   "site": "GitHub (piskelapp/piskel)",
+   "date": "2012-08-22",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://github.com/piskelapp/piskel",
+   "title": "piskel",
+   "by": "piskelapp",
+   "site": "GitHub",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://www.piskelapp.com/faq",
+   "title": "Frequently Asked Questions",
+   "site": "piskelapp.com",
+   "read": "2026-12-23"
+  },
+  {
+   "title": "2draw commit history",
+   "by": "2draw.net",
+   "site": "2draw.net source code, not public",
+   "read": "2026-12-23"
+  },
+  {
+   "title": "2draw.net tool registry (worker/src/lib/applet.ts)",
+   "by": "2draw.net",
+   "site": "2draw.net source code, not public",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://www.piskelapp.com/",
+   "title": "Piskel - Free online sprite editor",
+   "site": "piskelapp.com",
+   "read": "2026-12-23"
+  },
+  {
+   "title": "2draw Piskel build notes (html/applet/piskel/README.md)",
+   "by": "2draw.net",
+   "site": "2draw.net source code, not public",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://github.com/piskelapp/piskel/commits",
+   "title": "piskelapp/piskel commits",
+   "by": "piskelapp",
+   "site": "GitHub",
+   "read": "2026-12-23"
+  },
+  {
+   "title": "piskelapp/piskel release v0.2.0",
+   "url": "https://github.com/piskelapp/piskel/releases/tag/v0.2.0"
+  },
+  {
+   "title": "piskelapp/piskel release v0.6.0",
+   "url": "https://github.com/piskelapp/piskel/releases/tag/v0.6.0"
+  },
+  {
+   "title": "piskelapp/piskel release v0.8.0",
+   "url": "https://github.com/piskelapp/piskel/releases/tag/v0.8.0"
+  },
+  {
+   "title": "piskelapp/piskel release v0.13.0",
+   "url": "https://github.com/piskelapp/piskel/releases/tag/v0.13.0"
+  },
+  {
+   "title": "piskelapp/piskel release v0.14.0",
+   "url": "https://github.com/piskelapp/piskel/releases/tag/v0.14.0"
+  },
+  {
+   "url": "https://github.com/piskelapp/piskel/blob/master/src/js/tools/drawing/VerticalMirrorPen.ts",
+   "title": "piskel/src/js/tools/drawing/VerticalMirrorPen.ts",
+   "by": "Piskel",
+   "site": "GitHub",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://github.com/piskelapp/piskel/blob/master/src/templates/settings/import.html",
+   "title": "piskel/src/templates/settings/import.html",
+   "by": "Piskel",
+   "site": "GitHub",
+   "read": "2026-12-23"
+  }
+ ],
+ "year": 2012,
+ "yearNote": "first repository commit, August 2012",
+ "ended": null,
+ "era": "browser",
+ "oekaki": false,
+ "origin": null,
+ "parents": [],
+ "story": "Julian Descottes started Piskel in 2012 as a browser editor for sprites and pixel animation, later maintained with volunteers under the Apache license.[^1,2,3]",
+ "features": {
+  "browser": {
+   "v": "yes",
+   "src": [
+    2
+   ]
+  },
+  "ipad": {
+   "v": "no",
+   "note": "no official iPad support",
+   "src": [
+    2
+   ]
+  },
+  "iphone": {
+   "v": "no",
+   "note": "The maker states no mobile support",
+   "src": [
+    2,
+    7
+   ]
+  },
+  "android": {
+   "v": "no",
+   "note": "The maker states no mobile support",
+   "src": [
+    2,
+    7
+   ]
+  },
+  "desktop": {
+   "v": "yes",
+   "src": [
+    6
+   ]
+  },
+  "offline": {
+   "v": "yes",
+   "note": "offline desktop builds",
+   "src": [
+    6
+   ]
+  },
+  "gpu": {
+   "v": "no"
+  },
+  "free": {
+   "v": "yes",
+   "src": [
+    3
+   ]
+  },
+  "once": {
+   "v": "no"
+  },
+  "subscription": {
+   "v": "no"
+  },
+  "opensource": {
+   "v": "yes",
+   "note": "Apache-2.0",
+   "src": [
+    2
+   ]
+  },
+  "noaitraining": {
+   "v": "unknown"
+  },
+  "aifeatures": {
+   "v": "no"
+  },
+  "noaccount": {
+   "v": "yes",
+   "note": "An account is only for saving online"
+  },
+  "pigment": {
+   "v": "no"
+  },
+  "wetblend": {
+   "v": "no"
+  },
+  "watercolor": {
+   "v": "no"
+  },
+  "impasto": {
+   "v": "no"
+  },
+  "drying": {
+   "v": "no"
+  },
+  "ground": {
+   "v": "no"
+  },
+  "palette": {
+   "v": "no"
+  },
+  "knife": {
+   "v": "no"
+  },
+  "pressure": {
+   "v": "no"
+  },
+  "tilt": {
+   "v": "no"
+  },
+  "bristles": {
+   "v": "no"
+  },
+  "brusheditor": {
+   "v": "no"
+  },
+  "brushimport": {
+   "v": "no"
+  },
+  "smudge": {
+   "v": "no"
+  },
+  "smoothing": {
+   "v": "no"
+  },
+  "layers": {
+   "v": "partial",
+   "note": "layers with opacity, no blend modes",
+   "src": [
+    5
+   ]
+  },
+  "infinite": {
+   "v": "no"
+  },
+  "vector": {
+   "v": "no"
+  },
+  "guides": {
+   "v": "partial",
+   "note": "mirror pen for symmetry"
+  },
+  "selection": {
+   "v": "yes",
+   "src": [
+    3
+   ]
+  },
+  "animation": {
+   "v": "yes",
+   "note": "frames, onion skin, GIF export",
+   "src": [
+    5,
+    6
+   ]
+  },
+  "blendmodes": {
+   "v": "no"
+  },
+  "layermasks": {
+   "v": "no"
+  },
+  "symmetry": {
+   "v": "yes",
+   "note": "Mirror pen",
+   "src": [
+    14
+   ]
+  },
+  "text": {
+   "v": "no"
+  },
+  "photos": {
+   "v": "yes",
+   "src": [
+    15
+   ]
+  },
+  "filters": {
+   "v": "partial",
+   "note": "Swaps one color for another"
+  },
+  "undo": {
+   "v": "yes"
+  },
+  "timelapse": {
+   "v": "no"
+  },
+  "replay": {
+   "v": "no"
+  },
+  "deterministic": {
+   "v": "no"
+  },
+  "editablestrokes": {
+   "v": "no"
+  },
+  "psd": {
+   "v": "no"
+  },
+  "agentapi": {
+   "v": "partial",
+   "note": "export command line tool"
+  },
+  "plugins": {
+   "v": "no"
+  },
+  "cloudsync": {
+   "v": "partial",
+   "note": "saving to a piskelapp.com account"
+  },
+  "multiplayer": {
+   "v": "no"
+  },
+  "gallery": {
+   "v": "partial",
+   "note": "piskelapp.com gallery"
+  },
+  "chat": {
+   "v": "unknown"
+  },
+  "contests": {
+   "v": "unknown"
+  },
+  "game": {
+   "v": "unknown"
+  },
+  "boardpost": {
+   "v": "no",
+   "note": "not upstream; the 2draw.net fork submits to the site",
+   "src": [
+    7
+   ]
+  },
+  "tones": {
+   "v": "yes",
+   "note": "dithering tool"
+  },
+  "masks": {
+   "v": "no"
+  }
+ },
+ "cites": {
+  "year": [
+   1
+  ],
+  "maker": [
+   1,
+   2
+  ],
+  "platforms": [
+   2,
+   6
+  ],
+  "price": [
+   3
+  ],
+  "tech": [
+   2
+  ],
+  "traction": [
+   2
+  ],
+  "strengths": [
+   6
+  ],
+  "summary": [
+   6,
+   5
+  ]
+ },
+ "icon": {
+  "file": "icons/piskel.webp",
+  "url": "https://www.piskelapp.com/assets/favicon.png",
+  "title": "Icon",
+  "by": "Piskel",
+  "site": "piskelapp.com",
+  "read": "2026-12-23",
+  "note": "From piskelapp.com"
+ },
+ "signals": {
+  "hn": 5,
+  "stars": 13097,
+  "day": "2026-12-23"
+ },
+ "lastRelease": {
+  "date": "2026-12-22",
+  "what": "last change to its code",
+  "src": [
+   8
+  ]
+ },
+ "versions": [
+  {
+   "year": 2014,
+   "name": "0.2",
+   "what": "new desktop versions",
+   "src": [
+    9
+   ]
+  },
+  {
+   "year": 2015,
+   "name": "0.6",
+   "what": "touch, pen sizes, and custom shortcuts",
+   "src": [
+    10
+   ]
+  },
+  {
+   "year": 2016,
+   "name": "0.8",
+   "what": "redesigned export, better seamless drawing",
+   "src": [
+    11
+   ]
+  },
+  {
+   "year": 2017,
+   "name": "0.13",
+   "what": "paste images, ten session backups",
+   "src": [
+    12
+   ]
+  },
+  {
+   "year": 2018,
+   "name": "0.14",
+   "what": "grid spacing and zoom level",
+   "src": [
+    13
+   ]
+  }
+ ],
+ "orgs": [
+  "Piskel contributors"
+ ],
+ "byKind": "community",
+ "tags": {
+  "platforms": [
+   "Web",
+   "Windows",
+   "Mac",
+   "Linux"
+  ],
+  "cost": "free",
+  "open": "yes",
+  "license": "Apache-2.0",
+  "draw": true,
+  "ai": "no"
+ },
+ "shot": {
+  "file": "screens/piskel.webp",
+  "w": 1280,
+  "h": 800,
+  "alt": "Piskel pixel editor with a red spotted mushroom with a face on the canvas, tools at left, and palette at right.",
+  "url": "https://www.piskelapp.com/p/create/sprite/",
+  "site": "piskelapp.com",
+  "how": "captured",
+  "version": "the web editor in December 2026",
+  "read": "2026-12-23"
+ },
+ "try": [
+  {
+   "url": "https://www.piskelapp.com/",
+   "label": "Draw in the browser",
+   "kind": "browser",
+   "price": "free",
+   "checked": "2026-12-23"
+  },
+  {
+   "url": "https://www.piskelapp.com/download/",
+   "label": "Offline version",
+   "kind": "download",
+   "platform": "Windows, Mac, Linux",
+   "price": "free",
+   "checked": "2026-12-23"
+  }
+ ]
+}

@@ -1,0 +1,395 @@
+{
+ "id": "penup",
+ "name": "PENUP",
+ "maker": "Samsung Electronics",
+ "status": "released",
+ "url": "https://play.google.com/store/apps/details?id=com.sec.penup",
+ "platforms": "Android; Windows 10 and 11",
+ "price": "Free",
+ "tech": "Native Android app",
+ "summary": "Samsung’s drawing app and social network, made for owners of S Pen devices. It has coloring pages, follow-along lessons, and challenges.",
+ "strengths": "Drawing, lessons, and an audience in one free app.",
+ "traction": "More than 100 million downloads on Google Play",
+ "year": 2013,
+ "yearNote": "on Google Play since September 7, 2013, per AppGoblin; written up in the press on October 3, 2013",
+ "lastRelease": {
+  "date": "2026-11-29",
+  "what": "latest update on Google Play",
+  "src": [
+   1
+  ]
+ },
+ "reach": [
+  {
+   "n": 100000000,
+   "unit": "downloads",
+   "year": 2026,
+   "text": "100 million or more downloads on Google Play",
+   "src": [
+    1
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "url": "https://play.google.com/store/apps/details?id=com.sec.penup",
+   "title": "PENUP – Drawing-sharing SNS",
+   "by": "Samsung Electronics Co., Ltd.",
+   "site": "Google Play",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://techweez.com/2013/10/03/social-network-s-pen-users-pen/",
+   "title": "A Social Network for S-Pen Users, PEN.UP",
+   "by": "Emmanuel Chenze",
+   "site": "Techweez",
+   "date": "2013-10-03",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://appgoblin.info/apps/com.sec.penup",
+   "title": "PENUP Android Analytics",
+   "by": "AppGoblin",
+   "site": "AppGoblin",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://www.samsung.com/hk_en/support/apps-services/know-more-about-the-penup-app/",
+   "title": "Know more about the PENUP app",
+   "by": "Samsung",
+   "site": "Samsung",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://www.samsung.com/hk_en/support/apps-services/tell-me-more-about-the-features-provided-in-penup/",
+   "title": "Tell me more about the features provided in PENUP",
+   "by": "Samsung",
+   "site": "Samsung",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://www.samsung.com/us/support/answer/ANS10001395/",
+   "title": "Get started with PENUP",
+   "by": "Samsung",
+   "site": "Samsung Support",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://www.samsung.com/us/support/answer/ANS10001378/",
+   "title": "Common questions and usage tips for the PENUP app",
+   "by": "Samsung",
+   "site": "Samsung Support",
+   "read": "2026-12-23"
+  }
+ ],
+ "lastChecked": "2026-12-23",
+ "features": {
+  "browser": {
+   "v": "no"
+  },
+  "ipad": {
+   "v": "no",
+   "src": [
+    4
+   ]
+  },
+  "iphone": {
+   "v": "no",
+   "note": "Android and Windows only",
+   "src": [
+    4
+   ]
+  },
+  "android": {
+   "v": "yes",
+   "note": "Android app",
+   "src": [
+    4
+   ]
+  },
+  "desktop": {
+   "v": "yes",
+   "note": "Windows 10 and 11",
+   "src": [
+    4
+   ]
+  },
+  "offline": {
+   "v": "unknown"
+  },
+  "gpu": {
+   "v": "unknown"
+  },
+  "free": {
+   "v": "yes",
+   "src": [
+    3
+   ]
+  },
+  "once": {
+   "v": "unknown"
+  },
+  "subscription": {
+   "v": "no",
+   "src": [
+    3
+   ]
+  },
+  "opensource": {
+   "v": "no"
+  },
+  "noaitraining": {
+   "v": "unknown"
+  },
+  "aifeatures": {
+   "v": "unknown"
+  },
+  "noaccount": {
+   "v": "yes",
+   "note": "Some features need one",
+   "src": [
+    6
+   ]
+  },
+  "pigment": {
+   "v": "unknown"
+  },
+  "wetblend": {
+   "v": "unknown"
+  },
+  "watercolor": {
+   "v": "unknown"
+  },
+  "impasto": {
+   "v": "unknown"
+  },
+  "drying": {
+   "v": "unknown"
+  },
+  "ground": {
+   "v": "unknown"
+  },
+  "palette": {
+   "v": "unknown"
+  },
+  "knife": {
+   "v": "unknown"
+  },
+  "pressure": {
+   "v": "unknown"
+  },
+  "tilt": {
+   "v": "unknown"
+  },
+  "bristles": {
+   "v": "unknown"
+  },
+  "brusheditor": {
+   "v": "unknown"
+  },
+  "brushimport": {
+   "v": "unknown"
+  },
+  "smudge": {
+   "v": "unknown"
+  },
+  "smoothing": {
+   "v": "unknown"
+  },
+  "layers": {
+   "v": "unknown"
+  },
+  "infinite": {
+   "v": "unknown"
+  },
+  "vector": {
+   "v": "unknown"
+  },
+  "guides": {
+   "v": "unknown"
+  },
+  "selection": {
+   "v": "unknown"
+  },
+  "animation": {
+   "v": "unknown"
+  },
+  "blendmodes": {
+   "v": "unknown"
+  },
+  "layermasks": {
+   "v": "unknown"
+  },
+  "symmetry": {
+   "v": "unknown"
+  },
+  "text": {
+   "v": "unknown"
+  },
+  "photos": {
+   "v": "yes",
+   "src": [
+    7
+   ]
+  },
+  "filters": {
+   "v": "yes",
+   "src": [
+    6
+   ]
+  },
+  "undo": {
+   "v": "unknown"
+  },
+  "timelapse": {
+   "v": "unknown"
+  },
+  "replay": {
+   "v": "unknown"
+  },
+  "deterministic": {
+   "v": "unknown"
+  },
+  "editablestrokes": {
+   "v": "unknown"
+  },
+  "psd": {
+   "v": "unknown"
+  },
+  "agentapi": {
+   "v": "unknown"
+  },
+  "plugins": {
+   "v": "unknown"
+  },
+  "cloudsync": {
+   "v": "unknown"
+  },
+  "multiplayer": {
+   "v": "unknown"
+  },
+  "gallery": {
+   "v": "yes",
+   "src": [
+    1,
+    2
+   ]
+  },
+  "chat": {
+   "v": "unknown"
+  },
+  "contests": {
+   "v": "yes",
+   "note": "Themed challenges",
+   "src": [
+    5
+   ]
+  },
+  "game": {
+   "v": "unknown"
+  },
+  "boardpost": {
+   "v": "unknown"
+  },
+  "tones": {
+   "v": "unknown"
+  },
+  "masks": {
+   "v": "unknown"
+  }
+ },
+ "story": "Samsung opened PEN.UP in September 2013 as a social network where owners of its Galaxy Note devices could post what they drew with the S Pen.[^2,3] It now includes drawing and coloring tools of its own, video lessons to follow, and themed challenges.[^1,5]",
+ "cites": {
+  "year": [
+   3,
+   2
+  ],
+  "maker": [
+   1
+  ],
+  "platforms": [
+   4
+  ],
+  "price": [
+   3
+  ],
+  "tech": [
+   1
+  ],
+  "traction": [
+   1
+  ],
+  "summary": [
+   1,
+   2,
+   5
+  ],
+  "strengths": [
+   1,
+   5
+  ],
+  "lastRelease": [
+   1
+  ]
+ },
+ "era": "mobile",
+ "kind": "app",
+ "oekaki": false,
+ "parents": [],
+ "icon": {
+  "file": "icons/penup.webp",
+  "url": "https://play.google.com/store/apps/details?id=com.sec.penup",
+  "title": "App icon",
+  "site": "Google Play",
+  "read": "2026-12-23",
+  "note": "From Google Play"
+ },
+ "orgs": [
+  "Samsung"
+ ],
+ "byKind": "company",
+ "shot": {
+  "file": "screens/penup.webp",
+  "w": 720,
+  "h": 1280,
+  "alt": "PENUP's drawing screen with a sketch of red-roofed houses, a color wheel, and brush controls, framed by a blue promotional banner.",
+  "by": "Samsung Electronics, Google Play listing",
+  "url": "https://play.google.com/store/apps/details?id=com.sec.penup",
+  "site": "play.google.com",
+  "how": "store",
+  "version": "2026",
+  "read": "2026-12-23"
+ },
+ "tags": {
+  "platforms": [
+   "Android",
+   "Windows"
+  ],
+  "cost": "free",
+  "open": "no",
+  "draw": true,
+  "ai": "no"
+ },
+ "signals": {
+  "wiki": 2146,
+  "day": "2026-12-23"
+ },
+ "try": [
+  {
+   "url": "https://play.google.com/store/apps/details?id=com.sec.penup",
+   "label": "Google Play",
+   "kind": "store",
+   "platform": "Android",
+   "price": "free",
+   "checked": "2026-12-23"
+  },
+  {
+   "url": "https://apps.microsoft.com/detail/9mvfwm67008z",
+   "label": "Microsoft Store",
+   "kind": "store",
+   "platform": "Windows",
+   "price": "free",
+   "checked": "2026-12-23"
+  }
+ ]
+}

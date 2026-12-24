@@ -1,0 +1,416 @@
+{
+ "id": "boxysvg",
+ "name": "Boxy SVG",
+ "maker": "Jarosław Foksa",
+ "kind": "app",
+ "status": "released",
+ "url": "https://boxy-svg.com",
+ "platforms": "macOS, Windows, Linux, ChromeOS, web, iPhone, and iPad",
+ "price": "$19.99 on the Mac App Store",
+ "tech": "JavaScript, drawn by the Chromium browser engine on the desktop and by WebKit on the iPhone and iPad",
+ "summary": "A small drawing program made only for SVG files.",
+ "strengths": "Clean SVG files, and a panel for viewing and editing the SVG code of the drawing.",
+ "traction": "No user count found",
+ "sources": [
+  {
+   "url": "https://apps.apple.com/us/app/boxy-svg/id611658502",
+   "title": "Boxy SVG",
+   "by": "Jaroslaw Foksa",
+   "site": "Mac App Store",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Boxy_SVG",
+   "title": "Boxy SVG",
+   "by": "Wikipedia contributors",
+   "site": "Wikipedia",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://apps.apple.com/us/app/boxy-svg-for-ios/id6761345200",
+   "title": "Boxy SVG for iOS",
+   "by": "Jaroslaw Foksa",
+   "site": "App Store",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://play.google.com/store/apps/details?id=com.boxy_svg.boxysvg",
+   "title": "Boxy SVG",
+   "site": "Google Play",
+   "read": "2026-12-23"
+  }
+ ],
+ "lastChecked": "2026-12-23",
+ "features": {
+  "browser": {
+   "v": "yes",
+   "src": [
+    2
+   ]
+  },
+  "ipad": {
+   "v": "yes",
+   "note": "Since April 2026",
+   "src": [
+    3
+   ]
+  },
+  "iphone": {
+   "v": "yes",
+   "note": "Native app since April 2026",
+   "src": [
+    3
+   ]
+  },
+  "android": {
+   "v": "yes",
+   "note": "Native app on Google Play; some users find it slow",
+   "src": [
+    4
+   ]
+  },
+  "desktop": {
+   "v": "yes",
+   "src": [
+    2
+   ]
+  },
+  "offline": {
+   "v": "unknown"
+  },
+  "gpu": {
+   "v": "unknown"
+  },
+  "free": {
+   "v": "unknown"
+  },
+  "once": {
+   "v": "yes",
+   "note": "$19.99 on the Mac App Store",
+   "src": [
+    1
+   ]
+  },
+  "subscription": {
+   "v": "unknown"
+  },
+  "opensource": {
+   "v": "no"
+  },
+  "noaitraining": {
+   "v": "unknown"
+  },
+  "aifeatures": {
+   "v": "unknown"
+  },
+  "noaccount": {
+   "v": "unknown"
+  },
+  "pigment": {
+   "v": "unknown"
+  },
+  "wetblend": {
+   "v": "unknown"
+  },
+  "watercolor": {
+   "v": "unknown"
+  },
+  "impasto": {
+   "v": "unknown"
+  },
+  "drying": {
+   "v": "unknown"
+  },
+  "ground": {
+   "v": "unknown"
+  },
+  "palette": {
+   "v": "unknown"
+  },
+  "knife": {
+   "v": "unknown"
+  },
+  "pressure": {
+   "v": "unknown"
+  },
+  "tilt": {
+   "v": "unknown"
+  },
+  "bristles": {
+   "v": "unknown"
+  },
+  "brusheditor": {
+   "v": "unknown"
+  },
+  "brushimport": {
+   "v": "unknown"
+  },
+  "smudge": {
+   "v": "unknown"
+  },
+  "smoothing": {
+   "v": "unknown"
+  },
+  "layers": {
+   "v": "unknown"
+  },
+  "infinite": {
+   "v": "unknown"
+  },
+  "vector": {
+   "v": "yes",
+   "src": [
+    1
+   ]
+  },
+  "guides": {
+   "v": "yes",
+   "note": "Manual and smart guides, and a grid",
+   "src": [
+    1
+   ]
+  },
+  "selection": {
+   "v": "unknown"
+  },
+  "animation": {
+   "v": "unknown"
+  },
+  "blendmodes": {
+   "v": "yes",
+   "src": [
+    1
+   ]
+  },
+  "layermasks": {
+   "v": "yes",
+   "note": "Masks",
+   "src": [
+    1
+   ]
+  },
+  "symmetry": {
+   "v": "unknown"
+  },
+  "text": {
+   "v": "yes",
+   "note": "Also text along a path",
+   "src": [
+    2
+   ]
+  },
+  "photos": {
+   "v": "yes",
+   "src": [
+    2
+   ]
+  },
+  "filters": {
+   "v": "yes",
+   "note": "SVG filter effects",
+   "src": [
+    2
+   ]
+  },
+  "undo": {
+   "v": "unknown"
+  },
+  "timelapse": {
+   "v": "unknown"
+  },
+  "replay": {
+   "v": "unknown"
+  },
+  "deterministic": {
+   "v": "unknown"
+  },
+  "editablestrokes": {
+   "v": "yes",
+   "src": [
+    1
+   ]
+  },
+  "psd": {
+   "v": "unknown"
+  },
+  "agentapi": {
+   "v": "unknown"
+  },
+  "plugins": {
+   "v": "unknown"
+  },
+  "cloudsync": {
+   "v": "unknown"
+  },
+  "multiplayer": {
+   "v": "unknown"
+  },
+  "gallery": {
+   "v": "unknown"
+  },
+  "chat": {
+   "v": "unknown"
+  },
+  "contests": {
+   "v": "unknown"
+  },
+  "game": {
+   "v": "unknown"
+  },
+  "boardpost": {
+   "v": "unknown"
+  },
+  "tones": {
+   "v": "unknown"
+  },
+  "masks": {
+   "v": "unknown"
+  }
+ },
+ "year": 2013,
+ "ended": null,
+ "era": "browser",
+ "oekaki": false,
+ "origin": null,
+ "parents": [
+  {
+   "id": "inkscape",
+   "rel": "inspired by"
+  },
+  {
+   "id": "sketch-app",
+   "rel": "inspired by"
+  },
+  {
+   "id": "illustrator",
+   "rel": "inspired by"
+  }
+ ],
+ "story": "Jarosław Foksa released the first version for the Mac in March 2013.[^2] A rewrite in JavaScript in August 2014 let it run on the web as well as the desktop.[^2] Its store page says the screen layout is heavily inspired by Inkscape, Sketch, and Adobe Illustrator.[^1] An edition for the iPhone and iPad followed in April 2026.[^3]",
+ "cites": {
+  "year": [
+   2
+  ],
+  "maker": [
+   1,
+   2
+  ],
+  "parents": [
+   [
+    1
+   ],
+   [
+    1
+   ],
+   [
+    1
+   ]
+  ],
+  "platforms": [
+   2,
+   3
+  ],
+  "price": [
+   1
+  ],
+  "tech": [
+   1,
+   2,
+   3
+  ],
+  "summary": [
+   1
+  ],
+  "strengths": [
+   1,
+   2
+  ]
+ },
+ "lastRelease": {
+  "date": "2026-11-01",
+  "what": "version 4.116.0",
+  "src": [
+   1
+  ]
+ },
+ "icon": {
+  "file": "icons/boxysvg.webp",
+  "url": "https://apps.apple.com/us/app/boxy-svg-for-ios/id6761345200",
+  "title": "App icon",
+  "by": "Jaroslaw Foksa",
+  "site": "App Store",
+  "read": "2026-12-23",
+  "note": "From the App Store"
+ },
+ "orgs": [
+  "Jarosław Foksa"
+ ],
+ "byKind": "people",
+ "shot": {
+  "file": "screens/boxysvg.webp",
+  "w": 1280,
+  "h": 800,
+  "alt": "Boxy SVG editor with a simple house, tree, and sun made of shapes, and the Fill panel open at right.",
+  "url": "https://boxy-svg.com/app",
+  "site": "boxy-svg.com",
+  "how": "captured",
+  "version": "December 23, 2026",
+  "read": "2026-12-23"
+ },
+ "vector": true,
+ "tags": {
+  "platforms": [
+   "Mac",
+   "Windows",
+   "Linux",
+   "Web",
+   "iPad",
+   "iPhone",
+   "Android"
+  ],
+  "cost": "paid",
+  "open": "no",
+  "license": "Proprietary",
+  "draw": true,
+  "ai": "no"
+ },
+ "signals": {
+  "ios": 2,
+  "hn": 7,
+  "wiki": 3687,
+  "day": "2026-12-23"
+ },
+ "try": [
+  {
+   "url": "https://boxy-svg.com/app",
+   "label": "Open in the browser",
+   "kind": "browser",
+   "price": "unknown",
+   "checked": "2026-12-23"
+  },
+  {
+   "url": "https://apps.apple.com/us/app/boxy-svg-for-ios/id6761345200",
+   "label": "App Store",
+   "kind": "store",
+   "platform": "iPhone and iPad",
+   "price": "free",
+   "checked": "2026-12-23"
+  },
+  {
+   "url": "https://apps.apple.com/us/app/boxy-svg/id611658502",
+   "label": "Mac App Store",
+   "kind": "store",
+   "platform": "Mac",
+   "price": "paid",
+   "checked": "2026-12-23"
+  },
+  {
+   "url": "https://play.google.com/store/apps/details?id=com.boxy_svg.boxysvg",
+   "label": "Google Play",
+   "kind": "store",
+   "platform": "Android",
+   "price": "free",
+   "checked": "2026-12-23"
+  }
+ ]
+}

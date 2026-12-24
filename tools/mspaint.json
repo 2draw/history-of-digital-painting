@@ -1,0 +1,615 @@
+{
+ "id": "mspaint",
+ "name": "Microsoft Paint",
+ "maker": "Microsoft",
+ "kind": "app",
+ "status": "released",
+ "url": "https://www.microsoft.com/windows/paint",
+ "platforms": "Windows",
+ "price": "Free with Windows",
+ "tech": "Native Windows app",
+ "summary": "The simple paint program that has come with every version of Windows.",
+ "strengths": "Already on the computer, and quick to learn.",
+ "traction": "More than 100 million people a month in 2016, according to Microsoft",
+ "sources": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Microsoft_Paint",
+   "title": "Microsoft Paint",
+   "by": "Wikipedia contributors",
+   "site": "Wikipedia",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://blogs.windows.com/windowsexperience/2017/07/24/ms-paint-stay/",
+   "title": "MS Paint is here to stay",
+   "by": "Megan Saunders",
+   "site": "Windows Experience Blog",
+   "date": "2017-07-24",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://www.theverge.com/2023/9/18/23879221/microsoft-paint-testing-layers-transparency-photoshop-features",
+   "title": "Microsoft Paint is finally adding some of Photoshop’s best features",
+   "by": "Antonio G. Di Benedetto",
+   "site": "The Verge",
+   "date": "2023-09-18",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://www.windowslatest.com/2026/09/15/microsoft-tried-to-kill-paint-in-windows-for-a-successor-nobody-wanted-then-killed-the-successor/",
+   "title": "Microsoft tried to kill Paint in Windows for a successor nobody wanted, then killed the successor",
+   "by": "Abhijith M B",
+   "site": "Windows Latest",
+   "date": "2026-09-15",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://www.microsoft.com/windows/paint",
+   "title": "Draw, Create, and Edit with Paint",
+   "by": "Microsoft",
+   "site": "Microsoft Windows",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://www.digitaltrends.com/computing/the-history-of-microsoft-paint/",
+   "title": "How a former Kodak janitor built MS Paint, the world’s most popular image editor",
+   "by": "Brad Jones",
+   "site": "Digital Trends",
+   "date": "2018-03-22",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://blogs.windows.com/windows-insider/2016/10/26/introducing-3d-for-everyone/",
+   "title": "Introducing 3D for everyone",
+   "by": "Microsoft",
+   "site": "Windows Insider Blog",
+   "date": "2016-10-26",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/PC_Paintbrush",
+   "title": "PC Paintbrush",
+   "by": "Wikipedia contributors",
+   "site": "Wikipedia",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://learn.microsoft.com/en-us/windows-insider/release-notes/apps/paint",
+   "title": "Paint release notes - Windows Insider Program",
+   "by": "Microsoft",
+   "site": "Microsoft Learn",
+   "date": "2026-11-06",
+   "read": "2026-12-23"
+  },
+  {
+   "title": "Windows 3.0 - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Windows_3.0"
+  },
+  {
+   "title": "Windows 95 - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Windows_95"
+  },
+  {
+   "title": "Windows 7 - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Windows_7"
+  }
+ ],
+ "lastChecked": "2026-12-23",
+ "features": {
+  "browser": {
+   "v": "no",
+   "note": "Windows only",
+   "src": [
+    1
+   ]
+  },
+  "ipad": {
+   "v": "no",
+   "note": "Windows only",
+   "src": [
+    1
+   ]
+  },
+  "iphone": {
+   "v": "no",
+   "note": "Windows only",
+   "src": [
+    1
+   ]
+  },
+  "android": {
+   "v": "no",
+   "note": "Windows only",
+   "src": [
+    1
+   ]
+  },
+  "desktop": {
+   "v": "yes",
+   "note": "Windows",
+   "src": [
+    1
+   ]
+  },
+  "offline": {
+   "v": "yes",
+   "note": "Drawing; its AI image maker needs a Microsoft account",
+   "src": [
+    5
+   ]
+  },
+  "gpu": {
+   "v": "unknown"
+  },
+  "free": {
+   "v": "yes",
+   "note": "Comes with Windows",
+   "src": [
+    5,
+    3
+   ]
+  },
+  "once": {
+   "v": "no",
+   "note": "Comes with Windows",
+   "src": [
+    5
+   ]
+  },
+  "subscription": {
+   "v": "no",
+   "note": "Comes with Windows",
+   "src": [
+    5
+   ]
+  },
+  "opensource": {
+   "v": "unknown"
+  },
+  "noaitraining": {
+   "v": "unknown"
+  },
+  "aifeatures": {
+   "v": "yes",
+   "note": "Image Creator, Generative Erase, and Cocreator",
+   "src": [
+    4,
+    5
+   ]
+  },
+  "noaccount": {
+   "v": "yes",
+   "note": "AI features need a Microsoft account",
+   "src": [
+    4
+   ]
+  },
+  "pigment": {
+   "v": "unknown"
+  },
+  "wetblend": {
+   "v": "unknown"
+  },
+  "watercolor": {
+   "v": "partial",
+   "note": "A watercolor brush look since Windows 7, not a simulation",
+   "src": [
+    1
+   ]
+  },
+  "impasto": {
+   "v": "unknown"
+  },
+  "drying": {
+   "v": "no",
+   "note": "The oil and watercolor brushes run out of paint, but it does not dry",
+   "src": [
+    1
+   ]
+  },
+  "ground": {
+   "v": "unknown"
+  },
+  "palette": {
+   "v": "unknown"
+  },
+  "knife": {
+   "v": "unknown"
+  },
+  "pressure": {
+   "v": "unknown"
+  },
+  "tilt": {
+   "v": "unknown"
+  },
+  "bristles": {
+   "v": "unknown"
+  },
+  "brusheditor": {
+   "v": "unknown"
+  },
+  "brushimport": {
+   "v": "unknown"
+  },
+  "smudge": {
+   "v": "no"
+  },
+  "smoothing": {
+   "v": "unknown"
+  },
+  "layers": {
+   "v": "yes",
+   "note": "Since 2023",
+   "src": [
+    3,
+    5
+   ]
+  },
+  "infinite": {
+   "v": "unknown"
+  },
+  "vector": {
+   "v": "no",
+   "note": "Shapes can be resized only until another tool is picked",
+   "src": [
+    1
+   ]
+  },
+  "guides": {
+   "v": "unknown"
+  },
+  "selection": {
+   "v": "yes",
+   "src": [
+    5
+   ]
+  },
+  "animation": {
+   "v": "partial",
+   "note": "Makes short animations with AI",
+   "src": [
+    4
+   ]
+  },
+  "blendmodes": {
+   "v": "no"
+  },
+  "layermasks": {
+   "v": "unknown"
+  },
+  "symmetry": {
+   "v": "no"
+  },
+  "text": {
+   "v": "yes",
+   "src": [
+    5
+   ]
+  },
+  "photos": {
+   "v": "yes",
+   "src": [
+    1
+   ]
+  },
+  "filters": {
+   "v": "partial",
+   "note": "Can invert colors"
+  },
+  "undo": {
+   "v": "yes",
+   "note": "50 steps since Windows 7; 3 before Windows Vista",
+   "src": [
+    1
+   ]
+  },
+  "timelapse": {
+   "v": "unknown"
+  },
+  "replay": {
+   "v": "unknown"
+  },
+  "deterministic": {
+   "v": "unknown"
+  },
+  "editablestrokes": {
+   "v": "unknown"
+  },
+  "psd": {
+   "v": "unknown"
+  },
+  "agentapi": {
+   "v": "unknown"
+  },
+  "plugins": {
+   "v": "unknown"
+  },
+  "cloudsync": {
+   "v": "unknown"
+  },
+  "multiplayer": {
+   "v": "unknown"
+  },
+  "gallery": {
+   "v": "unknown"
+  },
+  "chat": {
+   "v": "unknown"
+  },
+  "contests": {
+   "v": "unknown"
+  },
+  "game": {
+   "v": "unknown"
+  },
+  "boardpost": {
+   "v": "unknown"
+  },
+  "tones": {
+   "v": "unknown"
+  },
+  "masks": {
+   "v": "partial",
+   "note": "Replaced one color under the brush, in Windows 3.1",
+   "src": [
+    1
+   ]
+  }
+ },
+ "year": 1985,
+ "yearNote": "with Windows 1.0, November 1985; called Paintbrush in Windows 3.0",
+ "ended": null,
+ "era": "studio",
+ "oekaki": false,
+ "origin": null,
+ "parents": [
+  {
+   "name": "PC Paintbrush (ZSoft)",
+   "rel": "built on"
+  }
+ ],
+ "story": "Dan McCabe at Microsoft adapted ZSoft’s PC Paintbrush into the Paint of Windows 1.0, released in November 1985.[^1] Windows 3.0 brought a new version, Paintbrush, again licensed from ZSoft, and Microsoft rewrote the program for Windows 95.[^1] In July 2017 Microsoft listed Paint as deprecated, and after a public outcry said that it would stay.[^1,2] Layers and transparency arrived in 2023, followed by image generation with AI.[^3,1,4]",
+ "cites": {
+  "year": [
+   1
+  ],
+  "maker": [
+   1
+  ],
+  "platforms": [
+   1
+  ],
+  "price": [
+   3,
+   5
+  ],
+  "tech": [
+   1
+  ],
+  "summary": [
+   1
+  ],
+  "strengths": [
+   1,
+   6
+  ],
+  "traction": [
+   7
+  ],
+  "parents": [
+   [
+    1,
+    8
+   ]
+  ]
+ },
+ "reach": [
+  {
+   "n": 100000000,
+   "unit": "active",
+   "year": 2016,
+   "text": "more than 100 million people every month, according to Microsoft",
+   "src": [
+    7,
+    4
+   ]
+  }
+ ],
+ "lastRelease": {
+  "date": "2026-11-06",
+  "what": "version 11.2609.401.0 for Windows Insiders",
+  "src": [
+   9
+  ]
+ },
+ "versions": [
+  {
+   "year": 1985,
+   "name": "Win 1.0",
+   "what": "the original, black and white only, with 24 tools",
+   "src": [
+    1
+   ],
+   "shot": {
+    "file": "screens/mspaint-1985.webp",
+    "w": 640,
+    "h": 350,
+    "alt": "Paint in Windows 1.01: two rows of black and white tool buttons above a scribble and a half circle filled with bricks, with Notepad tiled below it.",
+    "by": "Nathan Lineback, Toastytech GUI Gallery",
+    "url": "http://toastytech.com/guis/win1012.html",
+    "site": "toastytech.com",
+    "how": "other",
+    "version": "Windows 1.01, 1985",
+    "read": "2026-12-23"
+   }
+  },
+  {
+   "year": 1990,
+   "name": "Win 3.0",
+   "what": "improved program, now called Paintbrush",
+   "src": [
+    10
+   ],
+   "shot": {
+    "file": "screens/mspaint-1990.webp",
+    "w": 640,
+    "h": 480,
+    "alt": "Paintbrush in Windows 3.0 with a picture of chess pieces, tools at left, a color bar below, and its About box in front.",
+    "by": "WinWorld",
+    "url": "https://forum.winworldpc.com/discussion/comment/152528",
+    "site": "forum.winworldpc.com",
+    "how": "other",
+    "version": "Windows 3.0, 1990",
+    "read": "2026-12-23"
+   }
+  },
+  {
+   "year": 1995,
+   "name": "Win 95",
+   "what": "ships as Paint in Windows 95",
+   "src": [
+    1
+   ],
+   "shot": {
+    "file": "screens/mspaint-1995.webp",
+    "w": 640,
+    "h": 480,
+    "alt": "Paint in Windows 95 with a picture of the Windows 95 desktop, two columns of tools, a color box, and its About box in front.",
+    "by": "WinWorld",
+    "url": "https://forum.winworldpc.com/discussion/comment/152528",
+    "site": "forum.winworldpc.com",
+    "how": "other",
+    "version": "Windows 95, 1995",
+    "read": "2026-12-23"
+   }
+  },
+  {
+   "year": 2009,
+   "name": "Win 7",
+   "what": "ribbon and artistic brushes",
+   "src": [
+    1
+   ],
+   "shot": {
+    "file": "screens/mspaint-2009.webp",
+    "w": 464,
+    "h": 291,
+    "alt": "Paint in a Windows 7 test version with the new ribbon and three soft strokes in green, blue, and red made with the new brushes.",
+    "by": "Microsoft (Engineering Windows 7 blog)",
+    "url": "https://learn.microsoft.com/en-us/archive/blogs/e7/showcasing-windows-7-platform-with-applets",
+    "site": "learn.microsoft.com",
+    "how": "developer",
+    "version": "Windows 7 test version, 2009",
+    "read": "2026-12-23"
+   }
+  },
+  {
+   "year": 2017,
+   "name": "Paint 3D",
+   "what": "3D companion app ships with Windows 10",
+   "src": [
+    1
+   ]
+  },
+  {
+   "year": 2022,
+   "name": "Win 11",
+   "what": "new look, part of 2022 Update",
+   "src": [
+    1
+   ]
+  },
+  {
+   "year": 2023,
+   "name": "Layers",
+   "what": "layers, transparency, and AI image tools",
+   "src": [
+    1
+   ],
+   "shot": {
+    "file": "screens/mspaint.webp",
+    "w": 1280,
+    "h": 803,
+    "alt": "Microsoft Paint on Windows 11 in dark mode with a pixel-art cat and confetti, and the layers panel open.",
+    "by": "Microsoft (Windows Insider Blog)",
+    "url": "https://blogs.windows.com/windows-insider/2023/09/18/paint-app-update-adding-support-for-layers-and-transparency-begins-rolling-out-to-windows-insiders/",
+    "site": "blogs.windows.com",
+    "how": "developer",
+    "version": "Microsoft’s announcement picture, 2023",
+    "read": "2026-12-23"
+   }
+  }
+ ],
+ "icon": {
+  "file": "icons/mspaint.webp",
+  "url": "https://apps.microsoft.com/detail/9pcfs5b6t72h",
+  "title": "App icon",
+  "site": "Microsoft Store",
+  "read": "2026-12-23",
+  "note": "From the Microsoft Store"
+ },
+ "orgs": [
+  "Microsoft"
+ ],
+ "byKind": "company",
+ "shot": {
+  "file": "screens/mspaint-1985.webp",
+  "w": 640,
+  "h": 350,
+  "alt": "Paint in Windows 1.01: two rows of black and white tool buttons above a scribble and a half circle filled with bricks, with Notepad tiled below it.",
+  "by": "Nathan Lineback, Toastytech GUI Gallery",
+  "url": "http://toastytech.com/guis/win1012.html",
+  "site": "toastytech.com",
+  "how": "other",
+  "version": "Windows 1.01, 1985",
+  "read": "2026-12-23"
+ },
+ "tags": {
+  "platforms": [
+   "Windows"
+  ],
+  "cost": "free",
+  "open": "no",
+  "draw": true,
+  "ai": "no"
+ },
+ "signals": {
+  "hn": 42,
+  "wiki": 159772,
+  "day": "2026-12-23"
+ },
+ "try": [
+  {
+   "url": "https://www.pcjs.org/software/pcx86/sys/windows/1.01/ega/",
+   "label": "Paint in Windows 1.01, PCjs",
+   "kind": "emulation",
+   "platform": "Browser",
+   "price": "free",
+   "checked": "2026-12-23"
+  },
+  {
+   "url": "https://jspaint.app/",
+   "label": "JS Paint, a faithful remake",
+   "kind": "remake",
+   "platform": "Browser",
+   "price": "free",
+   "checked": "2026-12-23"
+  },
+  {
+   "url": "https://2draw.net/draw/guest/?tool=paint95",
+   "label": "JSPaint.exe on 2draw.net",
+   "kind": "remake",
+   "platform": "Browser",
+   "price": "free",
+   "checked": "2026-12-23"
+  },
+  {
+   "url": "https://apps.microsoft.com/detail/9pcfs5b6t72h",
+   "label": "Microsoft Store",
+   "kind": "store",
+   "platform": "Windows",
+   "price": "free",
+   "checked": "2026-12-23"
+  }
+ ]
+}

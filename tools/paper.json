@@ -1,0 +1,452 @@
+{
+ "id": "paper",
+ "name": "Paper",
+ "maker": "FiftyThree; WeTransfer from 2018; now listed under Evernote",
+ "status": "released",
+ "url": "https://apps.apple.com/us/app/id506003812",
+ "platforms": "iPad; iPhone since 2015",
+ "price": "Free; optional Paper Pro subscription",
+ "tech": "Native iOS app on OpenGL",
+ "summary": "Sketching app built around notebooks and a handful of tools. It is meant for ideas and quick pictures more than finished paintings.",
+ "strengths": "Few controls, with gestures and tools tuned so that quick sketches look good.",
+ "traction": "Over 30 million people, the store listing says",
+ "year": 2012,
+ "yearNote": "App Store release on March 29, 2012",
+ "origin": "United States",
+ "lastRelease": {
+  "date": "2025-12-10",
+  "what": "version 5.5.10 on the App Store",
+  "src": [
+   2
+  ]
+ },
+ "reach": [
+  {
+   "n": 30000000,
+   "unit": "users",
+   "year": 2026,
+   "text": "over 30 million people, the store listing says",
+   "src": [
+    2
+   ]
+  },
+  {
+   "n": 25000000,
+   "unit": "users",
+   "year": 2018,
+   "text": "25 million users when WeTransfer bought it",
+   "src": [
+    3
+   ]
+  },
+  {
+   "n": 8000000,
+   "unit": "downloads",
+   "year": 2013,
+   "text": "8 million downloads by November 2013, the maker says",
+   "src": [
+    4
+   ]
+  },
+  {
+   "n": 100000000,
+   "unit": "works",
+   "year": 2013,
+   "text": "100 million pages by November 2013, the maker says",
+   "src": [
+    4
+   ]
+  }
+ ],
+ "parents": [
+  {
+   "name": "Microsoft Courier",
+   "rel": "inspired by",
+   "text": "its founders met on this canceled Microsoft tablet and did not want to drop the idea"
+  }
+ ],
+ "sources": [
+  {
+   "url": "https://itunes.apple.com/lookup?id=506003812",
+   "title": "Paper (App Store listing, iTunes lookup)",
+   "by": "Apple",
+   "site": "iTunes Search API",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://apps.apple.com/us/app/id506003812",
+   "title": "Paper: Sketch, Draw & Create",
+   "by": "Evernote Corporation",
+   "site": "App Store",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://www.theverge.com/2018/8/21/17763914/wetransfer-fiftythree-acquisition-paper-paste-apps",
+   "title": "WeTransfer buys creative apps Paper and Paste from FiftyThree",
+   "by": "Stefan Etienne",
+   "site": "The Verge",
+   "date": "2018-08-21",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://www.pocket-lint.com/tablets/news/microsoft/125357-fiftythree-interview-from-microsoft-courier-roots-to-paper-and-pencil/",
+   "title": "FiftyThree interview: From Microsoft Courier roots to Paper and Pencil",
+   "by": "Jake Smith",
+   "site": "Pocket-lint",
+   "date": "2013-11-21",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/FiftyThree",
+   "title": "FiftyThree",
+   "by": "Wikipedia contributors",
+   "site": "Wikipedia",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Microsoft_Courier",
+   "title": "Microsoft Courier",
+   "by": "Wikipedia contributors",
+   "site": "Wikipedia",
+   "read": "2026-12-23"
+  }
+ ],
+ "lastChecked": "2026-12-23",
+ "features": {
+  "browser": {
+   "v": "no"
+  },
+  "ipad": {
+   "v": "yes",
+   "src": [
+    2
+   ]
+  },
+  "iphone": {
+   "v": "yes",
+   "note": "iPhone app since 2015",
+   "src": [
+    2
+   ]
+  },
+  "android": {
+   "v": "no",
+   "note": "iPhone and iPad only"
+  },
+  "desktop": {
+   "v": "no"
+  },
+  "offline": {
+   "v": "unknown"
+  },
+  "gpu": {
+   "v": "unknown"
+  },
+  "free": {
+   "v": "yes",
+   "src": [
+    2
+   ]
+  },
+  "once": {
+   "v": "no",
+   "src": [
+    2
+   ]
+  },
+  "subscription": {
+   "v": "yes",
+   "note": "Paper Pro",
+   "src": [
+    2
+   ]
+  },
+  "opensource": {
+   "v": "no"
+  },
+  "noaitraining": {
+   "v": "unknown"
+  },
+  "aifeatures": {
+   "v": "unknown"
+  },
+  "noaccount": {
+   "v": "unknown"
+  },
+  "pigment": {
+   "v": "unknown"
+  },
+  "wetblend": {
+   "v": "unknown"
+  },
+  "watercolor": {
+   "v": "partial",
+   "note": "A watercolor-like brush, not a simulation"
+  },
+  "impasto": {
+   "v": "unknown"
+  },
+  "drying": {
+   "v": "unknown"
+  },
+  "ground": {
+   "v": "unknown"
+  },
+  "palette": {
+   "v": "partial",
+   "note": "The Mixer tool blended two colors",
+   "src": [
+    5
+   ]
+  },
+  "knife": {
+   "v": "unknown"
+  },
+  "pressure": {
+   "v": "unknown"
+  },
+  "tilt": {
+   "v": "unknown"
+  },
+  "bristles": {
+   "v": "unknown"
+  },
+  "brusheditor": {
+   "v": "unknown"
+  },
+  "brushimport": {
+   "v": "unknown"
+  },
+  "smudge": {
+   "v": "partial",
+   "note": "With the Pencil stylus, using a fingertip",
+   "src": [
+    5
+   ]
+  },
+  "smoothing": {
+   "v": "partial",
+   "note": "Corrects sketched shapes, since 2015",
+   "src": [
+    5
+   ]
+  },
+  "layers": {
+   "v": "no",
+   "note": "The listing promotes working without layers",
+   "src": [
+    2
+   ]
+  },
+  "infinite": {
+   "v": "unknown"
+  },
+  "vector": {
+   "v": "unknown"
+  },
+  "guides": {
+   "v": "unknown"
+  },
+  "selection": {
+   "v": "partial",
+   "note": "Cut and move pieces of photos and drawings",
+   "src": [
+    2
+   ]
+  },
+  "animation": {
+   "v": "unknown"
+  },
+  "blendmodes": {
+   "v": "unknown"
+  },
+  "layermasks": {
+   "v": "no",
+   "note": "No layers",
+   "src": [
+    1
+   ]
+  },
+  "symmetry": {
+   "v": "unknown"
+  },
+  "text": {
+   "v": "yes",
+   "note": "Since version 3 (2015)",
+   "src": [
+    5
+   ]
+  },
+  "photos": {
+   "v": "yes",
+   "note": "Since version 3 (2015)",
+   "src": [
+    5
+   ]
+  },
+  "filters": {
+   "v": "unknown"
+  },
+  "undo": {
+   "v": "yes",
+   "note": "A rewind gesture",
+   "src": [
+    5
+   ]
+  },
+  "timelapse": {
+   "v": "unknown"
+  },
+  "replay": {
+   "v": "unknown"
+  },
+  "deterministic": {
+   "v": "unknown"
+  },
+  "editablestrokes": {
+   "v": "unknown"
+  },
+  "psd": {
+   "v": "unknown"
+  },
+  "agentapi": {
+   "v": "unknown"
+  },
+  "plugins": {
+   "v": "partial",
+   "note": "An SDK let other apps use the Pencil stylus",
+   "src": [
+    5
+   ]
+  },
+  "cloudsync": {
+   "v": "yes",
+   "src": [
+    2
+   ]
+  },
+  "multiplayer": {
+   "v": "unknown"
+  },
+  "gallery": {
+   "v": "partial",
+   "note": "Mix, a public sharing service, from 2014",
+   "src": [
+    5
+   ]
+  },
+  "chat": {
+   "v": "unknown"
+  },
+  "contests": {
+   "v": "unknown"
+  },
+  "game": {
+   "v": "unknown"
+  },
+  "boardpost": {
+   "v": "unknown"
+  },
+  "tones": {
+   "v": "unknown"
+  },
+  "masks": {
+   "v": "unknown"
+  }
+ },
+ "story": "The four founders of FiftyThree met at Microsoft on the Courier, a two-screen notebook tablet that Microsoft ended in 2010, and carried its idea of a computer for creative work into a company of their own.[^4,6] Paper came out for iPad in March 2012,[^1] and Apple named it iPad App of the Year.[^3] An iPhone version followed in 2015.[^5] WeTransfer bought the app in August 2018,[^3] Bending Spoons bought WeTransfer in 2024,[^5] and the store now lists Paper under Evernote, which Bending Spoons owns.[^2,5]",
+ "cites": {
+  "year": [
+   1
+  ],
+  "maker": [
+   3,
+   2
+  ],
+  "parents": [
+   [
+    4
+   ]
+  ],
+  "platforms": [
+   2,
+   5
+  ],
+  "price": [
+   2
+  ],
+  "tech": [
+   5
+  ],
+  "traction": [
+   2
+  ],
+  "summary": [
+   2
+  ],
+  "strengths": [
+   2
+  ],
+  "origin": [
+   5
+  ],
+  "lastRelease": [
+   2
+  ]
+ },
+ "era": "mobile",
+ "kind": "app",
+ "oekaki": false,
+ "icon": {
+  "file": "icons/paper.webp",
+  "url": "https://apps.apple.com/us/app/paper-sketch-draw-create/id506003812",
+  "title": "App icon",
+  "by": "Evernote Corporation",
+  "site": "App Store",
+  "read": "2026-12-23",
+  "note": "From the App Store"
+ },
+ "orgs": [
+  "FiftyThree",
+  "WeTransfer",
+  "Evernote"
+ ],
+ "byKind": "company",
+ "shot": {
+  "file": "screens/paper.webp",
+  "w": 1280,
+  "h": 960,
+  "alt": "Paper on an iPad with a watercolor figure among pale clouds and a tray of pens, brushes, and colors below.",
+  "by": "Paper, App Store listing",
+  "url": "https://apps.apple.com/us/app/id506003812",
+  "site": "apps.apple.com",
+  "how": "store",
+  "version": "version 5.5.10, 2026",
+  "read": "2026-12-23"
+ },
+ "tags": {
+  "platforms": [
+   "iPad",
+   "iPhone"
+  ],
+  "cost": "free with paid extras",
+  "open": "no",
+  "draw": true,
+  "ai": "no"
+ },
+ "signals": {
+  "ios": 73762,
+  "hn": 4,
+  "day": "2026-12-23"
+ },
+ "try": [
+  {
+   "url": "https://apps.apple.com/us/app/paper-sketch-draw-create/id506003812",
+   "label": "App Store",
+   "kind": "store",
+   "platform": "iPad and iPhone",
+   "price": "free",
+   "checked": "2026-12-23"
+  }
+ ]
+}

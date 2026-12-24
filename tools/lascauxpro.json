@@ -1,0 +1,392 @@
+{
+ "id": "lascauxpro",
+ "name": "Lascaux Pro",
+ "maker": "Marcello Bastéa-Forte (2draw.net)",
+ "kind": "app",
+ "status": "beta",
+ "url": "https://lascaux.studio/pro/",
+ "platforms": "Browser with WebGPU (iPad, desktop, phone); native kept possible",
+ "price": "Not released yet",
+ "tech": "Rust, wgpu compiled to WebAssembly, DOM UI",
+ "summary": "A full painting app in the works for the browser, with layers, masks, vector and text layers, and a stroke log shared by undo, timelapse, and autosave. New wet and thick paint tools are being tried out.",
+ "strengths": "Saved history and timelapse, stylus feel, and no install.",
+ "traction": "In beta; not released yet",
+ "sources": [
+  {
+   "title": "Per the author of 2draw.net, Lascaux, and JTablet",
+   "by": "Marcello Bastéa-Forte"
+  },
+  {
+   "title": "Per the author of 2draw.net, Lascaux, and JTablet",
+   "by": "Marcello Bastéa-Forte"
+  },
+  {
+   "url": "https://lascaux.studio/",
+   "title": "Lascaux Studio",
+   "by": "Marcello Bastéa-Forte",
+   "site": "Lascaux Studio",
+   "read": "2026-12-23"
+  },
+  {
+   "title": "Per the author of 2draw.net, Lascaux, and JTablet",
+   "by": "Marcello Bastéa-Forte"
+  },
+  {
+   "url": "https://lascaux.studio/pro/",
+   "title": "Lascaux Pro",
+   "by": "Marcello Bastéa-Forte",
+   "site": "Lascaux Studio",
+   "read": "2026-12-23"
+  },
+  {
+   "title": "Per the author of 2draw.net, Lascaux, and JTablet",
+   "by": "Marcello Bastéa-Forte"
+  }
+ ],
+ "lastChecked": "2026-12-23",
+ "features": {
+  "browser": {
+   "v": "yes",
+   "src": [
+    1
+   ]
+  },
+  "ipad": {
+   "v": "yes",
+   "note": "in the browser",
+   "src": [
+    2
+   ]
+  },
+  "iphone": {
+   "v": "unknown"
+  },
+  "android": {
+   "v": "unknown"
+  },
+  "desktop": {
+   "v": "unknown"
+  },
+  "offline": {
+   "v": "yes",
+   "src": [
+    2
+   ]
+  },
+  "gpu": {
+   "v": "yes",
+   "note": "WebGPU",
+   "src": [
+    1
+   ]
+  },
+  "free": {
+   "v": "unknown"
+  },
+  "once": {
+   "v": "unknown"
+  },
+  "subscription": {
+   "v": "unknown"
+  },
+  "opensource": {
+   "v": "no"
+  },
+  "noaitraining": {
+   "v": "unknown"
+  },
+  "aifeatures": {
+   "v": "unknown"
+  },
+  "noaccount": {
+   "v": "unknown"
+  },
+  "pigment": {
+   "v": "unknown"
+  },
+  "wetblend": {
+   "v": "unknown"
+  },
+  "watercolor": {
+   "v": "unknown"
+  },
+  "impasto": {
+   "v": "unknown"
+  },
+  "drying": {
+   "v": "unknown"
+  },
+  "ground": {
+   "v": "unknown"
+  },
+  "palette": {
+   "v": "unknown"
+  },
+  "knife": {
+   "v": "unknown"
+  },
+  "pressure": {
+   "v": "yes",
+   "src": [
+    2
+   ]
+  },
+  "tilt": {
+   "v": "unknown"
+  },
+  "bristles": {
+   "v": "unknown"
+  },
+  "brusheditor": {
+   "v": "unknown"
+  },
+  "brushimport": {
+   "v": "no",
+   "src": [
+    6
+   ]
+  },
+  "smudge": {
+   "v": "unknown"
+  },
+  "smoothing": {
+   "v": "unknown"
+  },
+  "layers": {
+   "v": "yes",
+   "note": "groups, 17 blend modes, masks, clipping",
+   "src": [
+    6
+   ]
+  },
+  "infinite": {
+   "v": "unknown"
+  },
+  "vector": {
+   "v": "yes",
+   "note": "vector and text layers",
+   "src": [
+    6
+   ]
+  },
+  "guides": {
+   "v": "unknown"
+  },
+  "selection": {
+   "v": "partial",
+   "note": "liquify",
+   "src": [
+    2
+   ]
+  },
+  "animation": {
+   "v": "no",
+   "src": [
+    2
+   ]
+  },
+  "blendmodes": {
+   "v": "yes",
+   "note": "17 modes, in the beta"
+  },
+  "layermasks": {
+   "v": "yes",
+   "note": "Masks and clipping, in the beta"
+  },
+  "symmetry": {
+   "v": "unknown"
+  },
+  "text": {
+   "v": "yes",
+   "note": "Text layers, in the beta"
+  },
+  "photos": {
+   "v": "unknown"
+  },
+  "filters": {
+   "v": "unknown"
+  },
+  "undo": {
+   "v": "yes",
+   "note": "branching History saved in drawing",
+   "src": [
+    2
+   ]
+  },
+  "timelapse": {
+   "v": "yes",
+   "note": "stroke recording and timelapse replay",
+   "src": [
+    2
+   ]
+  },
+  "replay": {
+   "v": "yes",
+   "src": [
+    2
+   ]
+  },
+  "deterministic": {
+   "v": "yes",
+   "src": [
+    6
+   ]
+  },
+  "editablestrokes": {
+   "v": "partial",
+   "note": "keeps a log of strokes; the picture itself is pixels",
+   "src": [
+    2
+   ]
+  },
+  "psd": {
+   "v": "no",
+   "src": [
+    6
+   ]
+  },
+  "agentapi": {
+   "v": "unknown"
+  },
+  "plugins": {
+   "v": "no",
+   "src": [
+    6
+   ]
+  },
+  "cloudsync": {
+   "v": "no",
+   "src": [
+    6
+   ]
+  },
+  "multiplayer": {
+   "v": "no",
+   "src": [
+    6
+   ]
+  },
+  "gallery": {
+   "v": "yes",
+   "note": "posts to 2draw.net",
+   "src": [
+    2
+   ]
+  },
+  "chat": {
+   "v": "unknown"
+  },
+  "contests": {
+   "v": "unknown"
+  },
+  "game": {
+   "v": "unknown"
+  },
+  "boardpost": {
+   "v": "yes",
+   "note": "Posts to 2draw.net boards",
+   "src": [
+    2
+   ]
+  },
+  "tones": {
+   "v": "unknown"
+  },
+  "masks": {
+   "v": "unknown"
+  }
+ },
+ "year": 2026,
+ "yearNote": "beta; release planned for 2027",
+ "era": "browser",
+ "oekaki": true,
+ "parents": [
+  {
+   "id": "lascaux-sketch-2",
+   "rel": "successor to"
+  }
+ ],
+ "story": "Lascaux Pro is 2draw.net’s own painting app, begun in 2026 as a Rust and WebGPU engine compiled for the browser.[^1,2] Like Lascaux Pocket, it succeeds Lascaux Sketch 2, and it adds layers, masks, wet media, and a stroke log that drives undo and replay.[^2,3] It is in beta.[^4] A release is planned for 2027.[^5]",
+ "cites": {
+  "year": [
+   2,
+   5
+  ],
+  "maker": [
+   1,
+   5
+  ],
+  "platforms": [
+   1,
+   2
+  ],
+  "price": [
+   2
+  ],
+  "tech": [
+   1
+  ],
+  "traction": [
+   4
+  ],
+  "strengths": [
+   2
+  ],
+  "summary": [
+   2,
+   6
+  ],
+  "parents": [
+   [
+    5
+   ]
+  ]
+ },
+ "icon": {
+  "file": "icons/lascauxpro.webp",
+  "url": "https://lascaux.studio/pro/",
+  "title": "Site icon",
+  "by": "Lascaux Studio",
+  "site": "lascaux.studio",
+  "read": "2026-12-23",
+  "note": "Lascaux Studio’s icon"
+ },
+ "orgs": [
+  "2draw.net"
+ ],
+ "byKind": "company",
+ "shot": {
+  "file": "screens/lascauxpro.webp",
+  "w": 1280,
+  "h": 818,
+  "alt": "Lascaux Pro with six wavy strokes in different brushes and the brush picker open above the bottom toolbar.",
+  "by": "Lascaux Studio",
+  "url": "https://lascaux.studio/pro/",
+  "site": "lascaux.studio",
+  "how": "developer",
+  "version": "2026 (in development)",
+  "read": "2026-12-23"
+ },
+ "tags": {
+  "platforms": [
+   "Web"
+  ],
+  "cost": "free",
+  "open": "no",
+  "draw": true,
+  "ai": "yes",
+  "aiSrc": [
+   1
+  ]
+ },
+ "try": [
+  {
+   "url": "https://2draw.net/draw/guest/?tool=pocket",
+   "label": "Lascaux Pocket, its sister app",
+   "kind": "browser",
+   "platform": "Browser",
+   "price": "free",
+   "checked": "2026-12-23"
+  }
+ ]
+}

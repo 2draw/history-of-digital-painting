@@ -1,0 +1,431 @@
+{
+ "id": "magicaldraw",
+ "name": "MagicalDraw",
+ "maker": "kuku (kukusama)",
+ "kind": "community",
+ "status": "released",
+ "url": "https://draw.kuku.lu/",
+ "platforms": "Web; iOS and Android apps",
+ "price": "Free",
+ "tech": "Browser, without Flash or other software",
+ "summary": "A drawing chat where anyone can make a room in one click and draw together.",
+ "strengths": "No registration, no head-count or time limit, and rooms persist.",
+ "traction": "1,641 active rooms on its home page when we looked in December 2026",
+ "lastChecked": "2026-12-23",
+ "sources": [
+  {
+   "url": "https://apps.apple.com/us/app/magicaldraw/id808837765",
+   "title": "MagicalDraw App",
+   "by": "Aki Ueno",
+   "site": "App Store",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://draw.kuku.lu/",
+   "title": "MagicalDraw | Drawing Chat",
+   "by": "Kukusama",
+   "site": "MagicalDraw",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://itunes.apple.com/lookup?id=808837765",
+   "title": "MagicalDraw (App Store lookup record)",
+   "by": "Apple",
+   "site": "iTunes Search API",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://apps.apple.com/jp/app/id808837765",
+   "title": "MagicalDrawアプリ",
+   "by": "Aki Ueno",
+   "site": "App Store",
+   "read": "2026-12-23",
+   "titleEn": "MagicalDraw app"
+  },
+  {
+   "url": "https://ja.wikipedia.org/wiki/お絵かきチャット",
+   "title": "お絵かきチャット",
+   "by": "Wikipedia contributors",
+   "site": "Wikipedia",
+   "read": "2026-12-23",
+   "titleEn": "Drawing chat"
+  },
+  {
+   "read": "2026-12-23",
+   "url": "https://web.archive.org/web/20130322071418/http://draw.kuku.lu/",
+   "site": "draw.kuku.lu",
+   "title": "MagicalDraw | お絵かきチャットレンタルサービス",
+   "by": "aquapal/kuku",
+   "titleEn": "MagicalDraw, a hosted drawing chat service"
+  },
+  {
+   "url": "https://play.google.com/store/apps/details?id=air.kukulive.magicaldraw",
+   "title": "MagicalDraw",
+   "site": "Google Play",
+   "read": "2026-12-23"
+  }
+ ],
+ "features": {
+  "browser": {
+   "v": "yes",
+   "src": [
+    6
+   ]
+  },
+  "ipad": {
+   "v": "yes",
+   "note": "With Apple Pencil",
+   "src": [
+    2
+   ]
+  },
+  "iphone": {
+   "v": "yes",
+   "note": "iPhone app",
+   "src": [
+    2,
+    1
+   ]
+  },
+  "android": {
+   "v": "yes",
+   "note": "Android app",
+   "src": [
+    7
+   ]
+  },
+  "desktop": {
+   "v": "unknown"
+  },
+  "offline": {
+   "v": "unknown"
+  },
+  "gpu": {
+   "v": "unknown"
+  },
+  "free": {
+   "v": "yes",
+   "src": [
+    2,
+    1
+   ]
+  },
+  "once": {
+   "v": "unknown"
+  },
+  "subscription": {
+   "v": "no"
+  },
+  "opensource": {
+   "v": "unknown"
+  },
+  "noaitraining": {
+   "v": "unknown"
+  },
+  "aifeatures": {
+   "v": "unknown"
+  },
+  "noaccount": {
+   "v": "yes",
+   "src": [
+    2
+   ]
+  },
+  "pigment": {
+   "v": "unknown"
+  },
+  "wetblend": {
+   "v": "unknown"
+  },
+  "watercolor": {
+   "v": "unknown"
+  },
+  "impasto": {
+   "v": "unknown"
+  },
+  "drying": {
+   "v": "unknown"
+  },
+  "ground": {
+   "v": "unknown"
+  },
+  "palette": {
+   "v": "unknown"
+  },
+  "knife": {
+   "v": "unknown"
+  },
+  "pressure": {
+   "v": "yes",
+   "src": [
+    2
+   ]
+  },
+  "tilt": {
+   "v": "unknown"
+  },
+  "bristles": {
+   "v": "unknown"
+  },
+  "brusheditor": {
+   "v": "unknown"
+  },
+  "brushimport": {
+   "v": "unknown"
+  },
+  "smudge": {
+   "v": "unknown"
+  },
+  "smoothing": {
+   "v": "yes",
+   "src": [
+    2
+   ]
+  },
+  "layers": {
+   "v": "yes",
+   "src": [
+    2
+   ]
+  },
+  "infinite": {
+   "v": "unknown"
+  },
+  "vector": {
+   "v": "unknown"
+  },
+  "guides": {
+   "v": "unknown"
+  },
+  "selection": {
+   "v": "unknown"
+  },
+  "animation": {
+   "v": "unknown"
+  },
+  "blendmodes": {
+   "v": "unknown"
+  },
+  "layermasks": {
+   "v": "unknown"
+  },
+  "symmetry": {
+   "v": "unknown"
+  },
+  "text": {
+   "v": "unknown"
+  },
+  "photos": {
+   "v": "yes",
+   "src": [
+    1
+   ]
+  },
+  "filters": {
+   "v": "unknown"
+  },
+  "undo": {
+   "v": "yes",
+   "src": [
+    2
+   ]
+  },
+  "timelapse": {
+   "v": "unknown"
+  },
+  "replay": {
+   "v": "yes",
+   "src": [
+    2
+   ]
+  },
+  "deterministic": {
+   "v": "unknown"
+  },
+  "editablestrokes": {
+   "v": "unknown"
+  },
+  "psd": {
+   "v": "unknown"
+  },
+  "agentapi": {
+   "v": "unknown"
+  },
+  "plugins": {
+   "v": "unknown"
+  },
+  "cloudsync": {
+   "v": "unknown"
+  },
+  "multiplayer": {
+   "v": "yes",
+   "src": [
+    2,
+    1
+   ]
+  },
+  "gallery": {
+   "v": "unknown"
+  },
+  "chat": {
+   "v": "yes",
+   "src": [
+    2
+   ]
+  },
+  "contests": {
+   "v": "unknown"
+  },
+  "game": {
+   "v": "partial",
+   "note": "Games on the side, such as Drawing Swamp",
+   "src": [
+    1
+   ]
+  },
+  "boardpost": {
+   "v": "unknown"
+  },
+  "tones": {
+   "v": "unknown"
+  },
+  "masks": {
+   "v": "unknown"
+  }
+ },
+ "year": 2011,
+ "yearNote": "from the site’s 2011 to 2013 copyright line",
+ "ended": null,
+ "era": "social",
+ "oekaki": false,
+ "origin": null,
+ "parents": [],
+ "story": "MagicalDraw is a room-based drawing chat from Kukusama, at draw.kuku.lu.[^1,2] Its copyright line starts in 2011, and in March 2013 it advertised rooms made in a second, with no sign-up and no Flash.[^6] It runs on both smartphones and computers.[^2] An iOS app was released in February 2014.[^3]",
+ "cites": {
+  "maker": [
+   1
+  ],
+  "platforms": [
+   2,
+   1,
+   7
+  ],
+  "price": [
+   2,
+   1
+  ],
+  "strengths": [
+   2,
+   1
+  ],
+  "summary": [
+   2
+  ],
+  "year": [
+   6
+  ],
+  "tech": [
+   6
+  ],
+  "traction": [
+   2
+  ]
+ },
+ "icon": {
+  "file": "icons/magicaldraw.webp",
+  "url": "https://apps.apple.com/us/app/magicaldraw/id808837765",
+  "title": "App icon",
+  "by": "Aki Ueno",
+  "site": "App Store",
+  "read": "2026-12-23",
+  "note": "From the App Store"
+ },
+ "signals": {
+  "ios": 19,
+  "day": "2026-12-23",
+  "hn": 0
+ },
+ "lastRelease": {
+  "date": "2026-09-26",
+  "what": "version 2.5.6 on the App Store",
+  "src": [
+   1
+  ]
+ },
+ "reach": [
+  {
+   "n": 100000,
+   "unit": "downloads",
+   "year": 2026,
+   "text": "over 100,000 downloads on Google Play",
+   "src": [
+    7
+   ]
+  },
+  {
+   "n": 1641,
+   "unit": "boards",
+   "year": 2026,
+   "text": "1,641 drawing rooms active, with 3,177 people in them, when we looked in December 2026",
+   "src": [
+    2
+   ]
+  }
+ ],
+ "orgs": [
+  "kuku"
+ ],
+ "byKind": "people",
+ "shot": {
+  "file": "screens/magicaldraw.webp",
+  "w": 1280,
+  "h": 800,
+  "alt": "MagicalDraw with a thick-lined house, tree, and sun on the canvas and the yellow Palette window with color wheel at left.",
+  "url": "https://draw.kuku.lu/room/?mode_offline=1",
+  "site": "draw.kuku.lu",
+  "how": "captured",
+  "version": "December 23, 2026",
+  "read": "2026-12-23"
+ },
+ "tags": {
+  "platforms": [
+   "Web",
+   "iPhone",
+   "iPad",
+   "Android"
+  ],
+  "cost": "free",
+  "open": "unknown",
+  "draw": true,
+  "ai": "no"
+ },
+ "try": [
+  {
+   "url": "https://draw.kuku.lu/",
+   "label": "Draw in the browser",
+   "kind": "browser",
+   "platform": "Browser",
+   "price": "free",
+   "checked": "2026-12-23"
+  },
+  {
+   "url": "https://apps.apple.com/us/app/magicaldraw/id808837765",
+   "label": "App Store",
+   "kind": "store",
+   "platform": "iPhone and iPad",
+   "price": "free",
+   "checked": "2026-12-23"
+  },
+  {
+   "url": "https://play.google.com/store/apps/details?id=air.kukulive.magicaldraw",
+   "label": "Google Play",
+   "kind": "store",
+   "platform": "Android",
+   "price": "free",
+   "checked": "2026-12-23"
+  }
+ ],
+ "approx": [
+  "year"
+ ]
+}

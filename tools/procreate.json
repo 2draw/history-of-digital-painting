@@ -1,0 +1,590 @@
+{
+ "id": "procreate",
+ "name": "Procreate",
+ "maker": "Savage Interactive",
+ "kind": "app",
+ "status": "released",
+ "url": "https://procreate.com/procreate",
+ "platforms": "iPad (Pencil); Procreate Pocket on iPhone; Procreate Dreams (animation) is a separate iPad app",
+ "price": "One-time purchase from the App Store (about $12.99 US; check store); no subscription",
+ "tech": "Native iPadOS app on its Valkyrie engine",
+ "summary": "The best-known iPad painting app, with a large brush library and a fast engine. Aimed at illustrators and hobbyists. Procreate Dreams is a separate animation app; Procreate itself has animation assist.",
+ "strengths": "Polished touch and Pencil workflow with brushes on its fast Valkyrie engine.",
+ "traction": "Millions of users; widely cited as the top paid iPad art app",
+ "sources": [
+  {
+   "url": "https://www.procreate.com/procreate",
+   "title": "Procreate for iPad — Sketch. Paint. Create.",
+   "by": "Savage Interactive",
+   "site": "Procreate",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://itunes.apple.com/lookup?id=425073498",
+   "title": "Procreate (App Store listing, iTunes lookup)",
+   "by": "Savage Interactive Pty Ltd",
+   "site": "Apple",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Procreate_(software)",
+   "title": "Procreate (software)",
+   "by": "Wikipedia contributors",
+   "site": "Wikipedia",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://procreate.com/ai",
+   "title": "Creativity is made, not generated",
+   "by": "Savage Interactive",
+   "site": "Procreate",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://apps.apple.com/us/app/procreate/id425073498",
+   "title": "Procreate",
+   "by": "Savage Interactive Pty Ltd",
+   "site": "App Store",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://stockhead.com.au/tech/how-a-hobart-app-developer-partnered-with-apple-to-became-a-global-powerhouse/",
+   "title": "How a Hobart app developer partnered with Apple to become a global powerhouse",
+   "by": "Jared Lynch",
+   "site": "Stockhead / The Australian",
+   "date": "2025-01-14",
+   "read": "2026-12-23"
+  },
+  {
+   "title": "Procreate 3 now available with iPad Pro and Apple Pencil support - Architosh",
+   "url": "https://architosh.com/2015/11/procreate-3-now-available-with-ipad-pro-and-apple-pencil-support/"
+  },
+  {
+   "title": "Meet Procreate 4 - Procreate",
+   "url": "https://procreate.com/insight/2017/meet-procreate-4"
+  },
+  {
+   "title": "Savage Interactive ships Procreate 5 - CG Channel",
+   "url": "https://www.cgchannel.com/2019/12/savage-interactive-unveils-procreate-5/"
+  },
+  {
+   "title": "Savage Interactive releases Procreate 5.2 - CG Channel",
+   "url": "https://www.cgchannel.com/2021/11/savage-interactive-unveils-procreate-5-2/"
+  }
+ ],
+ "lastChecked": "2026-12-23",
+ "features": {
+  "browser": {
+   "v": "no"
+  },
+  "ipad": {
+   "v": "yes",
+   "src": [
+    1,
+    2
+   ]
+  },
+  "iphone": {
+   "v": "yes",
+   "note": "Procreate Pocket, a separate app",
+   "src": [
+    3
+   ]
+  },
+  "android": {
+   "v": "no",
+   "note": "Never released for Android"
+  },
+  "desktop": {
+   "v": "no"
+  },
+  "offline": {
+   "v": "yes"
+  },
+  "gpu": {
+   "v": "yes",
+   "note": "Metal",
+   "src": [
+    2
+   ]
+  },
+  "free": {
+   "v": "no",
+   "src": [
+    2
+   ]
+  },
+  "once": {
+   "v": "yes",
+   "note": "One-time App Store price",
+   "src": [
+    2,
+    1
+   ]
+  },
+  "subscription": {
+   "v": "no",
+   "src": [
+    1
+   ]
+  },
+  "opensource": {
+   "v": "no"
+  },
+  "noaitraining": {
+   "v": "yes",
+   "note": "Public statement that it will not add generative AI",
+   "src": [
+    4
+   ]
+  },
+  "aifeatures": {
+   "v": "no",
+   "src": [
+    4
+   ]
+  },
+  "noaccount": {
+   "v": "yes"
+  },
+  "pigment": {
+   "v": "no"
+  },
+  "wetblend": {
+   "v": "yes",
+   "note": "Smudge and mixer-like brushes, Wet Mix brushes"
+  },
+  "watercolor": {
+   "v": "partial",
+   "note": "Brushes only, not a fluid simulation"
+  },
+  "impasto": {
+   "v": "partial",
+   "note": "Some brushes have a height/Bumpmap effect"
+  },
+  "drying": {
+   "v": "no"
+  },
+  "ground": {
+   "v": "yes",
+   "note": "Paper and grain textures"
+  },
+  "palette": {
+   "v": "no"
+  },
+  "knife": {
+   "v": "no"
+  },
+  "pressure": {
+   "v": "yes"
+  },
+  "tilt": {
+   "v": "yes"
+  },
+  "bristles": {
+   "v": "partial",
+   "note": "Bristle-style brushes via textures, no true simulation"
+  },
+  "brusheditor": {
+   "v": "yes",
+   "note": "Brush Studio",
+   "src": [
+    2,
+    1
+   ]
+  },
+  "brushimport": {
+   "v": "yes",
+   "note": "Imports .brush, .brushset and Photoshop ABR",
+   "src": [
+    2
+   ]
+  },
+  "smudge": {
+   "v": "yes",
+   "src": [
+    2
+   ]
+  },
+  "smoothing": {
+   "v": "yes",
+   "src": [
+    2
+   ]
+  },
+  "layers": {
+   "v": "yes",
+   "src": [
+    2,
+    1
+   ]
+  },
+  "infinite": {
+   "v": "no"
+  },
+  "vector": {
+   "v": "no"
+  },
+  "guides": {
+   "v": "yes",
+   "note": "Drawing Guides, Drawing Assist",
+   "src": [
+    2
+   ]
+  },
+  "selection": {
+   "v": "yes",
+   "note": "Selection, Transform, Warp, Liquify",
+   "src": [
+    2
+   ]
+  },
+  "animation": {
+   "v": "yes",
+   "note": "Animation Assist; Dreams for full animation",
+   "src": [
+    2
+   ]
+  },
+  "blendmodes": {
+   "v": "yes",
+   "src": [
+    2
+   ]
+  },
+  "layermasks": {
+   "v": "yes",
+   "src": [
+    2
+   ]
+  },
+  "symmetry": {
+   "v": "yes",
+   "src": [
+    2
+   ]
+  },
+  "text": {
+   "v": "yes",
+   "src": [
+    2
+   ]
+  },
+  "photos": {
+   "v": "yes",
+   "src": [
+    2
+   ]
+  },
+  "filters": {
+   "v": "yes",
+   "src": [
+    2
+   ]
+  },
+  "undo": {
+   "v": "yes"
+  },
+  "timelapse": {
+   "v": "yes",
+   "src": [
+    2
+   ]
+  },
+  "replay": {
+   "v": "partial",
+   "note": "Time-lapse video only",
+   "src": [
+    2
+   ]
+  },
+  "deterministic": {
+   "v": "no"
+  },
+  "editablestrokes": {
+   "v": "no"
+  },
+  "psd": {
+   "v": "yes",
+   "src": [
+    2
+   ]
+  },
+  "agentapi": {
+   "v": "no"
+  },
+  "plugins": {
+   "v": "no"
+  },
+  "cloudsync": {
+   "v": "partial",
+   "note": "iCloud Drive storage"
+  },
+  "multiplayer": {
+   "v": "no"
+  },
+  "gallery": {
+   "v": "no"
+  },
+  "chat": {
+   "v": "unknown"
+  },
+  "contests": {
+   "v": "unknown"
+  },
+  "game": {
+   "v": "unknown"
+  },
+  "boardpost": {
+   "v": "no"
+  },
+  "tones": {
+   "v": "yes",
+   "note": "Halftone adjustment and brushes",
+   "src": [
+    2
+   ]
+  },
+  "masks": {
+   "v": "unknown"
+  }
+ },
+ "year": 2011,
+ "yearNote": "App Store release March 16, 2011",
+ "era": "mobile",
+ "oekaki": false,
+ "origin": "Australia",
+ "parents": [],
+ "story": "Savage Interactive, a company from Tasmania, released Procreate for iPad in March 2011.[^2,3] It is known for its fast engine, its one-time price, and its Apple Pencil support,[^1,2] and in 2018 it became the best-selling iPad app.[^3] An iPhone edition, Procreate Pocket, followed in 2014.[^3]",
+ "cites": {
+  "year": [
+   3,
+   2
+  ],
+  "maker": [
+   3
+  ],
+  "platforms": [
+   1,
+   3
+  ],
+  "price": [
+   2,
+   1
+  ],
+  "tech": [
+   2,
+   3
+  ],
+  "traction": [
+   1,
+   3
+  ],
+  "strengths": [
+   1,
+   2
+  ],
+  "summary": [
+   1,
+   2
+  ]
+ },
+ "icon": {
+  "file": "icons/procreate.webp",
+  "url": "https://apps.apple.com/us/app/procreate/id425073498",
+  "title": "App icon",
+  "by": "Savage Interactive",
+  "site": "App Store",
+  "read": "2026-12-23",
+  "note": "From the App Store"
+ },
+ "signals": {
+  "wiki": 67202,
+  "ios": 51300,
+  "day": "2026-12-23"
+ },
+ "lastRelease": {
+  "date": "2026-11-09",
+  "what": "version 5.4.15 on the App Store",
+  "src": [
+   5
+  ]
+ },
+ "reach": [
+  {
+   "n": 30000000,
+   "unit": "downloads",
+   "year": 2025,
+   "text": "almost 30 million downloads, per The Australian",
+   "src": [
+    6
+   ]
+  }
+ ],
+ "versions": [
+  {
+   "year": 2013,
+   "name": "2",
+   "what": "higher resolution, more brush options",
+   "src": [
+    3
+   ],
+   "shot": {
+    "file": "screens/procreate-2-2013.webp",
+    "w": 1280,
+    "h": 960,
+    "alt": "Procreate 2 on an iPad with a painting of firefighters spraying a glowing creature, and the Adjustments menu open on Gaussian Blur.",
+    "by": "Savage Interactive, via iClarified",
+    "url": "https://www.iclarified.com/36114/procreate-2-digital-illustration-app-released-for-ipad",
+    "site": "iclarified.com",
+    "how": "press",
+    "version": "version 2, 2013",
+    "read": "2026-12-23"
+   }
+  },
+  {
+   "year": 2014,
+   "name": "Pocket",
+   "what": "iPhone edition",
+   "src": [
+    3
+   ]
+  },
+  {
+   "year": 2015,
+   "name": "3",
+   "what": "Apple Pencil support, perspective guides",
+   "src": [
+    7
+   ],
+   "shot": {
+    "file": "screens/procreate-3-2015.webp",
+    "w": 1044,
+    "h": 751,
+    "alt": "Procreate 3 on an iPad with a painting of a round blue bird on a branch, and the Brushes panel open on the Artistic set.",
+    "by": "Savage Interactive, via Architosh",
+    "url": "https://architosh.com/2015/11/procreate-3-now-available-with-ipad-pro-and-apple-pencil-support/",
+    "site": "architosh.com",
+    "how": "press",
+    "version": "version 3, 2015",
+    "read": "2026-12-23"
+   }
+  },
+  {
+   "year": 2017,
+   "name": "4",
+   "what": "new Metal engine, wet paint, layer masks",
+   "src": [
+    8
+   ],
+   "shot": {
+    "file": "screens/procreate-4-2017.webp",
+    "w": 1280,
+    "h": 960,
+    "alt": "Procreate 4 on an iPad with a painting of a hooded character in a neon city, and the Color panel showing value sliders and a palette.",
+    "by": "Savage Interactive (Procreate); artwork Neon by Asuka111",
+    "url": "https://procreate.com/insight/2017/meet-procreate-4",
+    "site": "procreate.com",
+    "how": "developer",
+    "version": "version 4, 2017",
+    "read": "2026-12-23"
+   }
+  },
+  {
+   "year": 2019,
+   "name": "5",
+   "what": "new engine, brush editor, onion skinning",
+   "src": [
+    9
+   ],
+   "shot": {
+    "file": "screens/procreate-5-2019.webp",
+    "w": 610,
+    "h": 349,
+    "alt": "Procreate 5 on an iPad Pro with a purple canyon and river painting, and hue, saturation, and brightness sliders along the bottom.",
+    "by": "Savage Interactive, via CG Channel",
+    "url": "https://www.cgchannel.com/2019/12/savage-interactive-unveils-procreate-5/",
+    "site": "cgchannel.com",
+    "how": "press",
+    "version": "version 5, 2019",
+    "read": "2026-12-23"
+   }
+  },
+  {
+   "year": 2021,
+   "name": "5.2",
+   "what": "painting on 3D models",
+   "src": [
+    10
+   ],
+   "shot": {
+    "file": "screens/procreate-5_2-2021.webp",
+    "w": 1280,
+    "h": 680,
+    "alt": "Procreate 5.2 on two iPads: a painting of a blue and pink horned, cat-like creature, and Brush Studio with its 3D Materials settings and a rocky sphere.",
+    "by": "Savage Interactive (Procreate)",
+    "url": "https://procreate.com/insight/2021/procreate-52",
+    "site": "procreate.com",
+    "how": "developer",
+    "version": "version 5.2, 2021",
+    "read": "2026-12-23"
+   }
+  }
+ ],
+ "orgs": [
+  "Savage Interactive"
+ ],
+ "byKind": "company",
+ "shot": {
+  "file": "screens/procreate-2-2013.webp",
+  "w": 1280,
+  "h": 960,
+  "alt": "Procreate 2 on an iPad with a painting of firefighters spraying a glowing creature, and the Adjustments menu open on Gaussian Blur.",
+  "by": "Savage Interactive, via iClarified",
+  "url": "https://www.iclarified.com/36114/procreate-2-digital-illustration-app-released-for-ipad",
+  "site": "iclarified.com",
+  "how": "press",
+  "version": "version 2, 2013",
+  "read": "2026-12-23"
+ },
+ "tags": {
+  "platforms": [
+   "iPad",
+   "iPhone"
+  ],
+  "cost": "paid",
+  "open": "no",
+  "draw": true,
+  "ai": "no"
+ },
+ "now": {
+  "file": "screens/procreate.webp",
+  "w": 1280,
+  "h": 959,
+  "alt": "Procreate on an iPad with a loose, colorful sketch of a Ferris wheel and the Colors panel open.",
+  "by": "Savage Interactive Pty Ltd (App Store listing)",
+  "url": "https://apps.apple.com/us/app/id425073498",
+  "site": "apps.apple.com",
+  "how": "store",
+  "version": "version 5.4.15, 2026",
+  "read": "2026-12-23"
+ },
+ "try": [
+  {
+   "url": "https://apps.apple.com/us/app/procreate/id425073498",
+   "label": "App Store",
+   "kind": "store",
+   "platform": "iPad",
+   "price": "paid",
+   "checked": "2026-12-23"
+  },
+  {
+   "url": "https://apps.apple.com/us/app/procreate-pocket/id916366645",
+   "label": "App Store: Procreate Pocket",
+   "kind": "store",
+   "platform": "iPhone",
+   "price": "paid",
+   "checked": "2026-12-23"
+  }
+ ]
+}

@@ -1,0 +1,456 @@
+{
+ "id": "freehand",
+ "name": "FreeHand",
+ "maker": "Altsys, sold by Aldus, then Macromedia, then Adobe",
+ "kind": "app",
+ "status": "abandoned",
+ "url": "https://en.wikipedia.org/wiki/Macromedia_FreeHand",
+ "platforms": "macOS and Windows",
+ "price": "$495 in 1988; $399 for FreeHand MX in 2003",
+ "tech": "Written mostly in Altsys’s own object-oriented dialect, which produced C code",
+ "summary": "The long-time rival of Adobe Illustrator for print illustration and page layout.",
+ "strengths": "Drawing and page layout for print in one program.",
+ "traction": "200,000 customers when Macromedia took it over in 1994, and 400,000 users in 2001 by Macromedia’s own count",
+ "sources": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Macromedia_FreeHand",
+   "title": "Macromedia FreeHand",
+   "by": "Wikipedia contributors",
+   "site": "Wikipedia",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://tidbits.com/2007/05/21/farewell-freehand/",
+   "title": "Farewell FreeHand",
+   "by": "Jeff Carlson",
+   "site": "TidBITS",
+   "date": "2007-05-21",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://losingfight.com/blog/2007/05/17/rip-freehand/",
+   "title": "R.I.P. FreeHand",
+   "by": "Andy Finnell",
+   "site": "Safe from the Losing Fight",
+   "date": "2007-05-17",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://www.govinfo.gov/content/pkg/FR-1994-08-05/html/94-19133.htm",
+   "title": "Adobe Systems Incorporated and Aldus Corporation; proposed consent agreement",
+   "by": "Federal Trade Commission",
+   "site": "Federal Register",
+   "date": "1994-08-05",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://groups.google.com/g/comp.sys.next.misc/c/WOzwxoAJnmQ",
+   "title": "Aldus and Altsys reach settlement",
+   "by": "Aldus and Altsys",
+   "site": "comp.sys.next.misc",
+   "date": "1994-07-14",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://www.computinghistory.org.uk/det/66552/Altsys-Corporation",
+   "title": "Altsys Corporation",
+   "by": "The Centre for Computing History",
+   "site": "The Centre for Computing History",
+   "read": "2026-12-23"
+  },
+  {
+   "title": "Adobe FreeHand - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Adobe_FreeHand"
+  }
+ ],
+ "lastChecked": "2026-12-23",
+ "features": {
+  "browser": {
+   "v": "no"
+  },
+  "ipad": {
+   "v": "unknown"
+  },
+  "iphone": {
+   "v": "no"
+  },
+  "android": {
+   "v": "no"
+  },
+  "desktop": {
+   "v": "yes",
+   "src": [
+    1
+   ]
+  },
+  "offline": {
+   "v": "unknown"
+  },
+  "gpu": {
+   "v": "unknown"
+  },
+  "free": {
+   "v": "unknown"
+  },
+  "once": {
+   "v": "unknown"
+  },
+  "subscription": {
+   "v": "unknown"
+  },
+  "opensource": {
+   "v": "no"
+  },
+  "noaitraining": {
+   "v": "unknown"
+  },
+  "aifeatures": {
+   "v": "unknown"
+  },
+  "noaccount": {
+   "v": "unknown"
+  },
+  "pigment": {
+   "v": "unknown"
+  },
+  "wetblend": {
+   "v": "unknown"
+  },
+  "watercolor": {
+   "v": "unknown"
+  },
+  "impasto": {
+   "v": "unknown"
+  },
+  "drying": {
+   "v": "unknown"
+  },
+  "ground": {
+   "v": "unknown"
+  },
+  "palette": {
+   "v": "unknown"
+  },
+  "knife": {
+   "v": "unknown"
+  },
+  "pressure": {
+   "v": "partial",
+   "note": "Pressure-sensitive drawing since 3.1",
+   "src": [
+    1
+   ]
+  },
+  "tilt": {
+   "v": "unknown"
+  },
+  "bristles": {
+   "v": "unknown"
+  },
+  "brusheditor": {
+   "v": "unknown"
+  },
+  "brushimport": {
+   "v": "unknown"
+  },
+  "smudge": {
+   "v": "unknown"
+  },
+  "smoothing": {
+   "v": "unknown"
+  },
+  "layers": {
+   "v": "yes",
+   "note": "Layers panel since version 3",
+   "src": [
+    1
+   ]
+  },
+  "infinite": {
+   "v": "unknown"
+  },
+  "vector": {
+   "v": "yes",
+   "src": [
+    1
+   ]
+  },
+  "guides": {
+   "v": "partial",
+   "note": "Perspective grid since version 9",
+   "src": [
+    1
+   ]
+  },
+  "selection": {
+   "v": "unknown"
+  },
+  "animation": {
+   "v": "partial",
+   "note": "Simple Flash animation made from layers",
+   "src": [
+    1
+   ]
+  },
+  "blendmodes": {
+   "v": "unknown"
+  },
+  "layermasks": {
+   "v": "yes",
+   "note": "Paste Inside clips artwork to a shape"
+  },
+  "symmetry": {
+   "v": "unknown"
+  },
+  "text": {
+   "v": "yes",
+   "src": [
+    1
+   ]
+  },
+  "photos": {
+   "v": "yes"
+  },
+  "filters": {
+   "v": "partial",
+   "note": "Through Photoshop plug-ins",
+   "src": [
+    1
+   ]
+  },
+  "undo": {
+   "v": "unknown"
+  },
+  "timelapse": {
+   "v": "unknown"
+  },
+  "replay": {
+   "v": "unknown"
+  },
+  "deterministic": {
+   "v": "unknown"
+  },
+  "editablestrokes": {
+   "v": "yes",
+   "src": [
+    1
+   ]
+  },
+  "psd": {
+   "v": "unknown"
+  },
+  "agentapi": {
+   "v": "partial",
+   "note": "Scripting through AppleScript and Java since version 7",
+   "src": [
+    1
+   ]
+  },
+  "plugins": {
+   "v": "yes",
+   "note": "Took Illustrator plugins from version 5",
+   "src": [
+    1
+   ]
+  },
+  "cloudsync": {
+   "v": "unknown"
+  },
+  "multiplayer": {
+   "v": "unknown"
+  },
+  "gallery": {
+   "v": "unknown"
+  },
+  "chat": {
+   "v": "unknown"
+  },
+  "contests": {
+   "v": "unknown"
+  },
+  "game": {
+   "v": "unknown"
+  },
+  "boardpost": {
+   "v": "unknown"
+  },
+  "tones": {
+   "v": "unknown"
+  },
+  "masks": {
+   "v": "unknown"
+  }
+ },
+ "year": 1988,
+ "ended": 2007,
+ "endedNote": "Adobe ended development; the last update came out in February 2004",
+ "era": "vector",
+ "oekaki": false,
+ "origin": "United States",
+ "parents": [],
+ "story": "Altsys, a font software company in Texas, wrote FreeHand, and Aldus put it on sale in 1988.[^1,6] When Adobe bought Aldus in 1994, the Federal Trade Commission had FreeHand handed back to Altsys, which Macromedia then bought.[^4,2] Macromedia laid off most of the core team in 2003, and the few who stayed made one last update to FreeHand MX, in February 2004.[^3,1] Adobe bought Macromedia in 2005 and said in May 2007 that FreeHand would not be updated again.[^2,1]",
+ "cites": {
+  "year": [
+   1
+  ],
+  "ended": [
+   1,
+   2
+  ],
+  "maker": [
+   2,
+   5
+  ],
+  "platforms": [
+   1
+  ],
+  "price": [
+   1
+  ],
+  "tech": [
+   3
+  ],
+  "summary": [
+   1,
+   2
+  ],
+  "strengths": [
+   3
+  ],
+  "traction": [
+   1
+  ],
+  "origin": [
+   6
+  ]
+ },
+ "reach": [
+  {
+   "n": 400000,
+   "unit": "users",
+   "year": 2001,
+   "text": "400,000 users worldwide, from a Macromedia internal document",
+   "src": [
+    1
+   ]
+  },
+  {
+   "n": 200000,
+   "unit": "users",
+   "year": 1994,
+   "text": "200,000 customers when Macromedia took it over",
+   "src": [
+    1
+   ]
+  }
+ ],
+ "versions": [
+  {
+   "year": 1991,
+   "name": "3",
+   "what": "layer, color, and style panels",
+   "src": [
+    7
+   ]
+  },
+  {
+   "year": 1994,
+   "name": "4",
+   "what": "last version under Aldus",
+   "src": [
+    7
+   ]
+  },
+  {
+   "year": 1995,
+   "name": "5",
+   "what": "Macromedia takes over, expanded workspace",
+   "src": [
+    7
+   ]
+  },
+  {
+   "year": 1996,
+   "name": "7",
+   "what": "redesigned interface",
+   "src": [
+    7
+   ]
+  },
+  {
+   "year": 1998,
+   "name": "8",
+   "what": "transparency, freeform tool, Flash export",
+   "src": [
+    7
+   ]
+  },
+  {
+   "year": 2000,
+   "name": "9",
+   "what": "Flash animation, perspective grid",
+   "src": [
+    7
+   ]
+  },
+  {
+   "year": 2001,
+   "name": "10",
+   "what": "Mac OS X, brushes",
+   "src": [
+    7
+   ]
+  },
+  {
+   "year": 2003,
+   "name": "MX",
+   "what": "last version, new Object Panel",
+   "src": [
+    7
+   ]
+  }
+ ],
+ "icon": {
+  "file": "icons/freehand.webp",
+  "url": "https://commons.wikimedia.org/wiki/File:Adobe_FreeHand_v10_icon.png",
+  "title": "App icon",
+  "site": "Wikimedia Commons",
+  "read": "2026-12-23",
+  "note": "From Wikimedia Commons"
+ },
+ "orgs": [
+  "Altsys",
+  "Aldus",
+  "Macromedia",
+  "Adobe"
+ ],
+ "byKind": "company",
+ "shot": {
+  "file": "screens/freehand.webp",
+  "w": 640,
+  "h": 480,
+  "alt": "Aldus FreeHand 3.1 on Windows with a flower illustration, the Element menu open, a tool palette, and a colors panel.",
+  "by": "WinWorld; program by Altsys and Aldus",
+  "url": "https://winworldpc.com/product/freehand/31",
+  "site": "winworldpc.com",
+  "how": "other",
+  "version": "Aldus FreeHand 3.1 for Windows",
+  "read": "2026-12-23"
+ },
+ "vector": true,
+ "tags": {
+  "platforms": [
+   "Mac",
+   "Windows"
+  ],
+  "cost": "paid",
+  "open": "no",
+  "draw": true,
+  "ai": "no"
+ },
+ "signals": {
+  "hn": 1,
+  "wiki": 6715,
+  "day": "2026-12-23"
+ }
+}

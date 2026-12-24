@@ -1,0 +1,580 @@
+{
+ "id": "kleki",
+ "name": "Kleki / Klecks",
+ "maker": "bitbof",
+ "kind": "web-app",
+ "status": "released",
+ "url": "https://kleki.com/",
+ "platforms": "Browser on desktop, tablet, and phone; embeddable",
+ "price": "Free",
+ "tech": "TypeScript, canvas, WebGL filters; PSD files",
+ "summary": "A free browser painting app by bitbof, with Klecks as its open-source release that other sites can embed.",
+ "strengths": "Easy to start, with layers, filters, PSD, and a good touch interface.",
+ "traction": "Klecks has 404 GitHub stars; Kleki traffic unknown",
+ "lastChecked": "2026-12-23",
+ "sources": [
+  {
+   "url": "https://kleki.com/about/",
+   "title": "About Kleki",
+   "by": "bitbof",
+   "site": "Kleki",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://kleki.com/changelog-summary/",
+   "title": "Changelog Summary",
+   "by": "bitbof",
+   "site": "Kleki",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://2draw.net/apps/kleki/",
+   "title": "Kleki",
+   "by": "2draw.net",
+   "site": "2draw.net",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://2draw.net/stats/applets/",
+   "title": "2draw.net usage statistics: applet usage",
+   "by": "2draw.net",
+   "site": "2draw.net",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://github.com/bitbof/klecks",
+   "title": "klecks",
+   "by": "bitbof",
+   "site": "GitHub",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://2draw.net/view/128661/",
+   "title": "Three new drawing apps!",
+   "by": "Marcello Bastéa-Forte",
+   "site": "2draw.net forums",
+   "date": "2021-02-07",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://github.com/2draw/klecks/tree/2draw",
+   "title": "klecks (2draw branch)",
+   "by": "2draw.net",
+   "site": "GitHub",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://github.com/bitbof/klecks/commits",
+   "title": "bitbof/klecks commits",
+   "by": "bitbof",
+   "site": "GitHub",
+   "read": "2026-12-23"
+  },
+  {
+   "title": "Per the author of 2draw.net, Lascaux, and JTablet",
+   "by": "Marcello Bastéa-Forte"
+  }
+ ],
+ "year": 2010,
+ "ended": null,
+ "era": "browser",
+ "oekaki": true,
+ "origin": null,
+ "parents": [
+  {
+   "id": "shipainter",
+   "rel": "inspired by",
+   "text": "modeled on early web drawing applets, Shi-Painter among them"
+  },
+  {
+   "id": "lascaux-sketch",
+   "rel": "inspired by",
+   "text": "modeled on early web drawing applets, Lascaux Sketch among them"
+  },
+  {
+   "id": "harmony",
+   "rel": "inspired by",
+   "text": "its Sketchy brush comes from Harmony’s brush of the same name"
+  },
+  {
+   "id": "webchemy",
+   "rel": "takes a brush from",
+   "text": "its Chemy brush comes from Webchemy, by the same author"
+  }
+ ],
+ "story": "bitbof started Kleki in 2010, first under the name PaintCraft, as a painting app that runs in the browser.[^1,2] It had basic layers from the start, gained iPad touch support in 2011, PSD import in 2012, and PSD export in 2020, and in 2022 was released as open source under the name Klecks.[^2] That year it also gained the Chemy brush from Webchemy, bitbof’s earlier sketching app.[^2] 2draw.net worked with bitbof to offer it in 2021, and it has been the site’s most used tool every year since.[^3,4] Marcello Bastéa-Forte of 2draw.net has collaborated lightly on it too, mainly by exchanging notes with bitbof.[^9]",
+ "on2draw": {
+  "from": "2021-02",
+  "to": null,
+  "note": "bitbof's hosted embed on production; 2draw.net's own build of Klecks with input recording on beta"
+ },
+ "features": {
+  "browser": {
+   "v": "yes",
+   "src": [
+    1,
+    5
+   ]
+  },
+  "ipad": {
+   "v": "partial"
+  },
+  "iphone": {
+   "v": "yes",
+   "note": "In the browser",
+   "src": [
+    3,
+    5
+   ]
+  },
+  "android": {
+   "v": "yes",
+   "note": "In the browser",
+   "src": [
+    3,
+    5
+   ]
+  },
+  "desktop": {
+   "v": "no"
+  },
+  "offline": {
+   "v": "partial",
+   "note": "drawings kept in browser storage; needs the page loaded",
+   "src": [
+    2
+   ]
+  },
+  "gpu": {
+   "v": "partial",
+   "note": "WebGL filters",
+   "src": [
+    5
+   ]
+  },
+  "free": {
+   "v": "yes",
+   "src": [
+    5
+   ]
+  },
+  "once": {
+   "v": "no"
+  },
+  "subscription": {
+   "v": "no"
+  },
+  "opensource": {
+   "v": "yes",
+   "note": "Klecks is MIT; the Kleki name and brand are not covered",
+   "src": [
+    5
+   ]
+  },
+  "noaitraining": {
+   "v": "unknown"
+  },
+  "aifeatures": {
+   "v": "no"
+  },
+  "noaccount": {
+   "v": "yes",
+   "src": [
+    1
+   ]
+  },
+  "pigment": {
+   "v": "no"
+  },
+  "wetblend": {
+   "v": "no"
+  },
+  "watercolor": {
+   "v": "no"
+  },
+  "impasto": {
+   "v": "no"
+  },
+  "drying": {
+   "v": "no"
+  },
+  "ground": {
+   "v": "no"
+  },
+  "palette": {
+   "v": "no"
+  },
+  "knife": {
+   "v": "no"
+  },
+  "pressure": {
+   "v": "yes",
+   "src": [
+    2,
+    5
+   ]
+  },
+  "tilt": {
+   "v": "no"
+  },
+  "bristles": {
+   "v": "no"
+  },
+  "brusheditor": {
+   "v": "partial",
+   "note": "brush settings only",
+   "src": [
+    1
+   ]
+  },
+  "brushimport": {
+   "v": "no"
+  },
+  "smudge": {
+   "v": "yes",
+   "note": "Blend brush; smudge brush since 2022",
+   "src": [
+    5
+   ]
+  },
+  "smoothing": {
+   "v": "yes",
+   "note": "Since 2020",
+   "src": [
+    5
+   ]
+  },
+  "layers": {
+   "v": "yes",
+   "note": "up to 16 (2022), with blend modes",
+   "src": [
+    2
+   ]
+  },
+  "infinite": {
+   "v": "no"
+  },
+  "vector": {
+   "v": "no"
+  },
+  "guides": {
+   "v": "partial",
+   "note": "grid and vanishing point edit operations",
+   "src": [
+    2
+   ]
+  },
+  "selection": {
+   "v": "yes",
+   "note": "selection and transform tools",
+   "src": [
+    2,
+    5
+   ]
+  },
+  "animation": {
+   "v": "no"
+  },
+  "blendmodes": {
+   "v": "yes",
+   "note": "Layer blend modes since 2020",
+   "src": [
+    2
+   ]
+  },
+  "layermasks": {
+   "v": "partial",
+   "note": "Alpha lock on the brush since 2013",
+   "src": [
+    2
+   ]
+  },
+  "symmetry": {
+   "v": "no",
+   "note": "On the maker's list of ideas",
+   "src": [
+    1
+   ]
+  },
+  "text": {
+   "v": "yes",
+   "note": "Since 2020",
+   "src": [
+    5
+   ]
+  },
+  "photos": {
+   "v": "yes",
+   "src": [
+    2
+   ]
+  },
+  "filters": {
+   "v": "yes",
+   "src": [
+    5
+   ]
+  },
+  "undo": {
+   "v": "partial",
+   "note": "limited steps; reworked in 2025",
+   "src": [
+    2
+   ]
+  },
+  "timelapse": {
+   "v": "no",
+   "src": [
+    1
+   ]
+  },
+  "replay": {
+   "v": "no",
+   "note": "not in the original; the 2draw.net build records input",
+   "src": [
+    3,
+    7
+   ]
+  },
+  "deterministic": {
+   "v": "no"
+  },
+  "editablestrokes": {
+   "v": "no"
+  },
+  "psd": {
+   "v": "yes",
+   "src": [
+    2
+   ]
+  },
+  "agentapi": {
+   "v": "no"
+  },
+  "plugins": {
+   "v": "partial",
+   "note": "embeddable build for other sites",
+   "src": [
+    5
+   ]
+  },
+  "cloudsync": {
+   "v": "no"
+  },
+  "multiplayer": {
+   "v": "no"
+  },
+  "gallery": {
+   "v": "no"
+  },
+  "chat": {
+   "v": "unknown"
+  },
+  "contests": {
+   "v": "unknown"
+  },
+  "game": {
+   "v": "unknown"
+  },
+  "boardpost": {
+   "v": "yes",
+   "note": "the embed submits to the host site",
+   "src": [
+    3,
+    5
+   ]
+  },
+  "tones": {
+   "v": "no"
+  },
+  "masks": {
+   "v": "no"
+  }
+ },
+ "cites": {
+  "year": [
+   1,
+   2
+  ],
+  "maker": [
+   1
+  ],
+  "platforms": [
+   5
+  ],
+  "price": [
+   1,
+   5
+  ],
+  "tech": [
+   5,
+   2
+  ],
+  "traction": [
+   5
+  ],
+  "strengths": [
+   5,
+   2
+  ],
+  "summary": [
+   1,
+   5
+  ],
+  "on2draw": [
+   3,
+   6,
+   7,
+   4
+  ],
+  "parents": [
+   [
+    1
+   ],
+   [
+    1
+   ],
+   [
+    1
+   ],
+   [
+    2
+   ]
+  ]
+ },
+ "icon": {
+  "file": "icons/kleki.webp",
+  "url": "https://kleki.com/app/ios_icon.04e4cea6.png",
+  "title": "Icon",
+  "by": "bitbof",
+  "site": "kleki.com",
+  "read": "2026-12-23",
+  "note": "From kleki.com"
+ },
+ "signals": {
+  "hn": 2,
+  "day": "2026-12-23",
+  "stars": 404
+ },
+ "lastRelease": {
+  "date": "2026-11-12",
+  "what": "last change to its code",
+  "src": [
+   8
+  ]
+ },
+ "reach": [
+  {
+   "n": 1730,
+   "unit": "works",
+   "year": 2026,
+   "text": "1,730 drawings on 2draw.net alone, since 2021",
+   "src": [
+    3
+   ]
+  }
+ ],
+ "versions": [
+  {
+   "year": 2011,
+   "name": "Filters",
+   "what": "first filters and brush cursor",
+   "src": [
+    2
+   ]
+  },
+  {
+   "year": 2012,
+   "name": "Undo",
+   "what": "undo and a simple mobile version",
+   "src": [
+    2
+   ]
+  },
+  {
+   "year": 2020,
+   "name": "Canvas",
+   "what": "canvas overhaul, multi-touch, blend modes",
+   "src": [
+    2
+   ]
+  },
+  {
+   "year": 2021,
+   "name": "Shapes",
+   "what": "shape tool, move to TypeScript",
+   "src": [
+    2
+   ]
+  },
+  {
+   "year": 2022,
+   "name": "Klecks",
+   "what": "open source, more languages, new brushes",
+   "src": [
+    2
+   ]
+  },
+  {
+   "year": 2023,
+   "name": "Dark",
+   "what": "dark mode, better text tool",
+   "src": [
+    2
+   ]
+  },
+  {
+   "year": 2024,
+   "name": "Select",
+   "what": "select tool",
+   "src": [
+    2
+   ]
+  },
+  {
+   "year": 2025,
+   "name": "Recover",
+   "what": "tab recovery, undo overhaul",
+   "src": [
+    2
+   ]
+  }
+ ],
+ "orgs": [
+  "bitbof"
+ ],
+ "byKind": "people",
+ "tags": {
+  "platforms": [
+   "Web"
+  ],
+  "cost": "free",
+  "open": "yes",
+  "license": "MIT (Klecks code; the Kleki name is not covered)",
+  "draw": true,
+  "ai": "no"
+ },
+ "try": [
+  {
+   "url": "https://kleki.com/",
+   "label": "Draw in the browser",
+   "kind": "browser",
+   "price": "free",
+   "checked": "2026-12-23"
+  },
+  {
+   "url": "https://2draw.net/apps/kleki/",
+   "label": "On 2draw.net",
+   "kind": "browser",
+   "price": "free",
+   "checked": "2026-12-23"
+  },
+  {
+   "url": "https://github.com/bitbof/klecks",
+   "label": "Klecks, its source code",
+   "kind": "source",
+   "price": "free",
+   "checked": "2026-12-23"
+  }
+ ]
+}

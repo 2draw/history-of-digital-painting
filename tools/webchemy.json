@@ -1,0 +1,366 @@
+{
+ "id": "webchemy",
+ "name": "Webchemy",
+ "maker": "bitbof",
+ "kind": "app",
+ "status": "released",
+ "url": "https://webchemy.org/",
+ "platforms": "Web",
+ "price": "Free",
+ "tech": "JavaScript and SVG",
+ "summary": "A sketching app for the browser that recreates parts of Alchemy, made to work on the iPad too.",
+ "strengths": "Mirrored shapes and splats in a page that opens at once.",
+ "traction": "",
+ "sources": [
+  {
+   "url": "https://github.com/bitbof/webchemy",
+   "title": "Webchemy: cross-platform web app for sketching, based on Alchemy",
+   "by": "bitbof",
+   "site": "GitHub",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://webchemy.org/",
+   "title": "Webchemy",
+   "by": "bitbof",
+   "site": "webchemy.org",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://kleki.com/changelog-summary/",
+   "title": "Changelog summary",
+   "by": "bitbof",
+   "site": "Kleki",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "http://al.chemy.org/features/",
+   "title": "Features",
+   "by": "Alchemy",
+   "site": "al.chemy.org",
+   "date": "",
+   "read": "2026-12-23"
+  }
+ ],
+ "lastChecked": "2026-12-23",
+ "features": {
+  "browser": {
+   "v": "yes",
+   "src": [
+    2
+   ]
+  },
+  "ipad": {
+   "v": "yes",
+   "note": "in the browser",
+   "src": [
+    1
+   ]
+  },
+  "iphone": {
+   "v": "yes",
+   "note": "In the browser",
+   "src": [
+    2
+   ]
+  },
+  "android": {
+   "v": "yes",
+   "note": "In the browser",
+   "src": [
+    2
+   ]
+  },
+  "desktop": {
+   "v": "unknown"
+  },
+  "offline": {
+   "v": "unknown"
+  },
+  "gpu": {
+   "v": "unknown"
+  },
+  "free": {
+   "v": "yes",
+   "src": [
+    2
+   ]
+  },
+  "once": {
+   "v": "unknown"
+  },
+  "subscription": {
+   "v": "unknown"
+  },
+  "opensource": {
+   "v": "yes",
+   "note": "GPL 3",
+   "src": [
+    1
+   ]
+  },
+  "noaitraining": {
+   "v": "unknown"
+  },
+  "aifeatures": {
+   "v": "unknown"
+  },
+  "noaccount": {
+   "v": "yes"
+  },
+  "pigment": {
+   "v": "unknown"
+  },
+  "wetblend": {
+   "v": "unknown"
+  },
+  "watercolor": {
+   "v": "unknown"
+  },
+  "impasto": {
+   "v": "unknown"
+  },
+  "drying": {
+   "v": "unknown"
+  },
+  "ground": {
+   "v": "unknown"
+  },
+  "palette": {
+   "v": "unknown"
+  },
+  "knife": {
+   "v": "unknown"
+  },
+  "pressure": {
+   "v": "unknown"
+  },
+  "tilt": {
+   "v": "unknown"
+  },
+  "bristles": {
+   "v": "unknown"
+  },
+  "brusheditor": {
+   "v": "unknown"
+  },
+  "brushimport": {
+   "v": "unknown"
+  },
+  "smudge": {
+   "v": "no"
+  },
+  "smoothing": {
+   "v": "yes",
+   "note": "Lines are fitted to smooth curves"
+  },
+  "layers": {
+   "v": "unknown"
+  },
+  "infinite": {
+   "v": "unknown"
+  },
+  "vector": {
+   "v": "partial",
+   "note": "exports SVG",
+   "src": [
+    1
+   ]
+  },
+  "guides": {
+   "v": "partial",
+   "note": "horizontal and vertical symmetry",
+   "src": [
+    1
+   ]
+  },
+  "selection": {
+   "v": "unknown"
+  },
+  "animation": {
+   "v": "unknown"
+  },
+  "blendmodes": {
+   "v": "no"
+  },
+  "layermasks": {
+   "v": "no"
+  },
+  "symmetry": {
+   "v": "yes",
+   "note": "Vertical and horizontal",
+   "src": [
+    1
+   ]
+  },
+  "text": {
+   "v": "no"
+  },
+  "photos": {
+   "v": "no"
+  },
+  "filters": {
+   "v": "no"
+  },
+  "undo": {
+   "v": "partial",
+   "note": "10 steps, even after clearing",
+   "src": [
+    1
+   ]
+  },
+  "timelapse": {
+   "v": "unknown"
+  },
+  "replay": {
+   "v": "unknown"
+  },
+  "deterministic": {
+   "v": "unknown"
+  },
+  "editablestrokes": {
+   "v": "unknown"
+  },
+  "psd": {
+   "v": "unknown"
+  },
+  "agentapi": {
+   "v": "unknown"
+  },
+  "plugins": {
+   "v": "unknown"
+  },
+  "cloudsync": {
+   "v": "unknown"
+  },
+  "multiplayer": {
+   "v": "unknown"
+  },
+  "gallery": {
+   "v": "unknown"
+  },
+  "chat": {
+   "v": "unknown"
+  },
+  "contests": {
+   "v": "unknown"
+  },
+  "game": {
+   "v": "unknown"
+  },
+  "boardpost": {
+   "v": "unknown"
+  },
+  "tones": {
+   "v": "unknown"
+  },
+  "masks": {
+   "v": "unknown"
+  }
+ },
+ "year": 2012,
+ "ended": null,
+ "era": "browser",
+ "oekaki": false,
+ "parents": [
+  {
+   "id": "alchemy",
+   "rel": "inspired by",
+   "text": "an attempt to recreate parts of Alchemy on the web"
+  }
+ ],
+ "lastRelease": {
+  "date": "2022-11-20",
+  "what": "version stamp on the script its site runs; the public code last changed in March 2013",
+  "src": [
+   2,
+   1
+  ]
+ },
+ "story": "bitbof, who also makes Kleki, wrote Webchemy in 2012 as an attempt to recreate parts of Alchemy on the web, with support for the iPad.[^1] It has Alchemy’s mirrored and pulled shapes, but adds the undo that Alchemy left out.[^1,4] Kleki’s Chemy brush, added in 2022, comes from it.[^3] The site is still online.[^2]",
+ "cites": {
+  "year": [
+   1
+  ],
+  "maker": [
+   1
+  ],
+  "platforms": [
+   1,
+   2
+  ],
+  "price": [
+   2
+  ],
+  "tech": [
+   1
+  ],
+  "summary": [
+   1
+  ],
+  "strengths": [
+   1
+  ],
+  "parents": [
+   [
+    1
+   ]
+  ]
+ },
+ "reach": [],
+ "icon": {
+  "file": "icons/webchemy.webp",
+  "url": "https://webchemy.org/ios_fav.png",
+  "title": "App icon",
+  "site": "webchemy.org",
+  "read": "2026-12-23",
+  "note": "From its site"
+ },
+ "orgs": [
+  "bitbof"
+ ],
+ "byKind": "people",
+ "shot": {
+  "file": "screens/webchemy.webp",
+  "w": 1280,
+  "h": 800,
+  "alt": "Webchemy in a browser: houses, trees, and suns mirrored left and right, with the toolbar and color picker open.",
+  "url": "https://webchemy.org/",
+  "site": "webchemy.org",
+  "how": "captured",
+  "version": "December 23, 2026",
+  "read": "2026-12-23"
+ },
+ "tags": {
+  "platforms": [
+   "Web"
+  ],
+  "cost": "free",
+  "open": "yes",
+  "license": "GPL-3.0",
+  "draw": true,
+  "ai": "no"
+ },
+ "signals": {
+  "stars": 86,
+  "hn": 0,
+  "day": "2026-12-23"
+ },
+ "try": [
+  {
+   "url": "https://webchemy.org/",
+   "label": "Draw in the browser",
+   "kind": "browser",
+   "platform": "Browser",
+   "price": "free",
+   "checked": "2026-12-23"
+  },
+  {
+   "url": "https://github.com/bitbof/webchemy",
+   "label": "Source code",
+   "kind": "source",
+   "price": "free",
+   "checked": "2026-12-23"
+  }
+ ]
+}

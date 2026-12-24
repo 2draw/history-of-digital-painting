@@ -1,0 +1,444 @@
+{
+ "id": "colors-ds",
+ "name": "Colors!",
+ "maker": "Jens Andersson (Collecting Smiles)",
+ "kind": "app",
+ "status": "released",
+ "url": "https://colorslive.com/",
+ "platforms": "Nintendo DS homebrew, iPhone, 3DS, PlayStation Vita, Android, Switch",
+ "price": "Homebrew DS version free; later versions sold",
+ "tech": "Native console and mobile code",
+ "summary": "A painting app that began as Nintendo DS homebrew and became Colors! 3D and Colors Live.",
+ "strengths": "Pressure painting on handhelds with painting playback and an online gallery.",
+ "traction": "DS homebrew downloaded almost half a million times by August 2010; about 5 million gallery paintings",
+ "lastChecked": "2026-12-23",
+ "sources": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Colors!",
+   "title": "Colors!",
+   "by": "Wikipedia contributors",
+   "site": "Wikipedia",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://colorslive.com/about",
+   "title": "Colors Live",
+   "by": "Collecting Smiles",
+   "site": "colorslive.com",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://www.siliconera.com/the-future-of-colors-and-colors-3d-interview-with-the-creator/",
+   "title": "The Future Of Colors! And Colors! 3D: Interview With The Creator",
+   "by": "Ishaan Sahdev",
+   "site": "Siliconera",
+   "date": "2012-04-14",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://nintendolife.com/news/2011/10/interview_collecting_smiles_colors_3d",
+   "title": "Interview: Collecting Smiles - Colors! 3D",
+   "by": "Zach Kaplan",
+   "site": "Nintendo Life",
+   "date": "2011-10-07",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://www.colorslive.com/info",
+   "title": "Colors Live",
+   "site": "Colors Live",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://www.colorslive.com/news",
+   "title": "News - Colors Live",
+   "by": "Jens Andersson",
+   "site": "Colors Live",
+   "date": "2026-12-14",
+   "read": "2026-12-23"
+  }
+ ],
+ "year": 2007,
+ "ended": null,
+ "era": "console",
+ "oekaki": false,
+ "origin": null,
+ "parents": [],
+ "story": "Jens Andersson released Colors! as free Nintendo DS homebrew in June 2007,[^1,3] and it reached iPhone in 2008.[^1] Colors! 3D followed on the 3DS in 2012 and Colors Live on Switch in 2020.[^1] DS homebrew development ended in December 2010, and the original Colors! Gallery was discontinued in 2020.[^1] The maker’s colorslive.com still hosts an online community, with 5 million paintings by its count.[^2]",
+ "features": {
+  "browser": {
+   "v": "no",
+   "src": [
+    1
+   ]
+  },
+  "ipad": {
+   "v": "unknown"
+  },
+  "iphone": {
+   "v": "yes",
+   "note": "Native app; Colors Live since December 2026",
+   "src": [
+    6
+   ]
+  },
+  "android": {
+   "v": "yes",
+   "note": "Native app",
+   "src": [
+    1
+   ]
+  },
+  "desktop": {
+   "v": "unknown"
+  },
+  "offline": {
+   "v": "unknown"
+  },
+  "gpu": {
+   "v": "unknown"
+  },
+  "free": {
+   "v": "yes",
+   "note": "DS homebrew",
+   "src": [
+    3
+   ]
+  },
+  "once": {
+   "v": "partial",
+   "note": "Later console versions",
+   "src": [
+    2
+   ]
+  },
+  "subscription": {
+   "v": "unknown"
+  },
+  "opensource": {
+   "v": "unknown"
+  },
+  "noaitraining": {
+   "v": "unknown"
+  },
+  "aifeatures": {
+   "v": "unknown"
+  },
+  "noaccount": {
+   "v": "unknown"
+  },
+  "pigment": {
+   "v": "unknown"
+  },
+  "wetblend": {
+   "v": "unknown"
+  },
+  "watercolor": {
+   "v": "unknown"
+  },
+  "impasto": {
+   "v": "unknown"
+  },
+  "drying": {
+   "v": "unknown"
+  },
+  "ground": {
+   "v": "unknown"
+  },
+  "palette": {
+   "v": "unknown"
+  },
+  "knife": {
+   "v": "unknown"
+  },
+  "pressure": {
+   "v": "partial",
+   "note": "The Colors Live pen on Switch; the 3DS screen has none",
+   "src": [
+    4,
+    1,
+    2
+   ]
+  },
+  "tilt": {
+   "v": "unknown"
+  },
+  "bristles": {
+   "v": "unknown"
+  },
+  "brusheditor": {
+   "v": "unknown"
+  },
+  "brushimport": {
+   "v": "unknown"
+  },
+  "smudge": {
+   "v": "unknown"
+  },
+  "smoothing": {
+   "v": "unknown"
+  },
+  "layers": {
+   "v": "yes",
+   "note": "Five in Colors! 3D, ten in Colors Live",
+   "src": [
+    1,
+    2
+   ]
+  },
+  "infinite": {
+   "v": "unknown"
+  },
+  "vector": {
+   "v": "unknown"
+  },
+  "guides": {
+   "v": "unknown"
+  },
+  "selection": {
+   "v": "unknown"
+  },
+  "animation": {
+   "v": "unknown"
+  },
+  "blendmodes": {
+   "v": "yes",
+   "note": "Since Colors Live (2020)",
+   "src": [
+    1
+   ]
+  },
+  "layermasks": {
+   "v": "unknown"
+  },
+  "symmetry": {
+   "v": "unknown"
+  },
+  "text": {
+   "v": "unknown"
+  },
+  "photos": {
+   "v": "partial",
+   "note": "Camera pictures as references, in Colors! 3D",
+   "src": [
+    1
+   ]
+  },
+  "filters": {
+   "v": "unknown"
+  },
+  "undo": {
+   "v": "unknown"
+  },
+  "timelapse": {
+   "v": "partial",
+   "note": "Colors Live video export",
+   "src": [
+    2
+   ]
+  },
+  "replay": {
+   "v": "yes",
+   "note": "Painting playback",
+   "src": [
+    1,
+    4
+   ]
+  },
+  "deterministic": {
+   "v": "unknown"
+  },
+  "editablestrokes": {
+   "v": "unknown"
+  },
+  "psd": {
+   "v": "unknown"
+  },
+  "agentapi": {
+   "v": "unknown"
+  },
+  "plugins": {
+   "v": "unknown"
+  },
+  "cloudsync": {
+   "v": "unknown"
+  },
+  "multiplayer": {
+   "v": "yes",
+   "note": "Local, Colors! 3D",
+   "src": [
+    1,
+    4
+   ]
+  },
+  "gallery": {
+   "v": "yes",
+   "src": [
+    1,
+    3
+   ]
+  },
+  "chat": {
+   "v": "unknown"
+  },
+  "contests": {
+   "v": "yes",
+   "note": "Weekly contests and daily challenges",
+   "src": [
+    6,
+    2
+   ]
+  },
+  "game": {
+   "v": "partial",
+   "note": "Colors Quest, a story mode in Colors Live",
+   "src": [
+    1
+   ]
+  },
+  "boardpost": {
+   "v": "partial",
+   "note": "Uploads to its own online gallery",
+   "src": [
+    1,
+    3
+   ]
+  },
+  "tones": {
+   "v": "unknown"
+  },
+  "masks": {
+   "v": "unknown"
+  }
+ },
+ "cites": {
+  "year": [
+   1
+  ],
+  "maker": [
+   1,
+   4
+  ],
+  "platforms": [
+   1
+  ],
+  "price": [
+   3
+  ],
+  "traction": [
+   1,
+   2
+  ],
+  "strengths": [
+   1,
+   3,
+   2
+  ],
+  "summary": [
+   1
+  ]
+ },
+ "icon": {
+  "file": "icons/colors-ds.webp",
+  "url": "https://www.colorslive.com/images/favicons/apple-touch-icon.png",
+  "title": "Icon",
+  "by": "Collecting Smiles",
+  "site": "colorslive.com",
+  "read": "2026-12-23",
+  "note": "From colorslive.com"
+ },
+ "signals": {
+  "wiki": 4879,
+  "day": "2026-12-23"
+ },
+ "reach": [
+  {
+   "n": 5000000,
+   "unit": "works",
+   "year": 2026,
+   "text": "5 million paintings in the Colors gallery, by the maker's count",
+   "src": [
+    5
+   ]
+  },
+  {
+   "n": 500000,
+   "unit": "downloads",
+   "year": 2010,
+   "text": "almost half a million downloads by August 2010",
+   "src": [
+    1
+   ]
+  },
+  {
+   "n": 50000,
+   "unit": "works",
+   "year": 2011,
+   "text": "over 50,000 paintings in its gallery, by the maker's count",
+   "src": [
+    4
+   ]
+  }
+ ],
+ "lastRelease": {
+  "date": "2026-12-14",
+  "what": "Colors Live 2.0.1 for iPhone and iPad",
+  "src": [
+   6
+  ]
+ },
+ "orgs": [
+  "Collecting Smiles"
+ ],
+ "byKind": "people",
+ "shot": {
+  "file": "screens/colors-ds.webp",
+  "w": 256,
+  "h": 384,
+  "alt": "Both Nintendo DS screens of Colors!: a button guide above, and a painting of a brown cat below.",
+  "by": "GameBrew wiki; program by Jens Andersson",
+  "url": "https://www.gamebrew.org/wiki/Colors!",
+  "site": "gamebrew.org",
+  "how": "other",
+  "version": "1.1 (Nintendo DS homebrew)",
+  "read": "2026-12-23"
+ },
+ "tags": {
+  "platforms": [
+   "Console",
+   "iPhone",
+   "iPad",
+   "Android"
+  ],
+  "cost": "free with paid extras",
+  "open": "unknown",
+  "draw": true,
+  "ai": "no"
+ },
+ "try": [
+  {
+   "url": "https://apps.apple.com/us/app/colors-live-digital-painting/id6756308149",
+   "label": "Colors Live, its successor",
+   "kind": "store",
+   "platform": "iPad, iPhone",
+   "price": "free",
+   "checked": "2026-12-23"
+  },
+  {
+   "url": "https://apps.apple.com/us/app/colors-lite/id290752347",
+   "label": "Colors! Lite, App Store",
+   "kind": "store",
+   "platform": "iPad, iPhone",
+   "price": "free",
+   "checked": "2026-12-23"
+  },
+  {
+   "url": "https://www.nintendo.com/us/store/products/colors-live-switch/",
+   "label": "Colors Live for Switch",
+   "kind": "store",
+   "platform": "Nintendo Switch",
+   "price": "paid",
+   "checked": "2026-12-23"
+  }
+ ]
+}

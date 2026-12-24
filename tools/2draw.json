@@ -1,0 +1,508 @@
+{
+ "id": "2draw",
+ "name": "2draw.net",
+ "maker": "2draw.net",
+ "kind": "community",
+ "status": "released",
+ "url": "https://2draw.net/",
+ "platforms": "Browser",
+ "price": "Free",
+ "tech": "Its own site code, rebuilt in 2003 and rewritten in 2026",
+ "summary": "A site for drawing in the browser and posting the result, open since April 2002, with its own drawing tools beside the well-known oekaki applets.",
+ "strengths": "Several drawing tools on one site, and drawings several people can work on together.",
+ "traction": "See its drawings by year on this page",
+ "sources": [
+  {
+   "url": "https://2draw.net/about/",
+   "title": "About 2draw.net",
+   "by": "2draw.net",
+   "site": "2draw.net",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://2draw.net/view/99/",
+   "title": "Grand Opening",
+   "by": "Marcello Bastéa-Forte",
+   "site": "2draw.net forums",
+   "date": "2002-04-05",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://2draw.net/view/8419/",
+   "title": "Welcome to 2draw.net v2.0!",
+   "by": "Marcello Bastéa-Forte",
+   "site": "2draw.net forums",
+   "date": "2003-08-23",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://web.archive.org/web/20080324175228/http://2draw.net/",
+   "title": "2draw.net: Welcome (March 24, 2008)",
+   "by": "2draw.net team",
+   "site": "2draw.net",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://web.archive.org/web/20080406091006/http://2draw.net/",
+   "title": "2draw.net: welcome (April 6, 2008)",
+   "by": "2draw.net team",
+   "site": "2draw.net",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://2draw.net/view/132700/",
+   "title": "2draw now designed for mobile",
+   "by": "Marcello Bastéa-Forte",
+   "site": "2draw.net forums",
+   "date": "2026-09-20",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://2draw.net/stats/applets/",
+   "title": "2draw.net usage statistics: applet usage",
+   "by": "2draw.net",
+   "site": "2draw.net",
+   "read": "2026-12-23"
+  },
+  {
+   "title": "Per the author of 2draw.net, Lascaux, and JTablet",
+   "by": "Marcello Bastéa-Forte"
+  },
+  {
+   "url": "https://web.archive.org/web/20020605135221/http://cellosoft.com/2draw/",
+   "title": "2draw - welcome! (June 5, 2002)",
+   "by": "2draw.net team",
+   "site": "cellosoft.com",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://web.archive.org/web/20071213000542/http://2draw.net/",
+   "title": "2draw.net: Welcome (December 13, 2007)",
+   "by": "2draw.net team",
+   "site": "2draw.net",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://2draw.net/view/1770/",
+   "title": "2draw Version 2.0 Development starts!",
+   "by": "Marcello Bastéa-Forte",
+   "site": "2draw.net forums",
+   "date": "2002-12-10",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://2draw.net/view/132681/",
+   "title": "New server soon! ~ update: it’s live!",
+   "by": "Marcello Bastéa-Forte",
+   "site": "2draw.net forums",
+   "date": "2026-09-06",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://2draw.net/",
+   "title": "2draw.net: welcome",
+   "by": "2draw.net",
+   "site": "2draw.net",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://2draw.net/draw/",
+   "title": "draw - new drawing",
+   "by": "2draw.net",
+   "site": "2draw.net",
+   "read": "2026-12-23"
+  }
+ ],
+ "lastChecked": "2026-12-23",
+ "features": {
+  "browser": {
+   "v": "yes",
+   "src": [
+    2
+   ]
+  },
+  "ipad": {
+   "v": "yes",
+   "note": "Runs in the browser"
+  },
+  "iphone": {
+   "v": "yes",
+   "note": "Laid out for phones since 2026",
+   "src": [
+    6
+   ]
+  },
+  "android": {
+   "v": "partial",
+   "note": "Laid out for phones; Android is not named",
+   "src": [
+    6
+   ]
+  },
+  "desktop": {
+   "v": "unknown"
+  },
+  "offline": {
+   "v": "unknown"
+  },
+  "gpu": {
+   "v": "unknown"
+  },
+  "free": {
+   "v": "yes",
+   "src": [
+    1
+   ]
+  },
+  "once": {
+   "v": "unknown"
+  },
+  "subscription": {
+   "v": "unknown"
+  },
+  "opensource": {
+   "v": "unknown"
+  },
+  "noaitraining": {
+   "v": "unknown"
+  },
+  "aifeatures": {
+   "v": "unknown"
+  },
+  "noaccount": {
+   "v": "partial",
+   "note": "Guests can use some of the tools",
+   "src": [
+    14
+   ]
+  },
+  "pigment": {
+   "v": "unknown"
+  },
+  "wetblend": {
+   "v": "unknown"
+  },
+  "watercolor": {
+   "v": "unknown"
+  },
+  "impasto": {
+   "v": "unknown"
+  },
+  "drying": {
+   "v": "unknown"
+  },
+  "ground": {
+   "v": "unknown"
+  },
+  "palette": {
+   "v": "unknown"
+  },
+  "knife": {
+   "v": "unknown"
+  },
+  "pressure": {
+   "v": "unknown"
+  },
+  "tilt": {
+   "v": "unknown"
+  },
+  "bristles": {
+   "v": "unknown"
+  },
+  "brusheditor": {
+   "v": "unknown"
+  },
+  "brushimport": {
+   "v": "unknown"
+  },
+  "smudge": {
+   "v": "unknown"
+  },
+  "smoothing": {
+   "v": "unknown"
+  },
+  "layers": {
+   "v": "unknown"
+  },
+  "infinite": {
+   "v": "unknown"
+  },
+  "vector": {
+   "v": "unknown"
+  },
+  "guides": {
+   "v": "unknown"
+  },
+  "selection": {
+   "v": "unknown"
+  },
+  "animation": {
+   "v": "unknown"
+  },
+  "blendmodes": {
+   "v": "unknown"
+  },
+  "layermasks": {
+   "v": "unknown"
+  },
+  "symmetry": {
+   "v": "unknown"
+  },
+  "text": {
+   "v": "unknown"
+  },
+  "photos": {
+   "v": "unknown"
+  },
+  "filters": {
+   "v": "unknown"
+  },
+  "undo": {
+   "v": "unknown"
+  },
+  "timelapse": {
+   "v": "unknown"
+  },
+  "replay": {
+   "v": "unknown"
+  },
+  "deterministic": {
+   "v": "unknown"
+  },
+  "editablestrokes": {
+   "v": "unknown"
+  },
+  "psd": {
+   "v": "unknown"
+  },
+  "agentapi": {
+   "v": "unknown"
+  },
+  "plugins": {
+   "v": "unknown"
+  },
+  "cloudsync": {
+   "v": "unknown"
+  },
+  "multiplayer": {
+   "v": "unknown"
+  },
+  "gallery": {
+   "v": "yes",
+   "src": [
+    1
+   ]
+  },
+  "chat": {
+   "v": "unknown"
+  },
+  "contests": {
+   "v": "yes",
+   "note": "Contest board with weekly contests in 2007",
+   "src": [
+    10
+   ]
+  },
+  "game": {
+   "v": "unknown"
+  },
+  "boardpost": {
+   "v": "yes",
+   "note": "Boards since 2002",
+   "src": [
+    9
+   ]
+  },
+  "tones": {
+   "v": "unknown"
+  },
+  "masks": {
+   "v": "unknown"
+  }
+ },
+ "year": 2002,
+ "yearNote": "opened to the public in the first week of April 2002",
+ "era": "social",
+ "oekaki": true,
+ "parents": [],
+ "story": "Marcello Bastéa-Forte opened 2draw.net to the public in early April 2002, after nearly three weeks of work,[^2] as a challenge to create a new kind of drawing site.[^1] In its first months people drew with OekakiBBS and PaintBBS, or with typed characters on an AsciiBBS board.[^9] Version 2.0, rebuilt from scratch with Vincent Cheng, launched on August 23, 2003.[^1,3] Version 2.5 followed in the spring of 2008 with the charcoal, brown, and green look the site still has.[^4,5,8,13] In September 2026 it was rewritten again, using AI, and laid out for phones as well as computers.[^6,12]",
+ "cites": {
+  "year": [
+   2
+  ],
+  "platforms": [
+   1,
+   6
+  ],
+  "tech": [
+   1,
+   3,
+   6,
+   12
+  ],
+  "strengths": [
+   1,
+   11
+  ],
+  "summary": [
+   1,
+   2
+  ],
+  "parents": [],
+  "maker": [
+   1
+  ]
+ },
+ "icon": {
+  "file": "icons/2draw.webp",
+  "url": "https://2draw.net/media/icon192.png",
+  "title": "2draw.net icon",
+  "by": "2draw.net",
+  "site": "2draw.net",
+  "read": "2026-12-23"
+ },
+ "lastRelease": {
+  "date": "2026-09-20",
+  "what": "rewritten and designed for phones",
+  "src": [
+   6
+  ]
+ },
+ "orgs": [
+  "2draw.net"
+ ],
+ "byKind": "people",
+ "versions": [
+  {
+   "year": 2002,
+   "name": "Original",
+   "what": "the first site, at cellosoft.com/2draw",
+   "src": [
+    9
+   ],
+   "shot": {
+    "file": "screens/2draw-2002.webp",
+    "w": 1024,
+    "h": 768,
+    "alt": "The first 2draw.net front page in lavender: latest entries from its OekakiBBS, PaintBBS, and AsciiBBS boards on the left, a welcome and news in the middle, and a login box on the right. Its logo and welcome picture were not archived.",
+    "url": "https://web.archive.org/web/20020605135221/http://cellosoft.com/2draw/",
+    "site": "cellosoft.com",
+    "how": "archive",
+    "version": "June 5, 2002",
+    "read": "2026-12-23",
+    "by": "2draw.net, via the Internet Archive"
+   }
+  },
+  {
+   "year": 2003,
+   "name": "2.0",
+   "what": "rebuilt from scratch, with Vincent Cheng",
+   "src": [
+    1,
+    3
+   ],
+   "shot": {
+    "file": "screens/2draw-2007.webp",
+    "w": 1024,
+    "h": 768,
+    "alt": "2draw.net version 2.0 in lavender and blue, with a hand-lettered 2draw.net v2.0 logo, showcase drawings, news, and the latest entries. Some thumbnails were not archived.",
+    "url": "https://web.archive.org/web/20071213000542/http://2draw.net/",
+    "site": "2draw.net",
+    "how": "archive",
+    "version": "December 13, 2007",
+    "read": "2026-12-23",
+    "by": "2draw.net, via the Internet Archive"
+   }
+  },
+  {
+   "year": 2008,
+   "name": "2.5",
+   "what": "a new design, still in use today",
+   "src": [
+    4,
+    5,
+    8
+   ],
+   "shot": {
+    "file": "screens/2draw-2008.webp",
+    "w": 1100,
+    "h": 800,
+    "alt": "2draw.net version 2.5 with a charcoal header, a sketched 2draw.net logo, green tabs, brown panels, and a robot saying Draw! Many thumbnails were not archived.",
+    "url": "https://web.archive.org/web/20080406091006/http://2draw.net/",
+    "site": "2draw.net",
+    "how": "archive",
+    "version": "April 6, 2008",
+    "read": "2026-12-23",
+    "by": "2draw.net, via the Internet Archive"
+   }
+  },
+  {
+   "year": 2026,
+   "name": "Mobile",
+   "what": "rewritten using AI, and laid out for phones",
+   "src": [
+    6,
+    12
+   ],
+   "shot": {
+    "file": "screens/2draw-2026-phone.webp",
+    "w": 390,
+    "h": 844,
+    "alt": "2draw.net on a phone: the sketched logo, four green buttons for Draw, Browse, Apps, and Forums, a welcome from the Draw! robot, and the latest submissions.",
+    "url": "https://2draw.net/",
+    "site": "2draw.net",
+    "how": "captured",
+    "version": "December 23, 2026",
+    "read": "2026-12-23"
+   }
+  }
+ ],
+ "shot": {
+  "file": "screens/2draw-2002.webp",
+  "w": 1024,
+  "h": 768,
+  "alt": "The first 2draw.net front page in lavender: latest entries from its OekakiBBS, PaintBBS, and AsciiBBS boards on the left, a welcome and news in the middle, and a login box on the right. Its logo and welcome picture were not archived.",
+  "url": "https://web.archive.org/web/20020605135221/http://cellosoft.com/2draw/",
+  "site": "cellosoft.com",
+  "how": "archive",
+  "version": "June 5, 2002",
+  "read": "2026-12-23",
+  "by": "2draw.net, via the Internet Archive"
+ },
+ "tags": {
+  "platforms": [
+   "Web"
+  ],
+  "cost": "free",
+  "open": "no",
+  "draw": true,
+  "ai": "unknown"
+ },
+ "now": {
+  "file": "screens/2draw.webp",
+  "w": 1280,
+  "h": 800,
+  "alt": "2draw.net’s front page: a sketched logo on charcoal, green Draw, Browse, Apps, and Forums tabs, rows of the latest drawings, and news beside them.",
+  "url": "https://2draw.net/",
+  "site": "2draw.net",
+  "how": "captured",
+  "version": "December 23, 2026",
+  "read": "2026-12-23"
+ },
+ "try": [
+  {
+   "url": "https://2draw.net/draw/guest/?tool=pocket",
+   "label": "Draw as a guest",
+   "kind": "browser",
+   "price": "free",
+   "checked": "2026-12-23"
+  },
+  {
+   "url": "https://2draw.net/apps/",
+   "label": "All drawing apps",
+   "kind": "browser",
+   "price": "free",
+   "checked": "2026-12-23"
+  }
+ ]
+}

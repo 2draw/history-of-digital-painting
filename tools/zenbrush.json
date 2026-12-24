@@ -1,0 +1,426 @@
+{
+ "id": "zenbrush",
+ "name": "Zen Brush",
+ "maker": "PSOFT (P SOFTHOUSE Co., Ltd.)",
+ "status": "released",
+ "url": "https://psoftmobile.net/en/",
+ "platforms": "iPad and iPhone, Android, Windows; Kindle Fire for the first version",
+ "price": "Zen Brush 3 is $4.99 and Zen Brush 2 is $2.99 in the US",
+ "tech": "Native app; version 3 simulates a 3D brush",
+ "summary": "Ink painting and calligraphy app built around one East Asian ink brush.",
+ "strengths": "A responsive ink brush with very few controls.",
+ "traction": "More than 1.5 million downloads of the first version, the maker says",
+ "year": 2010,
+ "yearNote": "announced as released on August 3, 2010",
+ "lastRelease": {
+  "date": "2026-05-14",
+  "what": "version 1.19.1 of Zen Brush 3 on the App Store",
+  "src": [
+   2
+  ]
+ },
+ "reach": [
+  {
+   "n": 1500000,
+   "unit": "downloads",
+   "year": 2015,
+   "text": "more than 1.5 million downloads of the first Zen Brush, the maker says in the listing for Zen Brush 2, released in 2015",
+   "src": [
+    2,
+    3
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "url": "https://www.psoft.co.jp/en/news/20100803-5984/",
+   "title": "“Zen Brush” iPad/iPhone App Released",
+   "by": "P SOFTHOUSE Co., Ltd.",
+   "site": "PSOFT",
+   "date": "2010-08-03",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://itunes.apple.com/lookup?id=1012274888,1531841731",
+   "title": "Zen Brush 2 and Zen Brush 3 (App Store listing, iTunes lookup)",
+   "by": "Apple",
+   "site": "iTunes Search API",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://apps.apple.com/us/app/id1012274888",
+   "title": "Zen Brush 2",
+   "by": "PSOFT",
+   "site": "App Store",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://psoftmobile.net/en/",
+   "title": "PSOFT MOBILE",
+   "by": "P SOFTHOUSE Co., Ltd.",
+   "site": "PSOFT MOBILE",
+   "read": "2026-12-23"
+  }
+ ],
+ "lastChecked": "2026-12-23",
+ "features": {
+  "browser": {
+   "v": "no"
+  },
+  "ipad": {
+   "v": "yes",
+   "src": [
+    1
+   ]
+  },
+  "iphone": {
+   "v": "yes",
+   "note": "Native app",
+   "src": [
+    1
+   ]
+  },
+  "android": {
+   "v": "yes",
+   "note": "Native app",
+   "src": [
+    4
+   ]
+  },
+  "desktop": {
+   "v": "yes",
+   "note": "Windows",
+   "src": [
+    4
+   ]
+  },
+  "offline": {
+   "v": "unknown"
+  },
+  "gpu": {
+   "v": "unknown"
+  },
+  "free": {
+   "v": "no",
+   "src": [
+    2
+   ]
+  },
+  "once": {
+   "v": "yes",
+   "note": "$4.99 in the US",
+   "src": [
+    2
+   ]
+  },
+  "subscription": {
+   "v": "unknown"
+  },
+  "opensource": {
+   "v": "no"
+  },
+  "noaitraining": {
+   "v": "unknown"
+  },
+  "aifeatures": {
+   "v": "unknown"
+  },
+  "noaccount": {
+   "v": "yes",
+   "src": [
+    2
+   ]
+  },
+  "pigment": {
+   "v": "unknown"
+  },
+  "wetblend": {
+   "v": "yes",
+   "note": "Water brush, in version 3",
+   "src": [
+    2
+   ]
+  },
+  "watercolor": {
+   "v": "yes",
+   "note": "Edge effects, bleeding, and blurring, in version 3",
+   "src": [
+    2
+   ]
+  },
+  "impasto": {
+   "v": "unknown"
+  },
+  "drying": {
+   "v": "yes",
+   "note": "Fast, instant, or natural drying, in version 3",
+   "src": [
+    2
+   ]
+  },
+  "ground": {
+   "v": "partial",
+   "note": "Background and Japanese paper templates",
+   "src": [
+    2
+   ]
+  },
+  "palette": {
+   "v": "unknown"
+  },
+  "knife": {
+   "v": "unknown"
+  },
+  "pressure": {
+   "v": "yes",
+   "src": [
+    2
+   ]
+  },
+  "tilt": {
+   "v": "yes",
+   "src": [
+    2
+   ]
+  },
+  "bristles": {
+   "v": "partial",
+   "note": "The brush is a 3D model",
+   "src": [
+    2
+   ]
+  },
+  "brusheditor": {
+   "v": "unknown"
+  },
+  "brushimport": {
+   "v": "unknown"
+  },
+  "smudge": {
+   "v": "unknown"
+  },
+  "smoothing": {
+   "v": "unknown"
+  },
+  "layers": {
+   "v": "yes",
+   "note": "In version 3",
+   "src": [
+    2
+   ]
+  },
+  "infinite": {
+   "v": "unknown"
+  },
+  "vector": {
+   "v": "unknown"
+  },
+  "guides": {
+   "v": "yes",
+   "note": "Character, partition, and grid guides",
+   "src": [
+    2
+   ]
+  },
+  "selection": {
+   "v": "unknown"
+  },
+  "animation": {
+   "v": "unknown"
+  },
+  "blendmodes": {
+   "v": "unknown"
+  },
+  "layermasks": {
+   "v": "unknown"
+  },
+  "symmetry": {
+   "v": "unknown"
+  },
+  "text": {
+   "v": "no",
+   "note": "Words are written with the brush"
+  },
+  "photos": {
+   "v": "yes",
+   "note": "In Zen Brush 3 (2020)",
+   "src": [
+    2
+   ]
+  },
+  "filters": {
+   "v": "partial",
+   "note": "Layer color adjustment in Zen Brush 3",
+   "src": [
+    2
+   ]
+  },
+  "undo": {
+   "v": "partial",
+   "note": "5 levels",
+   "src": [
+    2
+   ]
+  },
+  "timelapse": {
+   "v": "unknown"
+  },
+  "replay": {
+   "v": "unknown"
+  },
+  "deterministic": {
+   "v": "unknown"
+  },
+  "editablestrokes": {
+   "v": "unknown"
+  },
+  "psd": {
+   "v": "unknown"
+  },
+  "agentapi": {
+   "v": "unknown"
+  },
+  "plugins": {
+   "v": "unknown"
+  },
+  "cloudsync": {
+   "v": "unknown"
+  },
+  "multiplayer": {
+   "v": "unknown"
+  },
+  "gallery": {
+   "v": "unknown"
+  },
+  "chat": {
+   "v": "unknown"
+  },
+  "contests": {
+   "v": "unknown"
+  },
+  "game": {
+   "v": "unknown"
+  },
+  "boardpost": {
+   "v": "unknown"
+  },
+  "tones": {
+   "v": "unknown"
+  },
+  "masks": {
+   "v": "unknown"
+  }
+ },
+ "story": "PSOFT announced Zen Brush for iPad and iPhone on August 3, 2010, an app for writing and painting with an ink brush.[^1] Zen Brush 2 followed in September 2015 with a new brush engine and red ink.[^2] Zen Brush 3, from September 2020, added water, color, layers, and ink that dries.[^2]",
+ "cites": {
+  "year": [
+   1
+  ],
+  "maker": [
+   1,
+   4
+  ],
+  "platforms": [
+   4
+  ],
+  "price": [
+   2
+  ],
+  "tech": [
+   2
+  ],
+  "traction": [
+   3
+  ],
+  "summary": [
+   1,
+   2
+  ],
+  "strengths": [
+   2
+  ],
+  "lastRelease": [
+   2
+  ]
+ },
+ "era": "mobile",
+ "kind": "app",
+ "oekaki": false,
+ "parents": [],
+ "icon": {
+  "file": "icons/zenbrush.webp",
+  "url": "https://apps.apple.com/us/app/zen-brush-3/id1531841731",
+  "title": "App icon",
+  "by": "P SOFTHOUSE Co., Ltd.",
+  "site": "App Store",
+  "read": "2026-12-23",
+  "note": "From the App Store"
+ },
+ "orgs": [
+  "PSOFT"
+ ],
+ "byKind": "company",
+ "shot": {
+  "file": "screens/zenbrush.webp",
+  "w": 960,
+  "h": 1280,
+  "alt": "Zen Brush 2 on iPad with a red and a black goldfish painted in ink, and a small toolbar below.",
+  "by": "P SOFTHOUSE Co., Ltd., App Store listing",
+  "url": "https://apps.apple.com/us/app/id1012274888",
+  "site": "apps.apple.com",
+  "how": "store",
+  "version": "Zen Brush 2",
+  "read": "2026-12-23"
+ },
+ "tags": {
+  "platforms": [
+   "iPad",
+   "iPhone",
+   "Android",
+   "Windows"
+  ],
+  "cost": "paid",
+  "open": "no",
+  "draw": true,
+  "ai": "no"
+ },
+ "signals": {
+  "ios": 59,
+  "hn": 0,
+  "day": "2026-12-23"
+ },
+ "try": [
+  {
+   "url": "https://apps.apple.com/us/app/zen-brush-3/id1531841731",
+   "label": "App Store: Zen Brush 3",
+   "kind": "store",
+   "platform": "iPhone and iPad",
+   "price": "paid",
+   "checked": "2026-12-23"
+  },
+  {
+   "url": "https://apps.apple.com/us/app/zen-brush-2/id1012274888",
+   "label": "App Store: Zen Brush 2",
+   "kind": "store",
+   "platform": "iPhone and iPad",
+   "price": "paid",
+   "checked": "2026-12-23"
+  },
+  {
+   "url": "https://play.google.com/store/apps/details?id=jp.co.psoft.zenbrush3.googleplay",
+   "label": "Google Play: Zen Brush 3",
+   "kind": "store",
+   "platform": "Android",
+   "price": "paid",
+   "checked": "2026-12-23"
+  },
+  {
+   "url": "https://apps.microsoft.com/detail/9nb193l4mlt1",
+   "label": "Microsoft Store: Zen Brush 3",
+   "kind": "store",
+   "platform": "Windows",
+   "price": "paid",
+   "checked": "2026-12-23"
+  }
+ ]
+}

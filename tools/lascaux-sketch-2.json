@@ -1,0 +1,411 @@
+{
+ "id": "lascaux-sketch-2",
+ "name": "Lascaux Sketch 2",
+ "maker": "Marcello Bastéa-Forte",
+ "kind": "web-app",
+ "status": "abandoned",
+ "url": "https://lascaux.studio/",
+ "platforms": "Browser with WebGL",
+ "price": "Free",
+ "tech": "TypeScript, React, WebGL; strokes kept as an event log in IndexedDB",
+ "summary": "An experimental browser rewrite of Lascaux Sketch with WebGL compositing and a recorded stroke history.",
+ "strengths": "Stroke-based history with replay from the start.",
+ "traction": "23 GitHub stars",
+ "lastChecked": "2026-12-23",
+ "sources": [
+  {
+   "url": "https://github.com/marcello3d/lascaux-sketch/commit/a1aacd05ed103b9483b8eaf2afdd6b3479f11e94",
+   "title": "Initial commit from Create React App",
+   "by": "Marcello Bastéa-Forte",
+   "site": "GitHub (marcello3d/lascaux-sketch)",
+   "date": "2018-11-17",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://github.com/marcello3d/lascaux-sketch",
+   "title": "lascaux-sketch",
+   "by": "marcello3d",
+   "site": "GitHub",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://2draw.net/apps/lascaux-sketch-2/",
+   "title": "Lascaux Sketch 2",
+   "by": "2draw.net",
+   "site": "2draw.net",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://2draw.net/view/128661/",
+   "title": "Three new drawing apps!",
+   "by": "Marcello Bastéa-Forte",
+   "site": "2draw.net forums",
+   "date": "2021-02-07",
+   "read": "2026-12-23"
+  },
+  {
+   "title": "Per the author of 2draw.net, Lascaux, and JTablet",
+   "by": "Marcello Bastéa-Forte"
+  },
+  {
+   "url": "https://lascaux.studio/history/",
+   "title": "History",
+   "by": "Marcello Bastéa-Forte",
+   "site": "Lascaux Studio",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://lascaux.studio/",
+   "title": "Lascaux Studio",
+   "by": "Marcello Bastéa-Forte",
+   "site": "Lascaux Studio",
+   "read": "2026-12-23"
+  },
+  {
+   "read": "2026-12-23",
+   "url": "https://web.archive.org/web/20200807213903/https://lascaux.studio/",
+   "site": "lascaux.studio",
+   "title": "Lascaux Sketch 2",
+   "by": "Marcello Bastéa-Forte"
+  },
+  {
+   "url": "https://github.com/marcello3d/lascaux-sketch/commits",
+   "title": "marcello3d/lascaux-sketch commits",
+   "by": "marcello3d",
+   "site": "GitHub",
+   "read": "2026-12-23"
+  }
+ ],
+ "year": 2018,
+ "yearNote": "development began in November 2018; public by August 2020",
+ "ended": 2021,
+ "endedNote": "the author gives its years as 2018 to 2021; 2draw.net retired it for new drawings in November 2026",
+ "era": "browser",
+ "oekaki": true,
+ "origin": null,
+ "parents": [
+  {
+   "id": "lascaux-sketch",
+   "rel": "sequel to"
+  }
+ ],
+ "story": "Marcello Bastéa-Forte began Lascaux Sketch 2 in 2018 as a ground-up TypeScript and WebGL successor to the 2002 applet.[^1,2] It was public at lascaux.studio by August 2020.[^8] 2draw.net offered it from 2021 and retired it for new drawings in November 2026; existing drawings still display and replay.[^3,4,5]",
+ "on2draw": {
+  "from": "2021-02",
+  "to": "2026-11",
+  "note": "retired for new drawings and revisions; old drawings still view and replay"
+ },
+ "features": {
+  "browser": {
+   "v": "yes",
+   "src": [
+    2
+   ]
+  },
+  "ipad": {
+   "v": "partial"
+  },
+  "iphone": {
+   "v": "partial",
+   "note": "In the browser; phones get the desktop layout, full screen",
+   "src": [
+    3
+   ]
+  },
+  "android": {
+   "v": "partial",
+   "note": "In the browser; phones get the desktop layout, full screen",
+   "src": [
+    3
+   ]
+  },
+  "desktop": {
+   "v": "no"
+  },
+  "offline": {
+   "v": "partial",
+   "note": "drawings stored in the browser",
+   "src": [
+    2
+   ]
+  },
+  "gpu": {
+   "v": "yes",
+   "note": "WebGL",
+   "src": [
+    2
+   ]
+  },
+  "free": {
+   "v": "yes"
+  },
+  "once": {
+   "v": "no"
+  },
+  "subscription": {
+   "v": "no"
+  },
+  "opensource": {
+   "v": "yes",
+   "note": "Zlib license; logo, name, and icons excluded",
+   "src": [
+    2
+   ]
+  },
+  "noaitraining": {
+   "v": "unknown"
+  },
+  "aifeatures": {
+   "v": "no"
+  },
+  "noaccount": {
+   "v": "yes",
+   "note": "At lascaux.studio"
+  },
+  "pigment": {
+   "v": "no"
+  },
+  "wetblend": {
+   "v": "no"
+  },
+  "watercolor": {
+   "v": "no"
+  },
+  "impasto": {
+   "v": "no"
+  },
+  "drying": {
+   "v": "no"
+  },
+  "ground": {
+   "v": "no"
+  },
+  "palette": {
+   "v": "no"
+  },
+  "knife": {
+   "v": "no"
+  },
+  "pressure": {
+   "v": "yes",
+   "src": [
+    3
+   ]
+  },
+  "tilt": {
+   "v": "no"
+  },
+  "bristles": {
+   "v": "no"
+  },
+  "brusheditor": {
+   "v": "partial",
+   "note": "size, opacity, spacing, flow, hardness"
+  },
+  "brushimport": {
+   "v": "no"
+  },
+  "smudge": {
+   "v": "no"
+  },
+  "smoothing": {
+   "v": "unknown"
+  },
+  "layers": {
+   "v": "partial",
+   "note": "multiple layers, paint and erase only",
+   "src": [
+    3
+   ]
+  },
+  "infinite": {
+   "v": "no"
+  },
+  "vector": {
+   "v": "no"
+  },
+  "guides": {
+   "v": "no"
+  },
+  "selection": {
+   "v": "no"
+  },
+  "animation": {
+   "v": "no"
+  },
+  "blendmodes": {
+   "v": "no"
+  },
+  "layermasks": {
+   "v": "no"
+  },
+  "symmetry": {
+   "v": "no"
+  },
+  "text": {
+   "v": "no"
+  },
+  "photos": {
+   "v": "no"
+  },
+  "filters": {
+   "v": "no"
+  },
+  "undo": {
+   "v": "yes"
+  },
+  "timelapse": {
+   "v": "no"
+  },
+  "replay": {
+   "v": "yes",
+   "note": "replayed on the drawing page",
+   "src": [
+    3
+   ]
+  },
+  "deterministic": {
+   "v": "unknown"
+  },
+  "editablestrokes": {
+   "v": "partial",
+   "note": "document is an event log with undo jumps",
+   "src": [
+    2
+   ]
+  },
+  "psd": {
+   "v": "no"
+  },
+  "agentapi": {
+   "v": "no"
+  },
+  "plugins": {
+   "v": "no"
+  },
+  "cloudsync": {
+   "v": "no"
+  },
+  "multiplayer": {
+   "v": "no"
+  },
+  "gallery": {
+   "v": "no"
+  },
+  "chat": {
+   "v": "unknown"
+  },
+  "contests": {
+   "v": "unknown"
+  },
+  "game": {
+   "v": "unknown"
+  },
+  "boardpost": {
+   "v": "yes",
+   "note": "on 2draw.net until retired",
+   "src": [
+    3
+   ]
+  },
+  "tones": {
+   "v": "no"
+  },
+  "masks": {
+   "v": "no"
+  }
+ },
+ "cites": {
+  "year": [
+   6,
+   3,
+   1,
+   8
+  ],
+  "ended": [
+   6,
+   9,
+   5
+  ],
+  "maker": [
+   2,
+   3
+  ],
+  "platforms": [
+   2
+  ],
+  "tech": [
+   2
+  ],
+  "traction": [
+   2
+  ],
+  "strengths": [
+   2
+  ],
+  "summary": [
+   2
+  ],
+  "parents": [
+   [
+    3,
+    6
+   ]
+  ],
+  "on2draw": [
+   3,
+   4,
+   5
+  ]
+ },
+ "icon": {
+  "file": "icons/lascaux2.png",
+  "url": "https://2draw.net/apps/",
+  "title": "2draw.net’s tool icons",
+  "by": "2draw.net",
+  "site": "2draw.net",
+  "read": "2026-12-23",
+  "note": "2draw.net’s own"
+ },
+ "signals": {
+  "stars": 23,
+  "day": "2026-12-23"
+ },
+ "lastRelease": {
+  "date": "2021-02-28",
+  "what": "last change to its code",
+  "src": [
+   9
+  ]
+ },
+ "orgs": [
+  "2draw.net"
+ ],
+ "byKind": "company",
+ "tags": {
+  "platforms": [
+   "Web"
+  ],
+  "cost": "free",
+  "open": "yes",
+  "license": "Zlib (logo, name, and icons excluded)",
+  "draw": true,
+  "ai": "no"
+ },
+ "try": [
+  {
+   "url": "https://lascaux.studio/sketch2/",
+   "label": "Draw in the browser",
+   "kind": "browser",
+   "price": "free",
+   "checked": "2026-12-23"
+  },
+  {
+   "url": "https://github.com/marcello3d/lascaux-sketch",
+   "label": "Source code",
+   "kind": "source",
+   "price": "free",
+   "checked": "2026-12-23"
+  }
+ ]
+}

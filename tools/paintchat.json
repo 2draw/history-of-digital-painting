@@ -1,0 +1,342 @@
+{
+ "id": "paintchat",
+ "name": "PaintChat (お絵かきしぃちゃっと)",
+ "maker": "Shi-chan (しぃちゃん)",
+ "kind": "app",
+ "status": "abandoned",
+ "url": "https://web.archive.org/web/2003/http://hp.vector.co.jp/authors/VA016309/paintchat/download.html",
+ "platforms": "Java applet with a Java server; Windows package",
+ "price": "Free",
+ "tech": "Java",
+ "summary": "A drawing chat where several people paint on one canvas and type to each other, for people hosting chat rooms on their own sites.",
+ "strengths": "Came with its own server, so a home page could run a shared drawing room.",
+ "traction": "unknown",
+ "lastChecked": "2026-12-23",
+ "sources": [
+  {
+   "url": "https://www.vector.co.jp/soft/other/java/se142236.html",
+   "title": "PaintChatApp 汎用の詳細情報",
+   "by": "Vector",
+   "site": "Vector",
+   "read": "2026-12-23",
+   "titleEn": "Details of PaintChatApp, general version"
+  },
+  {
+   "url": "https://2draw.net/applet/shi/readme_pch.html",
+   "title": "PCHViewer ReadmeDocument",
+   "by": "Shi-chan",
+   "site": "2draw.net (copy shipped with the applet)",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://10eastern.com/oekaki-history",
+   "title": "Oekaki History",
+   "site": "10eastern",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://www.vector.co.jp/soft/win95/net/se142237.html",
+   "title": "お絵描きしぃちゃっと PaintChatApp Win専用の詳細情報",
+   "by": "Vector",
+   "site": "Vector",
+   "read": "2026-12-23",
+   "titleEn": "Details of Oekaki Shi-Chat PaintChatApp, Windows-only version"
+  },
+  {
+   "read": "2026-12-23",
+   "url": "https://web.archive.org/web/20030420212619/http://hp.vector.co.jp/authors/VA016309/paintchat/download_old.html",
+   "site": "Vector",
+   "title": "PaintChatAppのページ",
+   "by": "Shi-chan",
+   "titleEn": "PaintChatApp page"
+  },
+  {
+   "read": "2026-12-23",
+   "url": "https://web.archive.org/web/20030618184744/http://hp.vector.co.jp/authors/VA016309/paintchat/download.html",
+   "site": "Vector",
+   "title": "お絵かきチャットのダウンロードページ",
+   "by": "Shi-chan",
+   "titleEn": "Drawing chat download page"
+  },
+  {
+   "read": "2026-12-23",
+   "url": "https://web.archive.org/web/20070704181237/http://shichan.jp/",
+   "site": "shichan.jp",
+   "title": "しぃ堂 (Shi-dow)",
+   "by": "Shi-chan"
+  }
+ ],
+ "features": {
+  "browser": {
+   "v": "partial",
+   "note": "Java applet",
+   "src": [
+    1
+   ]
+  },
+  "ipad": {
+   "v": "unknown"
+  },
+  "iphone": {
+   "v": "no"
+  },
+  "android": {
+   "v": "no"
+  },
+  "desktop": {
+   "v": "partial",
+   "note": "server package",
+   "src": [
+    4
+   ]
+  },
+  "offline": {
+   "v": "unknown"
+  },
+  "gpu": {
+   "v": "unknown"
+  },
+  "free": {
+   "v": "yes",
+   "src": [
+    1,
+    4
+   ]
+  },
+  "once": {
+   "v": "unknown"
+  },
+  "subscription": {
+   "v": "no"
+  },
+  "opensource": {
+   "v": "unknown"
+  },
+  "noaitraining": {
+   "v": "unknown"
+  },
+  "aifeatures": {
+   "v": "no"
+  },
+  "noaccount": {
+   "v": "yes",
+   "note": "Guests join from a browser address"
+  },
+  "pigment": {
+   "v": "unknown"
+  },
+  "wetblend": {
+   "v": "unknown"
+  },
+  "watercolor": {
+   "v": "unknown"
+  },
+  "impasto": {
+   "v": "unknown"
+  },
+  "drying": {
+   "v": "unknown"
+  },
+  "ground": {
+   "v": "unknown"
+  },
+  "palette": {
+   "v": "unknown"
+  },
+  "knife": {
+   "v": "unknown"
+  },
+  "pressure": {
+   "v": "unknown"
+  },
+  "tilt": {
+   "v": "unknown"
+  },
+  "bristles": {
+   "v": "unknown"
+  },
+  "brusheditor": {
+   "v": "unknown"
+  },
+  "brushimport": {
+   "v": "unknown"
+  },
+  "smudge": {
+   "v": "unknown"
+  },
+  "smoothing": {
+   "v": "unknown"
+  },
+  "layers": {
+   "v": "unknown"
+  },
+  "infinite": {
+   "v": "unknown"
+  },
+  "vector": {
+   "v": "unknown"
+  },
+  "guides": {
+   "v": "unknown"
+  },
+  "selection": {
+   "v": "unknown"
+  },
+  "animation": {
+   "v": "unknown"
+  },
+  "blendmodes": {
+   "v": "unknown"
+  },
+  "layermasks": {
+   "v": "unknown"
+  },
+  "symmetry": {
+   "v": "unknown"
+  },
+  "text": {
+   "v": "yes",
+   "note": "Version 3 has Shi-Painter's tools"
+  },
+  "photos": {
+   "v": "unknown"
+  },
+  "filters": {
+   "v": "unknown"
+  },
+  "undo": {
+   "v": "unknown"
+  },
+  "timelapse": {
+   "v": "unknown"
+  },
+  "replay": {
+   "v": "yes",
+   "note": "PaintChatViewer plays chat drawing logs",
+   "src": [
+    2
+   ]
+  },
+  "deterministic": {
+   "v": "unknown"
+  },
+  "editablestrokes": {
+   "v": "unknown"
+  },
+  "psd": {
+   "v": "unknown"
+  },
+  "agentapi": {
+   "v": "unknown"
+  },
+  "plugins": {
+   "v": "unknown"
+  },
+  "cloudsync": {
+   "v": "unknown"
+  },
+  "multiplayer": {
+   "v": "yes",
+   "src": [
+    1
+   ]
+  },
+  "gallery": {
+   "v": "unknown"
+  },
+  "chat": {
+   "v": "yes",
+   "src": [
+    3
+   ]
+  },
+  "contests": {
+   "v": "unknown"
+  },
+  "game": {
+   "v": "unknown"
+  },
+  "boardpost": {
+   "v": "unknown"
+  },
+  "tones": {
+   "v": "unknown"
+  },
+  "masks": {
+   "v": "unknown"
+  }
+ },
+ "year": 2000,
+ "yearNote": "from its copyright line; it was on the site before PaintBBS that autumn",
+ "ended": 2004,
+ "endedNote": "last version, 3.54",
+ "era": "applet",
+ "oekaki": true,
+ "origin": "Japan",
+ "parents": [],
+ "story": "Shi-chan distributed PaintChatApp, a free Java drawing chat with its own built-in HTTP server, through the Japanese software library Vector.[^1] Its drawing logs can be replayed on a web page with PCHViewer, an applet Shi-chan wrote for PaintChat-family tools.[^2] Its copyright line starts in 2000,[^5] and it was already on the author’s site when PaintBBS, which shares its drawing engine, arrived in late 2000.[^3] Version 3.35 was the download in June 2003,[^6] and versions 2 and 3 were still offered in 2007.[^7]",
+ "cites": {
+  "year": [
+   5,
+   3
+  ],
+  "maker": [
+   1,
+   4
+  ],
+  "platforms": [
+   1,
+   4
+  ],
+  "price": [
+   1,
+   4
+  ],
+  "tech": [
+   1
+  ],
+  "strengths": [
+   1
+  ],
+  "summary": [
+   1
+  ],
+  "ended": [
+   1
+  ]
+ },
+ "endKind": "last release",
+ "orgs": [
+  "Shi-chan"
+ ],
+ "byKind": "people",
+ "tags": {
+  "platforms": [
+   "Web"
+  ],
+  "cost": "free",
+  "open": "unknown",
+  "draw": true,
+  "ai": "no"
+ },
+ "icon": {
+  "file": "icons/paintchat.webp",
+  "url": "https://web.archive.org/web/20030618184744/http://hp.vector.co.jp/authors/VA016309/paintchat/download.html",
+  "title": "PaintChat download page",
+  "by": "Shi-chan",
+  "site": "web.archive.org",
+  "date": "2003-06-18",
+  "read": "2026-12-23",
+  "note": "Start of the PaintChat banner on its download page"
+ },
+ "try": [
+  {
+   "url": "https://www.vector.co.jp/soft/other/java/se142236.html",
+   "label": "2001 original, on Vector",
+   "kind": "download",
+   "platform": "Computers with Java",
+   "price": "free",
+   "checked": "2026-12-23"
+  }
+ ]
+}

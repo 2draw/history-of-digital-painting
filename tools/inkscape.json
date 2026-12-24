@@ -1,0 +1,612 @@
+{
+ "id": "inkscape",
+ "name": "Inkscape",
+ "maker": "Inkscape project; started by Bryce Harrington, MenTaLguY, Nathan Hurst, and Ted Gould",
+ "kind": "open-source project",
+ "status": "released",
+ "url": "https://inkscape.org/",
+ "platforms": "Windows, macOS, Linux",
+ "price": "Free",
+ "tech": "C++; SVG is its native file format",
+ "summary": "Free vector editor for logos, cartoons, diagrams, and illustration. It runs on Windows, macOS, and Linux.",
+ "strengths": "A full vector editor at no cost, on an open file format.",
+ "traction": "About 14.4 million SourceForge downloads by March 2011; the project keeps no user count",
+ "sources": [
+  {
+   "url": "https://inkscape.org/learn/faq/",
+   "title": "FAQ",
+   "by": "Inkscape",
+   "site": "Inkscape",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://inkscape.org/about/",
+   "title": "About",
+   "by": "Inkscape",
+   "site": "Inkscape",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://inkscape.org/about/features/",
+   "title": "Features",
+   "by": "Inkscape",
+   "site": "Inkscape",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://inkscape.org/release/inkscape-1.4.4/",
+   "title": "Download Inkscape 1.4.4",
+   "by": "Inkscape",
+   "site": "Inkscape",
+   "date": "2026-05-06",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Inkscape",
+   "title": "Inkscape",
+   "by": "Wikipedia contributors",
+   "site": "Wikipedia",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://lists.freedesktop.org/archives/create/2011-June/004000.html",
+   "title": "Message to the CREATE mailing list",
+   "by": "Josh Andler",
+   "site": "freedesktop.org",
+   "date": "2011-06-22",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://www.theregister.com/2020/04/14/16_years_inkscape_v1/",
+   "title": "Started from the bottom, now we're near: 16 years on, open-source vector graphics editor Inkscape draws close to v1.0",
+   "by": "The Register",
+   "site": "The Register",
+   "date": "2020-04-14",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://wiki.inkscape.org/wiki/AboutScreenContest",
+   "title": "About-Screen contest",
+   "by": "Inkscape contributors",
+   "site": "Inkscape Wiki",
+   "read": "2026-12-23"
+  }
+ ],
+ "lastChecked": "2026-12-23",
+ "features": {
+  "browser": {
+   "v": "no"
+  },
+  "ipad": {
+   "v": "no"
+  },
+  "iphone": {
+   "v": "no",
+   "note": "Desktop only"
+  },
+  "android": {
+   "v": "no",
+   "note": "Desktop only"
+  },
+  "desktop": {
+   "v": "yes",
+   "src": [
+    2
+   ]
+  },
+  "offline": {
+   "v": "yes"
+  },
+  "gpu": {
+   "v": "unknown"
+  },
+  "free": {
+   "v": "yes",
+   "src": [
+    2
+   ]
+  },
+  "once": {
+   "v": "no"
+  },
+  "subscription": {
+   "v": "no"
+  },
+  "opensource": {
+   "v": "yes",
+   "note": "GPL",
+   "src": [
+    3
+   ]
+  },
+  "noaitraining": {
+   "v": "unknown"
+  },
+  "aifeatures": {
+   "v": "unknown"
+  },
+  "noaccount": {
+   "v": "yes"
+  },
+  "pigment": {
+   "v": "no"
+  },
+  "wetblend": {
+   "v": "no"
+  },
+  "watercolor": {
+   "v": "no"
+  },
+  "impasto": {
+   "v": "no"
+  },
+  "drying": {
+   "v": "no"
+  },
+  "ground": {
+   "v": "no"
+  },
+  "palette": {
+   "v": "no"
+  },
+  "knife": {
+   "v": "no"
+  },
+  "pressure": {
+   "v": "yes",
+   "note": "Calligraphy and pencil lines",
+   "src": [
+    5
+   ]
+  },
+  "tilt": {
+   "v": "yes",
+   "note": "Pen angle",
+   "src": [
+    5
+   ]
+  },
+  "bristles": {
+   "v": "no"
+  },
+  "brusheditor": {
+   "v": "partial",
+   "note": "Line shapes can be changed after drawing",
+   "src": [
+    3
+   ]
+  },
+  "brushimport": {
+   "v": "no"
+  },
+  "smudge": {
+   "v": "unknown"
+  },
+  "smoothing": {
+   "v": "yes",
+   "note": "Pencil tool setting"
+  },
+  "layers": {
+   "v": "yes",
+   "note": "16 blend modes",
+   "src": [
+    3
+   ]
+  },
+  "infinite": {
+   "v": "unknown"
+  },
+  "vector": {
+   "v": "yes",
+   "src": [
+    2
+   ]
+  },
+  "guides": {
+   "v": "yes",
+   "note": "Guides, isometric grids, symmetry, perspective",
+   "src": [
+    3
+   ]
+  },
+  "selection": {
+   "v": "yes",
+   "src": [
+    3
+   ]
+  },
+  "animation": {
+   "v": "unknown"
+  },
+  "blendmodes": {
+   "v": "yes",
+   "src": [
+    3
+   ]
+  },
+  "layermasks": {
+   "v": "yes",
+   "note": "Since version 0.44 (2006)",
+   "src": [
+    5
+   ]
+  },
+  "symmetry": {
+   "v": "partial",
+   "note": "Through path effects and tiled clones",
+   "src": [
+    5
+   ]
+  },
+  "text": {
+   "v": "yes",
+   "src": [
+    3
+   ]
+  },
+  "photos": {
+   "v": "yes",
+   "src": [
+    5
+   ]
+  },
+  "filters": {
+   "v": "yes",
+   "src": [
+    3
+   ]
+  },
+  "undo": {
+   "v": "yes"
+  },
+  "timelapse": {
+   "v": "unknown"
+  },
+  "replay": {
+   "v": "no"
+  },
+  "deterministic": {
+   "v": "no"
+  },
+  "editablestrokes": {
+   "v": "yes",
+   "note": "Every line stays an editable path",
+   "src": [
+    3
+   ]
+  },
+  "psd": {
+   "v": "unknown"
+  },
+  "agentapi": {
+   "v": "yes",
+   "note": "Command line and Python extensions",
+   "src": [
+    3
+   ]
+  },
+  "plugins": {
+   "v": "yes",
+   "note": "Over 150 extensions included",
+   "src": [
+    3
+   ]
+  },
+  "cloudsync": {
+   "v": "unknown"
+  },
+  "multiplayer": {
+   "v": "no",
+   "note": "Version 0.43 of 2005 had shared editing",
+   "src": [
+    5
+   ]
+  },
+  "gallery": {
+   "v": "yes",
+   "note": "Gallery on inkscape.org",
+   "src": [
+    3
+   ]
+  },
+  "chat": {
+   "v": "unknown"
+  },
+  "contests": {
+   "v": "yes",
+   "note": "Contests for each version's About screen",
+   "src": [
+    8
+   ]
+  },
+  "game": {
+   "v": "unknown"
+  },
+  "boardpost": {
+   "v": "no"
+  },
+  "tones": {
+   "v": "partial",
+   "note": "Pattern fills",
+   "src": [
+    3
+   ]
+  },
+  "masks": {
+   "v": "unknown"
+  }
+ },
+ "year": 2003,
+ "yearNote": "announced on November 6, 2003; version 0.35 followed on November 11",
+ "lastRelease": {
+  "date": "2026-05-06",
+  "what": "version 1.4.4",
+  "src": [
+   4
+  ]
+ },
+ "era": "vector",
+ "oekaki": false,
+ "origin": null,
+ "parents": [
+  {
+   "name": "Sodipodi",
+   "rel": "fork of"
+  }
+ ],
+ "story": "Four developers of the vector editor Sodipodi, Bryce Harrington, MenTaLguY, Nathan Hurst, and Ted Gould, split off Inkscape in late 2003 to build a full editor for the web's SVG format, with a friendlier screen and open development.[^1] Version 0.43 of November 2005 added pen pressure and angle.[^5] Version 1.0 took more than 16 years and came out in May 2020.[^7,5]",
+ "cites": {
+  "year": [
+   1,
+   5
+  ],
+  "maker": [
+   1
+  ],
+  "platforms": [
+   2
+  ],
+  "price": [
+   2
+  ],
+  "tech": [
+   1,
+   2
+  ],
+  "traction": [
+   6,
+   7
+  ],
+  "strengths": [
+   2,
+   3
+  ],
+  "summary": [
+   2
+  ],
+  "parents": [
+   [
+    1
+   ]
+  ]
+ },
+ "reach": [
+  {
+   "n": 14400000,
+   "unit": "downloads",
+   "year": 2011,
+   "text": "about 14.4 million downloads from SourceForge from February 2004 to March 2011, according to a project member, who noted gaps in the count and that people also get Inkscape elsewhere",
+   "src": [
+    6
+   ]
+  }
+ ],
+ "versions": [
+  {
+   "year": 2004,
+   "name": "0.40",
+   "what": "layers, bitmap tracing, text on path",
+   "src": [
+    5
+   ],
+   "shot": {
+    "file": "screens/inkscape-0_40-2004.webp",
+    "w": 1024,
+    "h": 768,
+    "alt": "Inkscape 0.40 with glossy computer icons, an ink bottle, a pen nib, and text along a curve, beside floating windows for document preferences and fill.",
+    "by": "Andy Fitzsimon, inkscape.org",
+    "url": "https://web.archive.org/web/20050107012843/http://www.inkscape.org/screenshots/index.php",
+    "site": "inkscape.org",
+    "how": "press",
+    "version": "version 0.40 in development, 2004",
+    "read": "2026-12-23"
+   }
+  },
+  {
+   "year": 2005,
+   "name": "0.43",
+   "what": "tablet pressure and angle",
+   "src": [
+    5
+   ]
+  },
+  {
+   "year": 2008,
+   "name": "0.46",
+   "what": "docked panels, paint bucket, path effects",
+   "src": [
+    5
+   ],
+   "shot": {
+    "file": "screens/inkscape-0_46-2008.webp",
+    "w": 1066,
+    "h": 771,
+    "alt": "Inkscape 0.46 on a Mac with sample shapes, a gear, a barcode, a formula, and glowing text, with the fill and align panels docked at the right.",
+    "by": "Inkscape developers, inkscape.org",
+    "url": "https://web.archive.org/web/20100922012404/http://inkscape.org/screenshots/index.php?lang=en&version=0.46",
+    "site": "inkscape.org",
+    "how": "press",
+    "version": "version 0.46, 2008",
+    "read": "2026-12-23"
+   }
+  },
+  {
+   "year": 2009,
+   "name": "0.47",
+   "what": "eraser and spiro curves",
+   "src": [
+    5
+   ],
+   "shot": {
+    "file": "screens/inkscape-0_47-2009.webp",
+    "w": 1280,
+    "h": 800,
+    "alt": "Inkscape 0.47 with a mosaic of garden steps and pink flowers made of thousands of small tiles, with the filter editor and layers docked at the right.",
+    "by": "Gilles Pinard, inkscape.org",
+    "url": "https://web.archive.org/web/20100806115917/http://inkscape.org/screenshots/index.php",
+    "site": "inkscape.org",
+    "how": "press",
+    "version": "version 0.47, 2009",
+    "read": "2026-12-23"
+   }
+  },
+  {
+   "year": 2015,
+   "name": "0.91",
+   "what": "faster Cairo rendering, variable-width strokes",
+   "src": [
+    5
+   ]
+  },
+  {
+   "year": 2017,
+   "name": "0.92",
+   "what": "mesh gradients",
+   "src": [
+    5
+   ]
+  },
+  {
+   "year": 2020,
+   "name": "1.0",
+   "what": "GTK 3, themes, pressure-controlled PowerStroke",
+   "src": [
+    5
+   ],
+   "shot": {
+    "file": "screens/inkscape-1_0-2020.webp",
+    "w": 1270,
+    "h": 712,
+    "alt": "Inkscape 1.0 in a dark theme with a cartoon of a pilot in a red plane on a tilted page, with fill and path effect panels at the right.",
+    "by": "Rizky Djati Munggaran / Inkscape developers",
+    "url": "https://inkscape.org/~bryce/%E2%98%85screenshot-freedom-machine-inkscape-10",
+    "site": "inkscape.org",
+    "how": "free-license",
+    "version": "version 1.0 in development, October 2018",
+    "read": "2026-12-23",
+    "license": "CC BY-SA 3.0"
+   }
+  },
+  {
+   "year": 2022,
+   "name": "1.2",
+   "what": "multiple pages, merged layers panel",
+   "src": [
+    5
+   ],
+   "shot": {
+    "file": "screens/inkscape-1_2-2022.webp",
+    "w": 1280,
+    "h": 741,
+    "alt": "Part of the Inkscape 1.2 window: an illustration of rock islands shaped like 1.2 with small flying robots, beside the new Layers and Objects panel.",
+    "by": "Inkscape developers; illustration by Chris Hildenbrand",
+    "url": "https://inkscape.org/release/inkscape-1.2/",
+    "site": "inkscape.org",
+    "how": "developer",
+    "version": "version 1.2, 2022",
+    "read": "2026-12-23"
+   }
+  }
+ ],
+ "icon": {
+  "file": "icons/inkscape.webp",
+  "url": "https://commons.wikimedia.org/wiki/File:Inkscape_Logo.svg",
+  "title": "App icon",
+  "site": "Wikimedia Commons",
+  "read": "2026-12-23",
+  "note": "From Wikimedia Commons"
+ },
+ "orgs": [
+  "Inkscape project"
+ ],
+ "byKind": "community",
+ "shot": {
+  "file": "screens/inkscape-0_40-2004.webp",
+  "w": 1024,
+  "h": 768,
+  "alt": "Inkscape 0.40 with glossy computer icons, an ink bottle, a pen nib, and text along a curve, beside floating windows for document preferences and fill.",
+  "by": "Andy Fitzsimon, inkscape.org",
+  "url": "https://web.archive.org/web/20050107012843/http://www.inkscape.org/screenshots/index.php",
+  "site": "inkscape.org",
+  "how": "press",
+  "version": "version 0.40 in development, 2004",
+  "read": "2026-12-23"
+ },
+ "vector": true,
+ "tags": {
+  "platforms": [
+   "Windows",
+   "Mac",
+   "Linux"
+  ],
+  "cost": "free",
+  "open": "yes",
+  "license": "GPL",
+  "draw": true,
+  "ai": "no"
+ },
+ "signals": {
+  "stars": 4223,
+  "hn": 185,
+  "wiki": 210699,
+  "day": "2026-12-23"
+ },
+ "now": {
+  "file": "screens/inkscape.webp",
+  "w": 1280,
+  "h": 720,
+  "alt": "Inkscape 1.4 in Spanish with its About Screen illustration of a woman and a tree open beside the filter gallery.",
+  "by": "Seba4108, Wikimedia Commons",
+  "url": "https://commons.wikimedia.org/wiki/File:Screenshot_of_Inkscape_1.4.png",
+  "site": "commons.wikimedia.org",
+  "how": "free-license",
+  "license": "CC BY-SA 4.0",
+  "version": "1.4 (2025)",
+  "read": "2026-12-23"
+ },
+ "try": [
+  {
+   "url": "https://apps.microsoft.com/detail/9pd9bhglfc7h",
+   "label": "Microsoft Store",
+   "kind": "store",
+   "platform": "Windows",
+   "price": "free",
+   "checked": "2026-12-23"
+  },
+  {
+   "url": "https://inkscape.org/release/",
+   "label": "Free download",
+   "kind": "download",
+   "platform": "Windows, Mac, Linux",
+   "price": "free",
+   "checked": "2026-12-23"
+  },
+  {
+   "url": "https://gitlab.com/inkscape/inkscape",
+   "label": "Source code",
+   "kind": "source",
+   "price": "free",
+   "checked": "2026-12-23"
+  }
+ ]
+}

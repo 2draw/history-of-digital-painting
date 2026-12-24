@@ -1,0 +1,375 @@
+{
+ "id": "paintbbs-neo",
+ "name": "PaintBBS NEO",
+ "maker": "funige",
+ "kind": "open-source project",
+ "status": "released",
+ "url": "https://github.com/funige/neo",
+ "platforms": "Web browser, including iOS Safari",
+ "price": "Free",
+ "tech": "JavaScript, HTML5 canvas",
+ "summary": "A JavaScript rebuild of the PaintBBS oekaki applet, used by drawing boards without Java.",
+ "strengths": "Keeps the PaintBBS feel on current browsers and tablets.",
+ "traction": "44 GitHub stars (repository recreated in 2024)",
+ "lastChecked": "2026-12-23",
+ "sources": [
+  {
+   "url": "https://raw.githubusercontent.com/funige/neo/master/README.md",
+   "title": "PaintBBS NEO README",
+   "by": "funige",
+   "site": "GitHub",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://note.com/satopian/n/n416bc81913b3",
+   "title": "お絵かき掲示板を絶滅の危機から救った人々",
+   "by": "さとぴあ (satopian)",
+   "site": "note",
+   "date": "2019-01-31",
+   "read": "2026-12-23",
+   "titleEn": "The people who saved oekaki boards from extinction"
+  },
+  {
+   "url": "https://note.com/satopian/n/n45a6309b1918",
+   "title": "｢お絵描き掲示板の歴史と今｣に資料を提供しました",
+   "by": "さとぴあ (satopian)",
+   "site": "note",
+   "date": "2022-10-30",
+   "read": "2026-12-23",
+   "titleEn": "I provided material for “Oekaki boards, past and present”"
+  },
+  {
+   "url": "https://github.com/funige/neo",
+   "title": "PaintBBS NEO",
+   "by": "funige",
+   "site": "GitHub",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://10eastern.com/oekaki-history",
+   "title": "Oekaki History",
+   "site": "10eastern",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://github.com/funige/neo/commits",
+   "title": "funige/neo commits",
+   "by": "funige",
+   "site": "GitHub",
+   "read": "2026-12-23"
+  }
+ ],
+ "year": 2016,
+ "yearNote": "changelog starts with version 0.1 on September 21, 2016",
+ "ended": null,
+ "era": "browser",
+ "oekaki": true,
+ "origin": null,
+ "parents": [
+  {
+   "id": "paintbbs",
+   "rel": "remake of"
+  }
+ ],
+ "story": "funige published PaintBBS NEO in 2016 to rebuild Shi-chan’s PaintBBS in JavaScript as browsers dropped Java, without having been able to reach the original author.[^1,2] Futaba’s drawing board adopted it in 2017, and version 1.5 added drawing replays.[^1] It is still updated in 2026.[^1]",
+ "features": {
+  "browser": {
+   "v": "yes",
+   "src": [
+    1
+   ]
+  },
+  "ipad": {
+   "v": "yes",
+   "note": "iOS Safari supported",
+   "src": [
+    1
+   ]
+  },
+  "iphone": {
+   "v": "yes",
+   "note": "Mobile Safari is officially supported",
+   "src": [
+    1
+   ]
+  },
+  "android": {
+   "v": "partial",
+   "note": "Mostly works, but not officially supported",
+   "src": [
+    1
+   ]
+  },
+  "desktop": {
+   "v": "unknown"
+  },
+  "offline": {
+   "v": "unknown"
+  },
+  "gpu": {
+   "v": "unknown"
+  },
+  "free": {
+   "v": "yes"
+  },
+  "once": {
+   "v": "no"
+  },
+  "subscription": {
+   "v": "no"
+  },
+  "opensource": {
+   "v": "unknown"
+  },
+  "noaitraining": {
+   "v": "unknown"
+  },
+  "aifeatures": {
+   "v": "unknown"
+  },
+  "noaccount": {
+   "v": "unknown"
+  },
+  "pigment": {
+   "v": "unknown"
+  },
+  "wetblend": {
+   "v": "unknown"
+  },
+  "watercolor": {
+   "v": "unknown"
+  },
+  "impasto": {
+   "v": "unknown"
+  },
+  "drying": {
+   "v": "unknown"
+  },
+  "ground": {
+   "v": "unknown"
+  },
+  "palette": {
+   "v": "unknown"
+  },
+  "knife": {
+   "v": "unknown"
+  },
+  "pressure": {
+   "v": "unknown"
+  },
+  "tilt": {
+   "v": "unknown"
+  },
+  "bristles": {
+   "v": "unknown"
+  },
+  "brusheditor": {
+   "v": "unknown"
+  },
+  "brushimport": {
+   "v": "unknown"
+  },
+  "smudge": {
+   "v": "partial",
+   "note": "Blur tool only"
+  },
+  "smoothing": {
+   "v": "yes",
+   "note": "Added in 2026; the host page turns it on",
+   "src": [
+    1
+   ]
+  },
+  "layers": {
+   "v": "yes",
+   "src": [
+    2
+   ]
+  },
+  "infinite": {
+   "v": "unknown"
+  },
+  "vector": {
+   "v": "unknown"
+  },
+  "guides": {
+   "v": "unknown"
+  },
+  "selection": {
+   "v": "unknown"
+  },
+  "animation": {
+   "v": "unknown"
+  },
+  "blendmodes": {
+   "v": "no"
+  },
+  "layermasks": {
+   "v": "unknown"
+  },
+  "symmetry": {
+   "v": "no"
+  },
+  "text": {
+   "v": "yes"
+  },
+  "photos": {
+   "v": "unknown"
+  },
+  "filters": {
+   "v": "partial",
+   "note": "Blurs a selected area"
+  },
+  "undo": {
+   "v": "unknown"
+  },
+  "timelapse": {
+   "v": "unknown"
+  },
+  "replay": {
+   "v": "yes",
+   "note": "Not compatible with Java .pch files",
+   "src": [
+    1
+   ]
+  },
+  "deterministic": {
+   "v": "unknown"
+  },
+  "editablestrokes": {
+   "v": "unknown"
+  },
+  "psd": {
+   "v": "unknown"
+  },
+  "agentapi": {
+   "v": "unknown"
+  },
+  "plugins": {
+   "v": "unknown"
+  },
+  "cloudsync": {
+   "v": "unknown"
+  },
+  "multiplayer": {
+   "v": "unknown"
+  },
+  "gallery": {
+   "v": "unknown"
+  },
+  "chat": {
+   "v": "unknown"
+  },
+  "contests": {
+   "v": "unknown"
+  },
+  "game": {
+   "v": "unknown"
+  },
+  "boardpost": {
+   "v": "yes",
+   "note": "Used by board scripts such as POTI-board and Petit Note",
+   "src": [
+    1
+   ]
+  },
+  "tones": {
+   "v": "unknown"
+  },
+  "masks": {
+   "v": "unknown"
+  }
+ },
+ "cites": {
+  "year": [
+   1,
+   3
+  ],
+  "maker": [
+   2
+  ],
+  "platforms": [
+   1
+  ],
+  "price": [
+   4
+  ],
+  "tech": [
+   1
+  ],
+  "traction": [
+   4
+  ],
+  "strengths": [
+   1,
+   2
+  ],
+  "summary": [
+   1
+  ],
+  "parents": [
+   [
+    1
+   ]
+  ]
+ },
+ "signals": {
+  "stars": 44,
+  "day": "2026-12-23"
+ },
+ "lastRelease": {
+  "date": "2026-12-21",
+  "what": "last change to its code",
+  "src": [
+   6
+  ]
+ },
+ "orgs": [
+  "funige"
+ ],
+ "byKind": "people",
+ "shot": {
+  "file": "screens/paintbbs-neo.webp",
+  "w": 1280,
+  "h": 900,
+  "alt": "PaintBBS NEO on a drawing board page with a simple house, tree, and sun, and its tool and color column at right.",
+  "url": "https://neo.websozai.jp/potiboard.php",
+  "site": "neo.websozai.jp",
+  "how": "captured",
+  "version": "December 23, 2026",
+  "read": "2026-12-23"
+ },
+ "tags": {
+  "platforms": [
+   "Web"
+  ],
+  "cost": "free",
+  "open": "no",
+  "license": "No license stated in the repository",
+  "draw": true,
+  "ai": "no"
+ },
+ "try": [
+  {
+   "url": "https://paintbbs.sakura.ne.jp/",
+   "label": "Petit Note board (Japanese)",
+   "kind": "browser",
+   "price": "free",
+   "checked": "2026-12-23"
+  },
+  {
+   "url": "https://2draw.net/draw/guest/?tool=paintbbs",
+   "label": "Original PaintBBS, on 2draw.net",
+   "kind": "remake",
+   "price": "free",
+   "checked": "2026-12-23"
+  },
+  {
+   "url": "https://github.com/funige/neo",
+   "label": "Source code",
+   "kind": "source",
+   "price": "free",
+   "checked": "2026-12-23"
+  }
+ ]
+}

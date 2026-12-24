@@ -1,0 +1,350 @@
+{
+ "id": "impasto",
+ "name": "impasto",
+ "maker": "Brady Starr (Brady UX)",
+ "kind": "web-app",
+ "status": "beta",
+ "url": "https://bradyux.com/experiments/impasto/",
+ "platforms": "iPad with Apple Pencil (live beta at impasto.bradyux.com)",
+ "price": "Not stated (beta)",
+ "tech": "Not specified; built with an AI engineering partner",
+ "summary": "An iPad and Apple Pencil oil painting experiment with ten pigments, real-clock drying, and medium, turps, sanding and varnish. Made for painters who want paint that behaves like oil.",
+ "strengths": "Paint dries on a real clock, from the top down, so thick passages stay workable for months.",
+ "traction": "Unknown; live for testers, no counts given",
+ "sources": [
+  {
+   "url": "https://bradyux.com/experiments/impasto/",
+   "title": "impasto: oil paint that behaves like the real thing",
+   "by": "Brady Starr",
+   "site": "Brady UX",
+   "date": "2026",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://impasto.bradyux.com/",
+   "title": "impasto: realistic oil painting for iPad",
+   "by": "Brady Starr",
+   "site": "impasto",
+   "date": "2026-12-19",
+   "read": "2026-12-23"
+  }
+ ],
+ "lastChecked": "2026-12-23",
+ "features": {
+  "browser": {
+   "v": "partial",
+   "note": "Beta served at impasto.bradyux.com; iPad focus",
+   "src": [
+    1
+   ]
+  },
+  "ipad": {
+   "v": "yes",
+   "src": [
+    1
+   ]
+  },
+  "iphone": {
+   "v": "partial",
+   "note": "Runs in the browser with a phone layout; made for iPad",
+   "src": [
+    2
+   ]
+  },
+  "android": {
+   "v": "unknown"
+  },
+  "desktop": {
+   "v": "unknown"
+  },
+  "offline": {
+   "v": "unknown"
+  },
+  "gpu": {
+   "v": "unknown"
+  },
+  "free": {
+   "v": "unknown"
+  },
+  "once": {
+   "v": "unknown"
+  },
+  "subscription": {
+   "v": "unknown"
+  },
+  "opensource": {
+   "v": "unknown"
+  },
+  "noaitraining": {
+   "v": "unknown"
+  },
+  "aifeatures": {
+   "v": "partial",
+   "note": "Painting teacher hints; built with AI partner",
+   "src": [
+    1
+   ]
+  },
+  "noaccount": {
+   "v": "yes",
+   "note": "Signing in saves paintings to an online library",
+   "src": [
+    2
+   ]
+  },
+  "pigment": {
+   "v": "yes",
+   "note": "10 pigments",
+   "src": [
+    1
+   ]
+  },
+  "wetblend": {
+   "v": "yes",
+   "src": [
+    1
+   ]
+  },
+  "watercolor": {
+   "v": "unknown"
+  },
+  "impasto": {
+   "v": "yes",
+   "note": "Real paint thickness",
+   "src": [
+    1
+   ]
+  },
+  "drying": {
+   "v": "yes",
+   "note": "Real-clock, top-down; no dry button",
+   "src": [
+    1
+   ]
+  },
+  "ground": {
+   "v": "yes",
+   "note": "Gesso, linen and panel weaves",
+   "src": [
+    1
+   ]
+  },
+  "palette": {
+   "v": "yes",
+   "src": [
+    1
+   ]
+  },
+  "knife": {
+   "v": "unknown"
+  },
+  "pressure": {
+   "v": "unknown"
+  },
+  "tilt": {
+   "v": "unknown"
+  },
+  "bristles": {
+   "v": "yes",
+   "note": "Bristle grooves, brushes get dirty",
+   "src": [
+    1
+   ]
+  },
+  "brusheditor": {
+   "v": "unknown"
+  },
+  "brushimport": {
+   "v": "unknown"
+  },
+  "smudge": {
+   "v": "partial",
+   "note": "Wet paint mixes under the brush",
+   "src": [
+    2
+   ]
+  },
+  "smoothing": {
+   "v": "unknown"
+  },
+  "layers": {
+   "v": "unknown"
+  },
+  "infinite": {
+   "v": "unknown"
+  },
+  "vector": {
+   "v": "unknown"
+  },
+  "guides": {
+   "v": "unknown"
+  },
+  "selection": {
+   "v": "unknown"
+  },
+  "animation": {
+   "v": "unknown"
+  },
+  "blendmodes": {
+   "v": "unknown"
+  },
+  "layermasks": {
+   "v": "unknown"
+  },
+  "symmetry": {
+   "v": "unknown"
+  },
+  "text": {
+   "v": "unknown"
+  },
+  "photos": {
+   "v": "partial",
+   "note": "As a reference to paint from",
+   "src": [
+    2
+   ]
+  },
+  "filters": {
+   "v": "unknown"
+  },
+  "undo": {
+   "v": "unknown"
+  },
+  "timelapse": {
+   "v": "unknown"
+  },
+  "replay": {
+   "v": "unknown"
+  },
+  "deterministic": {
+   "v": "unknown"
+  },
+  "editablestrokes": {
+   "v": "unknown"
+  },
+  "psd": {
+   "v": "unknown"
+  },
+  "agentapi": {
+   "v": "unknown"
+  },
+  "plugins": {
+   "v": "unknown"
+  },
+  "cloudsync": {
+   "v": "partial",
+   "note": "Private libraries and saved paintings with sign-in",
+   "src": [
+    1
+   ]
+  },
+  "multiplayer": {
+   "v": "partial",
+   "note": "Planned",
+   "src": [
+    1
+   ]
+  },
+  "gallery": {
+   "v": "partial",
+   "note": "Planned",
+   "src": [
+    1
+   ]
+  },
+  "chat": {
+   "v": "unknown"
+  },
+  "contests": {
+   "v": "unknown"
+  },
+  "game": {
+   "v": "unknown"
+  },
+  "boardpost": {
+   "v": "no"
+  },
+  "tones": {
+   "v": "unknown"
+  },
+  "masks": {
+   "v": "unknown"
+  }
+ },
+ "year": 2026,
+ "yearNote": "listed as a 2026 experiment",
+ "era": "browser",
+ "oekaki": false,
+ "parents": [],
+ "story": "Brady Starr, a trained painter, built impasto in 2026 with an AI engineering partner to get back into painting.[^1] It is an iPad oil painting experiment with real-time drying that went to testers within two days of the first feel test.[^1]",
+ "cites": {
+  "year": [
+   1
+  ],
+  "maker": [
+   1
+  ],
+  "platforms": [
+   1
+  ],
+  "strengths": [
+   1
+  ],
+  "summary": [
+   1
+  ]
+ },
+ "icon": {
+  "file": "icons/impasto.webp",
+  "url": "https://bradyux.com/experiments/impasto/img/logo.png",
+  "title": "Icon",
+  "by": "Brady Starr",
+  "site": "bradyux.com",
+  "read": "2026-12-23",
+  "note": "From bradyux.com"
+ },
+ "lastRelease": {
+  "date": "2026-12-19",
+  "what": "last dated change in its page code",
+  "src": [
+   2
+  ]
+ },
+ "orgs": [
+  "Brady Starr"
+ ],
+ "byKind": "people",
+ "shot": {
+  "file": "screens/impasto.webp",
+  "w": 1280,
+  "h": 800,
+  "alt": "Impasto with an oil-style sunset over a marsh, brushes at left, paint colors below, and a mixing palette at right.",
+  "url": "https://impasto.bradyux.com/",
+  "site": "impasto.bradyux.com",
+  "how": "captured",
+  "version": "December 23, 2026",
+  "read": "2026-12-23"
+ },
+ "tags": {
+  "platforms": [
+   "Web"
+  ],
+  "cost": "free",
+  "open": "unknown",
+  "draw": true,
+  "ai": "yes",
+  "aiSrc": [
+   1
+  ]
+ },
+ "try": [
+  {
+   "url": "https://impasto.bradyux.com/",
+   "label": "Open the live beta",
+   "kind": "browser",
+   "platform": "iPad, in the browser",
+   "price": "unknown",
+   "checked": "2026-12-23"
+  }
+ ]
+}

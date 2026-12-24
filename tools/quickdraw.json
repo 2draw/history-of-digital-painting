@@ -1,0 +1,364 @@
+{
+ "id": "quickdraw",
+ "name": "Quick, Draw!",
+ "maker": "Google (Creative Lab and Data Arts Team)",
+ "kind": "web-app",
+ "status": "released",
+ "url": "https://quickdraw.withgoogle.com/",
+ "platforms": "Web browser",
+ "price": "Free",
+ "tech": "A neural network guesses the drawing; drawings are kept as timestamped vectors",
+ "summary": "A web game that gives you 20 seconds to draw a word while a neural network guesses.",
+ "strengths": "Its players' drawings became an open data set of 50 million sketches.",
+ "traction": "One billion drawings in about its first year; 20 million players by August 2017, by Google's count",
+ "lastChecked": "2026-12-23",
+ "sources": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Quick,_Draw!",
+   "title": "Quick, Draw!",
+   "site": "Wikipedia",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://blog.google/innovation-and-ai/products/quick-draw-one-billion-drawings-around-world/",
+   "title": "A look at one billion drawings from around the world",
+   "by": "Jonas Jongejan",
+   "site": "Google",
+   "date": "2017-12-08",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://quickdraw.withgoogle.com/data",
+   "title": "Quick, Draw! The Data",
+   "site": "Google",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://github.com/googlecreativelab/quickdraw-dataset",
+   "title": "The Quick, Draw! Dataset",
+   "by": "Google Creative Lab",
+   "site": "GitHub",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://research.google/blog/exploring-and-visualizing-an-open-global-dataset/",
+   "title": "Exploring and Visualizing an Open Global Dataset",
+   "by": "Reena Jana and Josh Lovejoy",
+   "site": "Google Research",
+   "date": "2017-08-25",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://quickdraw.withgoogle.com/",
+   "title": "Quick, Draw!",
+   "site": "Google",
+   "read": "2026-12-23"
+  }
+ ],
+ "year": 2016,
+ "yearNote": "November 14, 2016",
+ "ended": null,
+ "era": "browser",
+ "oekaki": false,
+ "origin": null,
+ "parents": [],
+ "story": "Google released Quick, Draw! on November 14, 2016, with a design team that included Jonas Jongejan and Henry Rowley.[^1] It was a way for anyone to play with machine learning.[^2] Players made one billion drawings by December 2017,[^2] and Google published 50 million of them as an open data set.[^4]",
+ "features": {
+  "browser": {
+   "v": "yes",
+   "src": [
+    2
+   ]
+  },
+  "ipad": {
+   "v": "unknown"
+  },
+  "iphone": {
+   "v": "yes",
+   "note": "The web page has a phone layout and touch drawing",
+   "src": [
+    6
+   ]
+  },
+  "android": {
+   "v": "yes",
+   "note": "The web page has a phone layout and touch drawing",
+   "src": [
+    6
+   ]
+  },
+  "desktop": {
+   "v": "unknown"
+  },
+  "offline": {
+   "v": "unknown"
+  },
+  "gpu": {
+   "v": "unknown"
+  },
+  "free": {
+   "v": "yes"
+  },
+  "once": {
+   "v": "unknown"
+  },
+  "subscription": {
+   "v": "unknown"
+  },
+  "opensource": {
+   "v": "unknown"
+  },
+  "noaitraining": {
+   "v": "unknown"
+  },
+  "aifeatures": {
+   "v": "unknown"
+  },
+  "noaccount": {
+   "v": "yes"
+  },
+  "pigment": {
+   "v": "unknown"
+  },
+  "wetblend": {
+   "v": "unknown"
+  },
+  "watercolor": {
+   "v": "unknown"
+  },
+  "impasto": {
+   "v": "unknown"
+  },
+  "drying": {
+   "v": "unknown"
+  },
+  "ground": {
+   "v": "unknown"
+  },
+  "palette": {
+   "v": "unknown"
+  },
+  "knife": {
+   "v": "unknown"
+  },
+  "pressure": {
+   "v": "unknown"
+  },
+  "tilt": {
+   "v": "unknown"
+  },
+  "bristles": {
+   "v": "unknown"
+  },
+  "brusheditor": {
+   "v": "unknown"
+  },
+  "brushimport": {
+   "v": "unknown"
+  },
+  "smudge": {
+   "v": "unknown"
+  },
+  "smoothing": {
+   "v": "unknown"
+  },
+  "layers": {
+   "v": "unknown"
+  },
+  "infinite": {
+   "v": "unknown"
+  },
+  "vector": {
+   "v": "unknown"
+  },
+  "guides": {
+   "v": "unknown"
+  },
+  "selection": {
+   "v": "unknown"
+  },
+  "animation": {
+   "v": "unknown"
+  },
+  "blendmodes": {
+   "v": "unknown"
+  },
+  "layermasks": {
+   "v": "unknown"
+  },
+  "symmetry": {
+   "v": "unknown"
+  },
+  "text": {
+   "v": "unknown"
+  },
+  "photos": {
+   "v": "unknown"
+  },
+  "filters": {
+   "v": "unknown"
+  },
+  "undo": {
+   "v": "unknown"
+  },
+  "timelapse": {
+   "v": "unknown"
+  },
+  "replay": {
+   "v": "unknown"
+  },
+  "deterministic": {
+   "v": "unknown"
+  },
+  "editablestrokes": {
+   "v": "partial",
+   "note": "Stored as timestamped vectors, not editable in the game",
+   "src": [
+    4
+   ]
+  },
+  "psd": {
+   "v": "unknown"
+  },
+  "agentapi": {
+   "v": "unknown"
+  },
+  "plugins": {
+   "v": "unknown"
+  },
+  "cloudsync": {
+   "v": "unknown"
+  },
+  "multiplayer": {
+   "v": "no",
+   "note": "One player against the network",
+   "src": [
+    1
+   ]
+  },
+  "gallery": {
+   "v": "yes",
+   "note": "Data page shows recognized drawings",
+   "src": [
+    4
+   ]
+  },
+  "chat": {
+   "v": "unknown"
+  },
+  "contests": {
+   "v": "yes",
+   "note": "Gives you a word for each round",
+   "src": [
+    1
+   ]
+  },
+  "game": {
+   "v": "yes",
+   "note": "A neural network guesses your drawing",
+   "src": [
+    1
+   ]
+  },
+  "boardpost": {
+   "v": "unknown"
+  },
+  "tones": {
+   "v": "unknown"
+  },
+  "masks": {
+   "v": "unknown"
+  }
+ },
+ "cites": {
+  "year": [
+   1
+  ],
+  "maker": [
+   1
+  ],
+  "platforms": [
+   1
+  ],
+  "tech": [
+   1,
+   4
+  ],
+  "traction": [
+   2,
+   5
+  ],
+  "summary": [
+   1
+  ],
+  "strengths": [
+   4
+  ]
+ },
+ "reach": [
+  {
+   "n": 1000000000,
+   "unit": "works",
+   "year": 2017,
+   "text": "one billion drawings from November 2016 to December 2017, by Google's count",
+   "src": [
+    2
+   ]
+  },
+  {
+   "n": 20000000,
+   "unit": "users",
+   "year": 2017,
+   "text": "20 million players by August 2017, by Google's count",
+   "src": [
+    5
+   ]
+  }
+ ],
+ "orgs": [
+  "Google"
+ ],
+ "byKind": "company",
+ "shot": {
+  "file": "screens/quickdraw.webp",
+  "w": 1280,
+  "h": 900,
+  "alt": "Quick, Draw! round asking for a belt, with 16 seconds left; a house is drawn and the game says it sees a house.",
+  "url": "https://quickdraw.withgoogle.com/",
+  "site": "quickdraw.withgoogle.com",
+  "how": "captured",
+  "version": "December 23, 2026",
+  "read": "2026-12-23"
+ },
+ "tags": {
+  "platforms": [
+   "Web"
+  ],
+  "cost": "free",
+  "open": "no",
+  "draw": true,
+  "ai": "no"
+ },
+ "icon": {
+  "file": "icons/quickdraw.webp",
+  "url": "https://quickdraw.withgoogle.com/",
+  "title": "Quick, Draw! site icon",
+  "by": "Google",
+  "site": "quickdraw.withgoogle.com",
+  "read": "2026-12-23",
+  "note": "The site's own icon"
+ },
+ "signals": {
+  "wiki": 29719,
+  "day": "2026-12-23"
+ },
+ "try": [
+  {
+   "url": "https://quickdraw.withgoogle.com/",
+   "label": "Play in the browser",
+   "kind": "browser",
+   "price": "free",
+   "checked": "2026-12-23"
+  }
+ ]
+}

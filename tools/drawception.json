@@ -1,0 +1,347 @@
+{
+ "id": "drawception",
+ "name": "Drawception",
+ "maker": "Jeremiah Freyholtz, known on the site as Reed",
+ "kind": "web-app",
+ "status": "released",
+ "url": "https://drawception.com/",
+ "platforms": "Web browser",
+ "price": "Free, with optional account upgrades",
+ "tech": "HTML and JavaScript",
+ "summary": "A turn-based telephone game in which strangers alternate between drawing a phrase and describing a drawing.",
+ "strengths": "No ads, and finished games stay up to browse.",
+ "traction": "Millions of games played, by the maker's count",
+ "lastChecked": "2026-12-23",
+ "sources": [
+  {
+   "url": "https://web.archive.org/web/20261201153202/https://drawception.com/about/",
+   "title": "About Drawception",
+   "by": "Reed",
+   "site": "drawception.com",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Drawception",
+   "title": "Drawception",
+   "site": "Wikipedia",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://www.instantfundas.com/2012/04/drawception-humorous-game-based-on.html",
+   "title": "Drawception: Humorous Game Based on Broken Picture Telephone",
+   "by": "Kaushik Patowary",
+   "site": "Instant Fundas",
+   "date": "2012-04-03",
+   "read": "2026-12-23"
+  }
+ ],
+ "year": 2012,
+ "yearNote": "early beta, March 26, 2012",
+ "ended": null,
+ "lastRelease": {
+  "date": "2026-11-20",
+  "what": "version v2026NOV20",
+  "src": [
+   1
+  ]
+ },
+ "era": "social",
+ "oekaki": false,
+ "origin": null,
+ "parents": [
+  {
+   "id": "brokenpicturetelephone",
+   "rel": "inspired by"
+  }
+ ],
+ "story": "Jeremiah Freyholtz released Drawception as an early beta on March 26, 2012.[^2] Broken Picture Telephone was offline at the time, and a blog that April presented Drawception as the game that took its place.[^3] It is still run and funded by one independent developer, who hopes optional account upgrades will one day cover its costs.[^1]",
+ "features": {
+  "browser": {
+   "v": "yes",
+   "src": [
+    1
+   ]
+  },
+  "ipad": {
+   "v": "unknown"
+  },
+  "iphone": {
+   "v": "unknown"
+  },
+  "android": {
+   "v": "unknown"
+  },
+  "desktop": {
+   "v": "unknown"
+  },
+  "offline": {
+   "v": "unknown"
+  },
+  "gpu": {
+   "v": "unknown"
+  },
+  "free": {
+   "v": "yes",
+   "src": [
+    1
+   ]
+  },
+  "once": {
+   "v": "unknown"
+  },
+  "subscription": {
+   "v": "unknown"
+  },
+  "opensource": {
+   "v": "unknown"
+  },
+  "noaitraining": {
+   "v": "unknown"
+  },
+  "aifeatures": {
+   "v": "unknown"
+  },
+  "noaccount": {
+   "v": "no",
+   "src": [
+    1
+   ]
+  },
+  "pigment": {
+   "v": "unknown"
+  },
+  "wetblend": {
+   "v": "unknown"
+  },
+  "watercolor": {
+   "v": "unknown"
+  },
+  "impasto": {
+   "v": "unknown"
+  },
+  "drying": {
+   "v": "unknown"
+  },
+  "ground": {
+   "v": "unknown"
+  },
+  "palette": {
+   "v": "unknown"
+  },
+  "knife": {
+   "v": "unknown"
+  },
+  "pressure": {
+   "v": "unknown"
+  },
+  "tilt": {
+   "v": "unknown"
+  },
+  "bristles": {
+   "v": "unknown"
+  },
+  "brusheditor": {
+   "v": "unknown"
+  },
+  "brushimport": {
+   "v": "unknown"
+  },
+  "smudge": {
+   "v": "unknown"
+  },
+  "smoothing": {
+   "v": "unknown"
+  },
+  "layers": {
+   "v": "unknown"
+  },
+  "infinite": {
+   "v": "unknown"
+  },
+  "vector": {
+   "v": "unknown"
+  },
+  "guides": {
+   "v": "unknown"
+  },
+  "selection": {
+   "v": "unknown"
+  },
+  "animation": {
+   "v": "unknown"
+  },
+  "blendmodes": {
+   "v": "unknown"
+  },
+  "layermasks": {
+   "v": "unknown"
+  },
+  "symmetry": {
+   "v": "unknown"
+  },
+  "text": {
+   "v": "unknown"
+  },
+  "photos": {
+   "v": "unknown"
+  },
+  "filters": {
+   "v": "unknown"
+  },
+  "undo": {
+   "v": "unknown"
+  },
+  "timelapse": {
+   "v": "unknown"
+  },
+  "replay": {
+   "v": "unknown"
+  },
+  "deterministic": {
+   "v": "unknown"
+  },
+  "editablestrokes": {
+   "v": "unknown"
+  },
+  "psd": {
+   "v": "unknown"
+  },
+  "agentapi": {
+   "v": "unknown"
+  },
+  "plugins": {
+   "v": "unknown"
+  },
+  "cloudsync": {
+   "v": "unknown"
+  },
+  "multiplayer": {
+   "v": "partial",
+   "note": "Players take turns in a chain",
+   "src": [
+    2
+   ]
+  },
+  "gallery": {
+   "v": "yes",
+   "note": "Finished games can be browsed",
+   "src": [
+    1,
+    3
+   ]
+  },
+  "chat": {
+   "v": "unknown"
+  },
+  "contests": {
+   "v": "unknown"
+  },
+  "game": {
+   "v": "yes",
+   "src": [
+    1
+   ]
+  },
+  "boardpost": {
+   "v": "unknown"
+  },
+  "tones": {
+   "v": "unknown"
+  },
+  "masks": {
+   "v": "unknown"
+  }
+ },
+ "cites": {
+  "year": [
+   2
+  ],
+  "maker": [
+   2,
+   1
+  ],
+  "platforms": [
+   1
+  ],
+  "price": [
+   1
+  ],
+  "tech": [
+   2
+  ],
+  "traction": [
+   1
+  ],
+  "summary": [
+   1,
+   2
+  ],
+  "strengths": [
+   1,
+   3
+  ],
+  "parents": [
+   [
+    3
+   ]
+  ]
+ },
+ "reach": [
+  {
+   "n": 1000000,
+   "unit": "works",
+   "year": 2026,
+   "text": "millions of games played, by the maker's count, each with several drawings",
+   "src": [
+    1
+   ]
+  }
+ ],
+ "icon": {
+  "file": "icons/drawception.webp",
+  "url": "https://en.wikipedia.org/wiki/File:Drawception_cover.webp",
+  "title": "App icon",
+  "site": "Wikipedia",
+  "read": "2026-12-23",
+  "note": "From Wikipedia"
+ },
+ "orgs": [
+  "Blue Flame Labs"
+ ],
+ "byKind": "people",
+ "shot": {
+  "file": "screens/drawception.webp",
+  "w": 591,
+  "h": 731,
+  "alt": "A finished Drawception game: a grid of twelve panels alternating captions about Batman with players' drawings of them.",
+  "by": "Instant Fundas (article)",
+  "url": "https://www.instantfundas.com/2012/04/drawception-humorous-game-based-on.html",
+  "site": "instantfundas.com",
+  "how": "press",
+  "version": "2012",
+  "read": "2026-12-23"
+ },
+ "tags": {
+  "platforms": [
+   "Web"
+  ],
+  "cost": "free with paid extras",
+  "open": "unknown",
+  "draw": true,
+  "ai": "no"
+ },
+ "signals": {
+  "hn": 0,
+  "wiki": 2633,
+  "day": "2026-12-23"
+ },
+ "try": [
+  {
+   "url": "https://drawception.com/",
+   "label": "Play in the browser",
+   "kind": "browser",
+   "price": "free",
+   "checked": "2026-12-23"
+  }
+ ]
+}

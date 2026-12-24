@@ -1,0 +1,365 @@
+{
+ "id": "aggie",
+ "name": "Aggie.io",
+ "maker": "Radek Eichler (Code Charm)",
+ "kind": "web-app",
+ "status": "abandoned",
+ "url": "https://magma.com/",
+ "platforms": "Web browser",
+ "price": "Free tier",
+ "tech": "Browser app with a multiplayer raster engine",
+ "summary": "A browser shared canvas that friends joined by link, without signing up.",
+ "strengths": "Instant collaborative painting from a link.",
+ "traction": "Unknown",
+ "lastChecked": "2026-12-23",
+ "sources": [
+  {
+   "url": "https://80.lv/articles/the-story-and-development-of-magma-a-collaborative-art-platform/",
+   "title": "The Story and Development of Magma, a Collaborative Art Platform",
+   "by": "Arti Sergeev; interview with the Magma Team",
+   "site": "80 Level",
+   "date": "2023-04-13",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://blog.artbase.au/blog/aggie-io-magma-draw-with-friends-online/",
+   "title": "aggie.io Is Now Magma: Where to Draw With Friends Online in 2026",
+   "by": "artbase",
+   "site": "artbase Blog",
+   "date": "2026-10-23",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://codecharm.notion.site/Aggie-Transition-to-Magma-b79792a674284d4b856b92e4f1d88351",
+   "title": "Aggie Transition to Magma",
+   "by": "Magma team",
+   "site": "Notion",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://comiccrusaders.com/editorial/announcing-magma-studio-the-ultimate-collaborative-browser-based-drawing-application/?amp=1",
+   "title": "Announcing Magma Studio, the Ultimate Collaborative Browser-Based Drawing Application",
+   "by": "Al Mega",
+   "site": "Comic Crusaders",
+   "date": "2020-09-10",
+   "read": "2026-12-23"
+  },
+  {
+   "read": "2026-12-23",
+   "url": "https://web.archive.org/web/20160315004022/http://aggie.io/",
+   "site": "aggie.io",
+   "title": "Aggie.io"
+  },
+  {
+   "url": "https://www.ilovefreesoftware.com/23/webware/free-online-collaborative-paint-app-with-native-stylus-support.html",
+   "title": "Free Online Collaborative Paint App with Native Stylus Support",
+   "by": "Kajal Sharma",
+   "site": "I Love Free Software",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://www.ilovefreesoftware.com/03/webware/online-collaborative-drawing-chat-support-unlimited-users.html",
+   "title": "Online Collaborative Drawing with Chat Support, Unlimited Users",
+   "by": "Salman Khan",
+   "site": "I Love Free Software",
+   "read": "2026-12-23"
+  }
+ ],
+ "year": 2016,
+ "ended": 2024,
+ "endedNote": "became Magma on March 15, 2024",
+ "era": "social",
+ "oekaki": false,
+ "origin": null,
+ "parents": [],
+ "story": "Radek Eichler made Aggie in 2016 to draw with friends abroad, then published it.[^1] Its collaborative canvas technology was the first version of what became Magma, which the team committed to full time in 2020.[^1] Aggie.io was folded into Magma on March 15, 2024.[^2,3]",
+ "features": {
+  "browser": {
+   "v": "yes",
+   "src": [
+    2
+   ]
+  },
+  "ipad": {
+   "v": "unknown"
+  },
+  "iphone": {
+   "v": "unknown"
+  },
+  "android": {
+   "v": "unknown"
+  },
+  "desktop": {
+   "v": "unknown"
+  },
+  "offline": {
+   "v": "unknown"
+  },
+  "gpu": {
+   "v": "unknown"
+  },
+  "free": {
+   "v": "yes",
+   "src": [
+    3,
+    2
+   ]
+  },
+  "once": {
+   "v": "unknown"
+  },
+  "subscription": {
+   "v": "unknown"
+  },
+  "opensource": {
+   "v": "unknown"
+  },
+  "noaitraining": {
+   "v": "unknown"
+  },
+  "aifeatures": {
+   "v": "unknown"
+  },
+  "noaccount": {
+   "v": "yes",
+   "src": [
+    6
+   ]
+  },
+  "pigment": {
+   "v": "unknown"
+  },
+  "wetblend": {
+   "v": "unknown"
+  },
+  "watercolor": {
+   "v": "unknown"
+  },
+  "impasto": {
+   "v": "unknown"
+  },
+  "drying": {
+   "v": "unknown"
+  },
+  "ground": {
+   "v": "unknown"
+  },
+  "palette": {
+   "v": "unknown"
+  },
+  "knife": {
+   "v": "unknown"
+  },
+  "pressure": {
+   "v": "unknown"
+  },
+  "tilt": {
+   "v": "unknown"
+  },
+  "bristles": {
+   "v": "unknown"
+  },
+  "brusheditor": {
+   "v": "unknown"
+  },
+  "brushimport": {
+   "v": "unknown"
+  },
+  "smudge": {
+   "v": "no",
+   "note": "Not among the tools in the 2022 version"
+  },
+  "smoothing": {
+   "v": "yes",
+   "note": "Stabilizer setting, in the 2022 version"
+  },
+  "layers": {
+   "v": "unknown"
+  },
+  "infinite": {
+   "v": "unknown"
+  },
+  "vector": {
+   "v": "unknown"
+  },
+  "guides": {
+   "v": "unknown"
+  },
+  "selection": {
+   "v": "unknown"
+  },
+  "animation": {
+   "v": "unknown"
+  },
+  "blendmodes": {
+   "v": "yes",
+   "src": [
+    7
+   ]
+  },
+  "layermasks": {
+   "v": "yes",
+   "note": "Clipping groups and opacity lock, in the 2022 version"
+  },
+  "symmetry": {
+   "v": "no",
+   "note": "Not among the tools in the 2022 version"
+  },
+  "text": {
+   "v": "unknown"
+  },
+  "photos": {
+   "v": "yes",
+   "src": [
+    6
+   ]
+  },
+  "filters": {
+   "v": "unknown"
+  },
+  "undo": {
+   "v": "unknown"
+  },
+  "timelapse": {
+   "v": "unknown"
+  },
+  "replay": {
+   "v": "unknown"
+  },
+  "deterministic": {
+   "v": "unknown"
+  },
+  "editablestrokes": {
+   "v": "unknown"
+  },
+  "psd": {
+   "v": "yes",
+   "note": "PSD export, per the transition notice",
+   "src": [
+    3
+   ]
+  },
+  "agentapi": {
+   "v": "unknown"
+  },
+  "plugins": {
+   "v": "unknown"
+  },
+  "cloudsync": {
+   "v": "unknown"
+  },
+  "multiplayer": {
+   "v": "yes",
+   "src": [
+    1,
+    2
+   ]
+  },
+  "gallery": {
+   "v": "unknown"
+  },
+  "chat": {
+   "v": "yes",
+   "src": [
+    7
+   ]
+  },
+  "contests": {
+   "v": "unknown"
+  },
+  "game": {
+   "v": "unknown"
+  },
+  "boardpost": {
+   "v": "unknown"
+  },
+  "tones": {
+   "v": "unknown"
+  },
+  "masks": {
+   "v": "unknown"
+  }
+ },
+ "cites": {
+  "year": [
+   1,
+   2,
+   5
+  ],
+  "ended": [
+   2,
+   3
+  ],
+  "maker": [
+   1,
+   4
+  ],
+  "platforms": [
+   2
+  ],
+  "price": [
+   3,
+   2
+  ],
+  "tech": [
+   1
+  ],
+  "strengths": [
+   2
+  ],
+  "summary": [
+   2
+  ]
+ },
+ "yearNote": "online by March 2016",
+ "endKind": "shutdown",
+ "orgs": [
+  "Code Charm"
+ ],
+ "byKind": "company",
+ "icon": {
+  "file": "icons/aggie.webp",
+  "url": "https://web.archive.org/web/20211223081944/https://aggie.io/favicon.ico",
+  "title": "Site icon",
+  "site": "Internet Archive",
+  "read": "2026-12-23",
+  "note": "The site’s icon, from the Internet Archive"
+ },
+ "shot": {
+  "file": "screens/aggie.webp",
+  "w": 550,
+  "h": 327,
+  "alt": "Aggie.io with blue handwriting and a red heart on the canvas, a toolbar on the left, and a color wheel on the right.",
+  "by": "I Love Free Software (review)",
+  "url": "https://www.ilovefreesoftware.com/03/webware/online-collaborative-drawing-chat-support-unlimited-users.html",
+  "site": "ilovefreesoftware.com",
+  "how": "press",
+  "version": "about 2017",
+  "read": "2026-12-23"
+ },
+ "tags": {
+  "platforms": [
+   "Web"
+  ],
+  "cost": "free",
+  "open": "unknown",
+  "draw": true,
+  "ai": "no"
+ },
+ "signals": {
+  "hn": 1,
+  "day": "2026-12-23"
+ },
+ "try": [
+  {
+   "url": "https://magma.com/",
+   "label": "Magma, its successor",
+   "kind": "browser",
+   "price": "free",
+   "checked": "2026-12-23"
+  }
+ ],
+ "approx": [
+  "year"
+ ]
+}

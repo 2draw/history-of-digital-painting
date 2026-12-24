@@ -1,0 +1,573 @@
+{
+ "id": "figma",
+ "name": "Figma",
+ "maker": "Figma",
+ "kind": "web-app",
+ "status": "released",
+ "url": "https://www.figma.com",
+ "platforms": "Web, macOS, Windows, iPhone, iPad, and Android",
+ "price": "Free plan; paid plans by the seat",
+ "tech": "C++ compiled to WebAssembly, drawn with WebGPU, with WebGL as the fallback",
+ "summary": "Interface design in the browser, with many people drawing in one file at once.",
+ "strengths": "Shared live editing, with nothing to install.",
+ "traction": "13 million monthly active users in early 2025, from its stock market filing",
+ "sources": [
+  {
+   "url": "https://madebyevan.com/figma/",
+   "title": "Figma",
+   "by": "Evan Wallace",
+   "site": "Made by Evan",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://www.figma.com/blog/meet-us-in-the-browser/",
+   "title": "Meet us in the browser",
+   "by": "Figma",
+   "site": "Figma Blog",
+   "date": "2020-12-09",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://www.figma.com/blog/introducing-vector-networks/",
+   "title": "Introducing Vector Networks",
+   "by": "Evan Wallace",
+   "site": "Figma Blog",
+   "date": "2016-02-09",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://stratechery.com/2026/an-interview-with-figma-ceo-dylan-field-about-design-and-ai/",
+   "title": "An Interview with Figma CEO Dylan Field About Design and AI",
+   "by": "Ben Thompson",
+   "site": "Stratechery",
+   "date": "2026-06-25",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://www.theregister.com/software/2025/07/02/figma-ipo-filing-mentions-ai-more-than-150-times/101481",
+   "title": "Figma IPO filing mentions AI more than 150 times",
+   "site": "The Register",
+   "date": "2025-07-01",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://fortune.com/2025/07/02/figma-ipo-s-1-filing-growth-profitability-dual-class-share-structure-dylan-field-nyse-fig/",
+   "title": "Figma’s IPO: Key takeaways",
+   "by": "Ashley Lutz",
+   "site": "Fortune",
+   "date": "2025-07-02",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Figma",
+   "title": "Figma",
+   "by": "Wikipedia contributors",
+   "site": "Wikipedia",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://www.figma.com/blog/figma-rendering-powered-by-webgpu/",
+   "title": "Figma Rendering: Powered by WebGPU",
+   "by": "Figma",
+   "site": "Figma Blog",
+   "date": "2025-09-18",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://www.figma.com/draw/",
+   "title": "Figma Draw",
+   "by": "Figma",
+   "site": "Figma",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://help.figma.com/hc/en-us/articles/32132100833559-Get-started-with-the-Figma-MCP-server",
+   "title": "Get started with the Figma MCP server",
+   "by": "Figma",
+   "site": "Figma Learn",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://www.figma.com/release-notes/",
+   "title": "Figma product news and release notes",
+   "by": "Figma",
+   "site": "Figma",
+   "date": "2026-12-17",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://www.figma.com/pricing/",
+   "title": "Plans & Pricing",
+   "by": "Figma",
+   "site": "Figma",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://apps.apple.com/us/app/figma/id1152747299",
+   "title": "Figma",
+   "by": "Figma",
+   "site": "App Store",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://play.google.com/store/apps/details?id=com.figma.mirror",
+   "title": "Figma: view. comment. mirror.",
+   "site": "Google Play",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://help.figma.com/hc/en-us/articles/360040667874",
+   "title": "Apply blend modes to layers, fills, and effects",
+   "by": "Figma",
+   "site": "Figma Learn",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://help.figma.com/hc/en-us/articles/360040450253",
+   "title": "Masks",
+   "by": "Figma",
+   "site": "Figma Learn",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://help.figma.com/hc/en-us/articles/360041098433",
+   "title": "Adjust the properties of an image",
+   "by": "Figma",
+   "site": "Figma Learn",
+   "read": "2026-12-23"
+  }
+ ],
+ "lastChecked": "2026-12-23",
+ "features": {
+  "browser": {
+   "v": "yes",
+   "src": [
+    1,
+    2
+   ]
+  },
+  "ipad": {
+   "v": "partial",
+   "note": "Mostly for viewing and comments",
+   "src": [
+    13
+   ]
+  },
+  "iphone": {
+   "v": "partial",
+   "note": "The app is mostly for viewing and comments",
+   "src": [
+    13
+   ]
+  },
+  "android": {
+   "v": "partial",
+   "note": "The app is mostly for viewing and comments",
+   "src": [
+    14
+   ]
+  },
+  "desktop": {
+   "v": "yes",
+   "note": "macOS and Windows",
+   "src": [
+    7
+   ]
+  },
+  "offline": {
+   "v": "unknown"
+  },
+  "gpu": {
+   "v": "yes",
+   "note": "WebGPU",
+   "src": [
+    8
+   ]
+  },
+  "free": {
+   "v": "yes",
+   "note": "Free plan",
+   "src": [
+    12
+   ]
+  },
+  "once": {
+   "v": "no"
+  },
+  "subscription": {
+   "v": "yes",
+   "src": [
+    12
+   ]
+  },
+  "opensource": {
+   "v": "no"
+  },
+  "noaitraining": {
+   "v": "unknown"
+  },
+  "aifeatures": {
+   "v": "yes",
+   "src": [
+    7
+   ]
+  },
+  "noaccount": {
+   "v": "unknown"
+  },
+  "pigment": {
+   "v": "unknown"
+  },
+  "wetblend": {
+   "v": "unknown"
+  },
+  "watercolor": {
+   "v": "unknown"
+  },
+  "impasto": {
+   "v": "unknown"
+  },
+  "drying": {
+   "v": "unknown"
+  },
+  "ground": {
+   "v": "unknown"
+  },
+  "palette": {
+   "v": "unknown"
+  },
+  "knife": {
+   "v": "unknown"
+  },
+  "pressure": {
+   "v": "unknown"
+  },
+  "tilt": {
+   "v": "unknown"
+  },
+  "bristles": {
+   "v": "unknown"
+  },
+  "brusheditor": {
+   "v": "yes",
+   "note": "Custom vector brushes",
+   "src": [
+    9
+   ]
+  },
+  "brushimport": {
+   "v": "unknown"
+  },
+  "smudge": {
+   "v": "unknown"
+  },
+  "smoothing": {
+   "v": "unknown"
+  },
+  "layers": {
+   "v": "unknown"
+  },
+  "infinite": {
+   "v": "unknown"
+  },
+  "vector": {
+   "v": "yes",
+   "src": [
+    3
+   ]
+  },
+  "guides": {
+   "v": "unknown"
+  },
+  "selection": {
+   "v": "yes",
+   "note": "Lasso",
+   "src": [
+    9
+   ]
+  },
+  "animation": {
+   "v": "yes",
+   "src": [
+    7
+   ]
+  },
+  "blendmodes": {
+   "v": "yes",
+   "src": [
+    15
+   ]
+  },
+  "layermasks": {
+   "v": "yes",
+   "note": "Masks",
+   "src": [
+    16
+   ]
+  },
+  "symmetry": {
+   "v": "unknown"
+  },
+  "text": {
+   "v": "yes",
+   "src": [
+    12
+   ]
+  },
+  "photos": {
+   "v": "yes",
+   "src": [
+    12
+   ]
+  },
+  "filters": {
+   "v": "yes",
+   "note": "Exposure, contrast, and color sliders; blur effects",
+   "src": [
+    17
+   ]
+  },
+  "undo": {
+   "v": "unknown"
+  },
+  "timelapse": {
+   "v": "unknown"
+  },
+  "replay": {
+   "v": "unknown"
+  },
+  "deterministic": {
+   "v": "unknown"
+  },
+  "editablestrokes": {
+   "v": "yes",
+   "src": [
+    3
+   ]
+  },
+  "psd": {
+   "v": "unknown"
+  },
+  "agentapi": {
+   "v": "yes",
+   "note": "MCP server",
+   "src": [
+    10
+   ]
+  },
+  "plugins": {
+   "v": "unknown"
+  },
+  "cloudsync": {
+   "v": "yes",
+   "src": [
+    2
+   ]
+  },
+  "multiplayer": {
+   "v": "yes",
+   "src": [
+    1,
+    2
+   ]
+  },
+  "gallery": {
+   "v": "yes",
+   "note": "Figma Community",
+   "src": [
+    7
+   ]
+  },
+  "chat": {
+   "v": "yes",
+   "note": "Short messages typed at your cursor",
+   "src": [
+    12
+   ]
+  },
+  "contests": {
+   "v": "unknown"
+  },
+  "game": {
+   "v": "unknown"
+  },
+  "boardpost": {
+   "v": "unknown"
+  },
+  "tones": {
+   "v": "unknown"
+  },
+  "masks": {
+   "v": "unknown"
+  }
+ },
+ "year": 2016,
+ "yearNote": "public release in September 2016, after a preview from December 2015",
+ "ended": null,
+ "era": "browser",
+ "oekaki": false,
+ "origin": "United States",
+ "parents": [],
+ "story": "Dylan Field and Evan Wallace founded Figma in 2012, when most of the industry was using Sketch, and opened it to the public in September 2016.[^1,7] It brought live shared editing to design files, and a pen tool that draws networks rather than single paths.[^1,3] Field calls Macromedia’s Fireworks the predecessor of both Figma and Sketch.[^4] Adobe agreed to buy it in 2022, but the two companies called off the deal in December 2023, with Adobe saying it saw no clear path to approval from European and UK regulators. Figma went public in 2025.[^7]",
+ "cites": {
+  "year": [
+   7
+  ],
+  "maker": [
+   1
+  ],
+  "platforms": [
+   7
+  ],
+  "price": [
+   12
+  ],
+  "tech": [
+   1,
+   8
+  ],
+  "summary": [
+   1,
+   2
+  ],
+  "strengths": [
+   2
+  ],
+  "traction": [
+   5,
+   6
+  ]
+ },
+ "reach": [
+  {
+   "n": 13000000,
+   "unit": "active",
+   "year": 2025,
+   "text": "13 million monthly active users in the first three months of 2025, from Figma’s stock market filing",
+   "src": [
+    5,
+    6
+   ]
+  }
+ ],
+ "lastRelease": {
+  "date": "2026-12-17",
+  "what": "updates to Figma Specs",
+  "src": [
+   11
+  ]
+ },
+ "versions": [
+  {
+   "year": 2019,
+   "name": "Community",
+   "what": "publish and reuse others' work",
+   "src": [
+    7
+   ]
+  },
+  {
+   "year": 2021,
+   "name": "FigJam",
+   "what": "whiteboard with drawing tools",
+   "src": [
+    7
+   ]
+  },
+  {
+   "year": 2023,
+   "name": "Dev Mode",
+   "what": "helps developers turn designs into code",
+   "src": [
+    7
+   ]
+  },
+  {
+   "year": 2025,
+   "name": "Draw",
+   "what": "vector illustration with better brushes",
+   "src": [
+    7
+   ]
+  }
+ ],
+ "icon": {
+  "file": "icons/figma.webp",
+  "url": "https://apps.apple.com/us/app/figma/id1152747299",
+  "title": "App icon",
+  "by": "Figma, Inc.",
+  "site": "App Store",
+  "read": "2026-12-23",
+  "note": "From the App Store"
+ },
+ "orgs": [
+  "Figma"
+ ],
+ "byKind": "company",
+ "shot": {
+  "file": "screens/figma.webp",
+  "w": 1080,
+  "h": 864,
+  "alt": "Figma Draw with a brush-drawn dog, a list of brushes, and a toolbar with a pen, brush, and pencil.",
+  "by": "Figma",
+  "url": "https://www.figma.com/draw/",
+  "site": "figma.com",
+  "how": "developer",
+  "version": "Figma Draw",
+  "read": "2026-12-23"
+ },
+ "vector": true,
+ "tags": {
+  "platforms": [
+   "Web",
+   "Mac",
+   "Windows",
+   "iPhone",
+   "iPad",
+   "Android"
+  ],
+  "cost": "free with paid extras",
+  "open": "no",
+  "draw": true,
+  "ai": "no"
+ },
+ "signals": {
+  "ios": 21338,
+  "hn": 1229,
+  "wiki": 309828,
+  "day": "2026-12-23"
+ },
+ "try": [
+  {
+   "url": "https://www.figma.com/",
+   "label": "Use in the browser",
+   "kind": "browser",
+   "price": "free",
+   "checked": "2026-12-23"
+  },
+  {
+   "url": "https://apps.apple.com/us/app/figma/id1152747299",
+   "label": "App Store, companion app",
+   "kind": "store",
+   "platform": "iPhone and iPad",
+   "price": "free",
+   "checked": "2026-12-23"
+  },
+  {
+   "url": "https://play.google.com/store/apps/details?id=com.figma.mirror",
+   "label": "Google Play, companion app",
+   "kind": "store",
+   "platform": "Android",
+   "price": "free",
+   "checked": "2026-12-23"
+  },
+  {
+   "url": "https://www.figma.com/downloads/",
+   "label": "Desktop app",
+   "kind": "download",
+   "platform": "Mac and Windows",
+   "price": "free",
+   "checked": "2026-12-23"
+  }
+ ]
+}

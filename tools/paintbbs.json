@@ -1,0 +1,457 @@
+{
+ "id": "paintbbs",
+ "name": "PaintBBS",
+ "maker": "Shi-chan",
+ "kind": "app",
+ "status": "abandoned",
+ "url": "https://web.archive.org/web/2005/http://www.gt.sakura.ne.jp/~ocosama/",
+ "platforms": "Java applet in a web board; 2draw.net browser remaster",
+ "price": "Free",
+ "tech": "Java applet; records .pch animations",
+ "summary": "A simple two-layer Java oekaki applet with halftones and animation playback, one of the standard tools of Japanese oekaki boards.",
+ "strengths": "Light, simple, and fast, with strong halftones, masks, and a replay of every drawing.",
+ "traction": "unknown",
+ "lastChecked": "2026-12-23",
+ "sources": [
+  {
+   "url": "https://10eastern.com/oekaki-history",
+   "title": "Oekaki History",
+   "site": "10eastern",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://2draw.net/apps/paintbbs/",
+   "title": "PaintBBS",
+   "by": "2draw.net",
+   "site": "2draw.net",
+   "read": "2026-12-23"
+  },
+  {
+   "title": "2draw port notes (worker/DIVERGENCES.md)",
+   "by": "2draw.net",
+   "site": "2draw.net source code, not public",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://2draw.net/view/132764/",
+   "title": "New apps! And remastered old ones!",
+   "by": "Marcello Bastéa-Forte",
+   "site": "2draw.net forums",
+   "date": "2026-10-25",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://github.com/funige/neo/blob/master/Readme_Shichan.html",
+   "title": "PaintBBS help document",
+   "by": "Shi-chan",
+   "site": "GitHub (funige/neo)",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://www.weblio.jp/content/PBBS",
+   "title": "お絵かき掲示板とは",
+   "site": "Weblio辞書",
+   "read": "2026-12-23",
+   "titleEn": "What is an oekaki board?",
+   "siteEn": "Weblio Dictionary"
+  },
+  {
+   "url": "https://2draw.net/stats/applets/",
+   "title": "2draw.net usage statistics: applet usage",
+   "by": "2draw.net",
+   "site": "2draw.net",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://2draw.net/applet/shi/readme_pch.html",
+   "title": "PCHViewer ReadmeDocument",
+   "by": "Shi-chan",
+   "site": "2draw.net (copy shipped with the applet)",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://web.archive.org/web/20070704181237/http://shichan.jp/",
+   "title": "しぃ堂 (Shi-dow)",
+   "by": "Shi-chan",
+   "site": "shichan.jp",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://note.com/satopian/n/n45a6309b1918",
+   "title": "｢お絵描き掲示板の歴史と今｣に資料を提供しました",
+   "by": "さとぴあ (satopian)",
+   "site": "note",
+   "date": "2022-10-30",
+   "read": "2026-12-23",
+   "titleEn": "I provided material for “Oekaki boards, past and present”"
+  },
+  {
+   "url": "https://2draw.net/draw/guest/?tool=paintbbs",
+   "title": "2draw.net - draw - PaintBBS",
+   "by": "2draw.net",
+   "site": "2draw.net",
+   "read": "2026-12-23"
+  }
+ ],
+ "year": 2000,
+ "yearNote": "version 1.10, marked official in November 2000; trial versions came that autumn",
+ "ended": 2004,
+ "endedNote": "2.22_8, October 2, 2004",
+ "era": "applet",
+ "oekaki": true,
+ "origin": "Japan",
+ "parents": [
+  {
+   "id": "paintchat",
+   "rel": "shares its engine with"
+  }
+ ],
+ "story": "PaintBBS shares its drawing engine with PaintChat, a drawing-chat program already on Shi-chan’s site, and version 1.10 became the official release in November 2000.[^1] Version 2.00, in July 2001, added layers and the stroke recording behind .pch replays.[^1] Many people outside Japan took it for the original oekaki applet.[^1] The last release was a one-line keyboard fix in October 2004.[^1] In July 2007 the latest entry in Shi-chan’s site diary was from December 2006.[^9] 2draw.net has offered it since March 2002 and rebuilt it for the browser in 2026, writing the same .pch files.[^2,3]",
+ "on2draw": {
+  "from": "2002-03",
+  "to": null,
+  "note": "remastered for the browser in 2026"
+ },
+ "features": {
+  "browser": {
+   "v": "partial",
+   "note": "Java applet in the page; needed the Java plug-in",
+   "src": [
+    5
+   ]
+  },
+  "ipad": {
+   "v": "no"
+  },
+  "iphone": {
+   "v": "no"
+  },
+  "android": {
+   "v": "no"
+  },
+  "desktop": {
+   "v": "no"
+  },
+  "offline": {
+   "v": "no",
+   "note": "loaded from a board server"
+  },
+  "gpu": {
+   "v": "no"
+  },
+  "free": {
+   "v": "yes",
+   "src": [
+    5
+   ]
+  },
+  "once": {
+   "v": "no"
+  },
+  "subscription": {
+   "v": "no"
+  },
+  "opensource": {
+   "v": "no",
+   "note": "freeware; reverse engineering forbidden",
+   "src": [
+    5
+   ]
+  },
+  "noaitraining": {
+   "v": "unknown",
+   "note": "predates generative AI"
+  },
+  "aifeatures": {
+   "v": "no"
+  },
+  "noaccount": {
+   "v": "yes",
+   "note": "Guests can draw with 2draw.net's browser version",
+   "src": [
+    11
+   ]
+  },
+  "pigment": {
+   "v": "no"
+  },
+  "wetblend": {
+   "v": "no"
+  },
+  "watercolor": {
+   "v": "no"
+  },
+  "impasto": {
+   "v": "no"
+  },
+  "drying": {
+   "v": "no"
+  },
+  "ground": {
+   "v": "no"
+  },
+  "palette": {
+   "v": "no"
+  },
+  "knife": {
+   "v": "no"
+  },
+  "pressure": {
+   "v": "no"
+  },
+  "tilt": {
+   "v": "no"
+  },
+  "bristles": {
+   "v": "no"
+  },
+  "brusheditor": {
+   "v": "no"
+  },
+  "brushimport": {
+   "v": "no"
+  },
+  "smudge": {
+   "v": "partial",
+   "note": "Blur tool softens paint, does not drag it"
+  },
+  "smoothing": {
+   "v": "no"
+  },
+  "layers": {
+   "v": "partial",
+   "note": "two layers, no layer blend modes",
+   "src": [
+    1,
+    2
+   ]
+  },
+  "infinite": {
+   "v": "no"
+  },
+  "vector": {
+   "v": "no"
+  },
+  "guides": {
+   "v": "partial",
+   "note": "line, shape, and Bezier tools only"
+  },
+  "selection": {
+   "v": "partial",
+   "note": "rectangle copy and rotate, no lasso"
+  },
+  "animation": {
+   "v": "no"
+  },
+  "blendmodes": {
+   "v": "no"
+  },
+  "layermasks": {
+   "v": "no",
+   "note": "Has color masks only"
+  },
+  "symmetry": {
+   "v": "no",
+   "note": "Flips finished areas only"
+  },
+  "text": {
+   "v": "yes"
+  },
+  "photos": {
+   "v": "no",
+   "note": "Reopens only its own drawings"
+  },
+  "filters": {
+   "v": "partial",
+   "note": "Blur, lighten, darken, and antialias tools"
+  },
+  "undo": {
+   "v": "partial",
+   "note": "multi-step, limited by board setting",
+   "src": [
+    5
+   ]
+  },
+  "timelapse": {
+   "v": "no"
+  },
+  "replay": {
+   "v": "yes",
+   "note": ".pch, played by PCHViewer",
+   "src": [
+    1,
+    8
+   ]
+  },
+  "deterministic": {
+   "v": "no"
+  },
+  "editablestrokes": {
+   "v": "no"
+  },
+  "psd": {
+   "v": "no"
+  },
+  "agentapi": {
+   "v": "no"
+  },
+  "plugins": {
+   "v": "no"
+  },
+  "cloudsync": {
+   "v": "no"
+  },
+  "multiplayer": {
+   "v": "no"
+  },
+  "gallery": {
+   "v": "partial",
+   "note": "provided by the host board, not the applet"
+  },
+  "chat": {
+   "v": "unknown"
+  },
+  "contests": {
+   "v": "unknown"
+  },
+  "game": {
+   "v": "unknown"
+  },
+  "boardpost": {
+   "v": "yes",
+   "note": "sends the picture and animation to the board",
+   "src": [
+    5
+   ]
+  },
+  "tones": {
+   "v": "yes",
+   "note": "halftone tool",
+   "src": [
+    2
+   ]
+  },
+  "masks": {
+   "v": "yes",
+   "note": "mask and reverse mask by color",
+   "src": [
+    6
+   ]
+  }
+ },
+ "revived": 2026,
+ "revivedNote": "2.20 rebuilt for the browser by 2draw.net",
+ "cites": {
+  "year": [
+   1
+  ],
+  "ended": [
+   1
+  ],
+  "revived": [
+   2,
+   4
+  ],
+  "maker": [
+   1,
+   5
+  ],
+  "platforms": [
+   5,
+   2
+  ],
+  "price": [
+   5
+  ],
+  "tech": [
+   5,
+   1
+  ],
+  "strengths": [
+   2,
+   6
+  ],
+  "summary": [
+   2,
+   1
+  ],
+  "parents": [
+   [
+    1
+   ]
+  ],
+  "on2draw": [
+   2,
+   7
+  ]
+ },
+ "icon": {
+  "file": "icons/paintbbs.png",
+  "url": "https://2draw.net/apps/",
+  "title": "2draw.net’s tool icons",
+  "by": "2draw.net",
+  "site": "2draw.net",
+  "read": "2026-12-23",
+  "note": "2draw.net’s icon for it; the original had none that we found"
+ },
+ "reach": [
+  {
+   "n": 9416,
+   "unit": "works",
+   "year": 2026,
+   "text": "9,416 drawings by 2,196 artists on 2draw.net alone, since 2002",
+   "src": [
+    2
+   ]
+  }
+ ],
+ "versions": [
+  {
+   "year": 2001,
+   "name": "2.00",
+   "what": "layers, JPEG, and stroke replays",
+   "src": [
+    1
+   ]
+  },
+  {
+   "year": 2004,
+   "name": "2.22_8",
+   "what": "last release, keyboard shortcut fix",
+   "src": [
+    1
+   ]
+  }
+ ],
+ "orgs": [
+  "Shi-chan"
+ ],
+ "byKind": "people",
+ "tags": {
+  "platforms": [
+   "Web"
+  ],
+  "cost": "free",
+  "open": "no",
+  "license": "Freeware; reverse engineering forbidden",
+  "draw": true,
+  "ai": "no"
+ },
+ "try": [
+  {
+   "url": "https://2draw.net/draw/guest/?tool=paintbbs",
+   "label": "Remastered on 2draw.net",
+   "kind": "remake",
+   "platform": "Browser",
+   "price": "free",
+   "checked": "2026-12-23"
+  },
+  {
+   "url": "https://github.com/funige/neo",
+   "label": "PaintBBS NEO, remake's source code",
+   "kind": "source",
+   "price": "free",
+   "checked": "2026-12-23"
+  }
+ ]
+}

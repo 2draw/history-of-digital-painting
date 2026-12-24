@@ -1,0 +1,376 @@
+{
+ "id": "flipnote",
+ "name": "Flipnote Studio (with Flipnote Hatena)",
+ "maker": "Nintendo and Hatena",
+ "kind": "app",
+ "status": "abandoned",
+ "url": "https://en.wikipedia.org/wiki/Flipnote_Studio",
+ "platforms": "Nintendo DSi; web gallery",
+ "price": "Free download",
+ "tech": "DSiWare",
+ "summary": "A DSi flip-book animation app whose works were posted to Hatena's sharing site.",
+ "strengths": "Very simple animation with direct online posting.",
+ "traction": "Over a million users on Flipnote Hatena; an archive holds 44 million Flipnotes",
+ "lastChecked": "2026-12-23",
+ "sources": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Flipnote_Studio",
+   "title": "Flipnote Studio",
+   "by": "Wikipedia contributors",
+   "site": "Wikipedia",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://hatenacom.hatenastaff.com/entry/flipnotehatena/20090812/12512644",
+   "title": "Hatena launches North American website for use with Flipnote Studio application for the Nintendo DSi",
+   "by": "Hatena",
+   "site": "d.hatena.com archives",
+   "date": "2009-08-12",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://www.nintendolife.com/news/2022/06/flipnote-archive-launches-showcasing-44-million-flipnotes-from-dsi-era",
+   "title": "Flipnote Archive Launches, Showcasing 44 Million Flipnotes From DSi Era",
+   "by": "Thomas Whitehead",
+   "site": "Nintendo Life",
+   "date": "2022-06-01",
+   "read": "2026-12-23"
+  }
+ ],
+ "year": 2008,
+ "ended": 2017,
+ "endedNote": "the DSi Shop closed March 31, 2017, ending downloads; the sharing site, Flipnote Hatena, had closed May 31, 2013",
+ "era": "console",
+ "oekaki": false,
+ "origin": "Japan",
+ "parents": [],
+ "story": "Nintendo released Flipnote Studio in Japan, where it is called Ugoku Memocho, on December 24, 2008, alongside Flipnote Hatena, a sharing site run by Hatena.[^1,2] Both reached North America, Europe, and Australia in August 2009.[^1] It drew a large animation community,[^3] with two layers, up to 999 frames, and a few colors.[^1] Flipnote Hatena closed on May 31, 2013, and the app could no longer be downloaded once the DSi Shop closed on March 31, 2017.[^1]",
+ "features": {
+  "browser": {
+   "v": "no"
+  },
+  "ipad": {
+   "v": "no"
+  },
+  "iphone": {
+   "v": "no"
+  },
+  "android": {
+   "v": "no"
+  },
+  "desktop": {
+   "v": "no"
+  },
+  "offline": {
+   "v": "yes"
+  },
+  "gpu": {
+   "v": "unknown"
+  },
+  "free": {
+   "v": "yes",
+   "src": [
+    1,
+    2
+   ]
+  },
+  "once": {
+   "v": "unknown"
+  },
+  "subscription": {
+   "v": "no"
+  },
+  "opensource": {
+   "v": "unknown"
+  },
+  "noaitraining": {
+   "v": "unknown"
+  },
+  "aifeatures": {
+   "v": "unknown"
+  },
+  "noaccount": {
+   "v": "yes",
+   "note": "Posting to Flipnote Hatena needed one",
+   "src": [
+    2
+   ]
+  },
+  "pigment": {
+   "v": "unknown"
+  },
+  "wetblend": {
+   "v": "unknown"
+  },
+  "watercolor": {
+   "v": "unknown"
+  },
+  "impasto": {
+   "v": "unknown"
+  },
+  "drying": {
+   "v": "unknown"
+  },
+  "ground": {
+   "v": "unknown"
+  },
+  "palette": {
+   "v": "unknown"
+  },
+  "knife": {
+   "v": "unknown"
+  },
+  "pressure": {
+   "v": "unknown"
+  },
+  "tilt": {
+   "v": "unknown"
+  },
+  "bristles": {
+   "v": "unknown"
+  },
+  "brusheditor": {
+   "v": "unknown"
+  },
+  "brushimport": {
+   "v": "unknown"
+  },
+  "smudge": {
+   "v": "no",
+   "src": [
+    1
+   ]
+  },
+  "smoothing": {
+   "v": "unknown"
+  },
+  "layers": {
+   "v": "yes",
+   "note": "2 per frame",
+   "src": [
+    1
+   ]
+  },
+  "infinite": {
+   "v": "unknown"
+  },
+  "vector": {
+   "v": "unknown"
+  },
+  "guides": {
+   "v": "unknown"
+  },
+  "selection": {
+   "v": "unknown"
+  },
+  "animation": {
+   "v": "yes",
+   "note": "Up to 999 frames",
+   "src": [
+    1
+   ]
+  },
+  "blendmodes": {
+   "v": "no"
+  },
+  "layermasks": {
+   "v": "no"
+  },
+  "symmetry": {
+   "v": "no"
+  },
+  "text": {
+   "v": "no",
+   "note": "Words were written by hand"
+  },
+  "photos": {
+   "v": "yes",
+   "note": "From the DSi camera",
+   "src": [
+    1
+   ]
+  },
+  "filters": {
+   "v": "no"
+  },
+  "undo": {
+   "v": "unknown"
+  },
+  "timelapse": {
+   "v": "unknown"
+  },
+  "replay": {
+   "v": "unknown"
+  },
+  "deterministic": {
+   "v": "unknown"
+  },
+  "editablestrokes": {
+   "v": "unknown"
+  },
+  "psd": {
+   "v": "unknown"
+  },
+  "agentapi": {
+   "v": "unknown"
+  },
+  "plugins": {
+   "v": "unknown"
+  },
+  "cloudsync": {
+   "v": "unknown"
+  },
+  "multiplayer": {
+   "v": "unknown"
+  },
+  "gallery": {
+   "v": "yes",
+   "src": [
+    1,
+    2
+   ]
+  },
+  "chat": {
+   "v": "unknown"
+  },
+  "contests": {
+   "v": "yes",
+   "note": "Official Mario and Zelda contests, 2010 and 2011",
+   "src": [
+    1
+   ]
+  },
+  "game": {
+   "v": "unknown"
+  },
+  "boardpost": {
+   "v": "yes",
+   "note": "Posted to Flipnote Hatena",
+   "src": [
+    1,
+    2
+   ]
+  },
+  "tones": {
+   "v": "yes",
+   "note": "Dithered color mixes",
+   "src": [
+    1
+   ]
+  },
+  "masks": {
+   "v": "unknown"
+  }
+ },
+ "cites": {
+  "year": [
+   1,
+   2
+  ],
+  "ended": [
+   1
+  ],
+  "maker": [
+   1,
+   2
+  ],
+  "platforms": [
+   1
+  ],
+  "price": [
+   1,
+   2
+  ],
+  "tech": [
+   1
+  ],
+  "traction": [
+   3,
+   1
+  ],
+  "summary": [
+   1,
+   2
+  ]
+ },
+ "icon": {
+  "file": "icons/flipnote.webp",
+  "url": "https://commons.wikimedia.org/wiki/File:Flipnote_Studio_Logo.png",
+  "title": "Icon",
+  "by": "Nintendo",
+  "site": "Wikimedia Commons",
+  "read": "2026-12-23",
+  "note": "From Wikimedia Commons"
+ },
+ "signals": {
+  "day": "2026-12-23",
+  "wiki": 31617,
+  "hn": 0
+ },
+ "reach": [
+  {
+   "n": 44000000,
+   "unit": "works",
+   "year": 2022,
+   "text": "44 million Flipnotes in a fan archive of Flipnote Hatena",
+   "src": [
+    3
+   ]
+  },
+  {
+   "n": 1200000,
+   "unit": "users",
+   "year": 2022,
+   "text": "1.2 million people posted the Flipnotes in that archive",
+   "src": [
+    3
+   ]
+  },
+  {
+   "n": 1000000,
+   "unit": "works",
+   "year": 2009,
+   "text": "over a million uploads in its first six months in Japan, by the maker's count",
+   "src": [
+    2
+   ]
+  }
+ ],
+ "endKind": "shutdown",
+ "orgs": [
+  "Hatena",
+  "Nintendo"
+ ],
+ "byKind": "company",
+ "shot": {
+  "file": "screens/flipnote.webp",
+  "w": 272,
+  "h": 408,
+  "alt": "Flipnote Studio on both DSi screens: a red octopus drawing above, layer, paper, light-box, and copy tools below.",
+  "by": "Nintendo, via Nintendo Life",
+  "url": "https://www.nintendolife.com/games/dsiware/flipnote_studio/screenshots",
+  "site": "nintendolife.com",
+  "how": "press",
+  "version": "Nintendo DSi version",
+  "read": "2026-12-23"
+ },
+ "tags": {
+  "platforms": [
+   "Console"
+  ],
+  "cost": "free",
+  "open": "no",
+  "draw": true,
+  "ai": "no"
+ },
+ "try": [
+  {
+   "url": "https://calcium-chan.itch.io/clipnote",
+   "label": "Clipnote Studio, a fan successor",
+   "kind": "download",
+   "platform": "Windows",
+   "price": "free",
+   "checked": "2026-12-23"
+  }
+ ]
+}

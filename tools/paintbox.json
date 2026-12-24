@@ -1,0 +1,439 @@
+{
+ "id": "paintbox",
+ "name": "Quantel Paintbox",
+ "maker": "Quantel",
+ "kind": "app",
+ "status": "abandoned",
+ "url": "https://quantelpaintbox.com/",
+ "platforms": "Its own workstation hardware",
+ "price": "About $250,000 at launch, by one account; $157,800 in 1982, by another",
+ "tech": "24-bit color, with painting done in custom hardware",
+ "summary": "A dedicated television paint workstation with a pressure-sensitive pen.",
+ "strengths": "Full-color, soft-edged painting in real time, with a pressure-sensitive pen.",
+ "traction": "Hundreds sold around the world, mostly to television networks and studios; no exact count found",
+ "sources": [
+  {
+   "url": "https://quantelpaintbox.com/history.html",
+   "title": "History",
+   "site": "Quantel Paintbox",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://www.computerhistory.org/collections/catalog/300000353/",
+   "title": "A History of the Paint Box: Quantel’s DPB 7000 Series Digital Paint Box",
+   "by": "Computer History Museum",
+   "site": "Computer History Museum",
+   "date": "2026-08-10",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Quantel_Paintbox",
+   "title": "Quantel Paintbox",
+   "by": "Wikipedia contributors",
+   "site": "Wikipedia",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://www.tvtechnology.com/opinion/how-quantels-paintbox-revolutionized-tv-graphics-40-years-ago",
+   "title": "How Quantel’s Paintbox Revolutionized TV Graphics 40 Years Ago",
+   "by": "Adrian Wilson",
+   "site": "TV Tech",
+   "date": "2021-11-09",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://www.creativebloq.com/video-production/remembering-quantel-paintbox-712401",
+   "title": "Remembering the Quantel Paintbox",
+   "site": "Creative Bloq",
+   "date": "2012-07-19",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://web.archive.org/web/20060321195440/http://accad.osu.edu/~waynec/history/PDFs/paint.pdf",
+   "title": "Digital Paint Systems: An Anecdotal and Historical Overview",
+   "by": "Alvy Ray Smith",
+   "site": "IEEE Annals of the History of Computing (copy at Ohio State University)",
+   "date": "2001-04",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://quantelpaintbox.com/tech.html",
+   "title": "Technology",
+   "site": "Quantel Paintbox",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://www.computer-arts-society.com/exhibitions/CAS-Quantel-Paintbox-Catalogue.pdf",
+   "title": "CAS Quantel Paintbox Catalogue",
+   "by": "Computer Arts Society",
+   "site": "Computer Arts Society",
+   "date": "2023",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://www.tvtechnology.com/equipment/quantel-reengineers-paintbox",
+   "title": "Quantel re-engineers Paintbox",
+   "by": "TVTechnology",
+   "site": "TV Tech",
+   "date": "2004-10-07",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://media3.bournemouth.ac.uk/secure/boom/content/media/html/quantel_faq.html",
+   "title": "Quantel FAQ",
+   "by": "Bournemouth University",
+   "site": "Bournemouth University",
+   "read": "2026-12-23"
+  }
+ ],
+ "lastChecked": "2026-12-23",
+ "features": {
+  "browser": {
+   "v": "no"
+  },
+  "ipad": {
+   "v": "no"
+  },
+  "iphone": {
+   "v": "no"
+  },
+  "android": {
+   "v": "no"
+  },
+  "desktop": {
+   "v": "no",
+   "note": "A dedicated workstation",
+   "src": [
+    7
+   ]
+  },
+  "offline": {
+   "v": "yes",
+   "note": "Drawings stayed on its own disk",
+   "src": [
+    4
+   ]
+  },
+  "gpu": {
+   "v": "partial",
+   "note": "Custom graphics hardware, before GPUs",
+   "src": [
+    4,
+    6
+   ]
+  },
+  "free": {
+   "v": "no",
+   "src": [
+    4
+   ]
+  },
+  "once": {
+   "v": "yes",
+   "note": "Bought as a machine",
+   "src": [
+    4
+   ]
+  },
+  "subscription": {
+   "v": "no"
+  },
+  "opensource": {
+   "v": "no",
+   "note": "Closed system",
+   "src": [
+    7
+   ]
+  },
+  "noaitraining": {
+   "v": "unknown"
+  },
+  "aifeatures": {
+   "v": "no"
+  },
+  "noaccount": {
+   "v": "unknown"
+  },
+  "pigment": {
+   "v": "unknown"
+  },
+  "wetblend": {
+   "v": "unknown"
+  },
+  "watercolor": {
+   "v": "unknown"
+  },
+  "impasto": {
+   "v": "unknown"
+  },
+  "drying": {
+   "v": "unknown"
+  },
+  "ground": {
+   "v": "unknown"
+  },
+  "palette": {
+   "v": "unknown"
+  },
+  "knife": {
+   "v": "unknown"
+  },
+  "pressure": {
+   "v": "yes",
+   "note": "Pressure-sensitive pen",
+   "src": [
+    2,
+    5
+   ]
+  },
+  "tilt": {
+   "v": "unknown"
+  },
+  "bristles": {
+   "v": "unknown"
+  },
+  "brusheditor": {
+   "v": "unknown"
+  },
+  "brushimport": {
+   "v": "unknown"
+  },
+  "smudge": {
+   "v": "unknown"
+  },
+  "smoothing": {
+   "v": "unknown"
+  },
+  "layers": {
+   "v": "partial",
+   "note": "Stencils and layers, by one account",
+   "src": [
+    3
+   ]
+  },
+  "infinite": {
+   "v": "unknown"
+  },
+  "vector": {
+   "v": "unknown"
+  },
+  "guides": {
+   "v": "unknown"
+  },
+  "selection": {
+   "v": "yes",
+   "note": "Cut and paste",
+   "src": [
+    8
+   ]
+  },
+  "animation": {
+   "v": "yes",
+   "note": "Added in 1983",
+   "src": [
+    1,
+    3
+   ]
+  },
+  "blendmodes": {
+   "v": "unknown"
+  },
+  "layermasks": {
+   "v": "partial",
+   "note": "Masks for cutting out shapes",
+   "src": [
+    1
+   ]
+  },
+  "symmetry": {
+   "v": "unknown"
+  },
+  "text": {
+   "v": "yes",
+   "src": [
+    10
+   ]
+  },
+  "photos": {
+   "v": "yes",
+   "src": [
+    1
+   ]
+  },
+  "filters": {
+   "v": "unknown"
+  },
+  "undo": {
+   "v": "unknown"
+  },
+  "timelapse": {
+   "v": "unknown"
+  },
+  "replay": {
+   "v": "unknown"
+  },
+  "deterministic": {
+   "v": "unknown"
+  },
+  "editablestrokes": {
+   "v": "unknown"
+  },
+  "psd": {
+   "v": "unknown"
+  },
+  "agentapi": {
+   "v": "unknown"
+  },
+  "plugins": {
+   "v": "no",
+   "note": "Closed system",
+   "src": [
+    7
+   ]
+  },
+  "cloudsync": {
+   "v": "no"
+  },
+  "multiplayer": {
+   "v": "no"
+  },
+  "gallery": {
+   "v": "no"
+  },
+  "chat": {
+   "v": "unknown"
+  },
+  "contests": {
+   "v": "unknown"
+  },
+  "game": {
+   "v": "unknown"
+  },
+  "boardpost": {
+   "v": "no"
+  },
+  "tones": {
+   "v": "unknown"
+  },
+  "masks": {
+   "v": "partial",
+   "note": "Stencils cover an area, not a color",
+   "src": [
+    8,
+    3
+   ]
+  }
+ },
+ "year": 1981,
+ "yearNote": "shown at the NAB convention in April 1981; on public sale from 1982",
+ "ended": 2004,
+ "endedNote": "last new models found, October 2004",
+ "era": "studio",
+ "oekaki": false,
+ "origin": "United Kingdom",
+ "parents": [],
+ "story": "Quantel, in Newbury, England, showed the Paintbox at the NAB convention in Las Vegas in April 1981.[^1,2,3] Paul Kellar, Tony Searby, and George Catlow built it for Richard Taylor, after an 8-bit prototype had failed.[^2] Hundreds were sold, and by the middle of the 1980s most of the graphics on television worldwide were made on it.[^4] Quantel lost a patent case against Adobe in 1997, and cheaper systems took its market.[^5,3] The last new Paintbox models found came out in October 2004.[^9]",
+ "cites": {
+  "origin": [
+   1
+  ],
+  "year": [
+   2,
+   3
+  ],
+  "ended": [
+   9
+  ],
+  "maker": [
+   1,
+   2
+  ],
+  "platforms": [
+   7,
+   4
+  ],
+  "price": [
+   4,
+   3
+  ],
+  "tech": [
+   4,
+   6
+  ],
+  "summary": [
+   2,
+   4
+  ],
+  "strengths": [
+   2,
+   6
+  ],
+  "traction": [
+   4,
+   3
+  ]
+ },
+ "endKind": "last release",
+ "icon": {
+  "file": "icons/paintbox.webp",
+  "url": "https://en.wikipedia.org/wiki/File:Quantel_Paintbox_logo.jpg",
+  "title": "App icon",
+  "site": "Wikipedia",
+  "read": "2026-12-23",
+  "note": "From Wikipedia"
+ },
+ "orgs": [
+  "Quantel"
+ ],
+ "byKind": "company",
+ "shot": {
+  "file": "screens/paintbox.webp",
+  "w": 800,
+  "h": 645,
+  "alt": "A Sony HDVS monitor showing the Quantel Graphic Paintbox menu under a colorful airbrushed picture of a woman.",
+  "by": "quantelpaintbox.com",
+  "url": "https://quantelpaintbox.com/photoshop.html",
+  "site": "quantelpaintbox.com",
+  "how": "other",
+  "version": "the Graphic Paintbox, made for print",
+  "read": "2026-12-23"
+ },
+ "tags": {
+  "platforms": [
+   "Other"
+  ],
+  "cost": "paid",
+  "open": "no",
+  "draw": true,
+  "ai": "no",
+  "systems": [
+   "Its own hardware"
+  ]
+ },
+ "signals": {
+  "hn": 7,
+  "wiki": 15182,
+  "day": "2026-12-23"
+ },
+ "try": [
+  {
+   "url": "https://quantelpaintbox.com/quantel_paintbox.html",
+   "label": "Approved remake, free download",
+   "kind": "remake",
+   "platform": "Mac",
+   "price": "free",
+   "checked": "2026-12-23"
+  },
+  {
+   "url": "https://testflight.apple.com/join/bMuDsTZS",
+   "label": "Approved remake, TestFlight beta",
+   "kind": "remake",
+   "platform": "iPad and iPhone",
+   "price": "free",
+   "checked": "2026-12-23"
+  }
+ ],
+ "approx": [
+  "ended"
+ ]
+}

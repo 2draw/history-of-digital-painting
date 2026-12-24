@@ -1,0 +1,467 @@
+{
+ "id": "tldraw",
+ "name": "tldraw",
+ "maker": "tldraw (company)",
+ "kind": "sdk",
+ "status": "released",
+ "url": "https://tldraw.dev",
+ "platforms": "Web (React SDK)",
+ "price": "Source available; commercial license for production use (pricing page)",
+ "tech": "React, TypeScript, custom sync engine",
+ "summary": "An infinite-canvas SDK for React used to build whiteboards, diagrams and canvas tools. Includes a simple freehand draw tool.",
+ "strengths": "A mature, extensible canvas with real-time multiplayer.",
+ "traction": "About 51.9K GitHub stars",
+ "sources": [
+  {
+   "url": "https://api.github.com/repos/tldraw/tldraw/commits",
+   "title": "tldraw/tldraw first commit",
+   "by": "GitHub",
+   "site": "GitHub API",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://tldraw.dev",
+   "title": "tldraw: Infinite Canvas SDK for React",
+   "by": "tldraw",
+   "site": "tldraw.dev",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://github.com/tldraw/tldraw",
+   "title": "tldraw",
+   "by": "tldraw",
+   "site": "GitHub",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://github.com/tldraw/tldraw/blob/main/LICENSE.md",
+   "title": "tldraw license",
+   "by": "tldraw, Inc.",
+   "site": "GitHub",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://github.com/tldraw/tldraw/commits",
+   "title": "tldraw/tldraw commits",
+   "by": "tldraw",
+   "site": "GitHub",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://tldraw.dev/blog/announcing-tldraw-sync",
+   "title": "Announcing tldraw sync",
+   "by": "Steve Ruiz",
+   "site": "tldraw",
+   "date": "2024-08-05",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://api.npmjs.org/downloads/point/last-month/tldraw",
+   "title": "tldraw download count",
+   "site": "npm",
+   "read": "2026-12-23"
+  },
+  {
+   "title": "tldraw/tldraw release v3.0.0",
+   "url": "https://github.com/tldraw/tldraw/releases/tag/v3.0.0"
+  },
+  {
+   "title": "tldraw/tldraw release v4.0.0",
+   "url": "https://github.com/tldraw/tldraw/releases/tag/v4.0.0"
+  },
+  {
+   "title": "tldraw/tldraw release v5.0.0",
+   "url": "https://github.com/tldraw/tldraw/releases/tag/v5.0.0"
+  },
+  {
+   "url": "https://tldraw.dev/sdk-features/draw-shape",
+   "title": "Draw shape",
+   "by": "tldraw",
+   "site": "tldraw Docs",
+   "read": "2026-12-23"
+  }
+ ],
+ "lastChecked": "2026-12-23",
+ "features": {
+  "browser": {
+   "v": "yes",
+   "src": [
+    2,
+    3
+   ]
+  },
+  "ipad": {
+   "v": "unknown"
+  },
+  "iphone": {
+   "v": "yes",
+   "note": "In the browser",
+   "src": [
+    3
+   ]
+  },
+  "android": {
+   "v": "yes",
+   "note": "In the browser",
+   "src": [
+    3
+   ]
+  },
+  "desktop": {
+   "v": "unknown"
+  },
+  "offline": {
+   "v": "partial",
+   "note": "Cross-tab sync",
+   "src": [
+    2
+   ]
+  },
+  "gpu": {
+   "v": "unknown"
+  },
+  "free": {
+   "v": "partial",
+   "note": "Free for evaluation per license",
+   "src": [
+    4,
+    3
+   ]
+  },
+  "once": {
+   "v": "unknown"
+  },
+  "subscription": {
+   "v": "partial",
+   "note": "Commercial license",
+   "src": [
+    3
+   ]
+  },
+  "opensource": {
+   "v": "partial",
+   "note": "Source available, not open source license",
+   "src": [
+    4
+   ]
+  },
+  "noaitraining": {
+   "v": "unknown"
+  },
+  "aifeatures": {
+   "v": "unknown"
+  },
+  "noaccount": {
+   "v": "yes",
+   "note": "At tldraw.com"
+  },
+  "pigment": {
+   "v": "no"
+  },
+  "wetblend": {
+   "v": "unknown"
+  },
+  "watercolor": {
+   "v": "no"
+  },
+  "impasto": {
+   "v": "no"
+  },
+  "drying": {
+   "v": "unknown"
+  },
+  "ground": {
+   "v": "unknown"
+  },
+  "palette": {
+   "v": "unknown"
+  },
+  "knife": {
+   "v": "unknown"
+  },
+  "pressure": {
+   "v": "partial",
+   "note": "perfect-freehand draw tool",
+   "src": [
+    3
+   ]
+  },
+  "tilt": {
+   "v": "unknown"
+  },
+  "bristles": {
+   "v": "unknown"
+  },
+  "brusheditor": {
+   "v": "unknown"
+  },
+  "brushimport": {
+   "v": "unknown"
+  },
+  "smudge": {
+   "v": "unknown"
+  },
+  "smoothing": {
+   "v": "yes",
+   "src": [
+    11
+   ]
+  },
+  "layers": {
+   "v": "partial",
+   "note": "Reordering only"
+  },
+  "infinite": {
+   "v": "yes",
+   "src": [
+    3,
+    2
+   ]
+  },
+  "vector": {
+   "v": "yes"
+  },
+  "guides": {
+   "v": "unknown"
+  },
+  "selection": {
+   "v": "yes"
+  },
+  "animation": {
+   "v": "unknown"
+  },
+  "blendmodes": {
+   "v": "unknown"
+  },
+  "layermasks": {
+   "v": "unknown"
+  },
+  "symmetry": {
+   "v": "unknown"
+  },
+  "text": {
+   "v": "yes",
+   "src": [
+    2
+   ]
+  },
+  "photos": {
+   "v": "yes",
+   "src": [
+    3
+   ]
+  },
+  "filters": {
+   "v": "unknown"
+  },
+  "undo": {
+   "v": "yes"
+  },
+  "timelapse": {
+   "v": "unknown"
+  },
+  "replay": {
+   "v": "unknown"
+  },
+  "deterministic": {
+   "v": "unknown"
+  },
+  "editablestrokes": {
+   "v": "unknown"
+  },
+  "psd": {
+   "v": "unknown"
+  },
+  "agentapi": {
+   "v": "partial",
+   "note": "Runtime API",
+   "src": [
+    3
+   ]
+  },
+  "plugins": {
+   "v": "yes",
+   "src": [
+    3
+   ]
+  },
+  "cloudsync": {
+   "v": "unknown"
+  },
+  "multiplayer": {
+   "v": "yes",
+   "src": [
+    3,
+    2
+   ]
+  },
+  "gallery": {
+   "v": "unknown"
+  },
+  "chat": {
+   "v": "yes",
+   "note": "Short messages at your cursor in shared boards",
+   "src": [
+    2
+   ]
+  },
+  "contests": {
+   "v": "unknown"
+  },
+  "game": {
+   "v": "unknown"
+  },
+  "boardpost": {
+   "v": "no"
+  },
+  "tones": {
+   "v": "no"
+  },
+  "masks": {
+   "v": "no"
+  }
+ },
+ "year": 2021,
+ "yearNote": "first commit May 9, 2021",
+ "era": "browser",
+ "oekaki": false,
+ "parents": [],
+ "story": "The tldraw repository opened in May 2021.[^1] The project is an infinite canvas with freehand drawing, offered as a React SDK that others build whiteboards and diagram tools on.[^2,3]",
+ "cites": {
+  "year": [
+   1
+  ],
+  "maker": [
+   3,
+   4
+  ],
+  "platforms": [
+   2,
+   3
+  ],
+  "price": [
+   4,
+   3
+  ],
+  "tech": [
+   2,
+   3
+  ],
+  "traction": [
+   3,
+   2
+  ],
+  "strengths": [
+   3,
+   2
+  ],
+  "summary": [
+   2,
+   3
+  ]
+ },
+ "icon": {
+  "file": "icons/tldraw.webp",
+  "url": "https://tldraw.dev/apple-touch-icon.png",
+  "title": "Icon",
+  "by": "tldraw",
+  "site": "tldraw.dev",
+  "read": "2026-12-23",
+  "note": "From tldraw.dev"
+ },
+ "signals": {
+  "hn": 56,
+  "stars": 51947,
+  "day": "2026-12-23"
+ },
+ "lastRelease": {
+  "date": "2026-12-11",
+  "what": "last change to its code",
+  "src": [
+   5
+  ]
+ },
+ "reach": [
+  {
+   "n": 400000,
+   "unit": "users",
+   "year": 2024,
+   "text": "more than 400,000 people had worked together through its sync engine, by the maker's count",
+   "src": [
+    6
+   ]
+  },
+  {
+   "n": 2670851,
+   "unit": "downloads",
+   "year": 2026,
+   "text": "2,670,851 downloads of its npm package in 30 days, November to December 2026, by npm’s count",
+   "src": [
+    7
+   ]
+  }
+ ],
+ "versions": [
+  {
+   "year": 2024,
+   "name": "3.0",
+   "what": "new license and watermark",
+   "src": [
+    8
+   ]
+  },
+  {
+   "year": 2025,
+   "name": "4.0",
+   "what": "starter kits and another license change",
+   "src": [
+    9
+   ]
+  },
+  {
+   "year": 2026,
+   "name": "5.0",
+   "what": "themes, custom shapes, Mermaid diagrams",
+   "src": [
+    10
+   ]
+  }
+ ],
+ "orgs": [
+  "tldraw"
+ ],
+ "byKind": "company",
+ "shot": {
+  "file": "screens/tldraw.webp",
+  "w": 1280,
+  "h": 900,
+  "alt": "tldraw canvas with a hand-drawn house, tree, and sun, a color panel at right, and the toolbar below.",
+  "url": "https://www.tldraw.com/",
+  "site": "tldraw.com",
+  "how": "captured",
+  "version": "December 23, 2026",
+  "read": "2026-12-23"
+ },
+ "tags": {
+  "platforms": [
+   "Web",
+   "Mac",
+   "Windows",
+   "Linux"
+  ],
+  "cost": "free with paid extras",
+  "open": "no",
+  "license": "tldraw license (source available; production use of the SDK is limited)",
+  "draw": true,
+  "ai": "no"
+ },
+ "try": [
+  {
+   "url": "https://www.tldraw.com/",
+   "label": "Draw in the browser",
+   "kind": "browser",
+   "price": "free",
+   "checked": "2026-12-23"
+  }
+ ]
+}

@@ -1,0 +1,330 @@
+{
+ "id": "facebook-graffiti",
+ "name": "Graffiti (Facebook app)",
+ "maker": "Mark Kantor, Ted Suzman, and Tim Suzman",
+ "kind": "web-app",
+ "status": "abandoned",
+ "url": "https://www.adweek.com/performance-marketing/lessons-from-a-successful-facebook-application-team/",
+ "platforms": "Web browser, inside Facebook",
+ "price": "Free; carried sponsored contests",
+ "tech": "unknown",
+ "summary": "A Facebook app for drawing pictures on friends' profiles and walls.",
+ "strengths": "Put drawing where people already were.",
+ "traction": "37 million drawings by December 2007, by the makers' count",
+ "lastChecked": "2026-12-23",
+ "sources": [
+  {
+   "url": "https://i-stuff.blogspot.com/2007/12/federated-media-and-graffiti-wall.html",
+   "title": "Federated Media and Graffiti Wall Partner to Bring Conversational Marketing to Facebook",
+   "by": "Federated Media",
+   "site": "i-Stuff (press release)",
+   "date": "2007-12",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://www.adweek.com/performance-marketing/lessons-from-a-successful-facebook-application-team/",
+   "title": "Lessons From A Successful Facebook Application Team",
+   "by": "Nick O'Neill",
+   "site": "Adweek",
+   "date": "2007-06-28",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://thenextweb.com/news/the-greatest-facebook-apps-we-loved-and-lost",
+   "title": "The greatest Facebook apps we loved and lost",
+   "by": "Stephanie Georgopulos",
+   "site": "The Next Web",
+   "date": "2011-04-13",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://www.refinery29.com/en-us/2014/05/67726/facebook-removes-poke",
+   "title": "Poke App Removed",
+   "site": "Refinery29",
+   "date": "2014-05-10",
+   "read": "2026-12-23"
+  }
+ ],
+ "year": 2007,
+ "yearNote": "May 2007",
+ "ended": 2014,
+ "endedNote": "withdrawal: one report from May 2014 lists Wall Graffiti among the apps Facebook retired; no notice from the makers found",
+ "era": "social",
+ "oekaki": false,
+ "origin": null,
+ "parents": [],
+ "story": "Mark Kantor, Ted Suzman, and Tim Suzman launched Graffiti in May 2007.[^1] By late June it had almost 4 million users.[^2] By December people had made more than 37 million drawings, and Wacom was sponsoring contests.[^1] It faded as Facebook redesigned its pages,[^3] and a May 2014 report lists it among the apps Facebook had retired.[^4]",
+ "features": {
+  "browser": {
+   "v": "yes",
+   "src": [
+    1
+   ]
+  },
+  "ipad": {
+   "v": "unknown"
+  },
+  "iphone": {
+   "v": "unknown"
+  },
+  "android": {
+   "v": "unknown"
+  },
+  "desktop": {
+   "v": "unknown"
+  },
+  "offline": {
+   "v": "unknown"
+  },
+  "gpu": {
+   "v": "unknown"
+  },
+  "free": {
+   "v": "yes"
+  },
+  "once": {
+   "v": "unknown"
+  },
+  "subscription": {
+   "v": "unknown"
+  },
+  "opensource": {
+   "v": "unknown"
+  },
+  "noaitraining": {
+   "v": "unknown"
+  },
+  "aifeatures": {
+   "v": "unknown"
+  },
+  "noaccount": {
+   "v": "no",
+   "note": "Needed a Facebook account"
+  },
+  "pigment": {
+   "v": "unknown"
+  },
+  "wetblend": {
+   "v": "unknown"
+  },
+  "watercolor": {
+   "v": "unknown"
+  },
+  "impasto": {
+   "v": "unknown"
+  },
+  "drying": {
+   "v": "unknown"
+  },
+  "ground": {
+   "v": "unknown"
+  },
+  "palette": {
+   "v": "unknown"
+  },
+  "knife": {
+   "v": "unknown"
+  },
+  "pressure": {
+   "v": "unknown"
+  },
+  "tilt": {
+   "v": "unknown"
+  },
+  "bristles": {
+   "v": "unknown"
+  },
+  "brusheditor": {
+   "v": "unknown"
+  },
+  "brushimport": {
+   "v": "unknown"
+  },
+  "smudge": {
+   "v": "unknown"
+  },
+  "smoothing": {
+   "v": "unknown"
+  },
+  "layers": {
+   "v": "unknown"
+  },
+  "infinite": {
+   "v": "unknown"
+  },
+  "vector": {
+   "v": "unknown"
+  },
+  "guides": {
+   "v": "unknown"
+  },
+  "selection": {
+   "v": "unknown"
+  },
+  "animation": {
+   "v": "unknown"
+  },
+  "blendmodes": {
+   "v": "unknown"
+  },
+  "layermasks": {
+   "v": "unknown"
+  },
+  "symmetry": {
+   "v": "unknown"
+  },
+  "text": {
+   "v": "unknown"
+  },
+  "photos": {
+   "v": "unknown"
+  },
+  "filters": {
+   "v": "unknown"
+  },
+  "undo": {
+   "v": "unknown"
+  },
+  "timelapse": {
+   "v": "unknown"
+  },
+  "replay": {
+   "v": "unknown"
+  },
+  "deterministic": {
+   "v": "unknown"
+  },
+  "editablestrokes": {
+   "v": "unknown"
+  },
+  "psd": {
+   "v": "unknown"
+  },
+  "agentapi": {
+   "v": "unknown"
+  },
+  "plugins": {
+   "v": "unknown"
+  },
+  "cloudsync": {
+   "v": "unknown"
+  },
+  "multiplayer": {
+   "v": "unknown"
+  },
+  "gallery": {
+   "v": "yes",
+   "note": "Public gallery",
+   "src": [
+    1
+   ]
+  },
+  "chat": {
+   "v": "unknown"
+  },
+  "contests": {
+   "v": "yes",
+   "note": "Drawing contests sponsored by Wacom, from 2007",
+   "src": [
+    1
+   ]
+  },
+  "game": {
+   "v": "unknown"
+  },
+  "boardpost": {
+   "v": "yes",
+   "note": "Posted to friends' walls",
+   "src": [
+    1
+   ]
+  },
+  "tones": {
+   "v": "unknown"
+  },
+  "masks": {
+   "v": "unknown"
+  }
+ },
+ "cites": {
+  "year": [
+   1
+  ],
+  "ended": [
+   4
+  ],
+  "maker": [
+   1
+  ],
+  "platforms": [
+   1
+  ],
+  "price": [
+   1
+  ],
+  "traction": [
+   1
+  ],
+  "summary": [
+   1
+  ],
+  "strengths": [
+   1
+  ]
+ },
+ "reach": [
+  {
+   "n": 4000000,
+   "unit": "users",
+   "year": 2007,
+   "text": "almost 4 million users in June 2007",
+   "src": [
+    2
+   ]
+  },
+  {
+   "n": 37000000,
+   "unit": "works",
+   "year": 2007,
+   "text": "more than 37 million drawings by December 2007, by the makers' count",
+   "src": [
+    1
+   ]
+  },
+  {
+   "n": 300000,
+   "unit": "active",
+   "year": 2007,
+   "text": "more than 300,000 people a day in December 2007, by the makers' count (daily, not monthly)",
+   "src": [
+    1
+   ]
+  }
+ ],
+ "orgs": [
+  "Mark Kantor, Ted Suzman, and Tim Suzman"
+ ],
+ "byKind": "people",
+ "tags": {
+  "platforms": [
+   "Web"
+  ],
+  "cost": "free",
+  "open": "unknown",
+  "draw": true,
+  "ai": "no"
+ },
+ "icon": {
+  "file": "icons/facebook-graffiti.webp",
+  "url": "https://web.archive.org/web/20110127225244/http://www.facebook.com/graffitiwall",
+  "title": "Graffiti | Facebook",
+  "by": "Graffiti",
+  "site": "web.archive.org",
+  "date": "2011-01-27",
+  "read": "2026-12-23",
+  "note": "From its own Facebook page, 2011"
+ },
+ "approx": [
+  "ended"
+ ]
+}

@@ -1,0 +1,464 @@
+{
+ "id": "oekakibbs",
+ "name": "OekakiBBS",
+ "maker": "poo",
+ "kind": "app",
+ "status": "abandoned",
+ "url": "https://web.archive.org/web/2008/http://www.oekakibbs.com/",
+ "platforms": "Java applet in a web board; 2draw.net browser remaster on desktop and phone",
+ "price": "1.x was a free download; 2.x was a hosted service",
+ "tech": "Java applet with a server-side board script; records .oeb animations",
+ "summary": "A Japanese Java paint applet with its own bulletin board: draw in the page, post the picture and its drawing animation.",
+ "strengths": "Layers with blend modes, eleven brushes, color masks, and selections in a very early web applet.",
+ "traction": "unknown",
+ "lastChecked": "2026-12-23",
+ "sources": [
+  {
+   "url": "https://10eastern.com/oekaki-history",
+   "title": "Oekaki History",
+   "site": "10eastern",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://note.com/satopian/n/n416bc81913b3",
+   "title": "お絵かき掲示板を絶滅の危機から救った人々",
+   "by": "さとぴあ (satopian)",
+   "site": "note",
+   "date": "2019-01-31",
+   "read": "2026-12-23",
+   "titleEn": "The people who saved oekaki boards from extinction"
+  },
+  {
+   "url": "https://www.weblio.jp/content/PBBS",
+   "title": "お絵かき掲示板とは",
+   "site": "Weblio辞書",
+   "read": "2026-12-23",
+   "titleEn": "What is an oekaki board?",
+   "siteEn": "Weblio Dictionary"
+  },
+  {
+   "url": "https://2draw.net/apps/oekakibbs/",
+   "title": "OekakiBBS",
+   "by": "2draw.net",
+   "site": "2draw.net",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://2draw.net/view/402/",
+   "title": "2draw.net, OekakiBBS 2, poll!",
+   "by": "Marcello Bastéa-Forte",
+   "site": "2draw.net forums",
+   "date": "2002-05-01",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://2draw.net/view/132764/",
+   "title": "New apps! And remastered old ones!",
+   "by": "Marcello Bastéa-Forte",
+   "site": "2draw.net forums",
+   "date": "2026-10-25",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://2draw.net/stats/applets/",
+   "title": "2draw.net usage statistics: applet usage",
+   "by": "2draw.net",
+   "site": "2draw.net",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://web.archive.org/web/20041205055226/http://www.oekakibbs.com/profile.html",
+   "title": "OekakiBBS.com profile",
+   "site": "oekakibbs.com",
+   "by": "poo",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://note.com/satopian/n/n45a6309b1918",
+   "title": "｢お絵描き掲示板の歴史と今｣に資料を提供しました",
+   "by": "さとぴあ (satopian)",
+   "site": "note",
+   "date": "2022-10-30",
+   "read": "2026-12-23",
+   "titleEn": "I provided material for “Oekaki boards, past and present”"
+  },
+  {
+   "url": "https://2draw.net/draw/guest/?tool=oekakibbs",
+   "title": "2draw.net - draw - OekakiBBS",
+   "by": "2draw.net",
+   "site": "2draw.net",
+   "read": "2026-12-23"
+  }
+ ],
+ "year": 1999,
+ "yearNote": "version 1.00, December 2, 1999, from poo’s own release log",
+ "ended": 2004,
+ "endedNote": "version 2.802, the last known, first archived February 21, 2004; the site still served it in January 2015",
+ "era": "applet",
+ "oekaki": true,
+ "origin": "Japan",
+ "parents": [],
+ "story": "poo released OekakiBBS 1.00 on December 2, 1999: a small Java applet paired with a Perl message board, so a visitor could draw on the page and post the picture.[^1,2] It is the earliest oekaki board anyone has found, and seven releases came out in its first month.[^1] poo’s own timeline puts version 2 in June 2001, the name OekakiBBS.com in February 2002, and board rentals in June 2002.[^8] Free downloads had ended in 2001.[^1,3] 2draw.net offered 2.67 from April 2002 to 2008, and that file was later lost; in 2026 it brought back the final version, 2.802.[^4,5,6]",
+ "on2draw": {
+  "from": "2002-04",
+  "to": null,
+  "note": "2.67 from April 2002 to 2008 (file later lost); 2.802 browser remaster offered again in 2026"
+ },
+ "features": {
+  "browser": {
+   "v": "partial",
+   "note": "Java applet in the page; needed the Java plug-in",
+   "src": [
+    1
+   ]
+  },
+  "ipad": {
+   "v": "no"
+  },
+  "iphone": {
+   "v": "no"
+  },
+  "android": {
+   "v": "no"
+  },
+  "desktop": {
+   "v": "no"
+  },
+  "offline": {
+   "v": "no",
+   "note": "loaded from a board server"
+  },
+  "gpu": {
+   "v": "no"
+  },
+  "free": {
+   "v": "yes",
+   "src": [
+    1
+   ]
+  },
+  "once": {
+   "v": "no"
+  },
+  "subscription": {
+   "v": "no"
+  },
+  "opensource": {
+   "v": "no",
+   "src": [
+    1
+   ]
+  },
+  "noaitraining": {
+   "v": "unknown",
+   "note": "predates generative AI"
+  },
+  "aifeatures": {
+   "v": "no"
+  },
+  "noaccount": {
+   "v": "yes",
+   "note": "Guests can draw with 2draw.net's browser version",
+   "src": [
+    10
+   ]
+  },
+  "pigment": {
+   "v": "no"
+  },
+  "wetblend": {
+   "v": "no",
+   "note": "smudge and blur brushes, no wet paint"
+  },
+  "watercolor": {
+   "v": "no"
+  },
+  "impasto": {
+   "v": "no"
+  },
+  "drying": {
+   "v": "no"
+  },
+  "ground": {
+   "v": "no"
+  },
+  "palette": {
+   "v": "no"
+  },
+  "knife": {
+   "v": "no"
+  },
+  "pressure": {
+   "v": "no",
+   "note": "not found for the original"
+  },
+  "tilt": {
+   "v": "no"
+  },
+  "bristles": {
+   "v": "no"
+  },
+  "brusheditor": {
+   "v": "no"
+  },
+  "brushimport": {
+   "v": "no"
+  },
+  "smudge": {
+   "v": "yes",
+   "src": [
+    4
+   ]
+  },
+  "smoothing": {
+   "v": "no"
+  },
+  "layers": {
+   "v": "yes",
+   "note": "unlimited, with blend modes (v2.802)",
+   "src": [
+    1,
+    4
+   ]
+  },
+  "infinite": {
+   "v": "no"
+  },
+  "vector": {
+   "v": "no"
+  },
+  "guides": {
+   "v": "partial",
+   "note": "line, shape, and curve tools; no rulers or symmetry"
+  },
+  "selection": {
+   "v": "yes",
+   "note": "rectangle, lasso, magic wand, move, rotate and scale",
+   "src": [
+    4
+   ]
+  },
+  "animation": {
+   "v": "no"
+  },
+  "blendmodes": {
+   "v": "yes",
+   "src": [
+    4
+   ]
+  },
+  "layermasks": {
+   "v": "partial",
+   "note": "Alpha lock only"
+  },
+  "symmetry": {
+   "v": "no",
+   "note": "Flips finished areas only"
+  },
+  "text": {
+   "v": "yes"
+  },
+  "photos": {
+   "v": "no",
+   "note": "Reopens only its own drawings"
+  },
+  "filters": {
+   "v": "partial",
+   "note": "Blur, dodge, and burn brushes",
+   "src": [
+    4
+   ]
+  },
+  "undo": {
+   "v": "partial",
+   "note": "multi-step; depth set by the board"
+  },
+  "timelapse": {
+   "v": "no"
+  },
+  "replay": {
+   "v": "yes",
+   "note": ".oeb animation with in-applet preview",
+   "src": [
+    1,
+    4
+   ]
+  },
+  "deterministic": {
+   "v": "no",
+   "note": "no check in the original; the 2draw.net remaster replays records through the same engine"
+  },
+  "editablestrokes": {
+   "v": "no"
+  },
+  "psd": {
+   "v": "no"
+  },
+  "agentapi": {
+   "v": "no"
+  },
+  "plugins": {
+   "v": "no"
+  },
+  "cloudsync": {
+   "v": "no"
+  },
+  "multiplayer": {
+   "v": "no"
+  },
+  "gallery": {
+   "v": "partial",
+   "note": "provided by the host board, not the applet"
+  },
+  "chat": {
+   "v": "unknown"
+  },
+  "contests": {
+   "v": "unknown"
+  },
+  "game": {
+   "v": "unknown"
+  },
+  "boardpost": {
+   "v": "yes",
+   "note": "sends the picture and animation to the board",
+   "src": [
+    4
+   ]
+  },
+  "tones": {
+   "v": "yes",
+   "note": "1/4, 1/2 and 3/4 tone brushes",
+   "src": [
+    1,
+    4
+   ]
+  },
+  "masks": {
+   "v": "yes",
+   "note": "color mask slots",
+   "src": [
+    1,
+    4
+   ]
+  }
+ },
+ "revived": 2026,
+ "revivedNote": "1.31 rebuilt for the browser by 10 Eastern in August, 2.802 by 2draw.net that fall",
+ "cites": {
+  "year": [
+   1,
+   2
+  ],
+  "revived": [
+   1,
+   4
+  ],
+  "maker": [
+   1,
+   2,
+   4,
+   8
+  ],
+  "platforms": [
+   1,
+   4
+  ],
+  "price": [
+   1
+  ],
+  "tech": [
+   1
+  ],
+  "strengths": [
+   4
+  ],
+  "summary": [
+   1
+  ],
+  "on2draw": [
+   4,
+   5,
+   6,
+   7
+  ],
+  "ended": [
+   1
+  ]
+ },
+ "icon": {
+  "file": "icons/oekakibbs.png",
+  "url": "https://2draw.net/apps/",
+  "title": "2draw.net’s tool icons",
+  "by": "2draw.net",
+  "site": "2draw.net",
+  "read": "2026-12-23",
+  "note": "2draw.net’s icon for it; the original had none that we found"
+ },
+ "reach": [
+  {
+   "n": 3196,
+   "unit": "works",
+   "year": 2026,
+   "text": "3,196 drawings by 516 artists on 2draw.net alone, since 2002",
+   "src": [
+    4
+   ]
+  }
+ ],
+ "versions": [
+  {
+   "year": 2000,
+   "name": "1.20",
+   "what": "saves PNG, multiple masks",
+   "src": [
+    1
+   ]
+  },
+  {
+   "year": 2001,
+   "name": "2",
+   "what": "bigger interface, free downloads end",
+   "src": [
+    1
+   ]
+  },
+  {
+   "year": 2002,
+   "name": "2.64",
+   "what": "layers, transparency, and animation playback",
+   "src": [
+    1
+   ]
+  }
+ ],
+ "orgs": [
+  "poo"
+ ],
+ "byKind": "people",
+ "tags": {
+  "platforms": [
+   "Web"
+  ],
+  "cost": "free",
+  "open": "no",
+  "draw": true,
+  "ai": "no"
+ },
+ "signals": {
+  "hn": 0,
+  "day": "2026-12-23"
+ },
+ "try": [
+  {
+   "url": "https://2draw.net/draw/guest/?tool=oekakibbs",
+   "label": "Browser remaster on 2draw.net",
+   "kind": "remake",
+   "price": "free",
+   "checked": "2026-12-23"
+  }
+ ],
+ "approx": [
+  "ended"
+ ]
+}

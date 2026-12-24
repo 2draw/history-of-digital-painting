@@ -1,0 +1,345 @@
+{
+ "id": "slimber",
+ "name": "Slimber",
+ "maker": "Unnamed independent developer",
+ "kind": "web-app",
+ "status": "abandoned",
+ "url": "https://www.sideprojectors.com/project/121023/slimberpaint-drawing-painting-app",
+ "platforms": "Web browser (Flash)",
+ "price": "Free",
+ "tech": "Flash; an HTML5 painter by January 2021",
+ "summary": "A no-account drawing site with a gallery where any drawing could be replayed like a video.",
+ "strengths": "Draw as a guest, share a link, and watch the replay.",
+ "traction": "Unknown",
+ "lastChecked": "2026-12-23",
+ "sources": [
+  {
+   "url": "https://www.sideprojectors.com/project/121023/slimberpaint-drawing-painting-app",
+   "title": "SlimberPaint: Drawing & Painting App",
+   "site": "SideProjectors",
+   "date": "2026-12-12",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://www.makeuseof.com/tag/slimber-replay-drawing/",
+   "title": "Slimber: Draw Online & Replay Drawings As A Video",
+   "by": "Tehseen Baweja",
+   "site": "MakeUseOf",
+   "date": "2010-06-08",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://larryferlazzo.edublogs.org/2010/06/09/slimber-is-a-good-drawing-tool/",
+   "title": "Slimber Is A Good Drawing Tool",
+   "by": "Larry Ferlazzo",
+   "site": "Larry Ferlazzo's Websites of the Day...",
+   "date": "2010-06-09",
+   "read": "2026-12-23"
+  },
+  {
+   "read": "2026-12-23",
+   "url": "https://web.archive.org/web/20100108191154/http://www.slimber.com/",
+   "site": "slimber.com",
+   "title": "www.slimber.com",
+   "by": "Slimber"
+  },
+  {
+   "read": "2026-12-23",
+   "url": "https://web.archive.org/web/20210116082051/https://slimber.com/",
+   "site": "slimber.com",
+   "title": "Slimber.com: Drawing and Painting Online",
+   "by": "Slimber"
+  },
+  {
+   "read": "2026-12-23",
+   "title": "slimber.com on November 30, 2023 (an unrelated gambling site, so not linked)",
+   "site": "Wayback Machine"
+  },
+  {
+   "read": "2026-12-23",
+   "url": "https://web.archive.org/web/20230926151220/https://slimber.com/",
+   "site": "slimber.com",
+   "title": "Slimber.com: Drawing and Painting Online",
+   "by": "Slimber"
+  }
+ ],
+ "year": 2009,
+ "ended": 2023,
+ "endedNote": "last seen working in September 2023",
+ "era": "social",
+ "oekaki": false,
+ "origin": null,
+ "parents": [],
+ "story": "Its developer created Slimber in 2009 as a Flash drawing site[^1,4] with replays, ratings, and comments.[^2] By January 2021 an HTML5 painter was the default, with the Flash one still offered.[^5] The developer says the site closed when Flash was discontinued,[^1] but it was still online in September 2023, with news from May 2022.[^7] By that November its address belonged to someone else.[^6] A rebuilt successor, SlimberPaint, was released in 2026.[^1]",
+ "features": {
+  "browser": {
+   "v": "yes",
+   "note": "Needed Flash",
+   "src": [
+    1,
+    2
+   ]
+  },
+  "ipad": {
+   "v": "unknown"
+  },
+  "iphone": {
+   "v": "unknown"
+  },
+  "android": {
+   "v": "unknown"
+  },
+  "desktop": {
+   "v": "unknown"
+  },
+  "offline": {
+   "v": "unknown"
+  },
+  "gpu": {
+   "v": "unknown"
+  },
+  "free": {
+   "v": "yes"
+  },
+  "once": {
+   "v": "unknown"
+  },
+  "subscription": {
+   "v": "unknown"
+  },
+  "opensource": {
+   "v": "unknown"
+  },
+  "noaitraining": {
+   "v": "unknown"
+  },
+  "aifeatures": {
+   "v": "unknown"
+  },
+  "noaccount": {
+   "v": "yes",
+   "src": [
+    2
+   ]
+  },
+  "pigment": {
+   "v": "unknown"
+  },
+  "wetblend": {
+   "v": "unknown"
+  },
+  "watercolor": {
+   "v": "unknown"
+  },
+  "impasto": {
+   "v": "unknown"
+  },
+  "drying": {
+   "v": "unknown"
+  },
+  "ground": {
+   "v": "unknown"
+  },
+  "palette": {
+   "v": "unknown"
+  },
+  "knife": {
+   "v": "unknown"
+  },
+  "pressure": {
+   "v": "unknown"
+  },
+  "tilt": {
+   "v": "unknown"
+  },
+  "bristles": {
+   "v": "unknown"
+  },
+  "brusheditor": {
+   "v": "unknown"
+  },
+  "brushimport": {
+   "v": "unknown"
+  },
+  "smudge": {
+   "v": "unknown"
+  },
+  "smoothing": {
+   "v": "partial",
+   "note": "In its 2026 successor, SlimberPaint",
+   "src": [
+    1
+   ]
+  },
+  "layers": {
+   "v": "unknown"
+  },
+  "infinite": {
+   "v": "unknown"
+  },
+  "vector": {
+   "v": "unknown"
+  },
+  "guides": {
+   "v": "unknown"
+  },
+  "selection": {
+   "v": "unknown"
+  },
+  "animation": {
+   "v": "unknown"
+  },
+  "blendmodes": {
+   "v": "unknown"
+  },
+  "layermasks": {
+   "v": "unknown"
+  },
+  "symmetry": {
+   "v": "unknown"
+  },
+  "text": {
+   "v": "unknown"
+  },
+  "photos": {
+   "v": "no",
+   "note": "According to a user in 2010",
+   "src": [
+    3
+   ]
+  },
+  "filters": {
+   "v": "unknown"
+  },
+  "undo": {
+   "v": "unknown"
+  },
+  "timelapse": {
+   "v": "unknown"
+  },
+  "replay": {
+   "v": "yes",
+   "src": [
+    2,
+    3
+   ]
+  },
+  "deterministic": {
+   "v": "unknown"
+  },
+  "editablestrokes": {
+   "v": "unknown"
+  },
+  "psd": {
+   "v": "unknown"
+  },
+  "agentapi": {
+   "v": "unknown"
+  },
+  "plugins": {
+   "v": "unknown"
+  },
+  "cloudsync": {
+   "v": "unknown"
+  },
+  "multiplayer": {
+   "v": "unknown"
+  },
+  "gallery": {
+   "v": "yes",
+   "src": [
+    2,
+    3
+   ]
+  },
+  "chat": {
+   "v": "unknown"
+  },
+  "contests": {
+   "v": "unknown"
+  },
+  "game": {
+   "v": "unknown"
+  },
+  "boardpost": {
+   "v": "yes",
+   "note": "Drawings saved to the site's gallery",
+   "src": [
+    2,
+    3
+   ]
+  },
+  "tones": {
+   "v": "unknown"
+  },
+  "masks": {
+   "v": "unknown"
+  }
+ },
+ "cites": {
+  "year": [
+   1,
+   4
+  ],
+  "ended": [
+   7,
+   6
+  ],
+  "revived": [
+   1
+  ],
+  "maker": [
+   1
+  ],
+  "platforms": [
+   1
+  ],
+  "tech": [
+   4,
+   5
+  ],
+  "strengths": [
+   2,
+   3
+  ],
+  "summary": [
+   2,
+   3
+  ]
+ },
+ "endKind": "shutdown",
+ "orgs": [],
+ "byKind": "people",
+ "icon": {
+  "file": "icons/slimber.webp",
+  "url": "https://web.archive.org/web/20130115012540/http://slimber.com/favicon.ico",
+  "title": "Site icon",
+  "site": "Internet Archive",
+  "read": "2026-12-23",
+  "note": "The site’s icon, from the Internet Archive"
+ },
+ "shot": {
+  "file": "screens/slimber.webp",
+  "w": 580,
+  "h": 302,
+  "alt": "Slimber's Flash editor with a thick black scribbled loop, tools at left, a color picker at right, and a replay button.",
+  "by": "MakeUseOf",
+  "url": "https://www.makeuseof.com/tag/slimber-replay-drawing/",
+  "site": "makeuseof.com",
+  "how": "press",
+  "version": "2010",
+  "read": "2026-12-23"
+ },
+ "tags": {
+  "platforms": [
+   "Web"
+  ],
+  "cost": "free",
+  "open": "unknown",
+  "draw": true,
+  "ai": "no"
+ },
+ "approx": [
+  "ended"
+ ]
+}

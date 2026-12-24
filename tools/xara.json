@@ -1,0 +1,449 @@
+{
+ "id": "xara",
+ "name": "Xara Designer",
+ "maker": "Xara, formerly Computer Concepts",
+ "kind": "app",
+ "status": "released",
+ "url": "https://www.xaraxone.com/designerpro-plus/whats-new/",
+ "platforms": "Windows",
+ "price": "$203 a year for Designer Pro+; Designer Pro X was $299 once",
+ "tech": "Its own drawing engine, rewritten from ArtWorks for the Acorn Archimedes",
+ "summary": "A fast vector drawing program for Windows, sold over the years as Xara Studio, CorelXARA, Xara X, and Xara Xtreme.",
+ "strengths": "Illustration, photo editing, page layout, and web design in one program.",
+ "traction": "Xara says more than 2 million people had used its products by 2019",
+ "sources": [
+  {
+   "url": "https://www.xara.com/40th/",
+   "title": "Happy 40th, Xara!",
+   "by": "Xara",
+   "site": "Xara",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://www.theregister.com/off-prem/2012/01/12/acorn-king-moir-bbc-micros-ataris-and-bs-marketing/542841",
+   "title": "Acorn King Moir: BBC Micros, Ataris and ‘BS’ marketing",
+   "by": "Gavin Clarke",
+   "site": "The Register",
+   "date": "2012-01-12",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://www.xaraxone.com/designerpro-plus/whats-new/",
+   "title": "What’s new in Xara Designer Pro+",
+   "by": "Xara",
+   "site": "Xara",
+   "date": "2026-12-09",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://www.xara.com/compare-designer-pro/",
+   "title": "Xara Designer Pro+ vs. Xara Designer Pro X",
+   "by": "Xara",
+   "site": "Xara",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Xara",
+   "title": "Xara",
+   "by": "Wikipedia contributors",
+   "site": "Wikipedia",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Xara_Designer_Pro%2B",
+   "title": "Xara Designer Pro+",
+   "by": "Wikipedia contributors",
+   "site": "Wikipedia",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Xara_Xtreme_LX",
+   "title": "Xara Xtreme LX",
+   "by": "Wikipedia contributors",
+   "site": "Wikipedia",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://www.xara.com/imprint/",
+   "title": "Imprint",
+   "by": "Xara",
+   "site": "Xara",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://helpandsupport.xara.com/xara_desktop/product_support/drawing_lines_and_shapes/freehand_brush.html",
+   "title": "The Freehand & Brush Tool",
+   "by": "Xara",
+   "site": "Xara Help and Support",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://helpandsupport.xara.com/xara_desktop/product_support/transparency/transparency_types.html",
+   "title": "Transparency types",
+   "by": "Xara",
+   "site": "Xara Help and Support",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://helpandsupport.xara.com/xara_desktop/product_support/object_handling/clipview.html",
+   "title": "ClipView",
+   "by": "Xara",
+   "site": "Xara Help and Support",
+   "read": "2026-12-23"
+  }
+ ],
+ "lastChecked": "2026-12-23",
+ "features": {
+  "browser": {
+   "v": "no"
+  },
+  "ipad": {
+   "v": "unknown"
+  },
+  "iphone": {
+   "v": "no",
+   "note": "Desktop only"
+  },
+  "android": {
+   "v": "no",
+   "note": "Desktop only"
+  },
+  "desktop": {
+   "v": "yes",
+   "note": "Windows",
+   "src": [
+    6
+   ]
+  },
+  "offline": {
+   "v": "unknown"
+  },
+  "gpu": {
+   "v": "unknown"
+  },
+  "free": {
+   "v": "unknown"
+  },
+  "once": {
+   "v": "partial",
+   "note": "$299 for Designer Pro X",
+   "src": [
+    4
+   ]
+  },
+  "subscription": {
+   "v": "yes",
+   "note": "$203 a year for Designer Pro+",
+   "src": [
+    4
+   ]
+  },
+  "opensource": {
+   "v": "partial",
+   "note": "Most of the Linux version’s code was released in 2006",
+   "src": [
+    7
+   ]
+  },
+  "noaitraining": {
+   "v": "unknown"
+  },
+  "aifeatures": {
+   "v": "yes",
+   "note": "Image generation and editing since version 25.2",
+   "src": [
+    3
+   ]
+  },
+  "noaccount": {
+   "v": "unknown"
+  },
+  "pigment": {
+   "v": "unknown"
+  },
+  "wetblend": {
+   "v": "unknown"
+  },
+  "watercolor": {
+   "v": "unknown"
+  },
+  "impasto": {
+   "v": "unknown"
+  },
+  "drying": {
+   "v": "unknown"
+  },
+  "ground": {
+   "v": "unknown"
+  },
+  "palette": {
+   "v": "unknown"
+  },
+  "knife": {
+   "v": "unknown"
+  },
+  "pressure": {
+   "v": "yes",
+   "note": "Since Xara X in 2000",
+   "src": [
+    1
+   ]
+  },
+  "tilt": {
+   "v": "unknown"
+  },
+  "bristles": {
+   "v": "unknown"
+  },
+  "brusheditor": {
+   "v": "unknown"
+  },
+  "brushimport": {
+   "v": "unknown"
+  },
+  "smudge": {
+   "v": "unknown"
+  },
+  "smoothing": {
+   "v": "yes",
+   "note": "Adjusted after drawing the line",
+   "src": [
+    9
+   ]
+  },
+  "layers": {
+   "v": "unknown"
+  },
+  "infinite": {
+   "v": "unknown"
+  },
+  "vector": {
+   "v": "yes",
+   "src": [
+    5
+   ]
+  },
+  "guides": {
+   "v": "unknown"
+  },
+  "selection": {
+   "v": "unknown"
+  },
+  "animation": {
+   "v": "unknown"
+  },
+  "blendmodes": {
+   "v": "yes",
+   "note": "Called transparency types",
+   "src": [
+    10
+   ]
+  },
+  "layermasks": {
+   "v": "yes",
+   "note": "Clipping, called ClipView",
+   "src": [
+    11
+   ]
+  },
+  "symmetry": {
+   "v": "unknown"
+  },
+  "text": {
+   "v": "yes",
+   "src": [
+    3
+   ]
+  },
+  "photos": {
+   "v": "yes",
+   "src": [
+    6
+   ]
+  },
+  "filters": {
+   "v": "yes",
+   "src": [
+    6
+   ]
+  },
+  "undo": {
+   "v": "unknown"
+  },
+  "timelapse": {
+   "v": "unknown"
+  },
+  "replay": {
+   "v": "unknown"
+  },
+  "deterministic": {
+   "v": "unknown"
+  },
+  "editablestrokes": {
+   "v": "yes",
+   "src": [
+    5
+   ]
+  },
+  "psd": {
+   "v": "unknown"
+  },
+  "agentapi": {
+   "v": "unknown"
+  },
+  "plugins": {
+   "v": "unknown"
+  },
+  "cloudsync": {
+   "v": "unknown"
+  },
+  "multiplayer": {
+   "v": "unknown"
+  },
+  "gallery": {
+   "v": "unknown"
+  },
+  "chat": {
+   "v": "unknown"
+  },
+  "contests": {
+   "v": "unknown"
+  },
+  "game": {
+   "v": "unknown"
+  },
+  "boardpost": {
+   "v": "unknown"
+  },
+  "tones": {
+   "v": "unknown"
+  },
+  "masks": {
+   "v": "unknown"
+  }
+ },
+ "year": 1994,
+ "yearNote": "Xara Studio, the first Windows version",
+ "ended": null,
+ "era": "vector",
+ "oekaki": false,
+ "origin": "United Kingdom",
+ "parents": [
+  {
+   "name": "ArtWorks",
+   "year": 1992,
+   "rel": "rewrite of"
+  }
+ ],
+ "story": "Charles Moir founded Computer Concepts in Britain in 1981, and it made the drawing program ArtWorks for the Acorn Archimedes.[^1,5] Its engine was rewritten for Windows as Xara Studio in 1994, a job that took three years instead of one.[^2] Corel sold it from 1995 as CorelXARA, and Xara took it back as Xara X in 2000.[^1] The German software company MAGIX later bought Xara,[^1,2] and Xara's site now names Expert Systems AG of Berlin as the owner of its brand names.[^8] The program is still updated as Xara Designer Pro+.[^3]",
+ "cites": {
+  "year": [
+   1,
+   2
+  ],
+  "maker": [
+   1,
+   2
+  ],
+  "parents": [
+   [
+    1,
+    2
+   ]
+  ],
+  "platforms": [
+   6
+  ],
+  "price": [
+   4
+  ],
+  "tech": [
+   2
+  ],
+  "summary": [
+   1,
+   6
+  ],
+  "strengths": [
+   6
+  ],
+  "traction": [
+   1
+  ],
+  "origin": [
+   5
+  ]
+ },
+ "reach": [
+  {
+   "n": 2000000,
+   "unit": "users",
+   "year": 2019,
+   "text": "more than 2 million people had used Xara, all products together, Xara says",
+   "src": [
+    1
+   ]
+  }
+ ],
+ "lastRelease": {
+  "date": "2026-12-09",
+  "what": "Designer Pro+ 25.2",
+  "src": [
+   3
+  ]
+ },
+ "icon": {
+  "file": "icons/xara.webp",
+  "url": "https://www.xara.com/",
+  "title": "App icon",
+  "site": "xara.com",
+  "read": "2026-12-23",
+  "note": "From xara.com"
+ },
+ "orgs": [
+  "Computer Concepts",
+  "Xara",
+  "MAGIX",
+  "Expert Systems"
+ ],
+ "byKind": "company",
+ "shot": {
+  "file": "screens/xara.webp",
+  "w": 960,
+  "h": 640,
+  "alt": "Xara Designer Pro X window with a sunset photo of Venice on the page, tools at left, and a color line below.",
+  "by": "FixThePhoto",
+  "url": "https://fixthephoto.com/xara-designer-pro-x-review.html",
+  "site": "fixthephoto.com",
+  "how": "press",
+  "version": "Designer Pro X, about 2021",
+  "read": "2026-12-23"
+ },
+ "vector": true,
+ "tags": {
+  "platforms": [
+   "Windows",
+   "Linux"
+  ],
+  "cost": "paid",
+  "open": "no",
+  "license": "Proprietary; most of the 2006 Linux version was GPL",
+  "draw": true,
+  "ai": "no"
+ },
+ "signals": {
+  "hn": 3,
+  "wiki": 2100,
+  "day": "2026-12-23"
+ },
+ "try": [
+  {
+   "url": "https://www.xara.com/download-pro-plus/",
+   "label": "Free 14-day trial",
+   "kind": "download",
+   "platform": "Windows",
+   "price": "free trial",
+   "checked": "2026-12-23"
+  }
+ ]
+}

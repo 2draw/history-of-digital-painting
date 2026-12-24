@@ -1,0 +1,374 @@
+{
+ "id": "expression",
+ "name": "Expression",
+ "maker": "Creature House, later Microsoft",
+ "kind": "app",
+ "status": "abandoned",
+ "url": "https://en.wikipedia.org/wiki/Creature_House_Expression",
+ "platforms": "Windows and Mac; Windows only as Expression Design",
+ "price": "$449 in 1997; free from Microsoft at the end",
+ "tech": "Skeletal strokes: any picture bent along an editable vector path",
+ "summary": "A vector drawing program whose lines look like charcoal, airbrush, or watercolor.",
+ "strengths": "Painterly strokes that can still be edited as paths.",
+ "traction": "No user count found",
+ "sources": [
+  {
+   "url": "https://web.archive.org/web/19990823034130/http://www.metacreations.com/press/exp_mac_ships.shtml",
+   "title": "Fractal Design Ships Expression for Macintosh",
+   "by": "Fractal Design",
+   "site": "MetaCreations",
+   "date": "1996-11-27",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://kaisernet.org/library/1997/0201/winla141.htm",
+   "title": "Fractal Design Expression: Express Yourself",
+   "by": "Lynn Ginsburg",
+   "site": "WinMag",
+   "date": "1997-02",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://history.siggraph.org/learning/drawing-and-animation-using-skeletal-strokes-by-hsu-and-lee/",
+   "title": "Drawing and animation using skeletal strokes",
+   "by": "Siu Chi Hsu and Irene H.H. Lee",
+   "site": "ACM SIGGRAPH History Archives",
+   "date": "1994",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://www.pcmag.com/archive/creature-house-expression-3-161253",
+   "title": "Creature House Expression 3",
+   "by": "The PCMag Editorial Team",
+   "site": "PCMag",
+   "date": "2005-09-28",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://www.cnet.com/tech/services-and-software/microsoft-offers-beta-of-adobe-rival/",
+   "title": "Microsoft offers beta of Adobe rival",
+   "by": "Renai LeMay",
+   "site": "CNET",
+   "date": "2005-06-10",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Creature_House_Expression",
+   "title": "Creature House Expression",
+   "by": "Wikipedia contributors",
+   "site": "Wikipedia",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Microsoft_Expression_Design",
+   "title": "Microsoft Expression Design",
+   "by": "Wikipedia contributors",
+   "site": "Wikipedia",
+   "read": "2026-12-23"
+  }
+ ],
+ "lastChecked": "2026-12-23",
+ "features": {
+  "browser": {
+   "v": "no"
+  },
+  "ipad": {
+   "v": "unknown"
+  },
+  "iphone": {
+   "v": "no"
+  },
+  "android": {
+   "v": "no"
+  },
+  "desktop": {
+   "v": "yes",
+   "src": [
+    1,
+    5
+   ]
+  },
+  "offline": {
+   "v": "unknown"
+  },
+  "gpu": {
+   "v": "unknown"
+  },
+  "free": {
+   "v": "partial",
+   "note": "Version 3 and the last version became free downloads",
+   "src": [
+    4,
+    7
+   ]
+  },
+  "once": {
+   "v": "unknown"
+  },
+  "subscription": {
+   "v": "unknown"
+  },
+  "opensource": {
+   "v": "no"
+  },
+  "noaitraining": {
+   "v": "unknown"
+  },
+  "aifeatures": {
+   "v": "unknown"
+  },
+  "noaccount": {
+   "v": "unknown"
+  },
+  "pigment": {
+   "v": "unknown"
+  },
+  "wetblend": {
+   "v": "unknown"
+  },
+  "watercolor": {
+   "v": "partial",
+   "note": "Watercolor strokes with diffused edges",
+   "src": [
+    2
+   ]
+  },
+  "impasto": {
+   "v": "unknown"
+  },
+  "drying": {
+   "v": "unknown"
+  },
+  "ground": {
+   "v": "unknown"
+  },
+  "palette": {
+   "v": "unknown"
+  },
+  "knife": {
+   "v": "unknown"
+  },
+  "pressure": {
+   "v": "yes",
+   "note": "Changes width and density",
+   "src": [
+    2,
+    4
+   ]
+  },
+  "tilt": {
+   "v": "unknown"
+  },
+  "bristles": {
+   "v": "unknown"
+  },
+  "brusheditor": {
+   "v": "yes",
+   "note": "Custom brushes made from vector drawings",
+   "src": [
+    1
+   ]
+  },
+  "brushimport": {
+   "v": "unknown"
+  },
+  "smudge": {
+   "v": "unknown"
+  },
+  "smoothing": {
+   "v": "partial",
+   "note": "A command that smooths a finished path",
+   "src": [
+    4
+   ]
+  },
+  "layers": {
+   "v": "unknown"
+  },
+  "infinite": {
+   "v": "unknown"
+  },
+  "vector": {
+   "v": "yes",
+   "src": [
+    1
+   ]
+  },
+  "guides": {
+   "v": "unknown"
+  },
+  "selection": {
+   "v": "unknown"
+  },
+  "animation": {
+   "v": "partial",
+   "note": "Exports strokes with several images as short movies",
+   "src": [
+    2
+   ]
+  },
+  "blendmodes": {
+   "v": "unknown"
+  },
+  "layermasks": {
+   "v": "unknown"
+  },
+  "symmetry": {
+   "v": "unknown"
+  },
+  "text": {
+   "v": "unknown"
+  },
+  "photos": {
+   "v": "yes",
+   "src": [
+    4
+   ]
+  },
+  "filters": {
+   "v": "unknown"
+  },
+  "undo": {
+   "v": "unknown"
+  },
+  "timelapse": {
+   "v": "unknown"
+  },
+  "replay": {
+   "v": "unknown"
+  },
+  "deterministic": {
+   "v": "unknown"
+  },
+  "editablestrokes": {
+   "v": "yes",
+   "src": [
+    1
+   ]
+  },
+  "psd": {
+   "v": "yes",
+   "src": [
+    4
+   ]
+  },
+  "agentapi": {
+   "v": "unknown"
+  },
+  "plugins": {
+   "v": "unknown"
+  },
+  "cloudsync": {
+   "v": "unknown"
+  },
+  "multiplayer": {
+   "v": "unknown"
+  },
+  "gallery": {
+   "v": "unknown"
+  },
+  "chat": {
+   "v": "unknown"
+  },
+  "contests": {
+   "v": "unknown"
+  },
+  "game": {
+   "v": "unknown"
+  },
+  "boardpost": {
+   "v": "unknown"
+  },
+  "tones": {
+   "v": "unknown"
+  },
+  "masks": {
+   "v": "unknown"
+  }
+ },
+ "year": 1996,
+ "ended": 2012,
+ "endedNote": "Microsoft released version 4 free and planned no new versions",
+ "era": "vector",
+ "oekaki": false,
+ "origin": "Hong Kong",
+ "parents": [],
+ "story": "Siu Chi Hsu and Irene H.H. Lee published skeletal strokes at SIGGRAPH in 1994, and their Hong Kong company Creature House built Expression on them.[^3,6] Fractal Design, the maker of Painter, sold it from 1996.[^1] Microsoft bought Creature House in 2003 and released a rewritten program, Expression Design, in 2007.[^5,6,7] In December 2012 Microsoft made it free and stopped work on it.[^7]",
+ "cites": {
+  "year": [
+   1
+  ],
+  "ended": [
+   7
+  ],
+  "maker": [
+   1,
+   5
+  ],
+  "platforms": [
+   1,
+   5,
+   6,
+   7
+  ],
+  "price": [
+   2,
+   7
+  ],
+  "tech": [
+   3,
+   4
+  ],
+  "summary": [
+   2
+  ],
+  "strengths": [
+   1
+  ],
+  "origin": [
+   1,
+   5
+  ]
+ },
+ "icon": {
+  "file": "icons/expression.webp",
+  "url": "https://en.wikipedia.org/wiki/File:Microsoft_Expression_Design_(logo).png",
+  "title": "App icon",
+  "site": "Wikipedia",
+  "read": "2026-12-23",
+  "note": "From Wikipedia"
+ },
+ "orgs": [
+  "Creature House",
+  "Microsoft"
+ ],
+ "byKind": "company",
+ "shot": {
+  "file": "screens/expression.webp",
+  "w": 300,
+  "h": 225,
+  "alt": "Expression 3 with a loose, painterly yellow and green elephant, tool and stroke panels on the left, and an object list.",
+  "by": "English Wikipedia; program by Creature House",
+  "url": "https://en.wikipedia.org/wiki/File:Expression3_in_WINE.png",
+  "site": "en.wikipedia.org",
+  "how": "encyclopedia",
+  "license": "Fair use (non-free)",
+  "version": "Expression 3",
+  "read": "2026-12-23"
+ },
+ "vector": true,
+ "tags": {
+  "platforms": [
+   "Mac",
+   "Windows"
+  ],
+  "cost": "free",
+  "open": "no",
+  "draw": true,
+  "ai": "no"
+ },
+ "signals": {
+  "wiki": 886,
+  "day": "2026-12-23"
+ }
+}

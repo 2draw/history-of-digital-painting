@@ -1,0 +1,536 @@
+{
+ "id": "infinitepainter",
+ "name": "Infinite Painter",
+ "maker": "Infinite Studio",
+ "kind": "app",
+ "status": "released",
+ "url": "https://infinitestudio.art/painter/",
+ "platforms": "Android, iOS; also runs on Chromebooks and Apple silicon Macs",
+ "price": "Free with 7-day full trial; one-time unlock (listings show about $9.99, check store); no subscription",
+ "tech": "Native mobile app",
+ "summary": "Full-featured painting app for tablets and phones, aimed at illustrators who want a mobile-first workflow. Some reviews report crashes.",
+ "strengths": "Deep tool set and one-time pricing on Android and iOS.",
+ "traction": "Over 10 million Google Play downloads, per AppBrain",
+ "sources": [
+  {
+   "url": "https://infinitestudio.art/painter/",
+   "title": "Infinite Painter: A powerful sketching, painting and illustration app",
+   "by": "Sean Brakefield",
+   "site": "Infinite Studio",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://docs.infinitestudio.art/painter/about/app/",
+   "title": "About the application",
+   "by": "Infinite Studio",
+   "site": "Infinite Painter documentation",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://apps.apple.com/us/app/-/id1146543227",
+   "title": "Infinite Painter App",
+   "by": "Sean Brakefield",
+   "site": "App Store",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://www.appbrain.com/app/infinite-painter/com.brakefield.painter",
+   "title": "Infinite Painter for Android",
+   "by": "AppBrain",
+   "site": "AppBrain",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://itunes.apple.com/lookup?id=1146543227",
+   "title": "iTunes lookup for Infinite Painter (id 1146543227)",
+   "by": "Apple",
+   "site": "iTunes Search API",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://docs.infinitestudio.art/painter/about/company/",
+   "title": "About the Company",
+   "by": "Infinite Studio",
+   "site": "Infinite Painter documentation",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://www.infinitestudio.art/painter/faq/",
+   "title": "FAQ",
+   "by": "Sean Brakefield",
+   "site": "Infinite Studio",
+   "read": "2026-12-23"
+  },
+  {
+   "read": "2026-12-23",
+   "url": "https://web.archive.org/web/20121210181915/https://play.google.com/store/apps/details?id=com.brakefield.painter",
+   "site": "Google Play",
+   "title": "Infinite Painter Free (Note)",
+   "by": "Sean Brakefield"
+  },
+  {
+   "url": "https://apps.apple.com/us/app/infinite-painter/id1146543227",
+   "title": "Infinite Painter",
+   "by": "Sean Brakefield",
+   "site": "App Store",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://play.google.com/store/apps/details?id=com.brakefield.painter",
+   "title": "Infinite Painter",
+   "site": "Google Play",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://docs.infinitestudio.art/painter/technical/settings/",
+   "title": "Application settings",
+   "by": "Infinite Studio",
+   "site": "Infinite Painter documentation",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://docs.infinitestudio.art/painter/brushes/",
+   "title": "Brushes - overview",
+   "by": "Infinite Studio",
+   "site": "Infinite Painter documentation",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://docs.infinitestudio.art/painter/brushes/settings/stroke/",
+   "title": "Stroke controls",
+   "by": "Infinite Studio",
+   "site": "Infinite Painter documentation",
+   "read": "2026-12-23"
+  }
+ ],
+ "lastChecked": "2026-12-23",
+ "features": {
+  "browser": {
+   "v": "no",
+   "src": [
+    7
+   ]
+  },
+  "ipad": {
+   "v": "yes",
+   "src": [
+    2,
+    3
+   ]
+  },
+  "iphone": {
+   "v": "yes",
+   "note": "Native app",
+   "src": [
+    2
+   ]
+  },
+  "android": {
+   "v": "yes",
+   "note": "Native app",
+   "src": [
+    2
+   ]
+  },
+  "desktop": {
+   "v": "partial",
+   "note": "No native desktop version; the mobile app runs on Chromebooks and Apple silicon Macs",
+   "src": [
+    7
+   ]
+  },
+  "offline": {
+   "v": "yes"
+  },
+  "gpu": {
+   "v": "unknown"
+  },
+  "free": {
+   "v": "partial",
+   "note": "Free with limits and 7-day trial",
+   "src": [
+    1,
+    3
+   ]
+  },
+  "once": {
+   "v": "yes",
+   "note": "One-time unlock",
+   "src": [
+    2
+   ]
+  },
+  "subscription": {
+   "v": "no",
+   "src": [
+    2
+   ]
+  },
+  "opensource": {
+   "v": "no"
+  },
+  "noaitraining": {
+   "v": "unknown"
+  },
+  "aifeatures": {
+   "v": "no"
+  },
+  "noaccount": {
+   "v": "yes",
+   "src": [
+    11
+   ]
+  },
+  "pigment": {
+   "v": "no"
+  },
+  "wetblend": {
+   "v": "yes",
+   "note": "Smudge and blend brushes"
+  },
+  "watercolor": {
+   "v": "partial",
+   "src": [
+    1,
+    3
+   ]
+  },
+  "impasto": {
+   "v": "partial"
+  },
+  "drying": {
+   "v": "no"
+  },
+  "ground": {
+   "v": "yes",
+   "note": "Paper textures",
+   "src": [
+    2
+   ]
+  },
+  "palette": {
+   "v": "no"
+  },
+  "knife": {
+   "v": "no"
+  },
+  "pressure": {
+   "v": "yes",
+   "src": [
+    2,
+    3
+   ]
+  },
+  "tilt": {
+   "v": "yes",
+   "src": [
+    2,
+    3
+   ]
+  },
+  "bristles": {
+   "v": "partial"
+  },
+  "brusheditor": {
+   "v": "yes",
+   "src": [
+    1,
+    2
+   ]
+  },
+  "brushimport": {
+   "v": "yes",
+   "note": "Custom brushes",
+   "src": [
+    3
+   ]
+  },
+  "smudge": {
+   "v": "yes",
+   "note": "Any brush can blend instead of paint",
+   "src": [
+    12
+   ]
+  },
+  "smoothing": {
+   "v": "yes",
+   "src": [
+    13
+   ]
+  },
+  "layers": {
+   "v": "yes",
+   "src": [
+    2,
+    3
+   ]
+  },
+  "infinite": {
+   "v": "partial",
+   "note": "Name suggests it, but canvas is bounded"
+  },
+  "vector": {
+   "v": "partial"
+  },
+  "guides": {
+   "v": "yes",
+   "note": "Perspective, symmetry",
+   "src": [
+    2,
+    3
+   ]
+  },
+  "selection": {
+   "v": "yes",
+   "src": [
+    2,
+    3
+   ]
+  },
+  "animation": {
+   "v": "no"
+  },
+  "blendmodes": {
+   "v": "yes",
+   "src": [
+    5
+   ]
+  },
+  "layermasks": {
+   "v": "yes",
+   "src": [
+    5
+   ]
+  },
+  "symmetry": {
+   "v": "yes",
+   "src": [
+    5
+   ]
+  },
+  "text": {
+   "v": "yes",
+   "note": "Since version 7.2",
+   "src": [
+    5,
+    10
+   ]
+  },
+  "photos": {
+   "v": "yes",
+   "src": [
+    5
+   ]
+  },
+  "filters": {
+   "v": "yes",
+   "src": [
+    5
+   ]
+  },
+  "undo": {
+   "v": "yes"
+  },
+  "timelapse": {
+   "v": "yes",
+   "src": [
+    1,
+    3
+   ]
+  },
+  "replay": {
+   "v": "no"
+  },
+  "deterministic": {
+   "v": "no"
+  },
+  "editablestrokes": {
+   "v": "no"
+  },
+  "psd": {
+   "v": "yes",
+   "src": [
+    2,
+    3
+   ]
+  },
+  "agentapi": {
+   "v": "no"
+  },
+  "plugins": {
+   "v": "no"
+  },
+  "cloudsync": {
+   "v": "partial"
+  },
+  "multiplayer": {
+   "v": "no"
+  },
+  "gallery": {
+   "v": "no"
+  },
+  "chat": {
+   "v": "unknown"
+  },
+  "contests": {
+   "v": "partial",
+   "note": "Practice exercises called Challenges",
+   "src": [
+    2
+   ]
+  },
+  "game": {
+   "v": "unknown"
+  },
+  "boardpost": {
+   "v": "unknown"
+  },
+  "tones": {
+   "v": "unknown"
+  },
+  "masks": {
+   "v": "unknown"
+  }
+ },
+ "year": 2012,
+ "yearNote": "on Google Play since April 2012 per AppBrain; iOS in August 2016",
+ "era": "mobile",
+ "oekaki": false,
+ "parents": [],
+ "story": "Infinite Painter is a painting app created by Sean Brakefield and published by Infinite Studio.[^2,6] It has been on Google Play since 2012 and reached the iOS App Store in 2016.[^4,5]",
+ "cites": {
+  "year": [
+   4,
+   8
+  ],
+  "maker": [
+   2,
+   6
+  ],
+  "platforms": [
+   7
+  ],
+  "price": [
+   1,
+   2,
+   3
+  ],
+  "tech": [
+   2
+  ],
+  "traction": [
+   4
+  ],
+  "strengths": [
+   1,
+   2
+  ],
+  "summary": [
+   1,
+   2,
+   3
+  ]
+ },
+ "icon": {
+  "file": "icons/infinitepainter.webp",
+  "url": "https://apps.apple.com/us/app/-/id1146543227",
+  "title": "App icon",
+  "by": "Infinite Studio",
+  "site": "App Store",
+  "read": "2026-12-23",
+  "note": "From the App Store"
+ },
+ "signals": {
+  "hn": 0,
+  "ios": 10221,
+  "day": "2026-12-23"
+ },
+ "lastRelease": {
+  "date": "2026-10-22",
+  "what": "version 7.2.7 on the App Store",
+  "src": [
+   9
+  ]
+ },
+ "reach": [
+  {
+   "n": 10000000,
+   "unit": "downloads",
+   "year": 2026,
+   "text": "over 10 million downloads on Google Play",
+   "src": [
+    10
+   ]
+  }
+ ],
+ "versions": [
+  {
+   "year": 2016,
+   "name": "iOS",
+   "what": "first iOS version",
+   "src": [
+    5
+   ]
+  },
+  {
+   "year": 2024,
+   "name": "7.1",
+   "what": "art challenges, redesigned color panel",
+   "src": [
+    9
+   ]
+  },
+  {
+   "year": 2025,
+   "name": "7.2",
+   "what": "editable text layers",
+   "src": [
+    9
+   ]
+  }
+ ],
+ "orgs": [
+  "Infinite Studio"
+ ],
+ "byKind": "company",
+ "shot": {
+  "file": "screens/infinitepainter.webp",
+  "w": 1280,
+  "h": 1105,
+  "alt": "Infinite Painter on a tablet with four poses of a dark-haired character and a small tool strip on the left.",
+  "by": "Infinite Studio",
+  "url": "https://infinitestudio.art/painter/",
+  "site": "infinitestudio.art",
+  "how": "developer",
+  "read": "2026-12-23"
+ },
+ "tags": {
+  "platforms": [
+   "Android",
+   "iPhone",
+   "iPad"
+  ],
+  "cost": "free with paid extras",
+  "open": "no",
+  "draw": true,
+  "ai": "no"
+ },
+ "try": [
+  {
+   "url": "https://apps.apple.com/us/app/infinite-painter/id1146543227",
+   "label": "App Store",
+   "kind": "store",
+   "platform": "iPad and iPhone",
+   "price": "free",
+   "checked": "2026-12-23"
+  },
+  {
+   "url": "https://play.google.com/store/apps/details?id=com.brakefield.painter",
+   "label": "Google Play",
+   "kind": "store",
+   "platform": "Android",
+   "price": "free",
+   "checked": "2026-12-23"
+  }
+ ]
+}

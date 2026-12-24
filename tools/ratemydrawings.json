@@ -1,0 +1,402 @@
+{
+ "id": "ratemydrawings",
+ "name": "RateMyDrawings",
+ "maker": "Mick Gow; Mixart New Media LLC",
+ "kind": "community",
+ "status": "abandoned",
+ "url": "https://web.archive.org/web/20181125180102/https://www.ratemydrawings.com/",
+ "platforms": "Web browser (Flash and Java tools)",
+ "price": "Free",
+ "tech": "Flash and Java drawing tools",
+ "summary": "An online art community where members drew in the browser and rated each other's drawings from 1 to 5.",
+ "strengths": "Drawing tools, ratings, and feedback in one place.",
+ "traction": "634,388 drawings by 68,596 artists in November 2018",
+ "lastChecked": "2026-12-23",
+ "sources": [
+  {
+   "url": "https://blogs.baruch.cuny.edu/dollarsandsense/?p=706",
+   "title": "Web Sites Offer Canvas and Feedback for Young Artists",
+   "by": "Ying Chan",
+   "site": "D&S",
+   "date": "2010-03-09",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://www.linkedin.com/company/ratemydrawings.com",
+   "title": "RateMyDrawings",
+   "by": "RateMyDrawings",
+   "site": "LinkedIn",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://genericpuff.tumblr.com/post/735172996887707648/remembering-my-roots-rest-in-peace",
+   "title": "Remembering My Roots - Rest in Peace, RateMyDrawings",
+   "by": "genericpuff",
+   "site": "Tumblr",
+   "date": "2023-11-27",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://www.statshow.com/www/ratemydrawings.com",
+   "title": "ratemydrawings.com - Worth and traffic estimation",
+   "site": "StatShow",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://tracxn.com/d/companies/ratemydrawings/__GwaS8aG_vGc0F7CZLsgoDtjMeUsYZ-dY_I5VTgRitf8",
+   "title": "Rate My Drawings - Company Profile",
+   "by": "Tracxn",
+   "site": "Tracxn",
+   "read": "2026-12-23"
+  },
+  {
+   "read": "2026-12-23",
+   "url": "https://web.archive.org/web/20040120135248/http://www.ratemydrawings.com/",
+   "site": "ratemydrawings.com",
+   "title": "Rate My Drawings"
+  },
+  {
+   "read": "2026-12-23",
+   "url": "https://web.archive.org/web/20060813154537/http://www.ratemydrawings.com/",
+   "site": "ratemydrawings.com",
+   "title": "RateMyDrawings - the Online Drawing Competition",
+   "by": "RateMyDrawings"
+  },
+  {
+   "read": "2026-12-23",
+   "url": "https://web.archive.org/web/20181125180102/https://www.ratemydrawings.com/",
+   "site": "ratemydrawings.com",
+   "title": "Rate My Drawings: online drawing community",
+   "by": "RateMyDrawings"
+  },
+  {
+   "read": "2026-12-23",
+   "url": "https://web.archive.org/web/20201207210910/https://ratemydrawings.com/",
+   "site": "ratemydrawings.com",
+   "title": "Our site is currently napping",
+   "by": "RateMyDrawings"
+  },
+  {
+   "read": "2026-12-23",
+   "url": "https://web.archive.org/web/20220418014749/https://www.ratemydrawings.com/",
+   "site": "ratemydrawings.com",
+   "title": "Our site is currently napping",
+   "by": "RateMyDrawings"
+  },
+  {
+   "url": "https://web.archive.org/web/20100304171324/http://www.ratemydrawings.com/",
+   "title": "RateMyDrawings",
+   "site": "RateMyDrawings (Wayback Machine)",
+   "date": "2010-03-04",
+   "read": "2026-12-23"
+  }
+ ],
+ "year": 2005,
+ "yearNote": "launched December 2005 per a 2010 article; the company page says 2006, and a front page was up by January 2004",
+ "ended": 2020,
+ "endedNote": "closed by December 2020",
+ "era": "social",
+ "oekaki": false,
+ "origin": "United States",
+ "parents": [],
+ "story": "A front page for Rate My Drawings was up by January 2004.[^6] A 2010 article dates the drawing community’s launch to December 2005,[^1] while its company page says 2006.[^2] By August 2006 it held 9,068 drawings by 5,820 artists,[^7] and by November 2018 it counted 634,388.[^8] In December 2020 the site said it was “currently napping,”[^9] and it never came back.[^10,3]",
+ "features": {
+  "browser": {
+   "v": "yes",
+   "note": "Needed Flash or Java",
+   "src": [
+    1
+   ]
+  },
+  "ipad": {
+   "v": "unknown"
+  },
+  "iphone": {
+   "v": "no",
+   "note": "Its tools needed Flash or Java, which iPhones never ran"
+  },
+  "android": {
+   "v": "unknown"
+  },
+  "desktop": {
+   "v": "unknown"
+  },
+  "offline": {
+   "v": "unknown"
+  },
+  "gpu": {
+   "v": "unknown"
+  },
+  "free": {
+   "v": "yes",
+   "src": [
+    1
+   ]
+  },
+  "once": {
+   "v": "unknown"
+  },
+  "subscription": {
+   "v": "unknown"
+  },
+  "opensource": {
+   "v": "unknown"
+  },
+  "noaitraining": {
+   "v": "unknown"
+  },
+  "aifeatures": {
+   "v": "unknown"
+  },
+  "noaccount": {
+   "v": "unknown"
+  },
+  "pigment": {
+   "v": "unknown"
+  },
+  "wetblend": {
+   "v": "unknown"
+  },
+  "watercolor": {
+   "v": "unknown"
+  },
+  "impasto": {
+   "v": "unknown"
+  },
+  "drying": {
+   "v": "unknown"
+  },
+  "ground": {
+   "v": "unknown"
+  },
+  "palette": {
+   "v": "unknown"
+  },
+  "knife": {
+   "v": "unknown"
+  },
+  "pressure": {
+   "v": "unknown"
+  },
+  "tilt": {
+   "v": "unknown"
+  },
+  "bristles": {
+   "v": "unknown"
+  },
+  "brusheditor": {
+   "v": "unknown"
+  },
+  "brushimport": {
+   "v": "unknown"
+  },
+  "smudge": {
+   "v": "unknown"
+  },
+  "smoothing": {
+   "v": "unknown"
+  },
+  "layers": {
+   "v": "unknown"
+  },
+  "infinite": {
+   "v": "unknown"
+  },
+  "vector": {
+   "v": "unknown"
+  },
+  "guides": {
+   "v": "unknown"
+  },
+  "selection": {
+   "v": "unknown"
+  },
+  "animation": {
+   "v": "unknown"
+  },
+  "blendmodes": {
+   "v": "unknown"
+  },
+  "layermasks": {
+   "v": "unknown"
+  },
+  "symmetry": {
+   "v": "unknown"
+  },
+  "text": {
+   "v": "unknown"
+  },
+  "photos": {
+   "v": "unknown"
+  },
+  "filters": {
+   "v": "unknown"
+  },
+  "undo": {
+   "v": "unknown"
+  },
+  "timelapse": {
+   "v": "unknown"
+  },
+  "replay": {
+   "v": "unknown"
+  },
+  "deterministic": {
+   "v": "unknown"
+  },
+  "editablestrokes": {
+   "v": "unknown"
+  },
+  "psd": {
+   "v": "unknown"
+  },
+  "agentapi": {
+   "v": "unknown"
+  },
+  "plugins": {
+   "v": "unknown"
+  },
+  "cloudsync": {
+   "v": "unknown"
+  },
+  "multiplayer": {
+   "v": "unknown"
+  },
+  "gallery": {
+   "v": "yes",
+   "src": [
+    1
+   ]
+  },
+  "chat": {
+   "v": "yes",
+   "note": "DrawChat",
+   "src": [
+    8
+   ]
+  },
+  "contests": {
+   "v": "yes",
+   "src": [
+    11
+   ]
+  },
+  "game": {
+   "v": "unknown"
+  },
+  "boardpost": {
+   "v": "yes",
+   "note": "Drawings made on the site are posted there",
+   "src": [
+    1
+   ]
+  },
+  "tones": {
+   "v": "unknown"
+  },
+  "masks": {
+   "v": "unknown"
+  }
+ },
+ "cites": {
+  "year": [
+   1,
+   2,
+   6
+  ],
+  "ended": [
+   9,
+   3
+  ],
+  "maker": [
+   1,
+   8
+  ],
+  "platforms": [
+   1
+  ],
+  "price": [
+   1
+  ],
+  "tech": [
+   1
+  ],
+  "strengths": [
+   1
+  ],
+  "summary": [
+   1
+  ],
+  "traction": [
+   8
+  ]
+ },
+ "reach": [
+  {
+   "n": 634388,
+   "unit": "works",
+   "year": 2018,
+   "text": "634,388 drawings on its page counter in November 2018",
+   "src": [
+    8
+   ]
+  },
+  {
+   "n": 68596,
+   "unit": "users",
+   "year": 2018,
+   "text": "68,596 artists on the same counter",
+   "src": [
+    8
+   ]
+  },
+  {
+   "n": 427190,
+   "unit": "works",
+   "year": 2010,
+   "text": "427,190 drawings by 50,821 artists in March 2010",
+   "src": [
+    11
+   ]
+  },
+  {
+   "n": 9068,
+   "unit": "works",
+   "year": 2006,
+   "text": "9,068 drawings by 5,820 artists in August 2006",
+   "src": [
+    7
+   ]
+  }
+ ],
+ "endKind": "shutdown",
+ "orgs": [
+  "Mixart New Media"
+ ],
+ "byKind": "company",
+ "icon": {
+  "file": "icons/ratemydrawings.webp",
+  "url": "https://web.archive.org/web/20130114062658/http://www.ratemydrawings.com/favicon.ico",
+  "title": "Site icon",
+  "site": "Internet Archive",
+  "read": "2026-12-23",
+  "note": "The site’s icon, from the Internet Archive"
+ },
+ "tags": {
+  "platforms": [
+   "Web"
+  ],
+  "cost": "free",
+  "open": "unknown",
+  "draw": true,
+  "ai": "no"
+ },
+ "signals": {
+  "hn": 0,
+  "day": "2026-12-23"
+ },
+ "approx": [
+  "year",
+  "ended"
+ ]
+}

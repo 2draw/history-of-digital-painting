@@ -1,0 +1,451 @@
+{
+ "id": "jspaint",
+ "name": "JS Paint",
+ "maker": "Isaiah Odhner (1j01)",
+ "kind": "open-source project",
+ "status": "released",
+ "url": "https://jspaint.app/",
+ "platforms": "Browser; installable web app and Electron desktop app",
+ "price": "Free",
+ "tech": "JavaScript, HTML canvas, Electron",
+ "summary": "A faithful web remake of the classic Windows Paint, with extras such as themes, unlimited undo, and accessibility input.",
+ "strengths": "Recreates MS Paint almost exactly and adds a branching history and accessibility features.",
+ "traction": "7952 GitHub stars",
+ "lastChecked": "2026-12-23",
+ "sources": [
+  {
+   "url": "https://github.com/1j01/jspaint/commit/eb5426f9465776b0fed2a5203acb3745a5314ccf",
+   "title": "Initial commit",
+   "by": "Isaiah Odhner",
+   "site": "GitHub (1j01/jspaint)",
+   "date": "2014-02-06",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://github.com/1j01/jspaint",
+   "title": "jspaint",
+   "by": "1j01",
+   "site": "GitHub",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://2draw.net/apps/jspaint/",
+   "title": "JSPaint.exe",
+   "by": "2draw.net",
+   "site": "2draw.net",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://2draw.net/view/132764/",
+   "title": "New apps! And remastered old ones!",
+   "by": "Marcello Bastéa-Forte",
+   "site": "2draw.net forums",
+   "date": "2026-10-25",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://github.com/marcello3d/jspaint/tree/2draw",
+   "title": "jspaint (2draw branch)",
+   "by": "marcello3d",
+   "site": "GitHub",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://jspaint.app/",
+   "title": "JS Paint",
+   "by": "Isaiah Odhner",
+   "site": "jspaint.app",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://github.com/1j01/jspaint/releases/tag/v1.1.0",
+   "title": "1j01/jspaint release v1.1.0",
+   "by": "1j01",
+   "site": "GitHub",
+   "read": "2026-12-23"
+  },
+  {
+   "title": "jspaint changelog",
+   "url": "https://github.com/1j01/jspaint/blob/master/CHANGELOG.md"
+  }
+ ],
+ "year": 2014,
+ "yearNote": "first repository commit, February 2014",
+ "ended": null,
+ "era": "browser",
+ "oekaki": false,
+ "origin": null,
+ "parents": [
+  {
+   "rel": "remake of",
+   "id": "mspaint"
+  }
+ ],
+ "story": "Isaiah Odhner began JS Paint in 2014 to bring the Windows 95 era Paint into the browser, menus and all, with improvements such as unlimited undo.[^1,2,3] It is open source and widely starred.[^2] 2draw.net added a fork called JSPaint.exe in 2026 that saves to the site and records a replay.[^3,4]",
+ "on2draw": {
+  "from": "2026-10",
+  "to": null,
+  "note": "offered as JSPaint.exe, a 2draw.net fork with posting and replay"
+ },
+ "features": {
+  "browser": {
+   "v": "yes",
+   "src": [
+    2,
+    6
+   ]
+  },
+  "ipad": {
+   "v": "partial"
+  },
+  "iphone": {
+   "v": "partial",
+   "note": "In the browser, with touch pan and zoom; desktop-style layout",
+   "src": [
+    2,
+    3
+   ]
+  },
+  "android": {
+   "v": "partial",
+   "note": "In the browser, with touch pan and zoom; desktop-style layout",
+   "src": [
+    2,
+    3
+   ]
+  },
+  "desktop": {
+   "v": "yes",
+   "src": [
+    2
+   ]
+  },
+  "offline": {
+   "v": "partial",
+   "note": "the desktop app works offline; the web app does not yet",
+   "src": [
+    2
+   ]
+  },
+  "gpu": {
+   "v": "no"
+  },
+  "free": {
+   "v": "yes",
+   "src": [
+    2
+   ]
+  },
+  "once": {
+   "v": "no"
+  },
+  "subscription": {
+   "v": "no"
+  },
+  "opensource": {
+   "v": "yes",
+   "note": "MIT",
+   "src": [
+    2
+   ]
+  },
+  "noaitraining": {
+   "v": "unknown"
+  },
+  "aifeatures": {
+   "v": "no"
+  },
+  "noaccount": {
+   "v": "yes"
+  },
+  "pigment": {
+   "v": "no"
+  },
+  "wetblend": {
+   "v": "no"
+  },
+  "watercolor": {
+   "v": "no"
+  },
+  "impasto": {
+   "v": "no"
+  },
+  "drying": {
+   "v": "no"
+  },
+  "ground": {
+   "v": "no"
+  },
+  "palette": {
+   "v": "no"
+  },
+  "knife": {
+   "v": "no"
+  },
+  "pressure": {
+   "v": "no"
+  },
+  "tilt": {
+   "v": "no"
+  },
+  "bristles": {
+   "v": "no"
+  },
+  "brusheditor": {
+   "v": "no"
+  },
+  "brushimport": {
+   "v": "no"
+  },
+  "smudge": {
+   "v": "no"
+  },
+  "smoothing": {
+   "v": "no"
+  },
+  "layers": {
+   "v": "no"
+  },
+  "infinite": {
+   "v": "no"
+  },
+  "vector": {
+   "v": "no"
+  },
+  "guides": {
+   "v": "partial",
+   "note": "grid view only",
+   "src": [
+    2
+   ]
+  },
+  "selection": {
+   "v": "yes",
+   "src": [
+    2
+   ]
+  },
+  "animation": {
+   "v": "no"
+  },
+  "blendmodes": {
+   "v": "no",
+   "note": "No layers"
+  },
+  "layermasks": {
+   "v": "no"
+  },
+  "symmetry": {
+   "v": "no"
+  },
+  "text": {
+   "v": "yes",
+   "src": [
+    2
+   ]
+  },
+  "photos": {
+   "v": "yes",
+   "note": "Open, paste, or drag in",
+   "src": [
+    2
+   ]
+  },
+  "filters": {
+   "v": "partial",
+   "note": "Inverts colors only"
+  },
+  "undo": {
+   "v": "yes",
+   "note": "unlimited, branching history",
+   "src": [
+    2
+   ]
+  },
+  "timelapse": {
+   "v": "partial",
+   "note": "animated GIF from the history",
+   "src": [
+    2
+   ]
+  },
+  "replay": {
+   "v": "partial",
+   "note": "2draw.net’s fork only",
+   "src": [
+    3
+   ]
+  },
+  "deterministic": {
+   "v": "no"
+  },
+  "editablestrokes": {
+   "v": "no"
+  },
+  "psd": {
+   "v": "no"
+  },
+  "agentapi": {
+   "v": "partial",
+   "note": "command line only opens files in the desktop app",
+   "src": [
+    2
+   ]
+  },
+  "plugins": {
+   "v": "no"
+  },
+  "cloudsync": {
+   "v": "no"
+  },
+  "multiplayer": {
+   "v": "partial",
+   "note": "rudimentary shared sessions",
+   "src": [
+    2
+   ]
+  },
+  "gallery": {
+   "v": "no"
+  },
+  "chat": {
+   "v": "unknown"
+  },
+  "contests": {
+   "v": "unknown"
+  },
+  "game": {
+   "v": "unknown"
+  },
+  "boardpost": {
+   "v": "no",
+   "note": "not upstream; the 2draw.net fork (JSPaint.exe) posts to the site",
+   "src": [
+    3,
+    5
+   ]
+  },
+  "tones": {
+   "v": "no"
+  },
+  "masks": {
+   "v": "no"
+  }
+ },
+ "cites": {
+  "year": [
+   1
+  ],
+  "maker": [
+   1,
+   3
+  ],
+  "platforms": [
+   2
+  ],
+  "price": [
+   2
+  ],
+  "tech": [
+   2
+  ],
+  "traction": [
+   2
+  ],
+  "strengths": [
+   2
+  ],
+  "summary": [
+   2
+  ],
+  "parents": [
+   [
+    3
+   ]
+  ],
+  "on2draw": [
+   3,
+   4,
+   5
+  ]
+ },
+ "icon": {
+  "file": "icons/jspaint.webp",
+  "url": "https://jspaint.app/images/icons/512x512.png",
+  "title": "Icon",
+  "by": "Isaiah Odhner",
+  "site": "jspaint.app",
+  "read": "2026-12-23",
+  "note": "From jspaint.app"
+ },
+ "signals": {
+  "hn": 8,
+  "day": "2026-12-23",
+  "stars": 7948
+ },
+ "lastRelease": {
+  "date": "2026-04-10",
+  "what": "release v1.1.0",
+  "src": [
+   7
+  ]
+ },
+ "versions": [
+  {
+   "year": 2022,
+   "name": "1.0",
+   "what": "first numbered release, embedding API",
+   "src": [
+    8
+   ]
+  },
+  {
+   "year": 2026,
+   "name": "1.1",
+   "what": "vertical text, Mac menu bar, AppImage",
+   "src": [
+    8
+   ]
+  }
+ ],
+ "orgs": [
+  "Isaiah Odhner"
+ ],
+ "byKind": "people",
+ "tags": {
+  "platforms": [
+   "Web",
+   "Windows",
+   "Mac",
+   "Linux"
+  ],
+  "cost": "free",
+  "open": "yes",
+  "license": "MIT",
+  "draw": true,
+  "ai": "no"
+ },
+ "try": [
+  {
+   "url": "https://jspaint.app/",
+   "label": "Draw in the browser",
+   "kind": "browser",
+   "price": "free",
+   "checked": "2026-12-23"
+  },
+  {
+   "url": "https://2draw.net/draw/guest/?tool=paint95",
+   "label": "On 2draw.net, no account needed",
+   "kind": "browser",
+   "price": "free",
+   "checked": "2026-12-23"
+  },
+  {
+   "url": "https://github.com/1j01/jspaint",
+   "label": "Source code",
+   "kind": "source",
+   "price": "free",
+   "checked": "2026-12-23"
+  }
+ ]
+}

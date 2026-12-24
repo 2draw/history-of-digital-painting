@@ -1,0 +1,444 @@
+{
+ "id": "shipainter",
+ "name": "Shi-Painter",
+ "maker": "Shi-chan",
+ "kind": "app",
+ "status": "abandoned",
+ "url": "https://web.archive.org/web/2007/http://shichan.jp/",
+ "platforms": "Java applet in a web board; 2draw.net browser remaster",
+ "price": "Free for individuals; some hosting uses needed a license",
+ "tech": "Java applet; records .pch animations",
+ "summary": "The extended sibling of PaintBBS, with an airbrush, textures, more layers, and pen pressure.",
+ "strengths": "PaintBBS with much more paint: many tools, tones, masks, text, and layers.",
+ "traction": "unknown",
+ "lastChecked": "2026-12-23",
+ "sources": [
+  {
+   "url": "https://10eastern.com/oekaki-history",
+   "title": "Oekaki History",
+   "site": "10eastern",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://2draw.net/apps/shi-painter/",
+   "title": "Oekaki Shi-Painter",
+   "by": "2draw.net",
+   "site": "2draw.net",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://2draw.net/stats/applets/",
+   "title": "2draw.net usage statistics: applet usage",
+   "by": "2draw.net",
+   "site": "2draw.net",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://2draw.net/applet/shi/Readme_Shichan.html",
+   "title": "Shi-Painter readme (Readme_Shichan.html)",
+   "by": "Shi-chan",
+   "site": "2draw.net (copy shipped with the applet)",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://www.weblio.jp/content/PBBS",
+   "title": "お絵かき掲示板とは",
+   "site": "Weblio辞書",
+   "read": "2026-12-23",
+   "titleEn": "What is an oekaki board?",
+   "siteEn": "Weblio Dictionary"
+  },
+  {
+   "url": "https://2draw.net/view/132764/",
+   "title": "New apps! And remastered old ones!",
+   "by": "Marcello Bastéa-Forte",
+   "site": "2draw.net forums",
+   "date": "2026-10-25",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://web.archive.org/web/20070704181237/http://shichan.jp/",
+   "title": "しぃ堂 (Shi-dow)",
+   "by": "Shi-chan",
+   "site": "shichan.jp",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://note.com/satopian/n/n45a6309b1918",
+   "title": "｢お絵描き掲示板の歴史と今｣に資料を提供しました",
+   "by": "さとぴあ (satopian)",
+   "site": "note",
+   "date": "2022-10-30",
+   "read": "2026-12-23",
+   "titleEn": "I provided material for “Oekaki boards, past and present”"
+  },
+  {
+   "url": "https://2draw.net/draw/guest/?tool=shipainter",
+   "title": "2draw.net - draw - Oekaki Shi-Painter",
+   "by": "2draw.net",
+   "site": "2draw.net",
+   "read": "2026-12-23"
+  }
+ ],
+ "year": 2003,
+ "yearNote": "between June 7 and July 14, 2003, from archived copies of Shi-chan’s site",
+ "ended": 2006,
+ "endedNote": "1.114, out by December 2005 and rebuilt February 26, 2006",
+ "era": "applet",
+ "oekaki": true,
+ "origin": "Japan",
+ "parents": [
+  {
+   "id": "paintbbs",
+   "rel": "extends"
+  }
+ ],
+ "story": "Shi-Painter is Shi-chan’s larger applet, first seen in summer 2003: more layers, tones and textures, watercolor and airbrush tools, and the same .pch recording as PaintBBS.[^1] It reached version 1.114 by December 2005.[^1] The next spring Shi-chan’s diary promised scaling and rotation tools that never shipped.[^1] 2draw.net has offered it since August 2003 and rebuilt 1.114 for the browser in 2026.[^2,3]",
+ "on2draw": {
+  "from": "2003-08",
+  "to": null,
+  "note": "version 1.114; remastered for the browser in 2026"
+ },
+ "features": {
+  "browser": {
+   "v": "partial",
+   "note": "Java applet in the page; needed the Java plug-in",
+   "src": [
+    4
+   ]
+  },
+  "ipad": {
+   "v": "no"
+  },
+  "iphone": {
+   "v": "no",
+   "note": "A Java applet, ended 2006"
+  },
+  "android": {
+   "v": "no",
+   "note": "A Java applet, ended 2006"
+  },
+  "desktop": {
+   "v": "no"
+  },
+  "offline": {
+   "v": "no",
+   "note": "loaded from a board server"
+  },
+  "gpu": {
+   "v": "no"
+  },
+  "free": {
+   "v": "yes",
+   "src": [
+    4
+   ]
+  },
+  "once": {
+   "v": "no"
+  },
+  "subscription": {
+   "v": "no"
+  },
+  "opensource": {
+   "v": "no",
+   "note": "freeware; reverse engineering forbidden",
+   "src": [
+    4
+   ]
+  },
+  "noaitraining": {
+   "v": "unknown",
+   "note": "predates generative AI"
+  },
+  "aifeatures": {
+   "v": "no"
+  },
+  "noaccount": {
+   "v": "yes",
+   "note": "Guests can draw with 2draw.net's browser version",
+   "src": [
+    9
+   ]
+  },
+  "pigment": {
+   "v": "no"
+  },
+  "wetblend": {
+   "v": "no",
+   "note": "watercolor-style pen, paint does not stay wet"
+  },
+  "watercolor": {
+   "v": "no"
+  },
+  "impasto": {
+   "v": "no"
+  },
+  "drying": {
+   "v": "no"
+  },
+  "ground": {
+   "v": "partial",
+   "note": "paint textures, not paper simulation",
+   "src": [
+    4
+   ]
+  },
+  "palette": {
+   "v": "no"
+  },
+  "knife": {
+   "v": "no"
+  },
+  "pressure": {
+   "v": "yes",
+   "note": "tablet support; size and density",
+   "src": [
+    2
+   ]
+  },
+  "tilt": {
+   "v": "no"
+  },
+  "bristles": {
+   "v": "no"
+  },
+  "brusheditor": {
+   "v": "no"
+  },
+  "brushimport": {
+   "v": "no"
+  },
+  "smudge": {
+   "v": "partial",
+   "note": "Blur tool softens paint, does not drag it"
+  },
+  "smoothing": {
+   "v": "no"
+  },
+  "layers": {
+   "v": "yes",
+   "note": "many layers; later versions add multiply and invert modes",
+   "src": [
+    1,
+    5
+   ]
+  },
+  "infinite": {
+   "v": "no"
+  },
+  "vector": {
+   "v": "no"
+  },
+  "guides": {
+   "v": "partial",
+   "note": "line, shape, and Bezier tools only"
+  },
+  "selection": {
+   "v": "partial",
+   "note": "rectangle copy and transform tools"
+  },
+  "animation": {
+   "v": "no"
+  },
+  "blendmodes": {
+   "v": "yes",
+   "note": "Later versions: multiply and invert layers"
+  },
+  "layermasks": {
+   "v": "no",
+   "note": "Has color masks only"
+  },
+  "symmetry": {
+   "v": "no",
+   "note": "Flips finished areas only"
+  },
+  "text": {
+   "v": "yes"
+  },
+  "photos": {
+   "v": "no",
+   "note": "Reopens only its own drawings"
+  },
+  "filters": {
+   "v": "partial",
+   "note": "Blur, mosaic, dodge, and burn tools"
+  },
+  "undo": {
+   "v": "partial",
+   "note": "multi-step, limited by board setting",
+   "src": [
+    4
+   ]
+  },
+  "timelapse": {
+   "v": "no"
+  },
+  "replay": {
+   "v": "yes",
+   "note": ".pch",
+   "src": [
+    1,
+    4
+   ]
+  },
+  "deterministic": {
+   "v": "no"
+  },
+  "editablestrokes": {
+   "v": "no"
+  },
+  "psd": {
+   "v": "no"
+  },
+  "agentapi": {
+   "v": "no"
+  },
+  "plugins": {
+   "v": "no"
+  },
+  "cloudsync": {
+   "v": "no"
+  },
+  "multiplayer": {
+   "v": "no"
+  },
+  "gallery": {
+   "v": "partial",
+   "note": "provided by the host board, not the applet"
+  },
+  "chat": {
+   "v": "unknown"
+  },
+  "contests": {
+   "v": "unknown"
+  },
+  "game": {
+   "v": "unknown"
+  },
+  "boardpost": {
+   "v": "yes",
+   "note": "sends the picture and animation to the board",
+   "src": [
+    4
+   ]
+  },
+  "tones": {
+   "v": "yes",
+   "note": "screentones and textures",
+   "src": [
+    1,
+    2
+   ]
+  },
+  "masks": {
+   "v": "yes",
+   "note": "color mask and reverse mask",
+   "src": [
+    2
+   ]
+  }
+ },
+ "revived": 2026,
+ "revivedNote": "1.114 rebuilt for the browser by 10 Eastern in September and by 2draw.net that fall",
+ "cites": {
+  "year": [
+   1
+  ],
+  "ended": [
+   1
+  ],
+  "revived": [
+   1,
+   2
+  ],
+  "maker": [
+   1,
+   4
+  ],
+  "platforms": [
+   4,
+   2
+  ],
+  "price": [
+   4
+  ],
+  "tech": [
+   4,
+   1
+  ],
+  "strengths": [
+   2,
+   5
+  ],
+  "summary": [
+   1,
+   2
+  ],
+  "parents": [
+   [
+    1,
+    4
+   ]
+  ],
+  "on2draw": [
+   2,
+   3,
+   6
+  ]
+ },
+ "icon": {
+  "file": "icons/shipainter.png",
+  "url": "https://2draw.net/apps/",
+  "title": "2draw.net’s tool icons",
+  "by": "2draw.net",
+  "site": "2draw.net",
+  "read": "2026-12-23",
+  "note": "2draw.net’s icon for it; the original had none that we found"
+ },
+ "reach": [
+  {
+   "n": 32817,
+   "unit": "works",
+   "year": 2026,
+   "text": "32,817 drawings on 2draw.net alone, since 2003",
+   "src": [
+    2
+   ]
+  }
+ ],
+ "versions": [
+  {
+   "year": 2005,
+   "name": "1.114",
+   "what": "final version number",
+   "src": [
+    1
+   ]
+  }
+ ],
+ "orgs": [
+  "Shi-chan"
+ ],
+ "byKind": "people",
+ "tags": {
+  "platforms": [
+   "Web"
+  ],
+  "cost": "free",
+  "open": "no",
+  "license": "Freeware; reverse engineering forbidden",
+  "draw": true,
+  "ai": "no"
+ },
+ "try": [
+  {
+   "url": "https://2draw.net/draw/guest/?tool=shipainter",
+   "label": "Remastered on 2draw.net",
+   "kind": "remake",
+   "platform": "Browser",
+   "price": "free",
+   "checked": "2026-12-23"
+  }
+ ]
+}

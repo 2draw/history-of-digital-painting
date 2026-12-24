@@ -1,0 +1,424 @@
+{
+ "id": "rapier-watercolor",
+ "name": "Rapier Watercolor",
+ "maker": "jackskip22, the GitHub account that publishes it",
+ "kind": "open-source project",
+ "status": "released",
+ "url": "https://rapier.website/watercolor",
+ "platforms": "Browser, Android, Windows, Linux, or single HTML file",
+ "price": "Free; commercial license page exists",
+ "tech": "WebGPU watercolor, falls back to plain brushes without WebGPU",
+ "summary": "A free watercolor editor inside Rapier, a Markdown editor and toolbox. Wet color spreads on textured paper and dries with edge darkening and granulation.",
+ "strengths": "Real watercolor flow in a browser with no account, offline after load.",
+ "traction": "Unknown",
+ "sources": [
+  {
+   "url": "https://rapier.website/watercolor",
+   "title": "Free realistic watercolor painting online",
+   "by": "Rapier",
+   "site": "Rapier",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://rapier.website/",
+   "title": "Rapier: Free Online Markdown Editor",
+   "by": "Rapier",
+   "site": "Rapier",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://github.com/jackskip22/rapier",
+   "title": "jackskip22/rapier",
+   "by": "jackskip22",
+   "site": "GitHub",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://github.com/jackskip22/rapier/releases",
+   "title": "Releases · jackskip22/rapier",
+   "by": "jackskip22",
+   "site": "GitHub",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://api.github.com/repos/jackskip22/rapier",
+   "title": "Repository data for jackskip22/rapier",
+   "by": "GitHub",
+   "site": "GitHub REST API",
+   "read": "2026-12-23"
+  },
+  {
+   "read": "2026-12-23",
+   "url": "https://web.archive.org/web/20261005192900/https://rapier.website/",
+   "site": "rapier.website",
+   "title": "Rapier: the fast Markdown editor for your phone",
+   "by": "Rapier"
+  },
+  {
+   "url": "https://github.com/jackskip22/rapier/releases/tag/v1.3.14",
+   "title": "jackskip22/rapier release v1.3.14",
+   "by": "jackskip22",
+   "site": "GitHub",
+   "read": "2026-12-23"
+  }
+ ],
+ "lastChecked": "2026-12-23",
+ "features": {
+  "browser": {
+   "v": "yes",
+   "src": [
+    1
+   ]
+  },
+  "ipad": {
+   "v": "unknown"
+  },
+  "iphone": {
+   "v": "yes",
+   "note": "In the browser; watercolor needs WebGPU",
+   "src": [
+    1,
+    3
+   ]
+  },
+  "android": {
+   "v": "yes",
+   "note": "Android app, or in the browser",
+   "src": [
+    1,
+    3
+   ]
+  },
+  "desktop": {
+   "v": "yes",
+   "note": "Windows, Linux",
+   "src": [
+    2
+   ]
+  },
+  "offline": {
+   "v": "yes",
+   "src": [
+    1
+   ]
+  },
+  "gpu": {
+   "v": "yes",
+   "note": "WebGPU",
+   "src": [
+    1
+   ]
+  },
+  "free": {
+   "v": "yes",
+   "note": "No account, ads or tracking",
+   "src": [
+    1
+   ]
+  },
+  "once": {
+   "v": "unknown"
+  },
+  "subscription": {
+   "v": "unknown"
+  },
+  "opensource": {
+   "v": "yes",
+   "note": "AGPL-3.0",
+   "src": [
+    6,
+    3
+   ]
+  },
+  "noaitraining": {
+   "v": "unknown"
+  },
+  "aifeatures": {
+   "v": "unknown"
+  },
+  "noaccount": {
+   "v": "yes",
+   "src": [
+    1
+   ]
+  },
+  "pigment": {
+   "v": "yes",
+   "src": [
+    1,
+    3
+   ]
+  },
+  "wetblend": {
+   "v": "yes",
+   "src": [
+    1
+   ]
+  },
+  "watercolor": {
+   "v": "yes",
+   "src": [
+    1
+   ]
+  },
+  "impasto": {
+   "v": "unknown"
+  },
+  "drying": {
+   "v": "yes",
+   "note": "Edge darkening, bleed, granulation",
+   "src": [
+    1
+   ]
+  },
+  "ground": {
+   "v": "yes",
+   "note": "Paper texture and grain",
+   "src": [
+    1
+   ]
+  },
+  "palette": {
+   "v": "unknown"
+  },
+  "knife": {
+   "v": "unknown"
+  },
+  "pressure": {
+   "v": "unknown"
+  },
+  "tilt": {
+   "v": "unknown"
+  },
+  "bristles": {
+   "v": "unknown"
+  },
+  "brusheditor": {
+   "v": "unknown"
+  },
+  "brushimport": {
+   "v": "unknown"
+  },
+  "smudge": {
+   "v": "unknown"
+  },
+  "smoothing": {
+   "v": "unknown"
+  },
+  "layers": {
+   "v": "partial",
+   "note": "One movable painting layer in a document",
+   "src": [
+    1
+   ]
+  },
+  "infinite": {
+   "v": "unknown"
+  },
+  "vector": {
+   "v": "unknown"
+  },
+  "guides": {
+   "v": "unknown"
+  },
+  "selection": {
+   "v": "unknown"
+  },
+  "animation": {
+   "v": "unknown"
+  },
+  "blendmodes": {
+   "v": "unknown"
+  },
+  "layermasks": {
+   "v": "unknown"
+  },
+  "symmetry": {
+   "v": "unknown"
+  },
+  "text": {
+   "v": "yes",
+   "note": "In the drawing around the painting",
+   "src": [
+    1
+   ]
+  },
+  "photos": {
+   "v": "yes",
+   "note": "Beside the painting, in the same drawing",
+   "src": [
+    1
+   ]
+  },
+  "filters": {
+   "v": "unknown"
+  },
+  "undo": {
+   "v": "yes",
+   "src": [
+    1
+   ]
+  },
+  "timelapse": {
+   "v": "unknown"
+  },
+  "replay": {
+   "v": "unknown"
+  },
+  "deterministic": {
+   "v": "unknown"
+  },
+  "editablestrokes": {
+   "v": "unknown"
+  },
+  "psd": {
+   "v": "unknown"
+  },
+  "agentapi": {
+   "v": "unknown"
+  },
+  "plugins": {
+   "v": "unknown"
+  },
+  "cloudsync": {
+   "v": "unknown"
+  },
+  "multiplayer": {
+   "v": "unknown"
+  },
+  "gallery": {
+   "v": "unknown"
+  },
+  "chat": {
+   "v": "unknown"
+  },
+  "contests": {
+   "v": "unknown"
+  },
+  "game": {
+   "v": "unknown"
+  },
+  "boardpost": {
+   "v": "unknown"
+  },
+  "tones": {
+   "v": "unknown"
+  },
+  "masks": {
+   "v": "unknown"
+  }
+ },
+ "year": 2026,
+ "yearNote": "online with painting by October 5, 2026; the GitHub repository dates from October 31",
+ "era": "browser",
+ "oekaki": false,
+ "parents": [],
+ "story": "Rapier is a Markdown editor and toolbox with a WebGPU watercolor editor inside it.[^1,3] It was online by October 5, 2026,[^6] and its GitHub repository followed at the end of the month.[^5] Watercolor paintings can be made in the browser, on several platforms, or from a single HTML file.[^2]",
+ "cites": {
+  "year": [
+   6,
+   5
+  ],
+  "maker": [
+   3
+  ],
+  "platforms": [
+   2,
+   3
+  ],
+  "price": [
+   1,
+   3
+  ],
+  "tech": [
+   1
+  ],
+  "strengths": [
+   1
+  ],
+  "summary": [
+   1,
+   3
+  ]
+ },
+ "icon": {
+  "file": "icons/rapier-watercolor.webp",
+  "url": "https://rapier.website/icon-512.png",
+  "title": "Icon",
+  "by": "Rapier",
+  "site": "rapier.website",
+  "read": "2026-12-23",
+  "note": "From rapier.website"
+ },
+ "signals": {
+  "stars": 3,
+  "day": "2026-12-23"
+ },
+ "lastRelease": {
+  "date": "2026-12-23",
+  "what": "release v1.3.14",
+  "src": [
+   7
+  ]
+ },
+ "orgs": [
+  "jackskip22"
+ ],
+ "byKind": "people",
+ "shot": {
+  "file": "screens/rapier-watercolor.webp",
+  "w": 1280,
+  "h": 800,
+  "alt": "Rapier Watercolor with a wet, blended painting of a house, tree, and sun on textured paper under its toolbar.",
+  "url": "https://rapier.website/watercolor",
+  "site": "rapier.website",
+  "how": "captured",
+  "version": "December 23, 2026",
+  "read": "2026-12-23"
+ },
+ "tags": {
+  "platforms": [
+   "Web",
+   "Android",
+   "Windows",
+   "Linux"
+  ],
+  "cost": "free with paid extras",
+  "open": "yes",
+  "license": "AGPL-3.0",
+  "draw": true,
+  "ai": "unknown"
+ },
+ "try": [
+  {
+   "url": "https://rapier.website/watercolor",
+   "label": "Paint in the browser",
+   "kind": "browser",
+   "price": "free",
+   "checked": "2026-12-23"
+  },
+  {
+   "url": "https://apps.microsoft.com/detail/9P0C7CK0G1CM",
+   "label": "Microsoft Store",
+   "kind": "store",
+   "platform": "Windows",
+   "price": "free",
+   "checked": "2026-12-23"
+  },
+  {
+   "url": "https://play.google.com/store/apps/details?id=app.rapier",
+   "label": "Google Play (Rapier editor)",
+   "kind": "store",
+   "platform": "Android",
+   "price": "free",
+   "checked": "2026-12-23"
+  },
+  {
+   "url": "https://github.com/jackskip22/rapier",
+   "label": "Source code",
+   "kind": "source",
+   "price": "free",
+   "checked": "2026-12-23"
+  }
+ ]
+}

@@ -1,0 +1,338 @@
+{
+ "id": "sketchswap",
+ "name": "SketchSwap",
+ "maker": "Philipp Lenssen and Dominik Schmid",
+ "kind": "web-app",
+ "status": "abandoned",
+ "url": "http://www.sketchswap.com/",
+ "platforms": "Web browser (Flash 8 or later)",
+ "price": "Free",
+ "tech": "Flash and JavaScript",
+ "summary": "A site that gives you a stranger's drawing in return for one of yours.",
+ "strengths": "The drawing you get is redrawn step by step.",
+ "traction": "More than 25,000 approved sketches by 2012",
+ "lastChecked": "2026-12-23",
+ "sources": [
+  {
+   "url": "https://web.archive.org/web/20060402225943/http://sketchswap.com/",
+   "title": "Sketch Swap",
+   "by": "Dominik Schmid and Philipp Lenssen",
+   "site": "sketchswap.com",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://thefuntimesguide.com/sketch_swap/",
+   "title": "Have Fun Playing Sketch Swap",
+   "by": "Jim Walczak",
+   "site": "Fun Times Guide",
+   "date": "2006-03-15",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://ffapps.danielherr.software/app/sketch-swap/",
+   "title": "Sketch Swap",
+   "site": "FF Apps Archive",
+   "date": "2012-04-10",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "http://www.sketchswap.com/",
+   "title": "Sketch Swap",
+   "site": "sketchswap.com",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://www.adobe.com/products/flashplayer/end-of-life.html",
+   "title": "Adobe Flash Player End of Life",
+   "by": "Adobe",
+   "site": "Adobe",
+   "date": "2021-01-13",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://rdap.verisign.com/com/v1/domain/sketchswap.com",
+   "title": "Domain record: sketchswap.com, registered January 20, 2006",
+   "by": "Verisign",
+   "site": "rdap.verisign.com",
+   "read": "2026-12-23"
+  }
+ ],
+ "year": 2006,
+ "yearNote": "online by March 2006; its address was registered on January 20, 2006",
+ "ended": 2021,
+ "era": "social",
+ "oekaki": false,
+ "origin": null,
+ "parents": [],
+ "story": "Dominik Schmid and Philipp Lenssen had SketchSwap online by March 2006.[^1,2] You drew one picture and got one back, redrawn step by step as its author had made it.[^2] The page was still up in December 2026, but it needs Flash,[^4] which Adobe blocked from running in January 2021.[^5]",
+ "features": {
+  "browser": {
+   "v": "partial",
+   "note": "Needs Flash, which browsers no longer run",
+   "src": [
+    4
+   ]
+  },
+  "ipad": {
+   "v": "unknown"
+  },
+  "iphone": {
+   "v": "no",
+   "note": "Needed Flash, which iPhones never ran"
+  },
+  "android": {
+   "v": "unknown"
+  },
+  "desktop": {
+   "v": "unknown"
+  },
+  "offline": {
+   "v": "unknown"
+  },
+  "gpu": {
+   "v": "unknown"
+  },
+  "free": {
+   "v": "yes"
+  },
+  "once": {
+   "v": "unknown"
+  },
+  "subscription": {
+   "v": "unknown"
+  },
+  "opensource": {
+   "v": "unknown"
+  },
+  "noaitraining": {
+   "v": "unknown"
+  },
+  "aifeatures": {
+   "v": "unknown"
+  },
+  "noaccount": {
+   "v": "yes"
+  },
+  "pigment": {
+   "v": "unknown"
+  },
+  "wetblend": {
+   "v": "unknown"
+  },
+  "watercolor": {
+   "v": "unknown"
+  },
+  "impasto": {
+   "v": "unknown"
+  },
+  "drying": {
+   "v": "unknown"
+  },
+  "ground": {
+   "v": "unknown"
+  },
+  "palette": {
+   "v": "unknown"
+  },
+  "knife": {
+   "v": "unknown"
+  },
+  "pressure": {
+   "v": "unknown"
+  },
+  "tilt": {
+   "v": "unknown"
+  },
+  "bristles": {
+   "v": "unknown"
+  },
+  "brusheditor": {
+   "v": "unknown"
+  },
+  "brushimport": {
+   "v": "unknown"
+  },
+  "smudge": {
+   "v": "unknown"
+  },
+  "smoothing": {
+   "v": "unknown"
+  },
+  "layers": {
+   "v": "unknown"
+  },
+  "infinite": {
+   "v": "unknown"
+  },
+  "vector": {
+   "v": "unknown"
+  },
+  "guides": {
+   "v": "unknown"
+  },
+  "selection": {
+   "v": "unknown"
+  },
+  "animation": {
+   "v": "unknown"
+  },
+  "blendmodes": {
+   "v": "unknown"
+  },
+  "layermasks": {
+   "v": "unknown"
+  },
+  "symmetry": {
+   "v": "unknown"
+  },
+  "text": {
+   "v": "unknown"
+  },
+  "photos": {
+   "v": "unknown"
+  },
+  "filters": {
+   "v": "unknown"
+  },
+  "undo": {
+   "v": "unknown"
+  },
+  "timelapse": {
+   "v": "unknown"
+  },
+  "replay": {
+   "v": "yes",
+   "src": [
+    2
+   ]
+  },
+  "deterministic": {
+   "v": "unknown"
+  },
+  "editablestrokes": {
+   "v": "unknown"
+  },
+  "psd": {
+   "v": "unknown"
+  },
+  "agentapi": {
+   "v": "unknown"
+  },
+  "plugins": {
+   "v": "unknown"
+  },
+  "cloudsync": {
+   "v": "unknown"
+  },
+  "multiplayer": {
+   "v": "no"
+  },
+  "gallery": {
+   "v": "partial",
+   "note": "One random drawing per swap",
+   "src": [
+    3
+   ]
+  },
+  "chat": {
+   "v": "unknown"
+  },
+  "contests": {
+   "v": "unknown"
+  },
+  "game": {
+   "v": "partial",
+   "note": "Swaps drawings with strangers; no guessing or scores",
+   "src": [
+    2
+   ]
+  },
+  "boardpost": {
+   "v": "unknown"
+  },
+  "tones": {
+   "v": "unknown"
+  },
+  "masks": {
+   "v": "unknown"
+  }
+ },
+ "cites": {
+  "year": [
+   2,
+   1,
+   6
+  ],
+  "maker": [
+   1
+  ],
+  "platforms": [
+   4
+  ],
+  "tech": [
+   1
+  ],
+  "traction": [
+   3
+  ],
+  "summary": [
+   1
+  ],
+  "strengths": [
+   2
+  ],
+  "ended": [
+   4,
+   5
+  ]
+ },
+ "reach": [
+  {
+   "n": 25000,
+   "unit": "works",
+   "year": 2012,
+   "text": "more than 25,000 approved sketches, by the makers' count",
+   "src": [
+    3
+   ]
+  }
+ ],
+ "orgs": [
+  "Philipp Lenssen and Dominik Schmid"
+ ],
+ "byKind": "people",
+ "endedNote": "the site needs Flash, which Adobe blocked from running on January 12, 2021; the page is still up, and no shutdown notice was found",
+ "shot": {
+  "file": "screens/sketchswap.webp",
+  "w": 1000,
+  "h": 454,
+  "alt": "SketchSwap's drawing page with its logo, the word Hello and a smiley drawn by hand, and a Submit drawing button.",
+  "by": "The Fun Times Guide",
+  "url": "https://thefuntimesguide.com/sketch_swap/",
+  "site": "thefuntimesguide.com",
+  "how": "press",
+  "read": "2026-12-23"
+ },
+ "tags": {
+  "platforms": [
+   "Web"
+  ],
+  "cost": "free",
+  "open": "unknown",
+  "draw": true,
+  "ai": "no"
+ },
+ "icon": {
+  "file": "icons/sketchswap.webp",
+  "url": "http://www.sketchswap.com/",
+  "title": "Sketch Swap logo",
+  "by": "SketchSwap",
+  "site": "sketchswap.com",
+  "read": "2026-12-23",
+  "note": "The site's own logo"
+ },
+ "signals": {
+  "hn": 0,
+  "day": "2026-12-23"
+ }
+}

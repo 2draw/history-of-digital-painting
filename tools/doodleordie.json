@@ -1,0 +1,308 @@
+{
+ "id": "doodleordie",
+ "name": "Doodle or Die",
+ "maker": "Dylan Greene and Aaron Silverman, with Garrett Miller and Wyn Bennett",
+ "kind": "web-app",
+ "status": "released",
+ "url": "https://doodleordie.com/",
+ "platforms": "Web browser",
+ "price": "Free",
+ "tech": "JavaScript in the browser and Node.js on the server, with MongoDB",
+ "summary": "A web telephone game in which players add a doodle or a caption to a stranger's chain.",
+ "strengths": "Quick to start, with every finished chain on show.",
+ "traction": "More than 10,000 players during its first contest, by the makers' count",
+ "lastChecked": "2026-12-23",
+ "sources": [
+  {
+   "url": "https://web.archive.org/web/20130501221041/http://doodleordie.com/about",
+   "title": "Doodle or Die / About",
+   "site": "doodleordie.com",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://knowyourmeme.com/memes/sites/doodle-or-die",
+   "title": "Doodle or Die",
+   "site": "Know Your Meme",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://web.archive.org/web/20260904203019/https://doodleordie.com/",
+   "title": "Doodle or Die",
+   "site": "doodleordie.com",
+   "read": "2026-12-23"
+  }
+ ],
+ "year": 2011,
+ "yearNote": "September 2011",
+ "ended": null,
+ "era": "social",
+ "oekaki": false,
+ "origin": null,
+ "parents": [],
+ "story": "Dylan Greene and Aaron Silverman built Doodle or Die in September 2011 for Node Knockout, a 48-hour coding contest.[^1,2] They could only spend 8 hours on it, and it still won a prize for fun.[^1] Garrett Miller and Wyn Bennett later joined the team.[^1] The game was still online in September 2026.[^3]",
+ "features": {
+  "browser": {
+   "v": "yes",
+   "src": [
+    1
+   ]
+  },
+  "ipad": {
+   "v": "unknown"
+  },
+  "iphone": {
+   "v": "unknown"
+  },
+  "android": {
+   "v": "unknown"
+  },
+  "desktop": {
+   "v": "unknown"
+  },
+  "offline": {
+   "v": "unknown"
+  },
+  "gpu": {
+   "v": "unknown"
+  },
+  "free": {
+   "v": "yes"
+  },
+  "once": {
+   "v": "unknown"
+  },
+  "subscription": {
+   "v": "unknown"
+  },
+  "opensource": {
+   "v": "unknown"
+  },
+  "noaitraining": {
+   "v": "unknown"
+  },
+  "aifeatures": {
+   "v": "unknown"
+  },
+  "noaccount": {
+   "v": "unknown"
+  },
+  "pigment": {
+   "v": "unknown"
+  },
+  "wetblend": {
+   "v": "unknown"
+  },
+  "watercolor": {
+   "v": "unknown"
+  },
+  "impasto": {
+   "v": "unknown"
+  },
+  "drying": {
+   "v": "unknown"
+  },
+  "ground": {
+   "v": "unknown"
+  },
+  "palette": {
+   "v": "unknown"
+  },
+  "knife": {
+   "v": "unknown"
+  },
+  "pressure": {
+   "v": "unknown"
+  },
+  "tilt": {
+   "v": "unknown"
+  },
+  "bristles": {
+   "v": "unknown"
+  },
+  "brusheditor": {
+   "v": "unknown"
+  },
+  "brushimport": {
+   "v": "unknown"
+  },
+  "smudge": {
+   "v": "unknown"
+  },
+  "smoothing": {
+   "v": "unknown"
+  },
+  "layers": {
+   "v": "unknown"
+  },
+  "infinite": {
+   "v": "unknown"
+  },
+  "vector": {
+   "v": "unknown"
+  },
+  "guides": {
+   "v": "unknown"
+  },
+  "selection": {
+   "v": "unknown"
+  },
+  "animation": {
+   "v": "unknown"
+  },
+  "blendmodes": {
+   "v": "unknown"
+  },
+  "layermasks": {
+   "v": "unknown"
+  },
+  "symmetry": {
+   "v": "unknown"
+  },
+  "text": {
+   "v": "unknown"
+  },
+  "photos": {
+   "v": "unknown"
+  },
+  "filters": {
+   "v": "unknown"
+  },
+  "undo": {
+   "v": "yes",
+   "note": "Undo and redo",
+   "src": [
+    3
+   ]
+  },
+  "timelapse": {
+   "v": "unknown"
+  },
+  "replay": {
+   "v": "unknown"
+  },
+  "deterministic": {
+   "v": "unknown"
+  },
+  "editablestrokes": {
+   "v": "unknown"
+  },
+  "psd": {
+   "v": "unknown"
+  },
+  "agentapi": {
+   "v": "unknown"
+  },
+  "plugins": {
+   "v": "unknown"
+  },
+  "cloudsync": {
+   "v": "unknown"
+  },
+  "multiplayer": {
+   "v": "partial",
+   "note": "Players take turns in a chain",
+   "src": [
+    3
+   ]
+  },
+  "gallery": {
+   "v": "yes",
+   "note": "Finished chains",
+   "src": [
+    3
+   ]
+  },
+  "chat": {
+   "v": "unknown"
+  },
+  "contests": {
+   "v": "unknown"
+  },
+  "game": {
+   "v": "yes",
+   "src": [
+    1
+   ]
+  },
+  "boardpost": {
+   "v": "unknown"
+  },
+  "tones": {
+   "v": "unknown"
+  },
+  "masks": {
+   "v": "unknown"
+  }
+ },
+ "cites": {
+  "year": [
+   2
+  ],
+  "maker": [
+   1
+  ],
+  "platforms": [
+   1
+  ],
+  "tech": [
+   1
+  ],
+  "traction": [
+   2
+  ],
+  "summary": [
+   3
+  ],
+  "strengths": [
+   3
+  ]
+ },
+ "reach": [
+  {
+   "n": 10000,
+   "unit": "users",
+   "year": 2011,
+   "text": "more than 10,000 players during the contest, by the makers' count",
+   "src": [
+    2
+   ]
+  }
+ ],
+ "orgs": [
+  "Dylan Greene and Aaron Silverman"
+ ],
+ "byKind": "people",
+ "icon": {
+  "file": "icons/doodleordie.webp",
+  "url": "https://web.archive.org/web/20150918182831/https://doodleordie.com/favicon.ico",
+  "title": "Site icon",
+  "site": "Internet Archive",
+  "read": "2026-12-23",
+  "note": "The site’s icon, from the Internet Archive"
+ },
+ "shot": {
+  "file": "screens/doodleordie.webp",
+  "w": 640,
+  "h": 460,
+  "alt": "Part of a Doodle or Die chain: the phrase 'A man on a dinosaur' and the next player's drawing of it, with like counts.",
+  "by": "Doodle or Die, via Laughing Squid; drawing by player drsimonz",
+  "url": "https://laughingsquid.com/doodle-or-die-an-online-multiplayer-game-of-telephone-with-drawings/",
+  "site": "laughingsquid.com",
+  "how": "press",
+  "version": "January 2013",
+  "read": "2026-12-23"
+ },
+ "tags": {
+  "platforms": [
+   "Web"
+  ],
+  "cost": "free",
+  "open": "unknown",
+  "draw": true,
+  "ai": "no"
+ },
+ "signals": {
+  "hn": 2,
+  "day": "2026-12-23"
+ }
+}

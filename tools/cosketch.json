@@ -1,0 +1,318 @@
+{
+ "id": "cosketch",
+ "name": "CoSketch",
+ "maker": "Unknown (not named on the site)",
+ "kind": "web-app",
+ "status": "released",
+ "url": "https://www.cosketch.com/",
+ "platforms": "Web browser",
+ "price": "Free",
+ "tech": "Runs without plug-ins",
+ "summary": "A shared online whiteboard for sketching an idea with others and saving it as an image.",
+ "strengths": "Nothing to install and no account: open a room and send its address.",
+ "traction": "Unknown",
+ "lastChecked": "2026-12-23",
+ "sources": [
+  {
+   "url": "https://web.archive.org/web/20081207212222/http://cosketch.com/",
+   "title": "CoSketch.com - Online Whiteboard Collaboration",
+   "by": "CoSketch",
+   "site": "cosketch.com",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://web.archive.org/web/20140903001758/http://cosketch.com/",
+   "title": "CoSketch.com - Online Whiteboard Collaboration",
+   "by": "CoSketch",
+   "site": "cosketch.com",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://www.cosketch.com/",
+   "title": "CoSketch.com - Online Whiteboard Collaboration",
+   "by": "CoSketch",
+   "site": "cosketch.com",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://www.cosketch.com/API",
+   "title": "CoSketch - API",
+   "by": "CoSketch",
+   "site": "cosketch.com",
+   "read": "2026-12-23"
+  }
+ ],
+ "year": 2008,
+ "yearNote": "online by December 2008",
+ "ended": null,
+ "era": "social",
+ "oekaki": false,
+ "origin": null,
+ "parents": [],
+ "story": "CoSketch was online by December 2008 as a whiteboard that needed no plug-in and no account: everyone in a room saw what the others painted at once, and could chat.[^1] By September 2014 it could use Google Maps as a background for sketched directions.[^2] A version to put on other sites is offered as a beta.[^4] The site was still up in December 2026.[^3]",
+ "features": {
+  "browser": {
+   "v": "yes",
+   "note": "No plug-ins",
+   "src": [
+    1,
+    3
+   ]
+  },
+  "ipad": {
+   "v": "unknown"
+  },
+  "iphone": {
+   "v": "unknown"
+  },
+  "android": {
+   "v": "unknown"
+  },
+  "desktop": {
+   "v": "unknown"
+  },
+  "offline": {
+   "v": "unknown"
+  },
+  "gpu": {
+   "v": "unknown"
+  },
+  "free": {
+   "v": "yes",
+   "src": [
+    3
+   ]
+  },
+  "once": {
+   "v": "unknown"
+  },
+  "subscription": {
+   "v": "unknown"
+  },
+  "opensource": {
+   "v": "unknown"
+  },
+  "noaitraining": {
+   "v": "unknown"
+  },
+  "aifeatures": {
+   "v": "unknown"
+  },
+  "noaccount": {
+   "v": "yes",
+   "src": [
+    3
+   ]
+  },
+  "pigment": {
+   "v": "unknown"
+  },
+  "wetblend": {
+   "v": "unknown"
+  },
+  "watercolor": {
+   "v": "unknown"
+  },
+  "impasto": {
+   "v": "unknown"
+  },
+  "drying": {
+   "v": "unknown"
+  },
+  "ground": {
+   "v": "unknown"
+  },
+  "palette": {
+   "v": "unknown"
+  },
+  "knife": {
+   "v": "unknown"
+  },
+  "pressure": {
+   "v": "unknown"
+  },
+  "tilt": {
+   "v": "unknown"
+  },
+  "bristles": {
+   "v": "unknown"
+  },
+  "brusheditor": {
+   "v": "unknown"
+  },
+  "brushimport": {
+   "v": "unknown"
+  },
+  "smudge": {
+   "v": "unknown"
+  },
+  "smoothing": {
+   "v": "unknown"
+  },
+  "layers": {
+   "v": "unknown"
+  },
+  "infinite": {
+   "v": "unknown"
+  },
+  "vector": {
+   "v": "partial",
+   "note": "Listed for the version for other sites",
+   "src": [
+    4
+   ]
+  },
+  "guides": {
+   "v": "unknown"
+  },
+  "selection": {
+   "v": "unknown"
+  },
+  "animation": {
+   "v": "unknown"
+  },
+  "blendmodes": {
+   "v": "unknown"
+  },
+  "layermasks": {
+   "v": "unknown"
+  },
+  "symmetry": {
+   "v": "unknown"
+  },
+  "text": {
+   "v": "unknown"
+  },
+  "photos": {
+   "v": "unknown"
+  },
+  "filters": {
+   "v": "unknown"
+  },
+  "undo": {
+   "v": "partial",
+   "note": "Listed as endless in the version for other sites",
+   "src": [
+    4
+   ]
+  },
+  "timelapse": {
+   "v": "unknown"
+  },
+  "replay": {
+   "v": "unknown"
+  },
+  "deterministic": {
+   "v": "unknown"
+  },
+  "editablestrokes": {
+   "v": "unknown"
+  },
+  "psd": {
+   "v": "unknown"
+  },
+  "agentapi": {
+   "v": "unknown"
+  },
+  "plugins": {
+   "v": "partial",
+   "note": "A version for other sites, in beta",
+   "src": [
+    4
+   ]
+  },
+  "cloudsync": {
+   "v": "unknown"
+  },
+  "multiplayer": {
+   "v": "yes",
+   "src": [
+    1,
+    3
+   ]
+  },
+  "gallery": {
+   "v": "unknown"
+  },
+  "chat": {
+   "v": "yes",
+   "src": [
+    1
+   ]
+  },
+  "contests": {
+   "v": "unknown"
+  },
+  "game": {
+   "v": "unknown"
+  },
+  "boardpost": {
+   "v": "unknown"
+  },
+  "tones": {
+   "v": "unknown"
+  },
+  "masks": {
+   "v": "unknown"
+  }
+ },
+ "cites": {
+  "year": [
+   1
+  ],
+  "platforms": [
+   3
+  ],
+  "price": [
+   3
+  ],
+  "tech": [
+   1,
+   3
+  ],
+  "summary": [
+   3
+  ],
+  "strengths": [
+   1
+  ]
+ },
+ "orgs": [],
+ "byKind": "unknown",
+ "icon": {
+  "file": "icons/cosketch.webp",
+  "url": "https://web.archive.org/web/20130123141509/http://www.cosketch.com/favicon.ico",
+  "title": "Site icon",
+  "site": "Internet Archive",
+  "read": "2026-12-23",
+  "note": "The site’s icon, from the Internet Archive"
+ },
+ "shot": {
+  "file": "screens/cosketch.webp",
+  "w": 350,
+  "h": 294,
+  "alt": "Four overlapping CoSketch browser windows with colored lines drawn over a map, a game scene, a car engine, and a diagram.",
+  "by": "CoSketch.com",
+  "url": "https://www.cosketch.com/",
+  "site": "cosketch.com",
+  "how": "developer",
+  "version": "about 2008",
+  "read": "2026-12-23"
+ },
+ "tags": {
+  "platforms": [
+   "Web"
+  ],
+  "cost": "free",
+  "open": "unknown",
+  "draw": true,
+  "ai": "no"
+ },
+ "signals": {
+  "hn": 0,
+  "day": "2026-12-23"
+ },
+ "approx": [
+  "year"
+ ]
+}

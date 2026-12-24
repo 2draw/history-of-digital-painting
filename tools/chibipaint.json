@@ -1,0 +1,445 @@
+{
+ "id": "chibipaint",
+ "name": "ChibiPaint",
+ "maker": "Marc Schefer",
+ "kind": "open-source project",
+ "status": "abandoned",
+ "url": "https://github.com/thenickdude/chibipaint",
+ "platforms": "Java applet in a web board",
+ "price": "Free",
+ "tech": "Java applet; saves .chi layer files and PNG",
+ "summary": "An open-source Java oekaki applet with layers, blend modes, textures, and pen pressure, made to be plugged into boards.",
+ "strengths": "A real painting tool inside an oekaki board, under GPL.",
+ "traction": "small archival mirror on GitHub (7 stars)",
+ "lastChecked": "2026-12-23",
+ "sources": [
+  {
+   "url": "https://github.com/thenickdude/chibipaint",
+   "title": "chibipaint",
+   "by": "thenickdude",
+   "site": "GitHub",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://2draw.net/apps/chickenpaint/",
+   "title": "Chicken Paint",
+   "by": "2draw.net",
+   "site": "2draw.net",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://github.com/thenickdude/chickenpaint",
+   "title": "chickenpaint",
+   "by": "thenickdude",
+   "site": "GitHub",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://2draw.net/view/103866/",
+   "title": "Chibipaint Alpha Added",
+   "by": "Marcello Bastéa-Forte",
+   "site": "2draw.net forums",
+   "date": "2009-01-03",
+   "read": "2026-12-23"
+  },
+  {
+   "title": "2draw.net tool registry (worker/src/lib/applet.ts)",
+   "by": "2draw.net",
+   "site": "2draw.net source code, not public",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://10eastern.com/oekaki-history",
+   "title": "Oekaki History",
+   "site": "10eastern",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://github.com/thenickdude/chibipaint/blob/master/src/chibipaint/util/CPTablet.java",
+   "title": "CPTablet.java",
+   "by": "Marc Schefer",
+   "site": "GitHub (thenickdude/chibipaint)",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://2draw.net/view/128661/",
+   "title": "Three new drawing apps!",
+   "by": "Marcello Bastéa-Forte",
+   "site": "2draw.net forums",
+   "date": "2021-02-07",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://github.com/thenickdude/chibipaint/blob/master/src/chibipaint/gui/CPCanvas.java",
+   "title": "CPCanvas.java",
+   "by": "Marc Schefer",
+   "site": "GitHub (thenickdude/chibipaint)",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://web.archive.org/web/20080110204133/http://www.chibipaint.com/",
+   "title": "ChibiPaint Oekaki: Paint and Draw Online",
+   "site": "chibipaint.com",
+   "by": "ChibiPaint",
+   "read": "2026-12-23"
+  },
+  {
+   "read": "2026-12-23",
+   "url": "https://web.archive.org/web/20070102223517/http://www.chibipaint.com/",
+   "site": "chibipaint.com",
+   "title": "ChibiPaint drawing and painting software",
+   "by": "ChibiPaint"
+  },
+  {
+   "url": "https://github.com/thenickdude/chibipaint/commits",
+   "title": "thenickdude/chibipaint commits",
+   "by": "thenickdude",
+   "site": "GitHub",
+   "read": "2026-12-23"
+  }
+ ],
+ "year": 2006,
+ "yearNote": "from the author’s 2006 to 2008 copyright line; its site was up by January 2007",
+ "ended": 2008,
+ "endedNote": "copyright line and last release used by 2draw.net are from 2008",
+ "era": "applet",
+ "oekaki": true,
+ "origin": null,
+ "parents": [],
+ "story": "Marc Schefer wrote ChibiPaint from 2006 as an open-source oekaki applet with layers and textured brushes, released under GPL-3.0.[^1,2] Its site was up by January 2007[^11] and hosted its own oekaki board.[^10] Releases appear to stop around 2008.[^1] Because the source was open, Nicholas Sherlock could later port it to the browser as ChickenPaint.[^3] 2draw.net offered it from 2009 until it switched to that port.[^4,5]",
+ "on2draw": {
+  "from": "2009-01",
+  "to": "2021-01",
+  "note": "replaced by ChickenPaint, which kept the same tool id"
+ },
+ "features": {
+  "browser": {
+   "v": "partial",
+   "note": "Java applet in the page; needed the Java plug-in",
+   "src": [
+    1
+   ]
+  },
+  "ipad": {
+   "v": "no"
+  },
+  "iphone": {
+   "v": "no",
+   "note": "Java applet"
+  },
+  "android": {
+   "v": "no",
+   "note": "Java applet"
+  },
+  "desktop": {
+   "v": "no"
+  },
+  "offline": {
+   "v": "no",
+   "note": "loaded from a board server"
+  },
+  "gpu": {
+   "v": "no"
+  },
+  "free": {
+   "v": "yes",
+   "src": [
+    1
+   ]
+  },
+  "once": {
+   "v": "no"
+  },
+  "subscription": {
+   "v": "no"
+  },
+  "opensource": {
+   "v": "yes",
+   "note": "GPL v3",
+   "src": [
+    10,
+    1
+   ]
+  },
+  "noaitraining": {
+   "v": "unknown",
+   "note": "predates generative AI"
+  },
+  "aifeatures": {
+   "v": "no"
+  },
+  "noaccount": {
+   "v": "unknown"
+  },
+  "pigment": {
+   "v": "no"
+  },
+  "wetblend": {
+   "v": "no"
+  },
+  "watercolor": {
+   "v": "no"
+  },
+  "impasto": {
+   "v": "no"
+  },
+  "drying": {
+   "v": "no"
+  },
+  "ground": {
+   "v": "partial",
+   "note": "brush textures",
+   "src": [
+    2
+   ]
+  },
+  "palette": {
+   "v": "no"
+  },
+  "knife": {
+   "v": "no"
+  },
+  "pressure": {
+   "v": "yes",
+   "note": "Through the JTablet plug-in",
+   "src": [
+    10
+   ]
+  },
+  "tilt": {
+   "v": "no"
+  },
+  "bristles": {
+   "v": "no"
+  },
+  "brusheditor": {
+   "v": "partial",
+   "note": "tune size, spacing, and texture; no saved custom brushes"
+  },
+  "brushimport": {
+   "v": "no"
+  },
+  "smudge": {
+   "v": "yes",
+   "note": "Smudge and blender tools"
+  },
+  "smoothing": {
+   "v": "yes",
+   "note": "Brush smoothing slider"
+  },
+  "layers": {
+   "v": "yes",
+   "note": "multiple layers with blend modes",
+   "src": [
+    1,
+    2
+   ]
+  },
+  "infinite": {
+   "v": "no"
+  },
+  "vector": {
+   "v": "no"
+  },
+  "guides": {
+   "v": "partial",
+   "note": "Grid overlay only",
+   "src": [
+    9
+   ]
+  },
+  "selection": {
+   "v": "yes",
+   "src": [
+    9
+   ]
+  },
+  "animation": {
+   "v": "no"
+  },
+  "blendmodes": {
+   "v": "yes",
+   "note": "15 layer modes, including multiply, screen, and overlay"
+  },
+  "layermasks": {
+   "v": "partial",
+   "note": "Alpha lock only"
+  },
+  "symmetry": {
+   "v": "no"
+  },
+  "text": {
+   "v": "no"
+  },
+  "photos": {
+   "v": "no"
+  },
+  "filters": {
+   "v": "yes",
+   "note": "Blur, invert, and noise"
+  },
+  "undo": {
+   "v": "partial",
+   "note": "limited history"
+  },
+  "timelapse": {
+   "v": "no"
+  },
+  "replay": {
+   "v": "no"
+  },
+  "deterministic": {
+   "v": "no"
+  },
+  "editablestrokes": {
+   "v": "no"
+  },
+  "psd": {
+   "v": "no"
+  },
+  "agentapi": {
+   "v": "no"
+  },
+  "plugins": {
+   "v": "no"
+  },
+  "cloudsync": {
+   "v": "no"
+  },
+  "multiplayer": {
+   "v": "no"
+  },
+  "gallery": {
+   "v": "no",
+   "note": "host board only"
+  },
+  "chat": {
+   "v": "unknown"
+  },
+  "contests": {
+   "v": "unknown"
+  },
+  "game": {
+   "v": "unknown"
+  },
+  "boardpost": {
+   "v": "yes",
+   "note": "posts PNG and .chi to the board",
+   "src": [
+    1
+   ]
+  },
+  "tones": {
+   "v": "unknown"
+  },
+  "masks": {
+   "v": "no",
+   "note": "no color mask"
+  }
+ },
+ "cites": {
+  "year": [
+   1,
+   6,
+   11
+  ],
+  "ended": [
+   1
+  ],
+  "maker": [
+   1,
+   4
+  ],
+  "platforms": [
+   1
+  ],
+  "price": [
+   1
+  ],
+  "tech": [
+   1
+  ],
+  "traction": [
+   1
+  ],
+  "strengths": [
+   1
+  ],
+  "summary": [
+   1,
+   7,
+   2
+  ],
+  "on2draw": [
+   4,
+   8,
+   5
+  ]
+ },
+ "icon": {
+  "file": "icons/chibipaint.png",
+  "url": "https://2draw.net/apps/",
+  "title": "2draw.net’s tool icons",
+  "by": "2draw.net",
+  "site": "2draw.net",
+  "read": "2026-12-23",
+  "note": "2draw.net’s icon for it; the original had none that we found"
+ },
+ "signals": {
+  "day": "2026-12-23",
+  "hn": 0
+ },
+ "lastRelease": {
+  "date": "2008-01-27",
+  "what": "version 0.7.11.2, the last release by Marc Schefer that we found",
+  "src": [
+   12
+  ]
+ },
+ "orgs": [
+  "Marc Schefer"
+ ],
+ "byKind": "people",
+ "shot": {
+  "file": "screens/chibipaint.webp",
+  "w": 1277,
+  "h": 752,
+  "alt": "ChibiPaint with a blank canvas and floating palettes for tools, colors, textures, brush settings, and layers.",
+  "by": "Chicken Smoothie wiki; ChibiPaint by Marc Schefer",
+  "url": "https://wiki.chickensmoothie.com/Oekaki_guide",
+  "site": "wiki.chickensmoothie.com",
+  "how": "other",
+  "version": "Chicken Smoothie’s edited build, about 2011; the wiki’s author drew the colored boxes",
+  "read": "2026-12-23"
+ },
+ "tags": {
+  "platforms": [
+   "Web"
+  ],
+  "cost": "free",
+  "open": "yes",
+  "license": "GPL-3.0",
+  "draw": true,
+  "ai": "no"
+ },
+ "try": [
+  {
+   "url": "https://2draw.net/draw/guest/?tool=chibipaint",
+   "label": "Chicken Paint, its successor",
+   "kind": "remake",
+   "price": "free",
+   "checked": "2026-12-23"
+  },
+  {
+   "url": "https://github.com/thenickdude/chibipaint",
+   "label": "Source of the Java applet",
+   "kind": "source",
+   "price": "free",
+   "checked": "2026-12-23"
+  }
+ ],
+ "approx": [
+  "year",
+  "ended"
+ ]
+}

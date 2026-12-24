@@ -1,0 +1,363 @@
+{
+ "id": "layers-iphone",
+ "name": "Layers",
+ "maker": "Ben Gotow (Gotow.net)",
+ "status": "abandoned",
+ "url": "https://www.engadget.com/2009-07-20-layers-for-iphone.html",
+ "platforms": "iPhone and iPod touch; iPad since 2010",
+ "price": "iPad version $6.99, with a Pro upgrade for $2.99, in 2010",
+ "tech": "Native iOS app",
+ "summary": "Early iPhone painting app with real layers, made for artists who wanted to finish their work in Photoshop.",
+ "strengths": "Up to five layers on a phone, and Photoshop files with the layers intact.",
+ "traction": "unknown",
+ "year": 2009,
+ "yearNote": "version 1.0 announced on July 20, 2009",
+ "lastRelease": {
+  "date": "2010-04-08",
+  "what": "iPad version 2.1, the last release documented here; later updates are likely, and the app is no longer on the US App Store in December 2026",
+  "src": [
+   4,
+   5
+  ]
+ },
+ "sources": [
+  {
+   "url": "https://www.engadget.com/2009-07-20-layers-for-iphone.html",
+   "title": "First Look: Layers for iPhone, natural media painting app",
+   "by": "Brett Terpstra",
+   "site": "Engadget",
+   "date": "2009-07-20",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://www.iclarified.com/4588/gotownet-releases-layers-10",
+   "title": "Gotow.net Releases Layers 1.0",
+   "by": "Yoav Levytam",
+   "site": "iClarified",
+   "date": "2009-07-20",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://www.iclarified.com/6123/layers-2-brings-a-smudge-tool-and-more",
+   "title": "Layers 2 brings a Smudge Tool and More",
+   "by": "Yoav Levytam",
+   "site": "iClarified",
+   "date": "2009-11-17",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://www.iclarified.com/8740/layers-for-ipad-completely-redesigned",
+   "title": "Layers for iPad Completely Redesigned",
+   "by": "Yoav Levytam",
+   "site": "iClarified",
+   "date": "2010-04-08",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://itunes.apple.com/lookup?id=322043687,364721779",
+   "title": "Layers: no result (App Store listing, iTunes lookup)",
+   "by": "Apple",
+   "site": "iTunes Search API",
+   "read": "2026-12-23"
+  }
+ ],
+ "lastChecked": "2026-12-23",
+ "features": {
+  "browser": {
+   "v": "no"
+  },
+  "ipad": {
+   "v": "yes",
+   "src": [
+    4
+   ]
+  },
+  "iphone": {
+   "v": "yes",
+   "src": [
+    1
+   ]
+  },
+  "android": {
+   "v": "no",
+   "note": "iPhone and iPad only"
+  },
+  "desktop": {
+   "v": "unknown"
+  },
+  "offline": {
+   "v": "unknown"
+  },
+  "gpu": {
+   "v": "unknown"
+  },
+  "free": {
+   "v": "unknown"
+  },
+  "once": {
+   "v": "yes",
+   "note": "With a paid Pro upgrade",
+   "src": [
+    4
+   ]
+  },
+  "subscription": {
+   "v": "no"
+  },
+  "opensource": {
+   "v": "no"
+  },
+  "noaitraining": {
+   "v": "unknown"
+  },
+  "aifeatures": {
+   "v": "unknown"
+  },
+  "noaccount": {
+   "v": "unknown"
+  },
+  "pigment": {
+   "v": "unknown"
+  },
+  "wetblend": {
+   "v": "partial",
+   "note": "Smudge tool",
+   "src": [
+    3
+   ]
+  },
+  "watercolor": {
+   "v": "unknown"
+  },
+  "impasto": {
+   "v": "unknown"
+  },
+  "drying": {
+   "v": "unknown"
+  },
+  "ground": {
+   "v": "unknown"
+  },
+  "palette": {
+   "v": "unknown"
+  },
+  "knife": {
+   "v": "unknown"
+  },
+  "pressure": {
+   "v": "unknown"
+  },
+  "tilt": {
+   "v": "unknown"
+  },
+  "bristles": {
+   "v": "unknown"
+  },
+  "brusheditor": {
+   "v": "unknown"
+  },
+  "brushimport": {
+   "v": "unknown"
+  },
+  "smudge": {
+   "v": "yes",
+   "note": "Since version 2 (2009)",
+   "src": [
+    3
+   ]
+  },
+  "smoothing": {
+   "v": "unknown"
+  },
+  "layers": {
+   "v": "yes",
+   "note": "Up to five",
+   "src": [
+    2
+   ]
+  },
+  "infinite": {
+   "v": "unknown"
+  },
+  "vector": {
+   "v": "unknown"
+  },
+  "guides": {
+   "v": "unknown"
+  },
+  "selection": {
+   "v": "partial",
+   "note": "Move, rotate, and merge layers, with Pro",
+   "src": [
+    4
+   ]
+  },
+  "animation": {
+   "v": "unknown"
+  },
+  "blendmodes": {
+   "v": "unknown"
+  },
+  "layermasks": {
+   "v": "unknown"
+  },
+  "symmetry": {
+   "v": "unknown"
+  },
+  "text": {
+   "v": "unknown"
+  },
+  "photos": {
+   "v": "yes",
+   "src": [
+    2
+   ]
+  },
+  "filters": {
+   "v": "unknown"
+  },
+  "undo": {
+   "v": "yes",
+   "note": "30 levels",
+   "src": [
+    1
+   ]
+  },
+  "timelapse": {
+   "v": "unknown"
+  },
+  "replay": {
+   "v": "yes",
+   "note": "In a desktop viewer at first, then in the iPad app",
+   "src": [
+    2,
+    4
+   ]
+  },
+  "deterministic": {
+   "v": "unknown"
+  },
+  "editablestrokes": {
+   "v": "unknown"
+  },
+  "psd": {
+   "v": "yes",
+   "note": "Export",
+   "src": [
+    1,
+    2
+   ]
+  },
+  "agentapi": {
+   "v": "unknown"
+  },
+  "plugins": {
+   "v": "unknown"
+  },
+  "cloudsync": {
+   "v": "unknown"
+  },
+  "multiplayer": {
+   "v": "unknown"
+  },
+  "gallery": {
+   "v": "yes",
+   "note": "iPad version",
+   "src": [
+    4
+   ]
+  },
+  "chat": {
+   "v": "unknown"
+  },
+  "contests": {
+   "v": "unknown"
+  },
+  "game": {
+   "v": "unknown"
+  },
+  "boardpost": {
+   "v": "unknown"
+  },
+  "tones": {
+   "v": "unknown"
+  },
+  "masks": {
+   "v": "unknown"
+  }
+ },
+ "story": "Ben Gotow released Layers for iPhone on July 20, 2009, with up to five layers and export to Photoshop files.[^1,2] Version 2.0 added a smudge tool that November.[^3] The iPad version of April 2010 came with an online gallery where people could replay how each other’s paintings were made.[^4] It is no longer on the US App Store.[^5]",
+ "cites": {
+  "year": [
+   1,
+   2
+  ],
+  "maker": [
+   1,
+   2
+  ],
+  "platforms": [
+   3,
+   4
+  ],
+  "price": [
+   4
+  ],
+  "tech": [
+   1
+  ],
+  "summary": [
+   1,
+   2
+  ],
+  "strengths": [
+   2,
+   3
+  ],
+  "lastRelease": [
+   4,
+   5
+  ]
+ },
+ "era": "mobile",
+ "kind": "app",
+ "oekaki": false,
+ "parents": [],
+ "orgs": [
+  "Ben Gotow"
+ ],
+ "byKind": "people",
+ "endedNote": "abandoned; end date unknown; gone from the US App Store by December 2026",
+ "shot": {
+  "file": "screens/layers-iphone.webp",
+  "w": 320,
+  "h": 480,
+  "alt": "Layers on an iPhone with a painting of a man reading in a red armchair and a toolbar below.",
+  "by": "Gotow.net, published by iClarified",
+  "url": "https://www.iclarified.com/4588/gotownet-releases-layers-10",
+  "site": "iclarified.com",
+  "how": "press",
+  "version": "1.0 (2009)",
+  "read": "2026-12-23"
+ },
+ "tags": {
+  "platforms": [
+   "iPhone",
+   "iPad"
+  ],
+  "cost": "paid",
+  "open": "no",
+  "draw": true,
+  "ai": "no"
+ },
+ "icon": {
+  "file": "icons/layers-iphone.webp",
+  "url": "https://www.iclarified.com/8740/layers-for-ipad-completely-redesigned",
+  "title": "Layers app icon",
+  "by": "Ben Gotow",
+  "site": "iclarified.com",
+  "date": "2010",
+  "read": "2026-12-23",
+  "note": "App icon, from a 2010 news page on the iPad version"
+ }
+}

@@ -1,0 +1,305 @@
+{
+ "id": "odosketch",
+ "name": "Odosketch",
+ "maker": "Odopod, a digital agency in San Francisco",
+ "kind": "community",
+ "status": "abandoned",
+ "url": "https://web.archive.org/web/20130827175738/http://sketch.odopod.com/",
+ "platforms": "Web browser (Flash)",
+ "price": "Unknown",
+ "tech": "Adobe Flash",
+ "summary": "A Flash sketching site where drawings could be browsed and replayed.",
+ "strengths": "Sketch in the browser and watch other people’s sketches replay.",
+ "traction": "Over 600,000 sketches",
+ "lastChecked": "2026-12-23",
+ "era": "social",
+ "oekaki": false,
+ "origin": "United States",
+ "parents": [],
+ "year": 2005,
+ "yearNote": "from its 2005 to 2013 copyright line",
+ "ended": 2013,
+ "endedNote": "closing announced for the end of August 2013",
+ "features": {
+  "browser": {
+   "v": "yes",
+   "note": "Flash",
+   "src": [
+    2
+   ]
+  },
+  "ipad": {
+   "v": "unknown"
+  },
+  "iphone": {
+   "v": "no",
+   "note": "Needed Flash, which iPhones never ran"
+  },
+  "android": {
+   "v": "unknown"
+  },
+  "desktop": {
+   "v": "unknown"
+  },
+  "offline": {
+   "v": "unknown"
+  },
+  "gpu": {
+   "v": "unknown"
+  },
+  "free": {
+   "v": "unknown"
+  },
+  "once": {
+   "v": "unknown"
+  },
+  "subscription": {
+   "v": "unknown"
+  },
+  "opensource": {
+   "v": "unknown"
+  },
+  "noaitraining": {
+   "v": "unknown"
+  },
+  "aifeatures": {
+   "v": "unknown"
+  },
+  "noaccount": {
+   "v": "yes",
+   "note": "Unsigned sketches appear among the recent ones"
+  },
+  "pigment": {
+   "v": "unknown"
+  },
+  "wetblend": {
+   "v": "unknown"
+  },
+  "watercolor": {
+   "v": "unknown"
+  },
+  "impasto": {
+   "v": "unknown"
+  },
+  "drying": {
+   "v": "unknown"
+  },
+  "ground": {
+   "v": "unknown"
+  },
+  "palette": {
+   "v": "unknown"
+  },
+  "knife": {
+   "v": "unknown"
+  },
+  "pressure": {
+   "v": "unknown"
+  },
+  "tilt": {
+   "v": "unknown"
+  },
+  "bristles": {
+   "v": "unknown"
+  },
+  "brusheditor": {
+   "v": "unknown"
+  },
+  "brushimport": {
+   "v": "unknown"
+  },
+  "smudge": {
+   "v": "unknown"
+  },
+  "smoothing": {
+   "v": "unknown"
+  },
+  "layers": {
+   "v": "unknown"
+  },
+  "infinite": {
+   "v": "unknown"
+  },
+  "vector": {
+   "v": "unknown"
+  },
+  "guides": {
+   "v": "unknown"
+  },
+  "selection": {
+   "v": "unknown"
+  },
+  "animation": {
+   "v": "unknown"
+  },
+  "blendmodes": {
+   "v": "unknown"
+  },
+  "layermasks": {
+   "v": "unknown"
+  },
+  "symmetry": {
+   "v": "unknown"
+  },
+  "text": {
+   "v": "unknown"
+  },
+  "photos": {
+   "v": "unknown"
+  },
+  "filters": {
+   "v": "unknown"
+  },
+  "undo": {
+   "v": "unknown"
+  },
+  "timelapse": {
+   "v": "unknown"
+  },
+  "replay": {
+   "v": "yes",
+   "src": [
+    2
+   ]
+  },
+  "deterministic": {
+   "v": "unknown"
+  },
+  "editablestrokes": {
+   "v": "unknown"
+  },
+  "psd": {
+   "v": "unknown"
+  },
+  "agentapi": {
+   "v": "unknown"
+  },
+  "plugins": {
+   "v": "unknown"
+  },
+  "cloudsync": {
+   "v": "unknown"
+  },
+  "multiplayer": {
+   "v": "unknown"
+  },
+  "gallery": {
+   "v": "yes",
+   "src": [
+    2
+   ]
+  },
+  "chat": {
+   "v": "unknown"
+  },
+  "contests": {
+   "v": "unknown"
+  },
+  "game": {
+   "v": "unknown"
+  },
+  "boardpost": {
+   "v": "unknown"
+  },
+  "tones": {
+   "v": "unknown"
+  },
+  "masks": {
+   "v": "unknown"
+  }
+ },
+ "sources": [
+  {
+   "read": "2026-12-23",
+   "url": "https://web.archive.org/web/20090401235600/http://sketch.odopod.com/",
+   "site": "sketch.odopod.com",
+   "title": "Sketch",
+   "by": "Odopod"
+  },
+  {
+   "read": "2026-12-23",
+   "url": "https://web.archive.org/web/20130827175738/http://sketch.odopod.com/",
+   "site": "sketch.odopod.com",
+   "title": "odosketch",
+   "by": "Odopod"
+  }
+ ],
+ "cites": {
+  "year": [
+   2
+  ],
+  "ended": [
+   2
+  ],
+  "maker": [
+   2
+  ],
+  "platforms": [
+   2
+  ],
+  "tech": [
+   2
+  ],
+  "summary": [
+   2
+  ],
+  "strengths": [
+   2
+  ],
+  "traction": [
+   2
+  ]
+ },
+ "story": "Odosketch was a Flash drawing application by Odopod, a digital agency in San Francisco, where people could make sketches and watch others replay.[^2] In April 2009 it was serving up random sketches from a growing database.[^1] In August 2013 Odopod said it was closing the site after eight years and over 600,000 sketches.[^2]",
+ "reach": [
+  {
+   "n": 600000,
+   "unit": "works",
+   "year": 2013,
+   "text": "over 600,000 sketches when it closed, by the maker's count",
+   "src": [
+    2
+   ]
+  }
+ ],
+ "endKind": "shutdown",
+ "orgs": [
+  "Odopod"
+ ],
+ "byKind": "company",
+ "icon": {
+  "file": "icons/odosketch.webp",
+  "url": "https://web.archive.org/web/20110112150016/http://sketch.odopod.com/favicon.ico",
+  "title": "Site icon",
+  "site": "Internet Archive",
+  "read": "2026-12-23",
+  "note": "The site’s icon, from the Internet Archive"
+ },
+ "shot": {
+  "file": "screens/odosketch.webp",
+  "w": 1280,
+  "h": 631,
+  "alt": "An Odosketch pastel drawing of an orange car, with a small box for naming and saving the sketch.",
+  "by": "Badanov",
+  "url": "https://sites.google.com/site/badanovweb2/home/odosketch",
+  "site": "sites.google.com",
+  "how": "other",
+  "read": "2026-12-23"
+ },
+ "tags": {
+  "platforms": [
+   "Web"
+  ],
+  "cost": "unknown",
+  "open": "unknown",
+  "draw": true,
+  "ai": "no"
+ },
+ "signals": {
+  "hn": 2,
+  "day": "2026-12-23"
+ },
+ "approx": [
+  "year"
+ ]
+}

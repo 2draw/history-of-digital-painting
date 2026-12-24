@@ -1,0 +1,425 @@
+{
+ "id": "malmal",
+ "name": "malmal",
+ "maker": "Lucas Merlin Meurer",
+ "kind": "web-app",
+ "status": "released",
+ "url": "https://malmal.app/",
+ "platforms": "Web browser, iPhone, and iPad",
+ "price": "Free; subscription $5.99 a month or $49.99 a year",
+ "tech": "Paints on the GPU",
+ "summary": "An endless shared canvas for drawing with friends or strangers, with chat and a gallery; HelloPaint was its sister site.",
+ "strengths": "Real-time drawing on one endless canvas, on the web and in an app.",
+ "traction": "19 App Store ratings",
+ "lastChecked": "2026-12-23",
+ "sources": [
+  {
+   "url": "https://apps.apple.com/us/app/malmal-draw-together/id6753188879",
+   "title": "malmal: draw together App - App Store",
+   "by": "Lucas Merlin Meurer",
+   "site": "App Store",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://malmal.app/",
+   "title": "malmal: draw online with friends",
+   "by": "malmal",
+   "site": "malmal.app",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://malmal.app/web/legal/terms",
+   "title": "Terms of Service",
+   "by": "malmal",
+   "site": "malmal.app",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://web.archive.org/web/20190103225147/https://malmal.io/",
+   "title": "malmal: draw together",
+   "by": "malmal",
+   "site": "malmal.io",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://web.archive.org/web/20230103215912/https://malmal.io/",
+   "title": "malmal: draw online with friends",
+   "by": "malmal",
+   "site": "malmal.io",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://web.archive.org/web/20211124072110/https://hellopaint.io/",
+   "title": "HelloPaint | Online Art Collaboration",
+   "by": "HelloPaint",
+   "site": "hellopaint.io",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://web.archive.org/web/20220809022331/https://hellopaint.io/",
+   "title": "HelloPaint: Online Collaborative Painting",
+   "by": "HelloPaint",
+   "site": "hellopaint.io",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://web.archive.org/web/20260407124238/https://hellopaint.io/",
+   "title": "HelloPaint: Online Collaborative Painting",
+   "by": "HelloPaint",
+   "site": "hellopaint.io",
+   "read": "2026-12-23"
+  }
+ ],
+ "year": 2018,
+ "yearNote": "its maker's own date; the first capture read is from January 2019",
+ "ended": null,
+ "era": "social",
+ "oekaki": false,
+ "origin": null,
+ "parents": [],
+ "story": "Its maker dates malmal to 2018.[^1] It was a beta on the web for years, in January 2019[^4] and still in January 2023.[^5] HelloPaint was announced as the successor to both malmal and iScribble,[^6] and stayed an early beta run by the two sites from 2022[^7] to 2026.[^8] In February 2026 malmal 2.0 came out as an iPhone and iPad app, and layers, timelapses, and animation followed that year.[^1]",
+ "lastRelease": {
+  "date": "2026-12-16",
+  "what": "version 2.7.2 on the App Store",
+  "src": [
+   1
+  ]
+ },
+ "features": {
+  "browser": {
+   "v": "yes",
+   "src": [
+    2
+   ]
+  },
+  "ipad": {
+   "v": "yes",
+   "src": [
+    1
+   ]
+  },
+  "iphone": {
+   "v": "yes",
+   "note": "iPhone app",
+   "src": [
+    1
+   ]
+  },
+  "android": {
+   "v": "unknown"
+  },
+  "desktop": {
+   "v": "unknown"
+  },
+  "offline": {
+   "v": "unknown"
+  },
+  "gpu": {
+   "v": "yes",
+   "note": "Compressed GPU textures; the API is not named",
+   "src": [
+    1
+   ]
+  },
+  "free": {
+   "v": "yes",
+   "src": [
+    2,
+    1
+   ]
+  },
+  "once": {
+   "v": "no"
+  },
+  "subscription": {
+   "v": "yes",
+   "note": "$5.99 a month or $49.99 a year",
+   "src": [
+    1,
+    3
+   ]
+  },
+  "opensource": {
+   "v": "unknown"
+  },
+  "noaitraining": {
+   "v": "yes",
+   "src": [
+    3
+   ]
+  },
+  "aifeatures": {
+   "v": "unknown"
+  },
+  "noaccount": {
+   "v": "unknown"
+  },
+  "pigment": {
+   "v": "unknown"
+  },
+  "wetblend": {
+   "v": "unknown"
+  },
+  "watercolor": {
+   "v": "unknown"
+  },
+  "impasto": {
+   "v": "unknown"
+  },
+  "drying": {
+   "v": "unknown"
+  },
+  "ground": {
+   "v": "unknown"
+  },
+  "palette": {
+   "v": "unknown"
+  },
+  "knife": {
+   "v": "unknown"
+  },
+  "pressure": {
+   "v": "unknown"
+  },
+  "tilt": {
+   "v": "unknown"
+  },
+  "bristles": {
+   "v": "unknown"
+  },
+  "brusheditor": {
+   "v": "partial",
+   "note": "Customizable brushes",
+   "src": [
+    1
+   ]
+  },
+  "brushimport": {
+   "v": "unknown"
+  },
+  "smudge": {
+   "v": "unknown"
+  },
+  "smoothing": {
+   "v": "yes",
+   "note": "Since version 2.1, March 2026",
+   "src": [
+    1
+   ]
+  },
+  "layers": {
+   "v": "yes",
+   "note": "Since version 2.3, August 2026",
+   "src": [
+    1
+   ]
+  },
+  "infinite": {
+   "v": "yes",
+   "src": [
+    2
+   ]
+  },
+  "vector": {
+   "v": "unknown"
+  },
+  "guides": {
+   "v": "unknown"
+  },
+  "selection": {
+   "v": "yes",
+   "note": "Lasso, transform, and liquify",
+   "src": [
+    1
+   ]
+  },
+  "animation": {
+   "v": "yes",
+   "note": "Since version 2.7, November 2026",
+   "src": [
+    1
+   ]
+  },
+  "blendmodes": {
+   "v": "yes",
+   "src": [
+    1
+   ]
+  },
+  "layermasks": {
+   "v": "unknown"
+  },
+  "symmetry": {
+   "v": "unknown"
+  },
+  "text": {
+   "v": "unknown"
+  },
+  "photos": {
+   "v": "yes",
+   "src": [
+    1
+   ]
+  },
+  "filters": {
+   "v": "yes",
+   "note": "Blur and color, since version 2.4, August 2026",
+   "src": [
+    1
+   ]
+  },
+  "undo": {
+   "v": "unknown"
+  },
+  "timelapse": {
+   "v": "partial",
+   "note": "In its own gallery",
+   "src": [
+    1
+   ]
+  },
+  "replay": {
+   "v": "unknown"
+  },
+  "deterministic": {
+   "v": "unknown"
+  },
+  "editablestrokes": {
+   "v": "unknown"
+  },
+  "psd": {
+   "v": "unknown"
+  },
+  "agentapi": {
+   "v": "unknown"
+  },
+  "plugins": {
+   "v": "unknown"
+  },
+  "cloudsync": {
+   "v": "unknown"
+  },
+  "multiplayer": {
+   "v": "yes",
+   "src": [
+    2,
+    4
+   ]
+  },
+  "gallery": {
+   "v": "yes",
+   "src": [
+    2,
+    1
+   ]
+  },
+  "chat": {
+   "v": "yes",
+   "src": [
+    1
+   ]
+  },
+  "contests": {
+   "v": "unknown"
+  },
+  "game": {
+   "v": "unknown"
+  },
+  "boardpost": {
+   "v": "unknown"
+  },
+  "tones": {
+   "v": "unknown"
+  },
+  "masks": {
+   "v": "unknown"
+  }
+ },
+ "cites": {
+  "year": [
+   1,
+   4
+  ],
+  "maker": [
+   1
+  ],
+  "platforms": [
+   2,
+   1
+  ],
+  "price": [
+   1
+  ],
+  "tech": [
+   1
+  ],
+  "summary": [
+   2,
+   7
+  ],
+  "strengths": [
+   2,
+   1
+  ],
+  "traction": [
+   1
+  ]
+ },
+ "icon": {
+  "file": "icons/malmal.webp",
+  "url": "https://apps.apple.com/us/app/malmal-draw-together/id6753188879",
+  "title": "App icon",
+  "by": "LUCAS MERLIN MEURER",
+  "site": "App Store",
+  "read": "2026-12-23",
+  "note": "From the App Store"
+ },
+ "orgs": [
+  "Lucas Merlin Meurer"
+ ],
+ "byKind": "people",
+ "shot": {
+  "file": "screens/malmal.webp",
+  "w": 960,
+  "h": 1280,
+  "alt": "A shared malmal board on iPad covered in character sketches and handwriting, with brush, color, and undo buttons.",
+  "by": "malmal App Store listing (Lucas Merlin Meurer)",
+  "url": "https://apps.apple.com/us/app/malmal-draw-together/id6753188879",
+  "site": "apps.apple.com",
+  "how": "store",
+  "version": "2026",
+  "read": "2026-12-23"
+ },
+ "tags": {
+  "platforms": [
+   "Web",
+   "iPhone",
+   "iPad"
+  ],
+  "cost": "free with paid extras",
+  "open": "unknown",
+  "draw": true,
+  "ai": "no"
+ },
+ "signals": {
+  "ios": 19,
+  "day": "2026-12-23"
+ },
+ "try": [
+  {
+   "url": "https://malmal.app/",
+   "label": "Draw in the browser",
+   "kind": "browser",
+   "price": "free",
+   "checked": "2026-12-23"
+  },
+  {
+   "url": "https://apps.apple.com/us/app/malmal-draw-together/id6753188879",
+   "label": "App Store",
+   "kind": "store",
+   "platform": "iPhone, iPad",
+   "price": "free",
+   "checked": "2026-12-23"
+  }
+ ]
+}

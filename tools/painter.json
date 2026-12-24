@@ -1,0 +1,778 @@
+{
+ "id": "painter",
+ "name": "Corel Painter",
+ "maker": "Corel; first Fractal Design Corporation (Mark Zimmer, Tom Hedges), then MetaCreations",
+ "kind": "app",
+ "status": "released",
+ "url": "https://www.painterartist.com/en/product/painter/",
+ "platforms": "Windows, macOS",
+ "price": "License to buy, or a 30-day or 365-day subscription; free trial",
+ "tech": "Native desktop; brushes use the processor and graphics card through Brush Accelerator",
+ "summary": "Desktop painting program that imitates pencils, chalk, oils, watercolor, and paper. Aimed at illustrators and fine artists.",
+ "strengths": "Hundreds of dry, wet, and textured brushes that imitate real materials.",
+ "traction": "An installed user base of more than 250,000 by a 1994 publisher's blurb; no later figure found",
+ "sources": [
+  {
+   "url": "https://www.paintboxtv.com/wp-content/uploads/2012/11/2011-05-The_Origins_of_Painter_by_Mark_Zimmer.pdf",
+   "title": "The Origins of Painter",
+   "by": "Mark Zimmer",
+   "site": "PaintboxTV",
+   "date": "2011-05",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://relativisticobserver.blogspot.com/2012/02/keeping-it-cool.html",
+   "title": "Keeping It Cool",
+   "by": "Mark Zimmer",
+   "site": "relativistic observer",
+   "date": "2012-02",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://relativisticobserver.blogspot.com/2020/04/notes-on-goodbye-my-friend.html",
+   "title": "Notes on Goodbye My Friend",
+   "by": "Mark Zimmer",
+   "site": "relativistic observer",
+   "date": "2020-04-21",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://www.sec.gov/Archives/edgar/data/0000930884/000089161896002724/0000891618-96-002724.txt",
+   "title": "Form 10-QSB",
+   "by": "Fractal Design Corporation",
+   "site": "SEC",
+   "date": "1996-11-13",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://www.sec.gov/Archives/edgar/data/0000919794/000095014898000727/0000950148-98-000727.txt",
+   "title": "Form 10-K405 for 1997",
+   "by": "MetaCreations Corporation",
+   "site": "SEC",
+   "date": "1998",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://www.mactech.com/tag/08081415/",
+   "title": "Corel ships Painter 7",
+   "by": "MacTech",
+   "site": "MacTech",
+   "date": "2001-08-08",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://www.gamedeveloper.com/game-platforms/procreate-debuts-at-macworld",
+   "title": "Procreate Debuts at Macworld",
+   "by": "Game Developer",
+   "site": "Game Developer",
+   "date": "2001",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://web.archive.org/web/20260711114744/https://creativepro.com/painter-7-lays-it-on-thick/",
+   "title": "Painter 7 Lays It on Thick",
+   "by": "CreativePro",
+   "site": "CreativePro (archived)",
+   "date": "2001-08-01",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://discmaster.textfiles.com/view/13640/Instant%20Access%20CD-ROM%20Issue%201%20(1993).iso/Instant%20Access/Graphics/Design/Sketcher/%E2%80%A2flyer",
+   "title": "Fractal Design Sketcher flyer",
+   "by": "Letraset",
+   "site": "Instant Access CD-ROM 1, DiscMaster",
+   "date": "1993-04-17",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Corel_Painter",
+   "title": "Corel Painter",
+   "by": "Wikipedia contributors",
+   "site": "Wikipedia",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://www.painterartist.com/en/product/painter/",
+   "title": "Digital Art & Painting Software - Corel Painter 2023",
+   "by": "Corel",
+   "site": "Painter",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://www.painterartist.com/en/support/updates/",
+   "title": "Patches & Updates",
+   "by": "Corel",
+   "site": "Painter",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://product.corel.com/help/Painter/540111162/Corel-Painter-en/Corel-Painter-Whats-new-in-Painter.html",
+   "title": "What's new in Corel Painter 2023",
+   "by": "Corel",
+   "site": "Corel Painter Help",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://product.corel.com/help/Painter/540111162/Corel-Painter-en/Corel-Painter-Getting-started-with-scripts.html",
+   "title": "Getting started with scripts",
+   "by": "Corel",
+   "site": "Corel Painter Help",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://product.corel.com/help/Painter/540111162/Corel-Painter-en/Corel-Painter-Play-background-scripts.html",
+   "title": "Enabling and playing background scripts",
+   "by": "Corel",
+   "site": "Corel Painter Help",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://product.corel.com/help/Painter/540111162/Corel-Painter-en/Corel-Painter-Converting-scripts-to-movies.html",
+   "title": "Converting scripts to movies",
+   "by": "Corel",
+   "site": "Corel Painter Help",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://product.corel.com/help/Painter/540111162/Corel-Painter-en/Corel-Painter-Shapes.html",
+   "title": "Shapes",
+   "by": "Corel",
+   "site": "Corel Painter Help",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://www.abebooks.co.uk/9780070086197/Fractal-Design-Painter-Bryan-Marvin-0070086192/plp",
+   "title": "Fractal Design Painter: Dazzling Digital Art (listing with the publisher's blurb)",
+   "by": "McGraw-Hill",
+   "site": "AbeBooks",
+   "date": "1994",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Procreate_(software)",
+   "title": "Procreate (software)",
+   "by": "Wikipedia contributors",
+   "site": "Wikipedia",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://relativisticobserver.blogspot.com/search/label/Fractal%20Design",
+   "title": "Posts labeled Fractal Design",
+   "by": "Mark Zimmer",
+   "site": "Relativistic Observer",
+   "read": "2026-12-23"
+  },
+  {
+   "title": "30 years of ideas to creation with Painter - Corel",
+   "url": "https://learn.corel.com/30-years-of-ideas-to-creation-with-painter/"
+  },
+  {
+   "title": "100 new brushes improve Fractal Painter's effects - Route Fifty",
+   "url": "https://www.route-fifty.com/digital-government/1997/09/100-new-brushes-improve-fractal-painters-effects/307989/"
+  },
+  {
+   "title": "Corel releases Painter 12 - CG Channel",
+   "url": "https://www.cgchannel.com/2011/05/corel-releases-painter-12/"
+  },
+  {
+   "title": "Corel Painter 2015 upgrade - The Next Web",
+   "url": "https://thenextweb.com/news/corel-painter-2015-app-upgrade-focuses-new-brushes-hood-mobile"
+  },
+  {
+   "title": "Corel ships Painter 2019 - CG Channel",
+   "url": "https://www.cgchannel.com/2018/06/corel-ships-painter-2019/"
+  },
+  {
+   "url": "https://web.archive.org/web/20170223135708/https://play.google.com/store/apps/details?id=com.corel.painter",
+   "title": "Painter Mobile",
+   "site": "Google Play (archived)",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://product.corel.com/help/Painter/540111155/Corel-Painter-en/Corel-Painter-Using-the-Mirror-Painting-mode.html",
+   "title": "Corel Painter Help | Using the Mirror Painting mode",
+   "by": "Corel",
+   "site": "Corel Painter Help",
+   "read": "2026-12-23"
+  }
+ ],
+ "lastChecked": "2026-12-23",
+ "features": {
+  "browser": {
+   "v": "no"
+  },
+  "ipad": {
+   "v": "no",
+   "note": "Mac Sidecar with Apple Pencil only",
+   "src": [
+    11
+   ]
+  },
+  "iphone": {
+   "v": "no"
+  },
+  "android": {
+   "v": "partial",
+   "note": "Painter Mobile, a cut-down app from 2014; no longer on Google Play",
+   "src": [
+    26
+   ]
+  },
+  "desktop": {
+   "v": "yes",
+   "src": [
+    11
+   ]
+  },
+  "offline": {
+   "v": "unknown"
+  },
+  "gpu": {
+   "v": "partial",
+   "note": "Brush Accelerator; not every brush",
+   "src": [
+    11,
+    13
+   ]
+  },
+  "free": {
+   "v": "partial",
+   "note": "Trial",
+   "src": [
+    11
+   ]
+  },
+  "once": {
+   "v": "yes",
+   "src": [
+    11
+   ]
+  },
+  "subscription": {
+   "v": "yes",
+   "note": "30 or 365 days",
+   "src": [
+    11
+   ]
+  },
+  "opensource": {
+   "v": "no"
+  },
+  "noaitraining": {
+   "v": "unknown"
+  },
+  "aifeatures": {
+   "v": "partial",
+   "note": "AI Styles restyle a photo",
+   "src": [
+    11
+   ]
+  },
+  "noaccount": {
+   "v": "unknown"
+  },
+  "pigment": {
+   "v": "unknown"
+  },
+  "wetblend": {
+   "v": "yes",
+   "note": "Fluid and oil brushes mix with the layer",
+   "src": [
+    11,
+    13
+   ]
+  },
+  "watercolor": {
+   "v": "yes",
+   "note": "Flows, absorbs, and evaporates",
+   "src": [
+    11,
+    8
+   ]
+  },
+  "impasto": {
+   "v": "yes",
+   "note": "Thick Paint, Impasto",
+   "src": [
+    11
+   ]
+  },
+  "drying": {
+   "v": "partial",
+   "note": "Watercolor evaporates",
+   "src": [
+    11,
+    8
+   ]
+  },
+  "ground": {
+   "v": "yes",
+   "note": "Paper textures",
+   "src": [
+    11,
+    13
+   ]
+  },
+  "palette": {
+   "v": "yes",
+   "note": "Mixer panel",
+   "src": [
+    11
+   ]
+  },
+  "knife": {
+   "v": "yes",
+   "note": "Palette Knives brushes",
+   "src": [
+    11
+   ]
+  },
+  "pressure": {
+   "v": "yes",
+   "src": [
+    11
+   ]
+  },
+  "tilt": {
+   "v": "yes",
+   "note": "Tilt, bearing, and rotation",
+   "src": [
+    11
+   ]
+  },
+  "bristles": {
+   "v": "partial",
+   "note": "Bristle brushes in Thick Paint",
+   "src": [
+    13
+   ]
+  },
+  "brusheditor": {
+   "v": "yes",
+   "src": [
+    11
+   ]
+  },
+  "brushimport": {
+   "v": "partial",
+   "note": "Painter content from other users",
+   "src": [
+    11
+   ]
+  },
+  "smudge": {
+   "v": "yes",
+   "note": "With blender brushes",
+   "src": [
+    11
+   ]
+  },
+  "smoothing": {
+   "v": "yes",
+   "src": [
+    11
+   ]
+  },
+  "layers": {
+   "v": "yes",
+   "src": [
+    11
+   ]
+  },
+  "infinite": {
+   "v": "no"
+  },
+  "vector": {
+   "v": "yes",
+   "note": "Shapes",
+   "src": [
+    17
+   ]
+  },
+  "guides": {
+   "v": "yes",
+   "note": "Perspective, mirror, layout grid",
+   "src": [
+    11
+   ]
+  },
+  "selection": {
+   "v": "yes",
+   "src": [
+    13
+   ]
+  },
+  "animation": {
+   "v": "partial",
+   "note": "Movies made of frames",
+   "src": [
+    14,
+    16
+   ]
+  },
+  "blendmodes": {
+   "v": "yes",
+   "src": [
+    11
+   ]
+  },
+  "layermasks": {
+   "v": "yes",
+   "src": [
+    11
+   ]
+  },
+  "symmetry": {
+   "v": "yes",
+   "src": [
+    27
+   ]
+  },
+  "text": {
+   "v": "yes",
+   "src": [
+    11
+   ]
+  },
+  "photos": {
+   "v": "yes",
+   "src": [
+    11
+   ]
+  },
+  "filters": {
+   "v": "yes",
+   "src": [
+    11
+   ]
+  },
+  "undo": {
+   "v": "yes",
+   "note": "Multiple levels",
+   "src": [
+    14
+   ]
+  },
+  "timelapse": {
+   "v": "partial",
+   "note": "A script can become a movie; Windows only",
+   "src": [
+    16
+   ]
+  },
+  "replay": {
+   "v": "yes",
+   "note": "Background scripts record a whole session",
+   "src": [
+    14,
+    15
+   ]
+  },
+  "deterministic": {
+   "v": "unknown"
+  },
+  "editablestrokes": {
+   "v": "partial",
+   "note": "Recorded scripts can be edited and replayed with other materials",
+   "src": [
+    14,
+    15
+   ]
+  },
+  "psd": {
+   "v": "yes",
+   "src": [
+    11
+   ]
+  },
+  "agentapi": {
+   "v": "partial",
+   "note": "Recorded scripts",
+   "src": [
+    14
+   ]
+  },
+  "plugins": {
+   "v": "unknown"
+  },
+  "cloudsync": {
+   "v": "unknown"
+  },
+  "multiplayer": {
+   "v": "no"
+  },
+  "gallery": {
+   "v": "unknown"
+  },
+  "chat": {
+   "v": "unknown"
+  },
+  "contests": {
+   "v": "yes",
+   "src": [
+    21
+   ]
+  },
+  "game": {
+   "v": "unknown"
+  },
+  "boardpost": {
+   "v": "no"
+  },
+  "tones": {
+   "v": "unknown"
+  },
+  "masks": {
+   "v": "unknown"
+  }
+ },
+ "year": 1991,
+ "yearNote": "shipped in August 1991",
+ "lastRelease": {
+  "date": "2022-11-28",
+  "what": "Painter 2023 update for macOS Ventura; Painter 2023 itself came out on June 21, 2022",
+  "src": [
+   12,
+   10
+  ]
+ },
+ "era": "studio",
+ "oekaki": false,
+ "origin": "United States",
+ "parents": [
+  {
+   "name": "ImageStudio",
+   "rel": "same maker as",
+   "text": "Mark Zimmer and Tom Hedges built this Mac image editor first",
+   "year": 1987
+  }
+ ],
+ "story": "Mark Zimmer began the code at home in September 1990, after making the grayscale editor ImageStudio and the color editor ColorStudio with Tom Hedges for Letraset, and Painter 1.0 shipped in August 1991 in a real paint can.[^1,2,4] Fractal Design followed it with Sketcher, a grayscale version sold by Letraset, and in March 1994 with Dabbler, for beginners.[^9,4] Fractal Design became part of MetaCreations in May 1997, and Corel bought Painter in April 2000.[^5,3,8] In August 2001 Corel shipped version 7 as procreate Painter 7, the first product under a Corel label named procreate; the iPad app Procreate came ten years later from another company, Savage Interactive.[^6,7,19]",
+ "cites": {
+  "year": [
+   4,
+   1
+  ],
+  "origin": [
+   4
+  ],
+  "maker": [
+   10,
+   1,
+   8
+  ],
+  "platforms": [
+   11
+  ],
+  "price": [
+   11
+  ],
+  "tech": [
+   11,
+   13
+  ],
+  "traction": [
+   18
+  ],
+  "strengths": [
+   11,
+   10
+  ],
+  "summary": [
+   11
+  ],
+  "parents": [
+   [
+    1,
+    20
+   ]
+  ]
+ },
+ "reach": [
+  {
+   "n": 250000,
+   "unit": "users",
+   "year": 1994,
+   "text": "an installed user base of more than 250,000, by the blurb of a 1994 book on Painter 2",
+   "src": [
+    18
+   ]
+  }
+ ],
+ "versions": [
+  {
+   "year": 1994,
+   "name": "3",
+   "what": "animation frames with onion skinning, the Image Hose, multiple undo",
+   "src": [
+    2,
+    21
+   ],
+   "shot": {
+    "file": "screens/painter-3-1994.webp",
+    "w": 640,
+    "h": 480,
+    "alt": "Fractal Design Painter 3.0 on Windows with a sketchy painting of pink flowers in a vase, brush icons in a drawer, and a round color wheel.",
+    "by": "Screenshot from WinWorld; software by Fractal Design",
+    "url": "https://winworldpc.com/product/fractal-design-painter/30",
+    "site": "winworldpc.com",
+    "how": "press",
+    "version": "version 3, 1994",
+    "read": "2026-12-23"
+   }
+  },
+  {
+   "year": 1995,
+   "name": "4",
+   "what": "mosaics, reference layers, GIF and JPEG export",
+   "src": [
+    21
+   ]
+  },
+  {
+   "year": 1997,
+   "name": "5",
+   "what": "many new brushes, first MetaCreations version",
+   "src": [
+    22
+   ]
+  },
+  {
+   "year": 2001,
+   "name": "7",
+   "what": "Corel's procreate label, Mac OS X",
+   "src": [
+    6
+   ]
+  },
+  {
+   "year": 2007,
+   "name": "X",
+   "what": "RealBristle brushes; sold at first in a limited edition paint can",
+   "src": [
+    10,
+    21
+   ]
+  },
+  {
+   "year": 2011,
+   "name": "12",
+   "what": "overhauled interface, kaleidoscope painting",
+   "src": [
+    23
+   ],
+   "shot": {
+    "file": "screens/painter-12-2011.webp",
+    "w": 800,
+    "h": 450,
+    "alt": "Corel Painter 12 on a Mac with a detailed fantasy portrait, floating custom palettes, and two color wheels.",
+    "by": "TechRadar; software by Corel",
+    "url": "https://www.techradar.com/reviews/pc-mac/software/graphics-and-media-software/image-editing-software/corel-painter-12-974464/review",
+    "site": "techradar.com",
+    "how": "press",
+    "version": "version 12, 2011",
+    "read": "2026-12-23"
+   }
+  },
+  {
+   "year": 2014,
+   "name": "2015",
+   "what": "particle brushes, 64-bit Mac version",
+   "src": [
+    24
+   ],
+   "shot": {
+    "file": "screens/painter-2015-2014.webp",
+    "w": 600,
+    "h": 337,
+    "alt": "Corel Painter 2015 on Windows with glowing particle brush strokes on a black canvas and the particle settings at left.",
+    "by": "Blogcritics; software by Corel",
+    "url": "https://blogcritics.org/software-review-corel-painter-2015/",
+    "site": "blogcritics.org",
+    "how": "press",
+    "version": "Corel Painter 2015 (released 2014)",
+    "read": "2026-12-23"
+   }
+  },
+  {
+   "year": 2018,
+   "name": "2019",
+   "what": "dark interface, faster brushes",
+   "src": [
+    25
+   ],
+   "shot": {
+    "file": "screens/painter-2019-2018.webp",
+    "w": 1200,
+    "h": 699,
+    "alt": "Corel Painter 2019 with its dark interface around a painting of two aircraft over a desert river at sunset.",
+    "by": "Corel, via Macworld; artwork signed Dymtro Bidnyak",
+    "url": "https://www.macworld.com/article/231724/corel-painter-2019-review-corel-gets-back-to-basics-with-an-interface-and-performance-centric-upgra.html",
+    "site": "macworld.com",
+    "how": "press",
+    "version": "Corel Painter 2019 (released 2018)",
+    "read": "2026-12-23"
+   }
+  }
+ ],
+ "icon": {
+  "file": "icons/painter.webp",
+  "url": "https://www.painterartist.com/",
+  "title": "App icon",
+  "site": "painterartist.com",
+  "read": "2026-12-23",
+  "note": "From painterartist.com"
+ },
+ "orgs": [
+  "Fractal Design",
+  "MetaCreations",
+  "Corel"
+ ],
+ "byKind": "company",
+ "shot": {
+  "file": "screens/painter.webp",
+  "w": 640,
+  "h": 480,
+  "alt": "Fractal Design Painter 1.2 on a Mac, with its title panel over a green canvas and brush and color palettes.",
+  "by": "Corel",
+  "url": "https://learn.corel.com/30-years-of-ideas-to-creation-with-painter/",
+  "site": "learn.corel.com",
+  "how": "developer",
+  "version": "version 1.2, 1992",
+  "read": "2026-12-23"
+ },
+ "tags": {
+  "platforms": [
+   "Mac",
+   "Windows",
+   "Android"
+  ],
+  "cost": "paid",
+  "open": "no",
+  "draw": true,
+  "ai": "no"
+ },
+ "signals": {
+  "hn": 0,
+  "wiki": 11746,
+  "day": "2026-12-23"
+ },
+ "try": [
+  {
+   "url": "https://apps.apple.com/us/app/corel-painter/id1508198083",
+   "label": "Mac App Store",
+   "kind": "store",
+   "platform": "Mac",
+   "price": "subscription",
+   "checked": "2026-12-23"
+  },
+  {
+   "url": "https://www.painterartist.com/en/free-trials/",
+   "label": "Free 15-day trial",
+   "kind": "download",
+   "platform": "Windows, Mac",
+   "price": "free trial",
+   "checked": "2026-12-23"
+  }
+ ]
+}

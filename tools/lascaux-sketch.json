@@ -1,0 +1,512 @@
+{
+ "id": "lascaux-sketch",
+ "name": "Lascaux Sketch",
+ "maker": "Marcello Bastéa-Forte (cellosoft)",
+ "kind": "app",
+ "status": "released",
+ "url": "https://web.archive.org/web/20041009175410/http://www.cellosoft.com/sketchstudio/",
+ "platforms": "Java applet; 2draw.net browser remaster on desktop, tablet, and phone",
+ "price": "Free",
+ "tech": "Java applet with its own UI toolkit; .lsd layered files",
+ "summary": "2draw.net's own oekaki applet, a full painting tool with layers, blend modes, selections, text, and pen pressure.",
+ "strengths": "Far more of a paint program than the typical oekaki applet of its time.",
+ "traction": "the most used tool in the history of 2draw.net",
+ "lastChecked": "2026-12-23",
+ "sources": [
+  {
+   "url": "https://2draw.net/apps/lascaux-sketch/",
+   "title": "Lascaux Sketch",
+   "by": "2draw.net",
+   "site": "2draw.net",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://lascaux.studio/history/sketch/",
+   "title": "Lascaux Sketch",
+   "by": "Marcello Bastéa-Forte",
+   "site": "Lascaux Studio",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://2draw.net/stats/applets/",
+   "title": "2draw.net usage statistics: applet usage",
+   "by": "2draw.net",
+   "site": "2draw.net",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://github.com/marcello3d/lascaux-classic",
+   "title": "lascaux-classic",
+   "by": "marcello3d",
+   "site": "GitHub",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://lascaux.studio/history/",
+   "title": "History",
+   "by": "Marcello Bastéa-Forte",
+   "site": "Lascaux Studio",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://2draw.net/view/2328/",
+   "title": "Lascaux Sketch Public Beta!",
+   "by": "Marcello Bastéa-Forte",
+   "site": "2draw.net forums",
+   "date": "2003-01-30",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://lascaux.studio/history/classic/",
+   "title": "Lascaux Classic",
+   "by": "Marcello Bastéa-Forte",
+   "site": "Lascaux Studio",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://2draw.net/view/132764/",
+   "title": "New apps! And remastered old ones!",
+   "by": "Marcello Bastéa-Forte",
+   "site": "2draw.net forums",
+   "date": "2026-10-25",
+   "read": "2026-12-23"
+  },
+  {
+   "read": "2026-12-23",
+   "url": "https://web.archive.org/web/20031026160919/http://cellosoft.com/sketchstudio/",
+   "site": "cellosoft.com",
+   "title": "sketch studio - java applets and api’s",
+   "by": "Marcello Bastéa-Forte"
+  },
+  {
+   "url": "https://2draw.net/draw/guest/?tool=lascaux",
+   "title": "2draw.net - draw - Lascaux Sketch",
+   "by": "2draw.net",
+   "site": "2draw.net",
+   "read": "2026-12-23"
+  }
+ ],
+ "year": 2002,
+ "ended": 2012,
+ "era": "applet",
+ "oekaki": true,
+ "origin": null,
+ "parents": [
+  {
+   "id": "2draw",
+   "rel": "same maker as",
+   "text": "written for 2draw.net"
+  }
+ ],
+ "story": "Marcello Bastéa-Forte wrote Lascaux Sketch in Java for 2draw.net, unsatisfied with the drawing applets of the time; a v0.3 draft was up to try on July 9, 2002, and the first public beta followed on January 30, 2003.[^2] It offered unlimited layers, blend modes, smooth brushes, and pen pressure, which came through JTablet, a plugin built alongside it.[^2] More drawings on 2draw.net were made with it than with any other tool.[^3] It stopped running when browsers dropped Java applets, and returned in 2026 as Lascaux Classic, a TypeScript port that opens the original layered files.[^2,7]",
+ "on2draw": {
+  "from": "2003-01",
+  "to": null,
+  "note": "browser remaster since 2026"
+ },
+ "features": {
+  "browser": {
+   "v": "partial",
+   "note": "Java applet in the page; needed the Java plug-in",
+   "src": [
+    2
+   ]
+  },
+  "ipad": {
+   "v": "no"
+  },
+  "iphone": {
+   "v": "yes",
+   "note": "The 2026 browser port; the Java applet never did",
+   "src": [
+    7
+   ]
+  },
+  "android": {
+   "v": "yes",
+   "note": "The 2026 browser port; the Java applet never did",
+   "src": [
+    7
+   ]
+  },
+  "desktop": {
+   "v": "no"
+  },
+  "offline": {
+   "v": "no",
+   "note": "loaded from a board server"
+  },
+  "gpu": {
+   "v": "no"
+  },
+  "free": {
+   "v": "yes",
+   "src": [
+    2
+   ]
+  },
+  "once": {
+   "v": "no"
+  },
+  "subscription": {
+   "v": "no"
+  },
+  "opensource": {
+   "v": "partial",
+   "note": "only the 2026 browser port (lascaux-classic, MIT)",
+   "src": [
+    4,
+    7
+   ]
+  },
+  "noaitraining": {
+   "v": "unknown",
+   "note": "predates generative AI"
+  },
+  "aifeatures": {
+   "v": "no"
+  },
+  "noaccount": {
+   "v": "yes",
+   "note": "Guests can draw with 2draw.net's browser version",
+   "src": [
+    10
+   ]
+  },
+  "pigment": {
+   "v": "no"
+  },
+  "wetblend": {
+   "v": "partial",
+   "note": "color-blending brush mode, paint does not stay wet",
+   "src": [
+    4,
+    7
+   ]
+  },
+  "watercolor": {
+   "v": "no"
+  },
+  "impasto": {
+   "v": "no"
+  },
+  "drying": {
+   "v": "no"
+  },
+  "ground": {
+   "v": "partial",
+   "note": "halftone paper with intensity and diffusion",
+   "src": [
+    2
+   ]
+  },
+  "palette": {
+   "v": "no"
+  },
+  "knife": {
+   "v": "no"
+  },
+  "pressure": {
+   "v": "yes",
+   "note": "JTablet plug-in; size and opacity",
+   "src": [
+    2
+   ]
+  },
+  "tilt": {
+   "v": "no"
+  },
+  "bristles": {
+   "v": "no"
+  },
+  "brusheditor": {
+   "v": "yes",
+   "note": "brush size, flow, spacing, scatter, and presets",
+   "src": [
+    2
+   ]
+  },
+  "brushimport": {
+   "v": "no"
+  },
+  "smudge": {
+   "v": "yes",
+   "note": "Blend tool since version 0.67",
+   "src": [
+    2
+   ]
+  },
+  "smoothing": {
+   "v": "no"
+  },
+  "layers": {
+   "v": "yes",
+   "note": "unlimited, about 20 blend modes",
+   "src": [
+    2,
+    4
+   ]
+  },
+  "infinite": {
+   "v": "no"
+  },
+  "vector": {
+   "v": "no"
+  },
+  "guides": {
+   "v": "partial",
+   "note": "line, shape, and Bezier tools",
+   "src": [
+    4
+   ]
+  },
+  "selection": {
+   "v": "yes",
+   "note": "rectangle, oval, magic wand, move",
+   "src": [
+    2,
+    4
+   ]
+  },
+  "animation": {
+   "v": "no"
+  },
+  "blendmodes": {
+   "v": "yes",
+   "src": [
+    2
+   ]
+  },
+  "layermasks": {
+   "v": "partial",
+   "note": "Can lock a layer's transparent areas"
+  },
+  "symmetry": {
+   "v": "no"
+  },
+  "text": {
+   "v": "yes",
+   "src": [
+    4
+   ]
+  },
+  "photos": {
+   "v": "no",
+   "note": "Opens only its own layered files"
+  },
+  "filters": {
+   "v": "partial",
+   "note": "Blur, sharpen, dodge, and burn brushes",
+   "src": [
+    2
+   ]
+  },
+  "undo": {
+   "v": "yes",
+   "note": "history list, bounded by memory",
+   "src": [
+    2,
+    4
+   ]
+  },
+  "timelapse": {
+   "v": "no"
+  },
+  "replay": {
+   "v": "yes",
+   "note": "Since the 2026 remaster; the applet’s own animation format never worked reliably",
+   "src": [
+    1,
+    7,
+    8
+   ]
+  },
+  "deterministic": {
+   "v": "no"
+  },
+  "editablestrokes": {
+   "v": "no"
+  },
+  "psd": {
+   "v": "no"
+  },
+  "agentapi": {
+   "v": "no"
+  },
+  "plugins": {
+   "v": "no"
+  },
+  "cloudsync": {
+   "v": "no"
+  },
+  "multiplayer": {
+   "v": "no"
+  },
+  "gallery": {
+   "v": "partial",
+   "note": "provided by the host board, not the applet"
+  },
+  "chat": {
+   "v": "unknown"
+  },
+  "contests": {
+   "v": "unknown"
+  },
+  "game": {
+   "v": "unknown"
+  },
+  "boardpost": {
+   "v": "yes",
+   "note": "submits to 2draw.net",
+   "src": [
+    1,
+    2
+   ]
+  },
+  "tones": {
+   "v": "yes",
+   "note": "halftone paper",
+   "src": [
+    2
+   ]
+  },
+  "masks": {
+   "v": "yes",
+   "note": "normal and reverse color mask",
+   "src": [
+    2
+   ]
+  }
+ },
+ "cites": {
+  "year": [
+   2
+  ],
+  "maker": [
+   2,
+   6
+  ],
+  "platforms": [
+   2,
+   7,
+   9
+  ],
+  "price": [
+   2
+  ],
+  "tech": [
+   2,
+   4
+  ],
+  "traction": [
+   1,
+   3
+  ],
+  "strengths": [
+   2
+  ],
+  "summary": [
+   2,
+   1
+  ],
+  "on2draw": [
+   1,
+   6,
+   8,
+   3
+  ],
+  "ended": [
+   5,
+   2
+  ],
+  "revived": [
+   5,
+   7
+  ],
+  "parents": [
+   [
+    2
+   ]
+  ]
+ },
+ "icon": {
+  "file": "icons/lascaux.png",
+  "url": "https://2draw.net/apps/",
+  "title": "2draw.net’s tool icons",
+  "by": "2draw.net",
+  "site": "2draw.net",
+  "read": "2026-12-23",
+  "note": "2draw.net’s own"
+ },
+ "endedNote": "the Java applet; browsers dropped Java applets in the 2010s",
+ "revived": 2026,
+ "revivedNote": "as Lascaux Classic, a TypeScript port",
+ "versions": [
+  {
+   "year": 2003,
+   "name": "beta",
+   "what": "first public beta, on 2draw.net",
+   "src": [
+    2
+   ]
+  },
+  {
+   "year": 2004,
+   "name": "0.67",
+   "what": "a Blend tool that mixes with the canvas; out by late 2004",
+   "src": [
+    2
+   ]
+  },
+  {
+   "year": 2026,
+   "name": "Classic",
+   "what": "ported to TypeScript for modern browsers",
+   "src": [
+    7
+   ]
+  }
+ ],
+ "orgs": [
+  "2draw.net"
+ ],
+ "byKind": "company",
+ "tags": {
+  "platforms": [
+   "Web"
+  ],
+  "cost": "free",
+  "open": "yes",
+  "license": "MIT (the 2026 browser port only)",
+  "draw": true,
+  "ai": "no"
+ },
+ "signals": {
+  "stars": 1,
+  "hn": 0,
+  "day": "2026-12-23"
+ },
+ "try": [
+  {
+   "url": "https://2draw.net/draw/guest/?tool=lascaux",
+   "label": "On 2draw.net",
+   "kind": "remake",
+   "price": "free",
+   "checked": "2026-12-23"
+  },
+  {
+   "url": "https://lascaux-sketch.pages.dev/",
+   "label": "Browser port, no account",
+   "kind": "remake",
+   "price": "free",
+   "checked": "2026-12-23"
+  },
+  {
+   "url": "https://github.com/marcello3d/lascaux-classic",
+   "label": "Source of the browser port",
+   "kind": "source",
+   "price": "free",
+   "checked": "2026-12-23"
+  }
+ ]
+}

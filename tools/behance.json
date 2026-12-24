@@ -1,0 +1,355 @@
+{
+ "id": "behance",
+ "name": "Behance",
+ "kind": "art site",
+ "era": "share",
+ "maker": "Scott Belsky and Matias Corea",
+ "orgs": [
+  "Behance",
+  "Adobe"
+ ],
+ "byKind": "company",
+ "url": "https://www.behance.net/",
+ "status": "released",
+ "origin": "United States",
+ "year": 2006,
+ "yearNote": "Wired says it launched in January 2006; TechCrunch says it was founded in 2006 and launched less than a year later; Belsky has also given 2005 as the founding year",
+ "ended": null,
+ "summary": "Adobe's portfolio network, where illustrators, designers, and other creative professionals show their projects and look for work.",
+ "story": "Scott Belsky and designer Matias Corea started Behance in 2006, after Belsky noticed that companies judged creative people by plain Word résumés.[^1] It gave illustrators, designers, and photographers[^1] a public portfolio without a website of their own to run.[^4] Adobe bought the New York company in December 2012, when it had about 1 million members, to add a community to Creative Cloud.[^2] In 2024, when Adobe added a paid Pro plan, Creative Bloq still called it a popular place for digital artists to share work.[^5]",
+ "reach": [
+  {
+   "n": 1000000,
+   "unit": "users",
+   "year": 2012,
+   "text": "about 1 million members and over 3 million projects when Adobe bought it",
+   "src": [
+    2
+   ]
+  },
+  {
+   "n": 55000000,
+   "unit": "users",
+   "year": 2025,
+   "text": "over 55 million creative professionals, per the author note on a Fortune article by its cofounder",
+   "src": [
+    6
+   ]
+  }
+ ],
+ "versions": [
+  {
+   "year": 2012,
+   "name": "Adobe",
+   "what": "Adobe bought the company to bring public sharing to Creative Cloud. TechCrunch's sources put the price at slightly more than $150 million.",
+   "src": [
+    2,
+    4
+   ]
+  },
+  {
+   "year": 2024,
+   "name": "Behance Pro",
+   "what": "A $9.99 monthly plan added password-protected projects and visitor statistics, and dropped the site's fee on sales and freelance work, though payment processing fees still applied.",
+   "src": [
+    5
+   ]
+  }
+ ],
+ "parents": [],
+ "features": {
+  "browser": {
+   "v": "unknown"
+  },
+  "ipad": {
+   "v": "unknown"
+  },
+  "iphone": {
+   "v": "unknown"
+  },
+  "android": {
+   "v": "unknown"
+  },
+  "desktop": {
+   "v": "unknown"
+  },
+  "offline": {
+   "v": "unknown"
+  },
+  "gpu": {
+   "v": "unknown"
+  },
+  "free": {
+   "v": "unknown"
+  },
+  "once": {
+   "v": "unknown"
+  },
+  "subscription": {
+   "v": "unknown"
+  },
+  "opensource": {
+   "v": "unknown"
+  },
+  "noaitraining": {
+   "v": "unknown"
+  },
+  "aifeatures": {
+   "v": "unknown"
+  },
+  "noaccount": {
+   "v": "unknown"
+  },
+  "pigment": {
+   "v": "unknown"
+  },
+  "wetblend": {
+   "v": "unknown"
+  },
+  "watercolor": {
+   "v": "unknown"
+  },
+  "impasto": {
+   "v": "unknown"
+  },
+  "drying": {
+   "v": "unknown"
+  },
+  "ground": {
+   "v": "unknown"
+  },
+  "palette": {
+   "v": "unknown"
+  },
+  "knife": {
+   "v": "unknown"
+  },
+  "pressure": {
+   "v": "unknown"
+  },
+  "tilt": {
+   "v": "unknown"
+  },
+  "bristles": {
+   "v": "unknown"
+  },
+  "brusheditor": {
+   "v": "unknown"
+  },
+  "brushimport": {
+   "v": "unknown"
+  },
+  "smudge": {
+   "v": "unknown"
+  },
+  "smoothing": {
+   "v": "unknown"
+  },
+  "layers": {
+   "v": "unknown"
+  },
+  "infinite": {
+   "v": "unknown"
+  },
+  "vector": {
+   "v": "unknown"
+  },
+  "guides": {
+   "v": "unknown"
+  },
+  "selection": {
+   "v": "unknown"
+  },
+  "animation": {
+   "v": "unknown"
+  },
+  "blendmodes": {
+   "v": "unknown"
+  },
+  "layermasks": {
+   "v": "unknown"
+  },
+  "symmetry": {
+   "v": "unknown"
+  },
+  "text": {
+   "v": "unknown"
+  },
+  "photos": {
+   "v": "unknown"
+  },
+  "filters": {
+   "v": "unknown"
+  },
+  "undo": {
+   "v": "unknown"
+  },
+  "timelapse": {
+   "v": "unknown"
+  },
+  "replay": {
+   "v": "unknown"
+  },
+  "deterministic": {
+   "v": "unknown"
+  },
+  "editablestrokes": {
+   "v": "unknown"
+  },
+  "psd": {
+   "v": "unknown"
+  },
+  "agentapi": {
+   "v": "unknown"
+  },
+  "plugins": {
+   "v": "unknown"
+  },
+  "cloudsync": {
+   "v": "unknown"
+  },
+  "multiplayer": {
+   "v": "unknown"
+  },
+  "gallery": {
+   "v": "unknown"
+  },
+  "chat": {
+   "v": "unknown"
+  },
+  "contests": {
+   "v": "unknown"
+  },
+  "game": {
+   "v": "unknown"
+  },
+  "boardpost": {
+   "v": "unknown"
+  },
+  "tones": {
+   "v": "unknown"
+  },
+  "masks": {
+   "v": "unknown"
+  }
+ },
+ "sources": [
+  {
+   "read": "2026-12-23",
+   "title": "Cupid for creatives: Behance's Scott Belsky pairs talent with employers",
+   "by": "Peter Smith",
+   "site": "Wired",
+   "date": "2013-03-14",
+   "url": "https://www.wired.com/story/cupid-for-creatives/"
+  },
+  {
+   "read": "2026-12-23",
+   "title": "Adobe Acquires Social Portfolio Platform Behance To Power Its Creative Cloud Community Features",
+   "by": "Frederic Lardinois",
+   "site": "TechCrunch",
+   "date": "2012-12-20",
+   "url": "https://techcrunch.com/2012/12/20/adobe-acquires-social-media-platform-behance-to-power-its-creative-cloud-community-features/"
+  },
+  {
+   "read": "2026-12-23",
+   "title": "After 5 Years Of Bootstrapping, Behance Nabs $6.5M From USV, Jeff Bezos, Dave Morin & More",
+   "by": "Rip Empson",
+   "site": "TechCrunch",
+   "date": "2012-05-14",
+   "url": "https://techcrunch.com/2012/05/14/behance-raises-first-round-after-5-years/"
+  },
+  {
+   "read": "2026-12-23",
+   "title": "Adobe Acquired Portfolio Service Behance For More Than $150 Million In Cash And Stock",
+   "by": "Romain Dillet",
+   "site": "TechCrunch",
+   "date": "2012-12-21",
+   "url": "https://techcrunch.com/2012/12/21/adobe-acquired-portfolio-service-behance-for-more-than-150-million-in-cash-and-stock/"
+  },
+  {
+   "read": "2026-12-23",
+   "title": "Adobe's Behance Pro could be a game changer for creatives who sell on the platform",
+   "by": "Joe Foley",
+   "site": "Creative Bloq",
+   "date": "2024-03-15",
+   "url": "https://www.creativebloq.com/news/adobe-behance-pro"
+  },
+  {
+   "read": "2026-12-23",
+   "title": "Reimagining the artist's signature so creative people can thrive—even as AI content explodes",
+   "by": "Scott Belsky",
+   "site": "Fortune",
+   "date": "2025-01-14",
+   "url": "https://fortune.com/2025/01/14/adobe-content-credentials-creative-careers-ai/"
+  }
+ ],
+ "cites": {
+  "year": [
+   1,
+   2,
+   3,
+   6
+  ],
+  "maker": [
+   1
+  ],
+  "summary": [
+   1,
+   2,
+   5
+  ],
+  "origin": [
+   2
+  ],
+  "parents": []
+ },
+ "lastChecked": "2026-12-23",
+ "icon": {
+  "file": "icons/behance.webp",
+  "url": "https://apps.apple.com/us/app/behance-creative-portfolios/id489667151",
+  "title": "App icon",
+  "by": "Adobe Inc.",
+  "site": "App Store",
+  "read": "2026-12-23",
+  "note": "From the App Store"
+ },
+ "signals": {
+  "ios": 4382,
+  "hn": 50,
+  "wiki": 47869,
+  "day": "2026-12-23"
+ },
+ "shot": {
+  "file": "screens/behance.webp",
+  "w": 1020,
+  "h": 467,
+  "alt": "Behance Network gallery: three featured projects, a gold magazine cover, a hooded figure, and workers on a beam.",
+  "by": "Behance, via the Internet Archive",
+  "url": "https://web.archive.org/web/20110602102634/http://www.behance.net/",
+  "site": "web.archive.org",
+  "how": "archive",
+  "version": "its gallery page in June 2011",
+  "read": "2026-12-23"
+ },
+ "try": [
+  {
+   "url": "https://apps.apple.com/us/app/behance-creative-portfolios/id489667151",
+   "label": "App Store",
+   "kind": "store",
+   "platform": "iPhone and iPad",
+   "price": "free",
+   "checked": "2026-12-23"
+  },
+  {
+   "url": "https://play.google.com/store/apps/details?id=com.behance.behance",
+   "label": "Google Play",
+   "kind": "store",
+   "platform": "Android",
+   "price": "free",
+   "checked": "2026-12-23"
+  }
+ ],
+ "approx": [
+  "year"
+ ]
+}

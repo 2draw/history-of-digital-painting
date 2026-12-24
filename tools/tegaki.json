@@ -1,0 +1,443 @@
+{
+ "id": "tegaki",
+ "name": "Tegaki",
+ "maker": "Maxime Youdine (desuwa)",
+ "kind": "open-source project",
+ "status": "released",
+ "url": "https://github.com/desuwa/tegaki",
+ "platforms": "Browser, embeddable in a host page",
+ "price": "Free",
+ "tech": "JavaScript, HTML canvas; .tgkr replay files",
+ "summary": "A small embeddable oekaki editor in the imageboard tradition, with pencil, pen, airbrush, tone, blur, layers, and replay.",
+ "strengths": "Tiny and easy to embed, with pressure and recorded replays.",
+ "traction": "129 GitHub stars",
+ "lastChecked": "2026-12-23",
+ "sources": [
+  {
+   "url": "https://github.com/desuwa/tegaki/commit/c8e7c13a1ab54440042f5db1d2b20d5843c3d291",
+   "title": "First commit",
+   "by": "Desuwa",
+   "site": "GitHub (desuwa/tegaki)",
+   "date": "2015-01-19",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://github.com/desuwa/tegaki/blob/master/LICENSE",
+   "title": "tegaki LICENSE",
+   "by": "desuwa",
+   "site": "GitHub (desuwa/tegaki)",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://github.com/desuwa/tegaki",
+   "title": "tegaki",
+   "by": "desuwa",
+   "site": "GitHub",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://2draw.net/apps/tegaki/",
+   "title": "Tegaki",
+   "by": "2draw.net",
+   "site": "2draw.net",
+   "read": "2026-12-23"
+  },
+  {
+   "title": "2draw Tegaki build notes (html/applet/tegaki/README.md)",
+   "by": "2draw.net",
+   "site": "2draw.net source code, not public",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://2draw.net/view/132764/",
+   "title": "New apps! And remastered old ones!",
+   "by": "Marcello Bastéa-Forte",
+   "site": "2draw.net forums",
+   "date": "2026-10-25",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://github.com/marcello3d/tegaki/tree/2draw",
+   "title": "tegaki (2draw branch)",
+   "by": "marcello3d",
+   "site": "GitHub",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://github.com/desuwa/tegaki/blob/master/js/history.js",
+   "title": "history.js",
+   "by": "desuwa",
+   "site": "GitHub (desuwa/tegaki)",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://github.com/desuwa/tegaki/releases/tag/0.9.4",
+   "title": "desuwa/tegaki release 0.9.4",
+   "by": "desuwa",
+   "site": "GitHub",
+   "read": "2026-12-23"
+  },
+  {
+   "title": "desuwa/tegaki: changes from 0.6.1 to 0.7.0",
+   "url": "https://github.com/desuwa/tegaki/compare/0.6.1...0.7.0"
+  },
+  {
+   "url": "https://github.com/desuwa/tegaki/blob/master/js/strings/en.js",
+   "title": "tegaki/js/strings/en.js",
+   "by": "Maxime Youdine",
+   "site": "GitHub",
+   "read": "2026-12-23"
+  }
+ ],
+ "year": 2015,
+ "yearNote": "first repository commit, January 2015; license copyright 2015",
+ "ended": null,
+ "era": "browser",
+ "oekaki": true,
+ "origin": null,
+ "parents": [],
+ "story": "Maxime Youdine started Tegaki in 2015 as a lightweight drawing box that a web page can open, in the oekaki style used on imageboards, and it can record a replay of the drawing.[^1,2,3,4] 2draw.net added a fork in 2026 with posting, device drafts, and a phone layout.[^4,5]",
+ "on2draw": {
+  "from": "2026-10",
+  "to": null,
+  "note": "2draw.net fork of version 0.9.4"
+ },
+ "features": {
+  "browser": {
+   "v": "yes",
+   "src": [
+    3
+   ]
+  },
+  "ipad": {
+   "v": "partial"
+  },
+  "iphone": {
+   "v": "partial",
+   "note": "Desktop layout is tiny on a phone; 2draw.net's fork adds a phone layout",
+   "src": [
+    4
+   ]
+  },
+  "android": {
+   "v": "partial",
+   "note": "Desktop layout is tiny on a phone; 2draw.net's fork adds a phone layout",
+   "src": [
+    4
+   ]
+  },
+  "desktop": {
+   "v": "no"
+  },
+  "offline": {
+   "v": "partial",
+   "note": "runs client-side once loaded"
+  },
+  "gpu": {
+   "v": "no"
+  },
+  "free": {
+   "v": "yes",
+   "src": [
+    3
+   ]
+  },
+  "once": {
+   "v": "no"
+  },
+  "subscription": {
+   "v": "no"
+  },
+  "opensource": {
+   "v": "yes",
+   "note": "MIT",
+   "src": [
+    3
+   ]
+  },
+  "noaitraining": {
+   "v": "unknown"
+  },
+  "aifeatures": {
+   "v": "no"
+  },
+  "noaccount": {
+   "v": "yes",
+   "note": "Demo page; boards set their own rules"
+  },
+  "pigment": {
+   "v": "no"
+  },
+  "wetblend": {
+   "v": "no"
+  },
+  "watercolor": {
+   "v": "no"
+  },
+  "impasto": {
+   "v": "no"
+  },
+  "drying": {
+   "v": "no"
+  },
+  "ground": {
+   "v": "no"
+  },
+  "palette": {
+   "v": "no"
+  },
+  "knife": {
+   "v": "no"
+  },
+  "pressure": {
+   "v": "yes",
+   "src": [
+    3,
+    4
+   ]
+  },
+  "tilt": {
+   "v": "unknown"
+  },
+  "bristles": {
+   "v": "no"
+  },
+  "brusheditor": {
+   "v": "no"
+  },
+  "brushimport": {
+   "v": "no"
+  },
+  "smudge": {
+   "v": "partial",
+   "note": "Blur tool only",
+   "src": [
+    4
+   ]
+  },
+  "smoothing": {
+   "v": "no"
+  },
+  "layers": {
+   "v": "partial",
+   "note": "multiple layers with opacity, no blend modes",
+   "src": [
+    4
+   ]
+  },
+  "infinite": {
+   "v": "no"
+  },
+  "vector": {
+   "v": "no"
+  },
+  "guides": {
+   "v": "no"
+  },
+  "selection": {
+   "v": "no"
+  },
+  "animation": {
+   "v": "no"
+  },
+  "blendmodes": {
+   "v": "no"
+  },
+  "layermasks": {
+   "v": "partial",
+   "note": "Alpha lock only",
+   "src": [
+    11
+   ]
+  },
+  "symmetry": {
+   "v": "no"
+  },
+  "text": {
+   "v": "no"
+  },
+  "photos": {
+   "v": "yes",
+   "note": "Opens a picture file"
+  },
+  "filters": {
+   "v": "no"
+  },
+  "undo": {
+   "v": "yes",
+   "note": "50 steps",
+   "src": [
+    8
+   ]
+  },
+  "timelapse": {
+   "v": "no"
+  },
+  "replay": {
+   "v": "yes",
+   "note": ".tgkr recording and viewer",
+   "src": [
+    3
+   ]
+  },
+  "deterministic": {
+   "v": "unknown"
+  },
+  "editablestrokes": {
+   "v": "no"
+  },
+  "psd": {
+   "v": "no"
+  },
+  "agentapi": {
+   "v": "no"
+  },
+  "plugins": {
+   "v": "partial",
+   "note": "embeddable library",
+   "src": [
+    3
+   ]
+  },
+  "cloudsync": {
+   "v": "no"
+  },
+  "multiplayer": {
+   "v": "no"
+  },
+  "gallery": {
+   "v": "no"
+  },
+  "chat": {
+   "v": "unknown"
+  },
+  "contests": {
+   "v": "unknown"
+  },
+  "game": {
+   "v": "unknown"
+  },
+  "boardpost": {
+   "v": "yes",
+   "note": "host page receives the finished drawing",
+   "src": [
+    5
+   ]
+  },
+  "tones": {
+   "v": "yes",
+   "note": "tone tool",
+   "src": [
+    4
+   ]
+  },
+  "masks": {
+   "v": "no",
+   "note": "preserve alpha only"
+  }
+ },
+ "cites": {
+  "year": [
+   1,
+   2
+  ],
+  "maker": [
+   2,
+   4
+  ],
+  "platforms": [
+   3
+  ],
+  "price": [
+   3
+  ],
+  "tech": [
+   3
+  ],
+  "traction": [
+   3
+  ],
+  "strengths": [
+   3
+  ],
+  "summary": [
+   3,
+   4
+  ],
+  "on2draw": [
+   4,
+   6,
+   5,
+   7
+  ]
+ },
+ "icon": {
+  "file": "icons/tegaki.png",
+  "url": "https://2draw.net/apps/",
+  "title": "2draw.net’s tool icons",
+  "by": "2draw.net",
+  "site": "2draw.net",
+  "read": "2026-12-23",
+  "note": "2draw.net’s icon for it; the original had none that we found"
+ },
+ "signals": {
+  "stars": 129,
+  "day": "2026-12-23"
+ },
+ "lastRelease": {
+  "date": "2025-04-04",
+  "what": "release 0.9.4",
+  "src": [
+   9
+  ]
+ },
+ "versions": [
+  {
+   "year": 2019,
+   "name": "0.7",
+   "what": "drawing replays",
+   "src": [
+    10
+   ]
+  }
+ ],
+ "orgs": [
+  "Maxime Youdine"
+ ],
+ "byKind": "people",
+ "tags": {
+  "platforms": [
+   "Web"
+  ],
+  "cost": "free",
+  "open": "yes",
+  "license": "MIT",
+  "draw": true,
+  "ai": "no"
+ },
+ "try": [
+  {
+   "url": "https://desuwa.github.io/tegaki.html",
+   "label": "Try it in the browser",
+   "kind": "browser",
+   "platform": "Browser",
+   "price": "free",
+   "checked": "2026-12-23"
+  },
+  {
+   "url": "https://2draw.net/draw/guest/?tool=tegaki",
+   "label": "On 2draw.net",
+   "kind": "browser",
+   "platform": "Browser",
+   "price": "free",
+   "checked": "2026-12-23"
+  },
+  {
+   "url": "https://github.com/desuwa/tegaki",
+   "label": "Source code",
+   "kind": "source",
+   "price": "free",
+   "checked": "2026-12-23"
+  }
+ ]
+}

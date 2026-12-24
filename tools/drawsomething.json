@@ -1,0 +1,421 @@
+{
+ "id": "drawsomething",
+ "name": "Draw Something",
+ "maker": "OMGPOP; Zynga from March 2012",
+ "kind": "app",
+ "status": "abandoned",
+ "url": "https://en.wikipedia.org/wiki/Draw_Something",
+ "platforms": "iOS, Android, and Windows Phone",
+ "price": "Free with ads, or a paid version without them",
+ "tech": "unknown",
+ "summary": "A two-player phone game: one person draws a word, and the other watches the drawing replay and guesses it.",
+ "strengths": "Turns could be taken at any time, with no time limit.",
+ "traction": "100 million downloads and 11 billion drawings in its first year, by Zynga's count",
+ "lastChecked": "2026-12-23",
+ "sources": [
+  {
+   "url": "https://techcrunch.com/2012/02/21/omgpop-hits-1m-downloads-for-draw-something-app-locked-down-on-mobile-strategy/",
+   "title": "OMGPOP Hits 1M Downloads For Draw Something App",
+   "by": "Anthony Ha",
+   "site": "TechCrunch",
+   "date": "2012-02-21",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://web.archive.org/web/20230301083230/https://www.nytimes.com/2012/03/26/technology/draw-something-changes-the-game-quickly-for-omgpop.html",
+   "title": "Draw Something Changes the Game Quickly for Omgpop",
+   "by": "Brian X. Chen and Jenna Wortham",
+   "site": "The New York Times",
+   "date": "2012-03-25",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://techcrunch.com/2012/05/09/was-zyngas-deal-to-buy-omgpop-that-disastrous-heres-some-perspective/",
+   "title": "Was Zynga's Deal To Buy OMGPOP That Disastrous? Here's Some Perspective.",
+   "by": "Kim-Mai Cutler",
+   "site": "TechCrunch",
+   "date": "2012-05-09",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://www.engadget.com/2013-02-19-draw-something-crests-100-million-downloads-after-one-year.html",
+   "title": "Draw Something crests 100 million downloads after one year",
+   "by": "Richard Mitchell",
+   "site": "Engadget",
+   "date": "2013-02-19",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://web.archive.org/web/20221228163254/https://zyngasupport.helpshift.com/hc/en/6-draw-something/faq/19574-closure-announcement-draw-something/",
+   "title": "Closure Announcement: Draw Something",
+   "by": "Zynga",
+   "site": "Zynga Player Support",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Draw_Something",
+   "title": "Draw Something",
+   "site": "Wikipedia",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://blogs.windows.com/devices/2013/06/28/asha-app-spotlight-draw-something-free/",
+   "title": "Asha App Spotlight: Draw Something Free",
+   "by": "Microsoft Devices Blog",
+   "site": "Microsoft Devices Blog",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://www.macworld.com/article/217424/draw_something_adds_undo_picture_sharing_and_chat.html",
+   "title": "Draw Something adds undo, picture sharing, and chat",
+   "by": "Lex Friedman",
+   "site": "Macworld",
+   "read": "2026-12-23"
+  }
+ ],
+ "year": 2012,
+ "yearNote": "released February 6, 2012",
+ "ended": 2022,
+ "endedNote": "shutdown: Zynga closed the game and took it off the stores on December 15, 2022",
+ "era": "console",
+ "oekaki": false,
+ "origin": null,
+ "parents": [
+  {
+   "id": "drawmything",
+   "rel": "same maker as"
+  }
+ ],
+ "story": "OMGPOP built Draw Something from its browser game Draw My Thing and released it in February 2012.[^1,2] It dropped the timer, so the two players could take turns whenever they liked.[^2] Zynga bought OMGPOP for $180 million that March.[^2] Daily players fell from a peak of 14.6 million to 9.1 million by early May,[^3] and Zynga closed the game in December 2022.[^5]",
+ "features": {
+  "browser": {
+   "v": "no"
+  },
+  "ipad": {
+   "v": "yes",
+   "note": "Had a Pro version for iPad",
+   "src": [
+    6
+   ]
+  },
+  "iphone": {
+   "v": "yes",
+   "note": "Native app, until it closed",
+   "src": [
+    1
+   ]
+  },
+  "android": {
+   "v": "yes",
+   "note": "Native app, until it closed",
+   "src": [
+    1
+   ]
+  },
+  "desktop": {
+   "v": "unknown"
+  },
+  "offline": {
+   "v": "unknown"
+  },
+  "gpu": {
+   "v": "unknown"
+  },
+  "free": {
+   "v": "yes",
+   "note": "With ads",
+   "src": [
+    2
+   ]
+  },
+  "once": {
+   "v": "yes",
+   "note": "Paid version without ads",
+   "src": [
+    2
+   ]
+  },
+  "subscription": {
+   "v": "unknown"
+  },
+  "opensource": {
+   "v": "unknown"
+  },
+  "noaitraining": {
+   "v": "unknown"
+  },
+  "aifeatures": {
+   "v": "unknown"
+  },
+  "noaccount": {
+   "v": "no",
+   "src": [
+    7
+   ]
+  },
+  "pigment": {
+   "v": "unknown"
+  },
+  "wetblend": {
+   "v": "unknown"
+  },
+  "watercolor": {
+   "v": "unknown"
+  },
+  "impasto": {
+   "v": "unknown"
+  },
+  "drying": {
+   "v": "unknown"
+  },
+  "ground": {
+   "v": "unknown"
+  },
+  "palette": {
+   "v": "unknown"
+  },
+  "knife": {
+   "v": "unknown"
+  },
+  "pressure": {
+   "v": "unknown"
+  },
+  "tilt": {
+   "v": "unknown"
+  },
+  "bristles": {
+   "v": "unknown"
+  },
+  "brusheditor": {
+   "v": "unknown"
+  },
+  "brushimport": {
+   "v": "unknown"
+  },
+  "smudge": {
+   "v": "unknown"
+  },
+  "smoothing": {
+   "v": "unknown"
+  },
+  "layers": {
+   "v": "unknown"
+  },
+  "infinite": {
+   "v": "unknown"
+  },
+  "vector": {
+   "v": "unknown"
+  },
+  "guides": {
+   "v": "unknown"
+  },
+  "selection": {
+   "v": "unknown"
+  },
+  "animation": {
+   "v": "unknown"
+  },
+  "blendmodes": {
+   "v": "unknown"
+  },
+  "layermasks": {
+   "v": "unknown"
+  },
+  "symmetry": {
+   "v": "unknown"
+  },
+  "text": {
+   "v": "unknown"
+  },
+  "photos": {
+   "v": "unknown"
+  },
+  "filters": {
+   "v": "unknown"
+  },
+  "undo": {
+   "v": "unknown"
+  },
+  "timelapse": {
+   "v": "unknown"
+  },
+  "replay": {
+   "v": "yes",
+   "note": "The guesser watches the drawing stroke by stroke",
+   "src": [
+    6
+   ]
+  },
+  "deterministic": {
+   "v": "unknown"
+  },
+  "editablestrokes": {
+   "v": "unknown"
+  },
+  "psd": {
+   "v": "unknown"
+  },
+  "agentapi": {
+   "v": "unknown"
+  },
+  "plugins": {
+   "v": "unknown"
+  },
+  "cloudsync": {
+   "v": "unknown"
+  },
+  "multiplayer": {
+   "v": "partial",
+   "note": "Two players take turns",
+   "src": [
+    6
+   ]
+  },
+  "gallery": {
+   "v": "unknown"
+  },
+  "chat": {
+   "v": "partial",
+   "note": "Comments on finished drawings, since April 2012",
+   "src": [
+    8
+   ]
+  },
+  "contests": {
+   "v": "yes",
+   "note": "Each turn offers three words to draw",
+   "src": [
+    6
+   ]
+  },
+  "game": {
+   "v": "yes",
+   "src": [
+    6
+   ]
+  },
+  "boardpost": {
+   "v": "unknown"
+  },
+  "tones": {
+   "v": "unknown"
+  },
+  "masks": {
+   "v": "unknown"
+  }
+ },
+ "cites": {
+  "year": [
+   2
+  ],
+  "ended": [
+   5
+  ],
+  "maker": [
+   2
+  ],
+  "platforms": [
+   6
+  ],
+  "price": [
+   2
+  ],
+  "traction": [
+   4
+  ],
+  "summary": [
+   6
+  ],
+  "strengths": [
+   2
+  ],
+  "parents": [
+   [
+    1
+   ]
+  ]
+ },
+ "reach": [
+  {
+   "n": 100000000,
+   "unit": "downloads",
+   "year": 2013,
+   "text": "100 million downloads in its first year, by Zynga's count",
+   "src": [
+    4
+   ]
+  },
+  {
+   "n": 14600000,
+   "unit": "active",
+   "year": 2012,
+   "text": "14.6 million people a day at its peak in spring 2012 (a daily count, not monthly)",
+   "src": [
+    3
+   ]
+  },
+  {
+   "n": 9100000,
+   "unit": "active",
+   "year": 2012,
+   "text": "down to 9.1 million people a day by May 2012 (a daily count, not monthly)",
+   "src": [
+    3
+   ]
+  },
+  {
+   "n": 11000000000,
+   "unit": "works",
+   "year": 2013,
+   "text": "11 billion drawings in its first year, by Zynga's count",
+   "src": [
+    4
+   ]
+  }
+ ],
+ "icon": {
+  "file": "icons/drawsomething.webp",
+  "url": "https://en.wikipedia.org/wiki/File:Draw_Something_logo.png",
+  "title": "App icon",
+  "site": "Wikipedia",
+  "read": "2026-12-23",
+  "note": "From Wikipedia"
+ },
+ "orgs": [
+  "OMGPOP",
+  "Zynga"
+ ],
+ "byKind": "company",
+ "shot": {
+  "file": "screens/drawsomething.webp",
+  "w": 720,
+  "h": 1174,
+  "alt": "Draw Something on an Android phone: a player drawing the word 'sideburn', with paint colors, brush sizes, eraser, and Done button.",
+  "by": "Pocket Gamer (game by OMGPOP)",
+  "url": "https://www.pocketgamer.com/draw-something/review/",
+  "site": "pocketgamer.com",
+  "how": "press",
+  "version": "March 2012",
+  "read": "2026-12-23"
+ },
+ "tags": {
+  "platforms": [
+   "iPhone",
+   "iPad",
+   "Android",
+   "Other"
+  ],
+  "cost": "free with paid extras",
+  "open": "no",
+  "draw": true,
+  "ai": "no",
+  "systems": [
+   "Windows Phone"
+  ]
+ },
+ "signals": {
+  "wiki": 34029,
+  "day": "2026-12-23"
+ }
+}

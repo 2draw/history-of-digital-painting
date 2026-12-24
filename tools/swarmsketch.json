@@ -1,0 +1,306 @@
+{
+ "id": "swarmsketch",
+ "name": "SwarmSketch",
+ "maker": "Peter Edmunds",
+ "kind": "community",
+ "status": "abandoned",
+ "url": "https://web.archive.org/web/20240908031208/http://swarmsketch.com/",
+ "platforms": "Web browser",
+ "price": "Free",
+ "tech": "unknown",
+ "summary": "A shared sketch that each visitor adds one short line to, on a subject taken from popular searches.",
+ "strengths": "Visitors vote on how dark each line should be.",
+ "traction": "unknown",
+ "lastChecked": "2026-12-23",
+ "sources": [
+  {
+   "url": "https://web.archive.org/web/20051024010154/http://www.swarmsketch.com/",
+   "title": "SwarmSketch",
+   "by": "Peter Edmunds",
+   "site": "swarmsketch.com",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://web.archive.org/web/20240908031208/http://swarmsketch.com/",
+   "title": "SwarmSketch",
+   "by": "Peter Edmunds",
+   "site": "swarmsketch.com",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://alexwright.com/blog/archives/001002.html",
+   "title": "Swarmsketch",
+   "by": "Alex Wright",
+   "site": "alexwright.com",
+   "date": "2005-12-08",
+   "read": "2026-12-23"
+  }
+ ],
+ "year": 2005,
+ "yearNote": "September 2005: a page saved on October 24 says it had run for 44 days",
+ "ended": 2024,
+ "endedNote": "last known capture, September 8, 2024, already showing server errors; no shutdown notice found, and the address did not answer in December 2026",
+ "era": "social",
+ "oekaki": false,
+ "origin": "Australia",
+ "parents": [],
+ "story": "Peter Edmunds made SwarmSketch as an honors project at the University of Canberra, and it opened in September 2005.[^1] Each week it picked a popular search term as the subject, and each visitor could add one short line and vote on other people's.[^1] A drawing held up to 1,000 lines.[^3] It was still online in September 2024, with a sketch begun in December 2022.[^2]",
+ "features": {
+  "browser": {
+   "v": "yes",
+   "src": [
+    1
+   ]
+  },
+  "ipad": {
+   "v": "unknown"
+  },
+  "iphone": {
+   "v": "unknown"
+  },
+  "android": {
+   "v": "unknown"
+  },
+  "desktop": {
+   "v": "unknown"
+  },
+  "offline": {
+   "v": "unknown"
+  },
+  "gpu": {
+   "v": "unknown"
+  },
+  "free": {
+   "v": "yes"
+  },
+  "once": {
+   "v": "unknown"
+  },
+  "subscription": {
+   "v": "unknown"
+  },
+  "opensource": {
+   "v": "unknown"
+  },
+  "noaitraining": {
+   "v": "unknown"
+  },
+  "aifeatures": {
+   "v": "unknown"
+  },
+  "noaccount": {
+   "v": "yes"
+  },
+  "pigment": {
+   "v": "unknown"
+  },
+  "wetblend": {
+   "v": "unknown"
+  },
+  "watercolor": {
+   "v": "unknown"
+  },
+  "impasto": {
+   "v": "unknown"
+  },
+  "drying": {
+   "v": "unknown"
+  },
+  "ground": {
+   "v": "unknown"
+  },
+  "palette": {
+   "v": "unknown"
+  },
+  "knife": {
+   "v": "unknown"
+  },
+  "pressure": {
+   "v": "unknown"
+  },
+  "tilt": {
+   "v": "unknown"
+  },
+  "bristles": {
+   "v": "unknown"
+  },
+  "brusheditor": {
+   "v": "unknown"
+  },
+  "brushimport": {
+   "v": "unknown"
+  },
+  "smudge": {
+   "v": "unknown"
+  },
+  "smoothing": {
+   "v": "unknown"
+  },
+  "layers": {
+   "v": "unknown"
+  },
+  "infinite": {
+   "v": "unknown"
+  },
+  "vector": {
+   "v": "unknown"
+  },
+  "guides": {
+   "v": "unknown"
+  },
+  "selection": {
+   "v": "unknown"
+  },
+  "animation": {
+   "v": "unknown"
+  },
+  "blendmodes": {
+   "v": "unknown"
+  },
+  "layermasks": {
+   "v": "unknown"
+  },
+  "symmetry": {
+   "v": "unknown"
+  },
+  "text": {
+   "v": "unknown"
+  },
+  "photos": {
+   "v": "unknown"
+  },
+  "filters": {
+   "v": "unknown"
+  },
+  "undo": {
+   "v": "unknown"
+  },
+  "timelapse": {
+   "v": "unknown"
+  },
+  "replay": {
+   "v": "yes",
+   "note": "Animations of each sketch's progress",
+   "src": [
+    1
+   ]
+  },
+  "deterministic": {
+   "v": "unknown"
+  },
+  "editablestrokes": {
+   "v": "unknown"
+  },
+  "psd": {
+   "v": "unknown"
+  },
+  "agentapi": {
+   "v": "unknown"
+  },
+  "plugins": {
+   "v": "unknown"
+  },
+  "cloudsync": {
+   "v": "unknown"
+  },
+  "multiplayer": {
+   "v": "partial",
+   "note": "One canvas, one line per visit",
+   "src": [
+    1
+   ]
+  },
+  "gallery": {
+   "v": "yes",
+   "note": "Past sketches",
+   "src": [
+    1
+   ]
+  },
+  "chat": {
+   "v": "unknown"
+  },
+  "contests": {
+   "v": "yes",
+   "note": "A new subject each week",
+   "src": [
+    1
+   ]
+  },
+  "game": {
+   "v": "unknown"
+  },
+  "boardpost": {
+   "v": "unknown"
+  },
+  "tones": {
+   "v": "unknown"
+  },
+  "masks": {
+   "v": "unknown"
+  }
+ },
+ "cites": {
+  "year": [
+   1
+  ],
+  "ended": [
+   2
+  ],
+  "maker": [
+   1
+  ],
+  "platforms": [
+   1
+  ],
+  "summary": [
+   1
+  ],
+  "strengths": [
+   1
+  ],
+  "origin": [
+   1
+  ]
+ },
+ "orgs": [
+  "Peter Edmunds"
+ ],
+ "byKind": "people",
+ "icon": {
+  "file": "icons/swarmsketch.webp",
+  "url": "https://web.archive.org/web/20110128170021/http://swarmsketch.com/favicon.ico",
+  "title": "Site icon",
+  "site": "Internet Archive",
+  "read": "2026-12-23",
+  "note": "The site’s icon, from the Internet Archive"
+ },
+ "shot": {
+  "file": "screens/swarmsketch.webp",
+  "w": 711,
+  "h": 539,
+  "alt": "SwarmSketch's draw page: many visitors' lines forming a face for 'Dream Interpretation', with an opacity slider for voting.",
+  "by": "Full Circle Associates blog (site by Peter Edmunds)",
+  "url": "https://fullcirc.com/2009/08/05/",
+  "site": "fullcirc.com",
+  "how": "press",
+  "version": "August 2009",
+  "read": "2026-12-23"
+ },
+ "tags": {
+  "platforms": [
+   "Web"
+  ],
+  "cost": "free",
+  "open": "unknown",
+  "draw": true,
+  "ai": "no"
+ },
+ "signals": {
+  "hn": 0,
+  "day": "2026-12-23"
+ },
+ "approx": [
+  "ended"
+ ]
+}

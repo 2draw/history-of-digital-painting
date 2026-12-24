@@ -1,0 +1,423 @@
+{
+ "id": "sheezyart",
+ "name": "SheezyArt",
+ "kind": "art site",
+ "era": "share",
+ "maker": "Channel Cat",
+ "orgs": [
+  "Channel Cat"
+ ],
+ "byKind": "people",
+ "url": "https://sheezy.art/",
+ "status": "abandoned",
+ "year": 2004,
+ "yearNote": "early 2004, by the site's own January 2005 account; its address was registered on April 12, 2004. Its later copyright line starts at 2003, and a 2022 blog post says 2003",
+ "ended": 2013,
+ "endedNote": "closed to the public by June 3, 2013, for a redesign; the same notice was still up in 2019. A separate revival uses the name now",
+ "summary": "A free gallery site for artists of all skill levels, with oekaki, digital art, traditional art, and writing sections.",
+ "story": "SheezyArt opened in early 2004, run by a student developer known as Channel Cat.[^2,3] It had an oekaki gallery and tutorials for openCanvas and PaintBBS.[^2] In January 2005 it banned adult art, citing its web host's terms.[^3] It announced 100,000 users in November 2006.[^11] In 2013 it closed for a redesign, and the same notice was still up in 2019.[^6,12] A revival by another developer, Sheezy.Art, began in 2021, announced its closing in January 2022, and is open again in 2026.[^1,7,8,9]",
+ "reach": [
+  {
+   "n": 23000,
+   "unit": "users",
+   "year": 2005,
+   "text": "over 23,000 registered users in January 2005, by its own count",
+   "src": [
+    3
+   ]
+  },
+  {
+   "n": 200000,
+   "unit": "works",
+   "year": 2005,
+   "text": "200,000 submitted pieces of artwork in January 2005, by its own count",
+   "src": [
+    3
+   ]
+  },
+  {
+   "n": 100595,
+   "unit": "users",
+   "year": 2006,
+   "text": "100,595 artists on its front page in December 2006",
+   "src": [
+    4
+   ]
+  },
+  {
+   "n": 775454,
+   "unit": "works",
+   "year": 2006,
+   "text": "775,454 submissions on the same page",
+   "src": [
+    4
+   ]
+  }
+ ],
+ "versions": [
+  {
+   "year": 2005,
+   "name": "Adult ban",
+   "what": "Stopped accepting adult art from January 16, while still allowing mature work and tasteful nudity",
+   "src": [
+    3
+   ]
+  },
+  {
+   "year": 2006,
+   "name": "Clubs",
+   "what": "Added clubs, with a paint chat said to be in the works",
+   "src": [
+    4
+   ]
+  },
+  {
+   "year": 2021,
+   "name": "Sheezy.Art",
+   "what": "A web developer from the UK opened a new site based on SheezyArt",
+   "src": [
+    1,
+    9
+   ]
+  }
+ ],
+ "parents": [],
+ "features": {
+  "browser": {
+   "v": "unknown"
+  },
+  "ipad": {
+   "v": "unknown"
+  },
+  "iphone": {
+   "v": "unknown"
+  },
+  "android": {
+   "v": "unknown"
+  },
+  "desktop": {
+   "v": "unknown"
+  },
+  "offline": {
+   "v": "unknown"
+  },
+  "gpu": {
+   "v": "unknown"
+  },
+  "free": {
+   "v": "unknown"
+  },
+  "once": {
+   "v": "unknown"
+  },
+  "subscription": {
+   "v": "unknown"
+  },
+  "opensource": {
+   "v": "unknown"
+  },
+  "noaitraining": {
+   "v": "unknown"
+  },
+  "aifeatures": {
+   "v": "unknown"
+  },
+  "noaccount": {
+   "v": "unknown"
+  },
+  "pigment": {
+   "v": "unknown"
+  },
+  "wetblend": {
+   "v": "unknown"
+  },
+  "watercolor": {
+   "v": "unknown"
+  },
+  "impasto": {
+   "v": "unknown"
+  },
+  "drying": {
+   "v": "unknown"
+  },
+  "ground": {
+   "v": "unknown"
+  },
+  "palette": {
+   "v": "unknown"
+  },
+  "knife": {
+   "v": "unknown"
+  },
+  "pressure": {
+   "v": "unknown"
+  },
+  "tilt": {
+   "v": "unknown"
+  },
+  "bristles": {
+   "v": "unknown"
+  },
+  "brusheditor": {
+   "v": "unknown"
+  },
+  "brushimport": {
+   "v": "unknown"
+  },
+  "smudge": {
+   "v": "unknown"
+  },
+  "smoothing": {
+   "v": "unknown"
+  },
+  "layers": {
+   "v": "unknown"
+  },
+  "infinite": {
+   "v": "unknown"
+  },
+  "vector": {
+   "v": "unknown"
+  },
+  "guides": {
+   "v": "unknown"
+  },
+  "selection": {
+   "v": "unknown"
+  },
+  "animation": {
+   "v": "unknown"
+  },
+  "blendmodes": {
+   "v": "unknown"
+  },
+  "layermasks": {
+   "v": "unknown"
+  },
+  "symmetry": {
+   "v": "unknown"
+  },
+  "text": {
+   "v": "unknown"
+  },
+  "photos": {
+   "v": "unknown"
+  },
+  "filters": {
+   "v": "unknown"
+  },
+  "undo": {
+   "v": "unknown"
+  },
+  "timelapse": {
+   "v": "unknown"
+  },
+  "replay": {
+   "v": "unknown"
+  },
+  "deterministic": {
+   "v": "unknown"
+  },
+  "editablestrokes": {
+   "v": "unknown"
+  },
+  "psd": {
+   "v": "unknown"
+  },
+  "agentapi": {
+   "v": "unknown"
+  },
+  "plugins": {
+   "v": "unknown"
+  },
+  "cloudsync": {
+   "v": "unknown"
+  },
+  "multiplayer": {
+   "v": "unknown"
+  },
+  "gallery": {
+   "v": "unknown"
+  },
+  "chat": {
+   "v": "unknown"
+  },
+  "contests": {
+   "v": "unknown"
+  },
+  "game": {
+   "v": "unknown"
+  },
+  "boardpost": {
+   "v": "unknown"
+  },
+  "tones": {
+   "v": "unknown"
+  },
+  "masks": {
+   "v": "unknown"
+  }
+ },
+ "sources": [
+  {
+   "read": "2026-12-23",
+   "title": "The Journal, 19th of January, 2022",
+   "by": "caby",
+   "site": "caby.somnolescent.net",
+   "date": "2022-01-19",
+   "url": "https://www.caby.somnolescent.net/jrnl/190122.html"
+  },
+  {
+   "read": "2026-12-23",
+   "title": "SheezyArt - Home",
+   "by": "SheezyArt",
+   "site": "sheezyart.com",
+   "date": "2004-08-26",
+   "url": "https://web.archive.org/web/20040826114003/http://sheezyart.com/"
+  },
+  {
+   "read": "2026-12-23",
+   "title": "SheezyArt main page, with the January 2005 status update",
+   "by": "SheezyArt",
+   "site": "sheezyart.com",
+   "date": "2005-02-02",
+   "url": "https://web.archive.org/web/20050202230101/http://sheezyart.com/"
+  },
+  {
+   "read": "2026-12-23",
+   "title": "SheezyArt main page",
+   "by": "SheezyArt",
+   "site": "sheezyart.com",
+   "date": "2006-12-05",
+   "url": "https://web.archive.org/web/20061205032334/http://sheezyart.com/"
+  },
+  {
+   "read": "2026-12-23",
+   "title": "SheezyArt main page",
+   "by": "SheezyArt",
+   "site": "sheezyart.com",
+   "date": "2013-04-02",
+   "url": "https://web.archive.org/web/20130402041950/http://sheezyart.com/"
+  },
+  {
+   "read": "2026-12-23",
+   "title": "SheezyArt, temporarily closed to the public",
+   "by": "SheezyArt",
+   "site": "sheezyart.com",
+   "date": "2013-06-03",
+   "url": "https://web.archive.org/web/20130603060939/http://sheezyart.com/"
+  },
+  {
+   "read": "2026-12-23",
+   "title": "Sheezy.Art is shutting down",
+   "by": "Sheezy.Art",
+   "site": "sheezy.art",
+   "date": "2022-01-05",
+   "url": "https://web.archive.org/web/20220216030525/https://sheezy.art/"
+  },
+  {
+   "read": "2026-12-23",
+   "title": "Home - Sheezy.Art",
+   "by": "Sheezy.Art",
+   "site": "sheezy.art",
+   "url": "https://sheezy.art/"
+  },
+  {
+   "read": "2026-12-23",
+   "title": "The Sheezy Team",
+   "by": "Sheezy.Art",
+   "site": "sheezy.art",
+   "url": "https://sheezy.art/staff"
+  },
+  {
+   "read": "2026-12-23",
+   "title": "SheezyArt news, with a 2003-2006 copyright line",
+   "by": "SheezyArt",
+   "site": "sheezyart.com",
+   "date": "2006-01-26",
+   "url": "https://web.archive.org/web/20060126210515/http://www.sheezyart.com/news/"
+  },
+  {
+   "read": "2026-12-23",
+   "title": "SheezyArt news: 100,000 users!",
+   "by": "SheezyArt",
+   "site": "sheezyart.com",
+   "date": "2006-11-30",
+   "url": "https://web.archive.org/web/20061208020605/http://www.sheezyart.com/news/"
+  },
+  {
+   "read": "2026-12-23",
+   "title": "SheezyArt, still showing the closing notice",
+   "by": "SheezyArt",
+   "site": "sheezyart.com",
+   "date": "2019-08-15",
+   "url": "https://web.archive.org/web/20190815112340/http://sheezyart.com/"
+  },
+  {
+   "url": "https://rdap.verisign.com/com/v1/domain/sheezyart.com",
+   "title": "Domain record: sheezyart.com, registered April 12, 2004",
+   "by": "Verisign",
+   "site": "rdap.verisign.com",
+   "read": "2026-12-23"
+  }
+ ],
+ "cites": {
+  "year": [
+   3,
+   10,
+   1,
+   13
+  ],
+  "ended": [
+   1,
+   6,
+   12
+  ],
+  "maker": [
+   2,
+   3
+  ],
+  "summary": [
+   2,
+   5
+  ],
+  "parents": []
+ },
+ "lastChecked": "2026-12-23",
+ "icon": {
+  "file": "icons/sheezyart.webp",
+  "url": "https://sheezy.art/safari-pinned-tab.svg",
+  "title": "Site icon",
+  "site": "sheezy.art",
+  "read": "2026-12-23",
+  "note": "From its site"
+ },
+ "signals": {
+  "hn": 0,
+  "day": "2026-12-23"
+ },
+ "shot": {
+  "file": "screens/sheezyart.webp",
+  "w": 1090,
+  "h": 688,
+  "alt": "SheezyArt front page: rows of cartoon and fantasy drawings under What's Popular and What's New.",
+  "by": "SheezyArt, via the Internet Archive",
+  "url": "https://web.archive.org/web/20130402041950/http://sheezyart.com/",
+  "site": "web.archive.org",
+  "how": "archive",
+  "version": "its front page in April 2013",
+  "read": "2026-12-23"
+ },
+ "try": [
+  {
+   "url": "https://sheezy.art/",
+   "label": "Sheezy.Art, its revival",
+   "kind": "browser",
+   "price": "free",
+   "checked": "2026-12-23"
+  }
+ ],
+ "approx": [
+  "ended"
+ ]
+}

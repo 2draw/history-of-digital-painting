@@ -1,0 +1,364 @@
+{
+ "id": "svg-edit",
+ "name": "SVG-edit",
+ "maker": "Narendra Sisodiya and contributors",
+ "kind": "open-source project",
+ "status": "released",
+ "url": "https://github.com/SVG-Edit/svgedit",
+ "platforms": "Web",
+ "price": "Free",
+ "tech": "JavaScript and SVG in the browser",
+ "summary": "An open-source vector drawing program that runs in a web page.",
+ "strengths": "Can be built into other websites.",
+ "traction": "Calls itself the most popular open-source SVG editor; about 7,900 stars on GitHub",
+ "sources": [
+  {
+   "url": "https://github.com/SVG-Edit/svgedit",
+   "title": "SVG-Edit/svgedit",
+   "by": "SVG-edit contributors",
+   "site": "GitHub",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://rusnak.io/svg-edit-a-web-based-svg-editor/",
+   "title": "svg-edit: a web based SVG editor",
+   "by": "Pavol Rusnak",
+   "site": "rusnak.io",
+   "date": "2009-06-03",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/SVG-edit",
+   "title": "SVG-edit",
+   "by": "Wikipedia contributors",
+   "site": "Wikipedia",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://github.com/SVG-Edit/svgedit/releases/tag/v7.5.0",
+   "title": "Release v7.5.0",
+   "by": "SVG-edit contributors",
+   "site": "GitHub",
+   "date": "2026-12-07",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://github.com/SVG-Edit/svgedit/issues/1122",
+   "title": "Call for maintainers",
+   "by": "SVG-edit contributors",
+   "site": "GitHub",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://github.com/SVG-Edit/svgedit/blob/master/src/editor/locale/lang.en.js",
+   "title": "svgedit/src/editor/locale/lang.en.js",
+   "by": "SVG-Edit",
+   "site": "GitHub",
+   "read": "2026-12-23"
+  }
+ ],
+ "lastChecked": "2026-12-23",
+ "features": {
+  "browser": {
+   "v": "yes",
+   "src": [
+    1
+   ]
+  },
+  "ipad": {
+   "v": "unknown"
+  },
+  "iphone": {
+   "v": "unknown",
+   "note": "Opens at phone size, but the layout is cramped"
+  },
+  "android": {
+   "v": "unknown",
+   "note": "Opens at phone size, but the layout is cramped"
+  },
+  "desktop": {
+   "v": "unknown"
+  },
+  "offline": {
+   "v": "unknown"
+  },
+  "gpu": {
+   "v": "unknown"
+  },
+  "free": {
+   "v": "yes",
+   "src": [
+    1
+   ]
+  },
+  "once": {
+   "v": "no"
+  },
+  "subscription": {
+   "v": "no"
+  },
+  "opensource": {
+   "v": "yes",
+   "note": "MIT license",
+   "src": [
+    1
+   ]
+  },
+  "noaitraining": {
+   "v": "unknown"
+  },
+  "aifeatures": {
+   "v": "unknown"
+  },
+  "noaccount": {
+   "v": "yes"
+  },
+  "pigment": {
+   "v": "unknown"
+  },
+  "wetblend": {
+   "v": "unknown"
+  },
+  "watercolor": {
+   "v": "unknown"
+  },
+  "impasto": {
+   "v": "unknown"
+  },
+  "drying": {
+   "v": "unknown"
+  },
+  "ground": {
+   "v": "unknown"
+  },
+  "palette": {
+   "v": "unknown"
+  },
+  "knife": {
+   "v": "unknown"
+  },
+  "pressure": {
+   "v": "unknown"
+  },
+  "tilt": {
+   "v": "unknown"
+  },
+  "bristles": {
+   "v": "unknown"
+  },
+  "brusheditor": {
+   "v": "unknown"
+  },
+  "brushimport": {
+   "v": "unknown"
+  },
+  "smudge": {
+   "v": "unknown"
+  },
+  "smoothing": {
+   "v": "yes",
+   "note": "Pencil lines are smoothed when you finish"
+  },
+  "layers": {
+   "v": "unknown"
+  },
+  "infinite": {
+   "v": "unknown"
+  },
+  "vector": {
+   "v": "yes",
+   "src": [
+    1
+   ]
+  },
+  "guides": {
+   "v": "unknown"
+  },
+  "selection": {
+   "v": "unknown"
+  },
+  "animation": {
+   "v": "unknown"
+  },
+  "blendmodes": {
+   "v": "no"
+  },
+  "layermasks": {
+   "v": "unknown"
+  },
+  "symmetry": {
+   "v": "no"
+  },
+  "text": {
+   "v": "yes",
+   "src": [
+    6
+   ]
+  },
+  "photos": {
+   "v": "yes",
+   "src": [
+    6
+   ]
+  },
+  "filters": {
+   "v": "partial",
+   "note": "Gaussian blur only",
+   "src": [
+    6
+   ]
+  },
+  "undo": {
+   "v": "unknown"
+  },
+  "timelapse": {
+   "v": "unknown"
+  },
+  "replay": {
+   "v": "unknown"
+  },
+  "deterministic": {
+   "v": "unknown"
+  },
+  "editablestrokes": {
+   "v": "yes",
+   "src": [
+    1
+   ]
+  },
+  "psd": {
+   "v": "unknown"
+  },
+  "agentapi": {
+   "v": "unknown"
+  },
+  "plugins": {
+   "v": "unknown"
+  },
+  "cloudsync": {
+   "v": "unknown"
+  },
+  "multiplayer": {
+   "v": "unknown"
+  },
+  "gallery": {
+   "v": "unknown"
+  },
+  "chat": {
+   "v": "unknown"
+  },
+  "contests": {
+   "v": "unknown"
+  },
+  "game": {
+   "v": "unknown"
+  },
+  "boardpost": {
+   "v": "unknown"
+  },
+  "tones": {
+   "v": "unknown"
+  },
+  "masks": {
+   "v": "unknown"
+  }
+ },
+ "year": 2009,
+ "ended": null,
+ "era": "browser",
+ "oekaki": false,
+ "origin": null,
+ "parents": [],
+ "story": "Narendra Sisodiya announced SVG-edit in February 2009, as a drawing program that needs only a web browser.[^3] Pavol Rusnak joined and released version 2.0 that June.[^2] It has since been offered as a browser add-on and as an extension for MediaWiki.[^3] It still gets releases, but the project is looking for new maintainers.[^4,1,5]",
+ "cites": {
+  "year": [
+   3,
+   2
+  ],
+  "maker": [
+   2,
+   3
+  ],
+  "platforms": [
+   1
+  ],
+  "price": [
+   1
+  ],
+  "tech": [
+   1
+  ],
+  "summary": [
+   1
+  ],
+  "strengths": [
+   3
+  ],
+  "traction": [
+   1
+  ]
+ },
+ "lastRelease": {
+  "date": "2026-12-07",
+  "what": "version 7.5.0",
+  "src": [
+   4
+  ]
+ },
+ "icon": {
+  "file": "icons/svg-edit.webp",
+  "url": "https://svg-edit.github.io/svgedit/",
+  "title": "App icon",
+  "site": "svg-edit.github.io",
+  "read": "2026-12-23",
+  "note": "From svg-edit.github.io"
+ },
+ "orgs": [
+  "SVG-edit contributors"
+ ],
+ "byKind": "community",
+ "shot": {
+  "file": "screens/svg-edit.webp",
+  "w": 1280,
+  "h": 800,
+  "alt": "SVG-edit with a simple house, tree, and sun drawn in flat colors, a tool column, and a color palette.",
+  "url": "https://60a0000fc9900b0008fd268d--svgedit.netlify.app/editor/index.html",
+  "site": "60a0000fc9900b0008fd268d--svgedit.netlify.app",
+  "how": "captured",
+  "version": "December 23, 2026",
+  "read": "2026-12-23"
+ },
+ "vector": true,
+ "tags": {
+  "platforms": [
+   "Web"
+  ],
+  "cost": "free",
+  "open": "yes",
+  "license": "MIT",
+  "draw": true,
+  "ai": "no"
+ },
+ "signals": {
+  "stars": 7935,
+  "hn": 5,
+  "wiki": 5371,
+  "day": "2026-12-23"
+ },
+ "try": [
+  {
+   "url": "https://svgedit.netlify.app/index.html",
+   "label": "Draw in the browser",
+   "kind": "browser",
+   "price": "free",
+   "checked": "2026-12-23"
+  },
+  {
+   "url": "https://github.com/SVG-Edit/svgedit",
+   "label": "Source code",
+   "kind": "source",
+   "price": "free",
+   "checked": "2026-12-23"
+  }
+ ]
+}

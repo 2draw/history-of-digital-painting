@@ -1,0 +1,441 @@
+{
+ "id": "concepts",
+ "name": "Concepts",
+ "maker": "TopHatch",
+ "kind": "app",
+ "status": "released",
+ "url": "https://concepts.app",
+ "platforms": "iPad, iPhone, Android, ChromeOS, and Windows",
+ "price": "Free; $4.99 a month or $29.99 a year, or one-time packs from $1.99 to $39.99",
+ "tech": "Vector strokes that look like pens, pencils, and markers",
+ "summary": "An endless sketchbook for designers, where every stroke stays editable.",
+ "strengths": "An infinite canvas and strokes that can be changed later.",
+ "traction": "More than 5 million downloads on Google Play; TopHatch says millions of people use it",
+ "sources": [
+  {
+   "url": "https://concepts.app/en/media",
+   "title": "Media: What Concepts Makes Possible and Our Media Kit",
+   "by": "TopHatch",
+   "site": "Concepts",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://concepts.app/en",
+   "title": "Concepts App: Infinite, Flexible Sketching",
+   "by": "TopHatch",
+   "site": "Concepts",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://apps.apple.com/us/app/concepts/id560586497",
+   "title": "Concepts",
+   "by": "TopHatch",
+   "site": "App Store",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://play.google.com/store/apps/details?id=com.tophatch.concepts",
+   "title": "Concepts: Sketch, Note, Draw",
+   "by": "TopHatch",
+   "site": "Google Play",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://itunes.apple.com/lookup?id=560586497",
+   "title": "Concepts (App Store listing, iTunes lookup)",
+   "by": "Apple",
+   "site": "iTunes Search API",
+   "date": "",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://concepts.app/manual/brushesandtools",
+   "title": "Brushes and Tools",
+   "by": "TopHatch",
+   "site": "concepts.app",
+   "read": "2026-12-23"
+  }
+ ],
+ "lastChecked": "2026-12-23",
+ "features": {
+  "browser": {
+   "v": "unknown"
+  },
+  "ipad": {
+   "v": "yes",
+   "src": [
+    3
+   ]
+  },
+  "iphone": {
+   "v": "yes",
+   "note": "Native app",
+   "src": [
+    3,
+    4
+   ]
+  },
+  "android": {
+   "v": "yes",
+   "note": "Native app",
+   "src": [
+    3,
+    4
+   ]
+  },
+  "desktop": {
+   "v": "partial",
+   "note": "Windows and ChromeOS",
+   "src": [
+    1
+   ]
+  },
+  "offline": {
+   "v": "unknown"
+  },
+  "gpu": {
+   "v": "unknown"
+  },
+  "free": {
+   "v": "yes",
+   "note": "Five layers and basic exports",
+   "src": [
+    2
+   ]
+  },
+  "once": {
+   "v": "yes",
+   "note": "Essentials, brush packs, and PDF",
+   "src": [
+    2
+   ]
+  },
+  "subscription": {
+   "v": "yes",
+   "note": "$4.99 a month or $29.99 a year",
+   "src": [
+    2
+   ]
+  },
+  "opensource": {
+   "v": "no"
+  },
+  "noaitraining": {
+   "v": "unknown"
+  },
+  "aifeatures": {
+   "v": "unknown"
+  },
+  "noaccount": {
+   "v": "unknown"
+  },
+  "pigment": {
+   "v": "unknown"
+  },
+  "wetblend": {
+   "v": "unknown"
+  },
+  "watercolor": {
+   "v": "unknown"
+  },
+  "impasto": {
+   "v": "unknown"
+  },
+  "drying": {
+   "v": "unknown"
+  },
+  "ground": {
+   "v": "unknown"
+  },
+  "palette": {
+   "v": "unknown"
+  },
+  "knife": {
+   "v": "unknown"
+  },
+  "pressure": {
+   "v": "yes",
+   "src": [
+    3
+   ]
+  },
+  "tilt": {
+   "v": "yes",
+   "src": [
+    3
+   ]
+  },
+  "bristles": {
+   "v": "unknown"
+  },
+  "brusheditor": {
+   "v": "yes",
+   "note": "Paid",
+   "src": [
+    3
+   ]
+  },
+  "brushimport": {
+   "v": "unknown"
+  },
+  "smudge": {
+   "v": "unknown"
+  },
+  "smoothing": {
+   "v": "yes",
+   "src": [
+    6
+   ]
+  },
+  "layers": {
+   "v": "yes",
+   "note": "Five free",
+   "src": [
+    3
+   ]
+  },
+  "infinite": {
+   "v": "yes",
+   "src": [
+    1,
+    2
+   ]
+  },
+  "vector": {
+   "v": "yes",
+   "src": [
+    1
+   ]
+  },
+  "guides": {
+   "v": "yes",
+   "note": "Shape guides and grids",
+   "src": [
+    3
+   ]
+  },
+  "selection": {
+   "v": "yes",
+   "note": "Paid",
+   "src": [
+    2
+   ]
+  },
+  "animation": {
+   "v": "unknown"
+  },
+  "blendmodes": {
+   "v": "unknown"
+  },
+  "layermasks": {
+   "v": "yes",
+   "note": "Hard and soft mask brushes",
+   "src": [
+    6
+   ]
+  },
+  "symmetry": {
+   "v": "unknown"
+  },
+  "text": {
+   "v": "yes",
+   "src": [
+    6
+   ]
+  },
+  "photos": {
+   "v": "yes",
+   "src": [
+    2
+   ]
+  },
+  "filters": {
+   "v": "unknown"
+  },
+  "undo": {
+   "v": "unknown"
+  },
+  "timelapse": {
+   "v": "unknown"
+  },
+  "replay": {
+   "v": "unknown"
+  },
+  "deterministic": {
+   "v": "unknown"
+  },
+  "editablestrokes": {
+   "v": "yes",
+   "src": [
+    1
+   ]
+  },
+  "psd": {
+   "v": "partial",
+   "note": "Export only",
+   "src": [
+    2
+   ]
+  },
+  "agentapi": {
+   "v": "unknown"
+  },
+  "plugins": {
+   "v": "unknown"
+  },
+  "cloudsync": {
+   "v": "partial",
+   "note": "iCloud on Apple devices",
+   "src": [
+    3
+   ]
+  },
+  "multiplayer": {
+   "v": "unknown"
+  },
+  "gallery": {
+   "v": "unknown"
+  },
+  "chat": {
+   "v": "unknown"
+  },
+  "contests": {
+   "v": "unknown"
+  },
+  "game": {
+   "v": "unknown"
+  },
+  "boardpost": {
+   "v": "unknown"
+  },
+  "tones": {
+   "v": "unknown"
+  },
+  "masks": {
+   "v": "unknown"
+  }
+ },
+ "year": 2012,
+ "ended": null,
+ "era": "vector",
+ "oekaki": false,
+ "origin": null,
+ "parents": [],
+ "story": "TopHatch, a small team spread over several countries, released Concepts on Apple's App Store in October 2012.[^1,5] It gives an infinite canvas on which vector strokes imitate pens and markers.[^1,2] Versions for Windows, Android, and ChromeOS have been out since 2018.[^1]",
+ "cites": {
+  "year": [
+   5,
+   1
+  ],
+  "maker": [
+   3
+  ],
+  "platforms": [
+   1
+  ],
+  "price": [
+   2
+  ],
+  "tech": [
+   1,
+   2
+  ],
+  "summary": [
+   1,
+   2
+  ],
+  "strengths": [
+   1
+  ],
+  "traction": [
+   4,
+   1
+  ]
+ },
+ "reach": [
+  {
+   "n": 5000000,
+   "unit": "downloads",
+   "year": 2026,
+   "text": "more than 5 million downloads on Google Play, which leaves out the iPad",
+   "src": [
+    4
+   ]
+  }
+ ],
+ "lastRelease": {
+  "date": "2026-12-15",
+  "what": "version 6.38.1 for iPad and iPhone",
+  "src": [
+   3
+  ]
+ },
+ "icon": {
+  "file": "icons/concepts.webp",
+  "url": "https://apps.apple.com/us/app/concepts/id560586497",
+  "title": "App icon",
+  "by": "TopHatch, Inc.",
+  "site": "App Store",
+  "read": "2026-12-23",
+  "note": "From the App Store"
+ },
+ "orgs": [
+  "TopHatch"
+ ],
+ "byKind": "company",
+ "shot": {
+  "file": "screens/concepts.webp",
+  "w": 960,
+  "h": 720,
+  "alt": "Concepts on an iPad showing character sketches and handwritten notes, with the round tool wheel at upper left.",
+  "by": "TopHatch, Inc. (Concepts)",
+  "url": "https://concepts.app",
+  "site": "concepts.app",
+  "how": "developer",
+  "read": "2026-12-23"
+ },
+ "vector": true,
+ "tags": {
+  "platforms": [
+   "iPad",
+   "iPhone",
+   "Android",
+   "Windows"
+  ],
+  "cost": "free with paid extras",
+  "open": "no",
+  "license": "Proprietary",
+  "draw": true,
+  "ai": "no"
+ },
+ "signals": {
+  "ios": 26736,
+  "day": "2026-12-23"
+ },
+ "try": [
+  {
+   "url": "https://apps.apple.com/us/app/concepts/id560586497",
+   "label": "App Store",
+   "kind": "store",
+   "platform": "iPad and iPhone",
+   "price": "free",
+   "checked": "2026-12-23"
+  },
+  {
+   "url": "https://play.google.com/store/apps/details?id=com.tophatch.concepts",
+   "label": "Google Play",
+   "kind": "store",
+   "platform": "Android",
+   "price": "free",
+   "checked": "2026-12-23"
+  },
+  {
+   "url": "https://apps.microsoft.com/detail/9ngqm8fph9wq",
+   "label": "Microsoft Store",
+   "kind": "store",
+   "platform": "Windows",
+   "price": "free",
+   "checked": "2026-12-23"
+  }
+ ]
+}

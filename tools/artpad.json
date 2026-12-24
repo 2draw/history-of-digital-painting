@@ -1,0 +1,307 @@
+{
+ "id": "artpad",
+ "name": "artPad",
+ "maker": "Art.com",
+ "kind": "web-app",
+ "status": "abandoned",
+ "url": "https://web.archive.org/web/20041020031121/http://artpad.art.com/",
+ "platforms": "Web browser (Flash 7 or later)",
+ "price": "Free",
+ "tech": "Flash",
+ "summary": "A quick online painting page from the poster shop Art.com, with a replay of each painting.",
+ "strengths": "Replayed how a picture was painted.",
+ "traction": "unknown",
+ "lastChecked": "2026-12-23",
+ "sources": [
+  {
+   "url": "https://web.archive.org/web/20041020031121/http://artpad.art.com/",
+   "title": "art.com artPad",
+   "by": "Art.com",
+   "site": "artpad.art.com",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://mombian.com/2005/09/23/asrtpad/",
+   "title": "artPad",
+   "by": "Dana",
+   "site": "Mombian",
+   "date": "2005-09-23",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://web.archive.org/web/20160407211216/http://artpad.art.com/",
+   "title": "artPad (Flash check page)",
+   "site": "artpad.art.com",
+   "read": "2026-12-23"
+  }
+ ],
+ "year": 2004,
+ "yearNote": "online by October 20, 2004",
+ "ended": 2016,
+ "endedNote": "last capture in the Web Archive, April 2016; no shutdown notice found",
+ "era": "browser",
+ "oekaki": false,
+ "origin": null,
+ "parents": [],
+ "story": "Art.com had artPad online by October 2004.[^1] Visitors painted with a brush, added text, or splashed paint from a bucket, and could save a picture, email it, or replay how it was made.[^2] The last saved copy of the page is from April 2016.[^3]",
+ "features": {
+  "browser": {
+   "v": "yes",
+   "note": "Needed Flash",
+   "src": [
+    1
+   ]
+  },
+  "ipad": {
+   "v": "unknown"
+  },
+  "iphone": {
+   "v": "no",
+   "note": "Needed Flash, which iPhones never ran"
+  },
+  "android": {
+   "v": "unknown",
+   "note": "Needed Flash"
+  },
+  "desktop": {
+   "v": "unknown"
+  },
+  "offline": {
+   "v": "unknown"
+  },
+  "gpu": {
+   "v": "unknown"
+  },
+  "free": {
+   "v": "yes"
+  },
+  "once": {
+   "v": "unknown"
+  },
+  "subscription": {
+   "v": "unknown"
+  },
+  "opensource": {
+   "v": "unknown"
+  },
+  "noaitraining": {
+   "v": "unknown"
+  },
+  "aifeatures": {
+   "v": "unknown"
+  },
+  "noaccount": {
+   "v": "unknown"
+  },
+  "pigment": {
+   "v": "unknown"
+  },
+  "wetblend": {
+   "v": "unknown"
+  },
+  "watercolor": {
+   "v": "unknown"
+  },
+  "impasto": {
+   "v": "unknown"
+  },
+  "drying": {
+   "v": "unknown"
+  },
+  "ground": {
+   "v": "unknown"
+  },
+  "palette": {
+   "v": "unknown"
+  },
+  "knife": {
+   "v": "unknown"
+  },
+  "pressure": {
+   "v": "unknown"
+  },
+  "tilt": {
+   "v": "unknown"
+  },
+  "bristles": {
+   "v": "unknown"
+  },
+  "brusheditor": {
+   "v": "unknown"
+  },
+  "brushimport": {
+   "v": "unknown"
+  },
+  "smudge": {
+   "v": "unknown"
+  },
+  "smoothing": {
+   "v": "unknown"
+  },
+  "layers": {
+   "v": "unknown"
+  },
+  "infinite": {
+   "v": "unknown"
+  },
+  "vector": {
+   "v": "unknown"
+  },
+  "guides": {
+   "v": "unknown"
+  },
+  "selection": {
+   "v": "unknown"
+  },
+  "animation": {
+   "v": "unknown"
+  },
+  "blendmodes": {
+   "v": "unknown"
+  },
+  "layermasks": {
+   "v": "unknown"
+  },
+  "symmetry": {
+   "v": "unknown"
+  },
+  "text": {
+   "v": "yes",
+   "src": [
+    2
+   ]
+  },
+  "photos": {
+   "v": "unknown"
+  },
+  "filters": {
+   "v": "unknown"
+  },
+  "undo": {
+   "v": "unknown"
+  },
+  "timelapse": {
+   "v": "unknown"
+  },
+  "replay": {
+   "v": "yes",
+   "src": [
+    2
+   ]
+  },
+  "deterministic": {
+   "v": "unknown"
+  },
+  "editablestrokes": {
+   "v": "unknown"
+  },
+  "psd": {
+   "v": "unknown"
+  },
+  "agentapi": {
+   "v": "unknown"
+  },
+  "plugins": {
+   "v": "unknown"
+  },
+  "cloudsync": {
+   "v": "unknown"
+  },
+  "multiplayer": {
+   "v": "unknown"
+  },
+  "gallery": {
+   "v": "unknown"
+  },
+  "chat": {
+   "v": "unknown"
+  },
+  "contests": {
+   "v": "unknown"
+  },
+  "game": {
+   "v": "unknown"
+  },
+  "boardpost": {
+   "v": "unknown"
+  },
+  "tones": {
+   "v": "unknown"
+  },
+  "masks": {
+   "v": "unknown"
+  }
+ },
+ "cites": {
+  "year": [
+   1
+  ],
+  "ended": [
+   3
+  ],
+  "maker": [
+   1
+  ],
+  "platforms": [
+   1
+  ],
+  "tech": [
+   1
+  ],
+  "summary": [
+   2
+  ],
+  "strengths": [
+   2
+  ]
+ },
+ "orgs": [
+  "Art.com"
+ ],
+ "byKind": "company",
+ "tags": {
+  "platforms": [
+   "Web"
+  ],
+  "cost": "free",
+  "open": "no",
+  "license": "Proprietary",
+  "draw": true,
+  "ai": "no"
+ },
+ "icon": {
+  "file": "icons/artpad.webp",
+  "url": "https://web.archive.org/web/20110104163301/http://artpad.art.com/artpad/painter/",
+  "title": "artPad logo inside the painter",
+  "by": "Art.com",
+  "site": "web.archive.org",
+  "date": "2010",
+  "read": "2026-12-23",
+  "note": "The paint splash of its logo, from its Flash file"
+ },
+ "try": [
+  {
+   "url": "https://archive.org/details/artpad",
+   "label": "Internet Archive",
+   "kind": "emulation",
+   "price": "free",
+   "checked": "2026-12-23"
+  }
+ ],
+ "shot": {
+  "file": "screens/artpad.webp",
+  "w": 560,
+  "h": 384,
+  "alt": "ArtPad on art.com: a blank canvas, a small box of colors with size and opacity sliders, and buttons to paint, undo, replay, and save and send.",
+  "by": "art.com, via the Internet Archive",
+  "url": "https://archive.org/details/artpad",
+  "site": "archive.org",
+  "how": "archive",
+  "version": "Beta 2.2",
+  "read": "2026-12-23"
+ },
+ "approx": [
+  "year",
+  "ended"
+ ]
+}

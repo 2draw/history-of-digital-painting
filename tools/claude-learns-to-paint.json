@@ -1,0 +1,368 @@
+{
+ "id": "claude-learns-to-paint",
+ "name": "claude-learns-to-paint",
+ "maker": "ShinMegamiBoson (GitHub user); built by Claude in Claude Code",
+ "kind": "open-source project",
+ "status": "prototype",
+ "url": "https://github.com/ShinMegamiBoson/claude-learns-to-paint",
+ "platforms": "Browser (WebGL2)",
+ "price": "Free",
+ "tech": "WebGL2, plain JS, Kubelka-Munk pigments; Node CLI and Claude Code skill",
+ "summary": "A WebGL paint simulator (watercolor, sumi-e ink, pencil, gouache) plus a Claude Code skill that paints with it from reference images, with every finished painting replaying exactly.",
+ "strengths": "Agent-driven painting with a stroke-action CLI and deterministic replays.",
+ "traction": "7 stars",
+ "sources": [
+  {
+   "url": "https://github.com/ShinMegamiBoson/claude-learns-to-paint",
+   "title": "ShinMegamiBoson/claude-learns-to-paint",
+   "by": "ShinMegamiBoson",
+   "site": "GitHub",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://claude-learns-to-paint.pages.dev",
+   "title": "Claude learns to paint",
+   "site": "claude-learns-to-paint.pages.dev",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://api.github.com/repos/ShinMegamiBoson/claude-learns-to-paint/commits?per_page=100",
+   "title": "Commit history of claude-learns-to-paint",
+   "site": "GitHub REST API",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://github.com/ShinMegamiBoson/claude-learns-to-paint/commits",
+   "title": "ShinMegamiBoson/claude-learns-to-paint commits",
+   "by": "ShinMegamiBoson",
+   "site": "GitHub",
+   "read": "2026-12-23"
+  }
+ ],
+ "lastChecked": "2026-12-23",
+ "features": {
+  "browser": {
+   "v": "yes",
+   "src": [
+    1
+   ]
+  },
+  "ipad": {
+   "v": "unknown"
+  },
+  "iphone": {
+   "v": "unknown"
+  },
+  "android": {
+   "v": "unknown"
+  },
+  "desktop": {
+   "v": "no"
+  },
+  "offline": {
+   "v": "unknown"
+  },
+  "gpu": {
+   "v": "yes",
+   "note": "WebGL2",
+   "src": [
+    1
+   ]
+  },
+  "free": {
+   "v": "yes",
+   "src": [
+    1
+   ]
+  },
+  "once": {
+   "v": "unknown"
+  },
+  "subscription": {
+   "v": "unknown"
+  },
+  "opensource": {
+   "v": "yes",
+   "note": "MIT",
+   "src": [
+    1
+   ]
+  },
+  "noaitraining": {
+   "v": "unknown"
+  },
+  "aifeatures": {
+   "v": "unknown"
+  },
+  "noaccount": {
+   "v": "yes",
+   "note": "You run it from your own computer"
+  },
+  "pigment": {
+   "v": "yes",
+   "note": "Kubelka-Munk",
+   "src": [
+    1,
+    2
+   ]
+  },
+  "wetblend": {
+   "v": "yes",
+   "src": [
+    2
+   ]
+  },
+  "watercolor": {
+   "v": "yes",
+   "src": [
+    1,
+    2
+   ]
+  },
+  "impasto": {
+   "v": "unknown"
+  },
+  "drying": {
+   "v": "unknown"
+  },
+  "ground": {
+   "v": "yes",
+   "note": "paper/board choice",
+   "src": [
+    1,
+    2
+   ]
+  },
+  "palette": {
+   "v": "unknown"
+  },
+  "knife": {
+   "v": "unknown"
+  },
+  "pressure": {
+   "v": "yes"
+  },
+  "tilt": {
+   "v": "unknown"
+  },
+  "bristles": {
+   "v": "yes",
+   "note": "bending spine and tufts",
+   "src": [
+    1,
+    2
+   ]
+  },
+  "brusheditor": {
+   "v": "unknown"
+  },
+  "brushimport": {
+   "v": "unknown"
+  },
+  "smudge": {
+   "v": "unknown"
+  },
+  "smoothing": {
+   "v": "unknown"
+  },
+  "layers": {
+   "v": "unknown"
+  },
+  "infinite": {
+   "v": "unknown"
+  },
+  "vector": {
+   "v": "unknown"
+  },
+  "guides": {
+   "v": "unknown"
+  },
+  "selection": {
+   "v": "unknown"
+  },
+  "animation": {
+   "v": "unknown"
+  },
+  "blendmodes": {
+   "v": "no"
+  },
+  "layermasks": {
+   "v": "no"
+  },
+  "symmetry": {
+   "v": "no"
+  },
+  "text": {
+   "v": "no"
+  },
+  "photos": {
+   "v": "no"
+  },
+  "filters": {
+   "v": "no"
+  },
+  "undo": {
+   "v": "unknown"
+  },
+  "timelapse": {
+   "v": "yes",
+   "note": "ink timelapse video",
+   "src": [
+    1
+   ]
+  },
+  "replay": {
+   "v": "yes",
+   "note": "run.json action record, timelapse",
+   "src": [
+    1
+   ]
+  },
+  "deterministic": {
+   "v": "yes",
+   "note": "replays are deterministic, warns on code change",
+   "src": [
+    1
+   ]
+  },
+  "editablestrokes": {
+   "v": "partial",
+   "note": "runs store every action",
+   "src": [
+    1
+   ]
+  },
+  "psd": {
+   "v": "unknown"
+  },
+  "agentapi": {
+   "v": "yes",
+   "note": "ink.mjs CLI and Claude Code paint skill",
+   "src": [
+    1
+   ]
+  },
+  "plugins": {
+   "v": "unknown"
+  },
+  "cloudsync": {
+   "v": "unknown"
+  },
+  "multiplayer": {
+   "v": "unknown"
+  },
+  "gallery": {
+   "v": "unknown"
+  },
+  "chat": {
+   "v": "unknown"
+  },
+  "contests": {
+   "v": "unknown"
+  },
+  "game": {
+   "v": "unknown"
+  },
+  "boardpost": {
+   "v": "unknown"
+  },
+  "tones": {
+   "v": "unknown"
+  },
+  "masks": {
+   "v": "unknown"
+  }
+ },
+ "year": 2026,
+ "yearNote": "first commit October 5, 2026",
+ "era": "browser",
+ "oekaki": false,
+ "parents": [],
+ "story": "A GitHub user published this project in October 2026: a WebGL paint simulator and a skill that Claude, working in Claude Code, built and then used to teach itself to paint.[^1,2,3] Every finished painting is recorded and replays exactly.[^1]",
+ "cites": {
+  "year": [
+   3,
+   2
+  ],
+  "maker": [
+   1
+  ],
+  "platforms": [
+   1
+  ],
+  "price": [
+   1
+  ],
+  "tech": [
+   1
+  ],
+  "traction": [
+   1
+  ],
+  "strengths": [
+   1
+  ],
+  "summary": [
+   1,
+   2
+  ]
+ },
+ "icon": {
+  "file": "icons/claude-learns-to-paint.webp",
+  "url": "https://claude-learns-to-paint.pages.dev/",
+  "title": "Icon",
+  "by": "ShinMegamiBoson",
+  "site": "claude-learns-to-paint.pages.dev",
+  "read": "2026-12-23",
+  "note": "From claude-learns-to-paint.pages.dev"
+ },
+ "signals": {
+  "stars": 7,
+  "day": "2026-12-23"
+ },
+ "lastRelease": {
+  "date": "2026-10-05",
+  "what": "last change to its code",
+  "src": [
+   4
+  ]
+ },
+ "orgs": [
+  "ShinMegamiBoson"
+ ],
+ "byKind": "people",
+ "shot": {
+  "file": "screens/claude-learns-to-paint.webp",
+  "w": 1280,
+  "h": 800,
+  "alt": "The paint simulator, titled Ink: a watercolor of hills and fir trees at sunset, beside pigments, tools, and brush settings.",
+  "url": "https://raw.githack.com/ShinMegamiBoson/claude-learns-to-paint/main/index.html",
+  "site": "raw.githack.com",
+  "how": "captured",
+  "license": "MIT (repository)",
+  "version": "December 23, 2026",
+  "read": "2026-12-23"
+ },
+ "tags": {
+  "platforms": [
+   "Web"
+  ],
+  "cost": "free",
+  "open": "yes",
+  "license": "MIT",
+  "draw": true,
+  "ai": "yes",
+  "aiSrc": [
+   1
+  ]
+ },
+ "try": [
+  {
+   "url": "https://github.com/ShinMegamiBoson/claude-learns-to-paint",
+   "label": "Source code",
+   "kind": "source",
+   "price": "free",
+   "checked": "2026-12-23"
+  }
+ ]
+}

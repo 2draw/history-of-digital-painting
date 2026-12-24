@@ -1,0 +1,467 @@
+{
+ "id": "klad",
+ "name": "Klad",
+ "maker": "Indicode (ambewas on Hacker News)",
+ "kind": "app",
+ "status": "released",
+ "url": "https://klad.studio",
+ "platforms": "macOS and Windows (Linux from source)",
+ "price": "Free to build from source for personal use and for companies under EUR 500,000 a year in revenue (larger ones need a yearly seat per user); EUR 29 once for signed installers",
+ "tech": "Rust; CLI for agents",
+ "summary": "A 2D painting and animation app that a coding agent and a human share through a CLI. Every stroke stays editable data.",
+ "strengths": "Strokes, shapes and text are stored as editable data, so agents and people can work on one drawing.",
+ "traction": "384 GitHub stars",
+ "sources": [
+  {
+   "url": "https://api.github.com/repos/klad-app/klad",
+   "title": "klad-app/klad (repository record)",
+   "by": "GitHub",
+   "site": "GitHub API",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://api.github.com/repos/klad-app/klad/commits",
+   "title": "klad-app/klad first commit",
+   "by": "GitHub",
+   "site": "GitHub API",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=50454951",
+   "title": "Show HN: Klad, a paint app your coding agent can drive (source-available)",
+   "by": "ambewas",
+   "site": "Hacker News",
+   "date": "2026-11-11",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://klad.studio",
+   "title": "Klad | A creative studio for your AI agent",
+   "by": "Indicode",
+   "site": "klad.studio",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://github.com/klad-app/klad",
+   "title": "klad",
+   "by": "Indicode",
+   "site": "GitHub",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://github.com/klad-app/klad/releases/tag/v1.0.8",
+   "title": "klad-app/klad release v1.0.8",
+   "by": "klad-app",
+   "site": "GitHub",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://github.com/klad-app/klad/commit/2e5a00145302b446bcd236958f27cf6a9e10cff8",
+   "title": "klad 1.0.8 (commit)",
+   "by": "Indicode",
+   "site": "GitHub",
+   "date": "2026-12-22",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://raw.githubusercontent.com/klad-app/klad/main/docs/cli.md",
+   "title": "klad command line reference (docs/cli.md)",
+   "by": "klad",
+   "site": "GitHub",
+   "read": "2026-12-23"
+  }
+ ],
+ "lastChecked": "2026-12-23",
+ "features": {
+  "browser": {
+   "v": "no",
+   "note": "Ruled out for performance (HN)",
+   "src": [
+    3
+   ]
+  },
+  "ipad": {
+   "v": "unknown"
+  },
+  "iphone": {
+   "v": "no",
+   "note": "Desktop program"
+  },
+  "android": {
+   "v": "no",
+   "note": "Desktop program"
+  },
+  "desktop": {
+   "v": "yes",
+   "src": [
+    4,
+    5
+   ]
+  },
+  "offline": {
+   "v": "unknown"
+  },
+  "gpu": {
+   "v": "unknown"
+  },
+  "free": {
+   "v": "partial",
+   "note": "Free from source for personal use and companies under EUR 500k",
+   "src": [
+    5,
+    3
+   ]
+  },
+  "once": {
+   "v": "yes",
+   "note": "EUR 29 for signed installers",
+   "src": [
+    4
+   ]
+  },
+  "subscription": {
+   "v": "unknown"
+  },
+  "opensource": {
+   "v": "no",
+   "note": "Source-available, PolyForm Internal Use plus extras; CLI docs MIT",
+   "src": [
+    5,
+    3
+   ]
+  },
+  "noaitraining": {
+   "v": "unknown"
+  },
+  "aifeatures": {
+   "v": "partial",
+   "note": "Uses your own Claude or Codex; no model included",
+   "src": [
+    4,
+    5
+   ]
+  },
+  "noaccount": {
+   "v": "yes",
+   "src": [
+    5
+   ]
+  },
+  "pigment": {
+   "v": "unknown"
+  },
+  "wetblend": {
+   "v": "partial",
+   "note": "Smudging blends paint",
+   "src": [
+    5
+   ]
+  },
+  "watercolor": {
+   "v": "unknown"
+  },
+  "impasto": {
+   "v": "partial",
+   "note": "Textured oil paint brush styles",
+   "src": [
+    4,
+    5
+   ]
+  },
+  "drying": {
+   "v": "unknown"
+  },
+  "ground": {
+   "v": "unknown"
+  },
+  "palette": {
+   "v": "unknown"
+  },
+  "knife": {
+   "v": "unknown"
+  },
+  "pressure": {
+   "v": "partial",
+   "note": "Works on macOS; Linux unsupported yet",
+   "src": [
+    3,
+    5
+   ]
+  },
+  "tilt": {
+   "v": "unknown"
+  },
+  "bristles": {
+   "v": "unknown"
+  },
+  "brusheditor": {
+   "v": "yes",
+   "src": [
+    5
+   ]
+  },
+  "brushimport": {
+   "v": "unknown"
+  },
+  "smudge": {
+   "v": "yes",
+   "src": [
+    5
+   ]
+  },
+  "smoothing": {
+   "v": "unknown"
+  },
+  "layers": {
+   "v": "yes",
+   "src": [
+    5
+   ]
+  },
+  "infinite": {
+   "v": "unknown"
+  },
+  "vector": {
+   "v": "yes",
+   "note": "Shapes and strokes as editable data",
+   "src": [
+    5,
+    3
+   ]
+  },
+  "guides": {
+   "v": "unknown"
+  },
+  "selection": {
+   "v": "unknown"
+  },
+  "animation": {
+   "v": "yes",
+   "note": "Timeline, onion skins, in-betweens",
+   "src": [
+    5,
+    3
+   ]
+  },
+  "blendmodes": {
+   "v": "yes",
+   "src": [
+    8
+   ]
+  },
+  "layermasks": {
+   "v": "yes",
+   "src": [
+    5
+   ]
+  },
+  "symmetry": {
+   "v": "partial",
+   "note": "In pixel art drawings",
+   "src": [
+    5
+   ]
+  },
+  "text": {
+   "v": "yes",
+   "src": [
+    5
+   ]
+  },
+  "photos": {
+   "v": "yes",
+   "src": [
+    8
+   ]
+  },
+  "filters": {
+   "v": "yes",
+   "note": "As adjustment layers",
+   "src": [
+    8
+   ]
+  },
+  "undo": {
+   "v": "yes",
+   "note": "Persists after reopening",
+   "src": [
+    3,
+    5
+   ]
+  },
+  "timelapse": {
+   "v": "partial",
+   "note": "Video export"
+  },
+  "replay": {
+   "v": "unknown"
+  },
+  "deterministic": {
+   "v": "unknown"
+  },
+  "editablestrokes": {
+   "v": "yes",
+   "src": [
+    4,
+    3
+   ]
+  },
+  "psd": {
+   "v": "yes",
+   "note": "Exports PSD with layers",
+   "src": [
+    5
+   ]
+  },
+  "agentapi": {
+   "v": "yes",
+   "note": "klad CLI; Claude Desktop and Codex setup",
+   "src": [
+    3,
+    5
+   ]
+  },
+  "plugins": {
+   "v": "partial",
+   "note": "Agent skills; klad-client crate",
+   "src": [
+    5
+   ]
+  },
+  "cloudsync": {
+   "v": "unknown"
+  },
+  "multiplayer": {
+   "v": "unknown"
+  },
+  "gallery": {
+   "v": "unknown"
+  },
+  "chat": {
+   "v": "unknown"
+  },
+  "contests": {
+   "v": "unknown"
+  },
+  "game": {
+   "v": "unknown"
+  },
+  "boardpost": {
+   "v": "no"
+  },
+  "tones": {
+   "v": "partial",
+   "note": "Dithering for pixel art"
+  },
+  "masks": {
+   "v": "unknown"
+  }
+ },
+ "year": 2026,
+ "yearNote": "version 0.1.0, first commit November 4, 2026",
+ "era": "studio",
+ "oekaki": false,
+ "parents": [],
+ "story": "Klad appeared on GitHub in November 2026.[^1,2] Its author introduced it on Hacker News as ambewas.[^3] It is a painting and animation app that a person and a coding agent share, keeping every stroke as editable data.[^4,5]",
+ "cites": {
+  "year": [
+   2,
+   1
+  ],
+  "maker": [
+   3,
+   4
+  ],
+  "platforms": [
+   4,
+   5
+  ],
+  "price": [
+   4,
+   5
+  ],
+  "tech": [
+   3,
+   5
+  ],
+  "traction": [
+   5
+  ],
+  "strengths": [
+   4,
+   5
+  ],
+  "summary": [
+   3,
+   4
+  ]
+ },
+ "icon": {
+  "file": "icons/klad.webp",
+  "url": "https://raw.githubusercontent.com/klad-app/klad/HEAD/packaging/icon/icon.png",
+  "title": "Icon",
+  "by": "klad-app",
+  "site": "GitHub",
+  "read": "2026-12-23",
+  "note": "From GitHub"
+ },
+ "signals": {
+  "stars": 384,
+  "day": "2026-12-23"
+ },
+ "lastRelease": {
+  "date": "2026-12-22",
+  "what": "release v1.0.8",
+  "src": [
+   6
+  ]
+ },
+ "orgs": [
+  "Indicode"
+ ],
+ "byKind": "people",
+ "shot": {
+  "file": "screens/klad.webp",
+  "w": 1280,
+  "h": 800,
+  "alt": "The Klad editor: a painted fox's head in snow, with tools at left and color, brush, and layer panels at right.",
+  "by": "Klad",
+  "url": "https://klad.studio/features",
+  "site": "klad.studio",
+  "how": "developer",
+  "version": "2026",
+  "read": "2026-12-23"
+ },
+ "tags": {
+  "platforms": [
+   "Mac",
+   "Windows"
+  ],
+  "cost": "free with paid extras",
+  "open": "no",
+  "license": "PolyForm Internal Use, with extra permissions",
+  "draw": true,
+  "ai": "yes",
+  "aiSrc": [
+   7
+  ]
+ },
+ "try": [
+  {
+   "url": "https://klad.studio/",
+   "label": "Get it from Klad",
+   "kind": "download",
+   "platform": "Mac and Windows",
+   "price": "paid",
+   "checked": "2026-12-23"
+  },
+  {
+   "url": "https://github.com/klad-app/klad",
+   "label": "Source code",
+   "kind": "source",
+   "platform": "Mac, Windows, and Linux",
+   "price": "free",
+   "checked": "2026-12-23"
+  }
+ ]
+}

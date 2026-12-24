@@ -1,0 +1,361 @@
+{
+ "id": "10eastern",
+ "name": "10 Eastern",
+ "maker": "Unnamed oekaki community",
+ "kind": "community",
+ "status": "released",
+ "url": "https://10eastern.com/oekaki-history",
+ "platforms": "Browser, no Java",
+ "price": "Unknown",
+ "tech": "Browser-native rebuilds of OekakiBBS and Shi-Painter",
+ "summary": "An oekaki drawing community with boards and galleries that rebuilt OekakiBBS 1.31 and Shi-Painter 1.114 without Java in 2026, checked pixel for pixel against the originals.",
+ "strengths": "Keeps old oekaki drawings replayable via the original .pch recordings.",
+ "traction": "Unknown; oekaki board running since January 2004",
+ "sources": [
+  {
+   "url": "https://10eastern.com/oekaki-history",
+   "title": "Oekaki History",
+   "site": "10eastern",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://10eastern.com/news",
+   "title": "News",
+   "site": "10eastern",
+   "date": "2026-09-15",
+   "read": "2026-12-23"
+  }
+ ],
+ "lastChecked": "2026-12-23",
+ "features": {
+  "browser": {
+   "v": "yes",
+   "src": [
+    1
+   ]
+  },
+  "ipad": {
+   "v": "unknown"
+  },
+  "iphone": {
+   "v": "partial",
+   "note": "Maker says the site works on phones; drawing pages are sized for iPad",
+   "src": [
+    2
+   ]
+  },
+  "android": {
+   "v": "partial",
+   "note": "Maker says the site works on phones; Android is not named",
+   "src": [
+    2
+   ]
+  },
+  "desktop": {
+   "v": "unknown"
+  },
+  "offline": {
+   "v": "unknown"
+  },
+  "gpu": {
+   "v": "unknown"
+  },
+  "free": {
+   "v": "unknown"
+  },
+  "once": {
+   "v": "unknown"
+  },
+  "subscription": {
+   "v": "unknown"
+  },
+  "opensource": {
+   "v": "unknown"
+  },
+  "noaitraining": {
+   "v": "unknown"
+  },
+  "aifeatures": {
+   "v": "unknown"
+  },
+  "noaccount": {
+   "v": "partial",
+   "note": "Only on its museum boards",
+   "src": [
+    2
+   ]
+  },
+  "pigment": {
+   "v": "unknown"
+  },
+  "wetblend": {
+   "v": "unknown"
+  },
+  "watercolor": {
+   "v": "unknown"
+  },
+  "impasto": {
+   "v": "unknown"
+  },
+  "drying": {
+   "v": "unknown"
+  },
+  "ground": {
+   "v": "unknown"
+  },
+  "palette": {
+   "v": "unknown"
+  },
+  "knife": {
+   "v": "unknown"
+  },
+  "pressure": {
+   "v": "unknown"
+  },
+  "tilt": {
+   "v": "unknown"
+  },
+  "bristles": {
+   "v": "unknown"
+  },
+  "brusheditor": {
+   "v": "unknown"
+  },
+  "brushimport": {
+   "v": "unknown"
+  },
+  "smudge": {
+   "v": "unknown"
+  },
+  "smoothing": {
+   "v": "unknown"
+  },
+  "layers": {
+   "v": "unknown"
+  },
+  "infinite": {
+   "v": "unknown"
+  },
+  "vector": {
+   "v": "unknown"
+  },
+  "guides": {
+   "v": "unknown"
+  },
+  "selection": {
+   "v": "unknown"
+  },
+  "animation": {
+   "v": "unknown"
+  },
+  "blendmodes": {
+   "v": "yes",
+   "note": "In Shi-Painter",
+   "src": [
+    2
+   ]
+  },
+  "layermasks": {
+   "v": "unknown"
+  },
+  "symmetry": {
+   "v": "yes",
+   "note": "In Pixel Drawr, since 2026",
+   "src": [
+    2
+   ]
+  },
+  "text": {
+   "v": "yes",
+   "note": "In Shi-Painter",
+   "src": [
+    2
+   ]
+  },
+  "photos": {
+   "v": "partial",
+   "note": "As reference pictures, since 2026",
+   "src": [
+    2
+   ]
+  },
+  "filters": {
+   "v": "unknown"
+  },
+  "undo": {
+   "v": "unknown"
+  },
+  "timelapse": {
+   "v": "unknown"
+  },
+  "replay": {
+   "v": "yes",
+   "note": ".pch stroke replay",
+   "src": [
+    1
+   ]
+  },
+  "deterministic": {
+   "v": "yes",
+   "note": "Checked pixel for pixel against original",
+   "src": [
+    1
+   ]
+  },
+  "editablestrokes": {
+   "v": "partial",
+   "note": ".pch recordings",
+   "src": [
+    1
+   ]
+  },
+  "psd": {
+   "v": "unknown"
+  },
+  "agentapi": {
+   "v": "unknown"
+  },
+  "plugins": {
+   "v": "unknown"
+  },
+  "cloudsync": {
+   "v": "partial",
+   "note": "Members post to boards"
+  },
+  "multiplayer": {
+   "v": "unknown"
+  },
+  "gallery": {
+   "v": "yes",
+   "src": [
+    1
+   ]
+  },
+  "chat": {
+   "v": "unknown"
+  },
+  "contests": {
+   "v": "unknown"
+  },
+  "game": {
+   "v": "unknown"
+  },
+  "boardpost": {
+   "v": "yes",
+   "note": "Board and gallery site",
+   "src": [
+    1
+   ]
+  },
+  "tones": {
+   "v": "yes",
+   "note": "OekakiBBS and Shi-Painter tones",
+   "src": [
+    1
+   ]
+  },
+  "masks": {
+   "v": "yes",
+   "note": "OekakiBBS masks",
+   "src": [
+    1
+   ]
+  }
+ },
+ "year": 2004,
+ "yearNote": "its first drawing was saved January 8, 2004",
+ "era": "social",
+ "oekaki": true,
+ "parents": [
+  {
+   "id": "oekakibbs",
+   "rel": "runs a rewrite of"
+  },
+  {
+   "id": "shipainter",
+   "rel": "runs a rewrite of"
+  }
+ ],
+ "story": "10 Eastern is an oekaki community whose first saved drawing dates to January 2004.[^1] It ran OekakiBBS 1.31 and Shi-Painter, and was rebuilt as a single application in October 2007.[^1] In August and September 2026 it replaced both Java applets with browser rebuilds checked against the originals, including replay of older Shi-Painter recordings.[^1]",
+ "cites": {
+  "year": [
+   1
+  ],
+  "platforms": [
+   1
+  ],
+  "tech": [
+   1
+  ],
+  "traction": [
+   1
+  ],
+  "strengths": [
+   1
+  ],
+  "summary": [
+   1
+  ],
+  "parents": [
+   [
+    1
+   ],
+   [
+    1
+   ]
+  ],
+  "maker": [
+   1
+  ]
+ },
+ "icon": {
+  "file": "icons/10eastern.webp",
+  "url": "https://10eastern.com/favicon.ico",
+  "title": "Icon",
+  "by": "10 Eastern",
+  "site": "10eastern.com",
+  "read": "2026-12-23",
+  "note": "From 10eastern.com"
+ },
+ "lastRelease": {
+  "date": "2026-12-10",
+  "what": "OekakiBBS 1.20 museum board opened",
+  "src": [
+   1
+  ]
+ },
+ "orgs": [
+  "10 Eastern"
+ ],
+ "byKind": "community",
+ "shot": {
+  "file": "screens/10eastern.webp",
+  "w": 1280,
+  "h": 800,
+  "alt": "10 Eastern's list of current drawing boards, with a sample drawing, canvas size, and View and Draw buttons for each.",
+  "url": "https://10eastern.com/boards",
+  "site": "10eastern.com",
+  "how": "captured",
+  "version": "December 23, 2026",
+  "read": "2026-12-23"
+ },
+ "tags": {
+  "platforms": [
+   "Web"
+  ],
+  "cost": "free",
+  "open": "no",
+  "license": "Proprietary; its new apps are marked not licensed for copying or use elsewhere",
+  "draw": true,
+  "ai": "unknown"
+ },
+ "try": [
+  {
+   "url": "https://10eastern.com/boards",
+   "label": "Its drawing boards",
+   "kind": "browser",
+   "price": "unknown",
+   "checked": "2026-12-23"
+  }
+ ]
+}

@@ -1,0 +1,622 @@
+{
+ "id": "coreldraw",
+ "name": "CorelDRAW",
+ "maker": "Corel",
+ "kind": "app",
+ "status": "released",
+ "url": "https://www.coreldraw.com/",
+ "platforms": "Windows, macOS, and web; earlier also OS/2 and CTOS",
+ "price": "Subscription or one-time purchase",
+ "tech": "Vector drawing, with Corel PHOTO-PAINT for pixels",
+ "summary": "A vector drawing and page layout suite, first for Windows.",
+ "strengths": "Vector drawing, layout, and photo editing in one box, still sold without a subscription.",
+ "traction": "Ten million copies sold by 1999",
+ "sources": [
+  {
+   "url": "https://en.wikipedia.org/wiki/CorelDRAW",
+   "title": "CorelDRAW",
+   "by": "Wikipedia contributors",
+   "site": "Wikipedia",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://thecanadianencyclopedia.ca/en/article/corel-corporation",
+   "title": "Corel Corporation",
+   "site": "The Canadian Encyclopedia",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://www.corel.com/content/pdf/corporate/History_of_Corel.pdf",
+   "title": "The History of Corel",
+   "by": "Corel",
+   "site": "Corel",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://www.encyclopedia.com/books/politics-and-business-magazines/corel-corporation-1",
+   "title": "Corel Corporation",
+   "site": "Encyclopedia.com",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://www.coreldraw.com/en/product/coreldraw/",
+   "title": "Graphic design software with CorelDRAW Graphics Suite",
+   "by": "Corel",
+   "site": "CorelDRAW",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://www.coreldraw.com/en/support/updates/cdgs2026/update.html",
+   "title": "CorelDRAW Graphics Suite 2026 Update - Release Notes",
+   "by": "Corel",
+   "site": "CorelDRAW",
+   "date": "2026-12",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://product.corel.com/help/CorelDRAW/Documentation-Windows/CorelDRAW-en/CorelDRAW-LiveSketch.html",
+   "title": "LiveSketch",
+   "by": "Corel",
+   "site": "CorelDRAW Help",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://product.corel.com/help/CorelDRAW/Documentation-Windows/CorelDRAW-en/CorelDRAW-Merge-modes.html",
+   "title": "Merge modes",
+   "by": "Corel",
+   "site": "CorelDRAW Help",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://news.cision.com/corel-corporation/r/corel--announces-winners-of-2013-coreldraw--international-design-contest,c9474345",
+   "title": "Corel Announces Winners of 2013 CorelDRAW International Design Contest",
+   "by": "Corel Corporation",
+   "site": "Cision News",
+   "read": "2026-12-23"
+  }
+ ],
+ "lastChecked": "2026-12-23",
+ "features": {
+  "browser": {
+   "v": "partial",
+   "note": "CorelDRAW Web, for subscribers",
+   "src": [
+    5
+   ]
+  },
+  "ipad": {
+   "v": "partial",
+   "note": "Comments and markup only",
+   "src": [
+    1
+   ]
+  },
+  "iphone": {
+   "v": "no",
+   "note": "No phone version"
+  },
+  "android": {
+   "v": "no",
+   "note": "No phone version"
+  },
+  "desktop": {
+   "v": "yes",
+   "note": "Windows and macOS",
+   "src": [
+    5
+   ]
+  },
+  "offline": {
+   "v": "yes",
+   "note": "Desktop app",
+   "src": [
+    5
+   ]
+  },
+  "gpu": {
+   "v": "unknown"
+  },
+  "free": {
+   "v": "partial",
+   "note": "Trial",
+   "src": [
+    5
+   ]
+  },
+  "once": {
+   "v": "yes",
+   "note": "Perpetual license, with fewer features",
+   "src": [
+    5
+   ]
+  },
+  "subscription": {
+   "v": "yes",
+   "note": "Monthly or yearly",
+   "src": [
+    5
+   ]
+  },
+  "opensource": {
+   "v": "no",
+   "note": "Proprietary",
+   "src": [
+    1
+   ]
+  },
+  "noaitraining": {
+   "v": "unknown"
+  },
+  "aifeatures": {
+   "v": "yes",
+   "note": "Text to vector and text to image",
+   "src": [
+    5
+   ]
+  },
+  "noaccount": {
+   "v": "unknown"
+  },
+  "pigment": {
+   "v": "unknown"
+  },
+  "wetblend": {
+   "v": "unknown"
+  },
+  "watercolor": {
+   "v": "unknown"
+  },
+  "impasto": {
+   "v": "unknown"
+  },
+  "drying": {
+   "v": "unknown"
+  },
+  "ground": {
+   "v": "unknown"
+  },
+  "palette": {
+   "v": "unknown"
+  },
+  "knife": {
+   "v": "unknown"
+  },
+  "pressure": {
+   "v": "yes",
+   "note": "Vector brushes since version 11",
+   "src": [
+    1
+   ]
+  },
+  "tilt": {
+   "v": "unknown"
+  },
+  "bristles": {
+   "v": "unknown"
+  },
+  "brusheditor": {
+   "v": "unknown"
+  },
+  "brushimport": {
+   "v": "unknown"
+  },
+  "smudge": {
+   "v": "partial",
+   "note": "Smear tool reshapes vector objects, not paint",
+   "src": [
+    1
+   ]
+  },
+  "smoothing": {
+   "v": "yes",
+   "src": [
+    7
+   ]
+  },
+  "layers": {
+   "v": "yes",
+   "src": [
+    1
+   ]
+  },
+  "infinite": {
+   "v": "unknown"
+  },
+  "vector": {
+   "v": "yes",
+   "src": [
+    1
+   ]
+  },
+  "guides": {
+   "v": "yes",
+   "note": "Symmetry mode and perspective drawing",
+   "src": [
+    1
+   ]
+  },
+  "selection": {
+   "v": "yes",
+   "note": "Envelope and perspective",
+   "src": [
+    1,
+    3
+   ]
+  },
+  "animation": {
+   "v": "partial",
+   "note": "Separate programs in old versions: CorelMOVE and R.A.V.E.",
+   "src": [
+    1
+   ]
+  },
+  "blendmodes": {
+   "v": "yes",
+   "note": "Called merge modes",
+   "src": [
+    8
+   ]
+  },
+  "layermasks": {
+   "v": "yes",
+   "src": [
+    1
+   ]
+  },
+  "symmetry": {
+   "v": "yes",
+   "note": "Since the 2018 version",
+   "src": [
+    1
+   ]
+  },
+  "text": {
+   "v": "yes",
+   "src": [
+    5
+   ]
+  },
+  "photos": {
+   "v": "yes",
+   "src": [
+    1
+   ]
+  },
+  "filters": {
+   "v": "yes",
+   "note": "Bitmap effects",
+   "src": [
+    1
+   ]
+  },
+  "undo": {
+   "v": "unknown"
+  },
+  "timelapse": {
+   "v": "unknown"
+  },
+  "replay": {
+   "v": "unknown"
+  },
+  "deterministic": {
+   "v": "unknown"
+  },
+  "editablestrokes": {
+   "v": "yes",
+   "note": "Strokes stay editable vector paths",
+   "src": [
+    1
+   ]
+  },
+  "psd": {
+   "v": "unknown"
+  },
+  "agentapi": {
+   "v": "yes",
+   "note": "Visual Basic macros since version 9",
+   "src": [
+    1
+   ]
+  },
+  "plugins": {
+   "v": "partial",
+   "note": "Runs Photoshop plug-ins",
+   "src": [
+    1
+   ]
+  },
+  "cloudsync": {
+   "v": "partial",
+   "note": "Cloud storage, for subscribers",
+   "src": [
+    5
+   ]
+  },
+  "multiplayer": {
+   "v": "partial",
+   "note": "Shared comments and markup, not drawing together",
+   "src": [
+    1
+   ]
+  },
+  "gallery": {
+   "v": "unknown"
+  },
+  "chat": {
+   "v": "unknown"
+  },
+  "contests": {
+   "v": "yes",
+   "note": "Corel ran an international design contest",
+   "src": [
+    9
+   ]
+  },
+  "game": {
+   "v": "unknown"
+  },
+  "boardpost": {
+   "v": "unknown"
+  },
+  "tones": {
+   "v": "unknown"
+  },
+  "masks": {
+   "v": "unknown"
+  }
+ },
+ "year": 1989,
+ "yearNote": "January 1989; Corel’s own history says spring",
+ "ended": null,
+ "era": "vector",
+ "oekaki": false,
+ "origin": "Canada",
+ "parents": [],
+ "story": "Corel engineers Michel Bouillan and Pat Beirne began a drawing program in 1987 to go with the company’s desktop publishing systems.[^1] CorelDRAW came out for Windows in 1989 and soon led the market for illustration software.[^2,1] In 1992 version 3 packed drawing, photo editing, and more into one of the first graphics suites.[^3,1] Sales reached ten million copies in 1999, and the 2026 version adds generative AI.[^4,1]",
+ "cites": {
+  "origin": [
+   2
+  ],
+  "year": [
+   2,
+   1,
+   3
+  ],
+  "maker": [
+   2,
+   3
+  ],
+  "platforms": [
+   5,
+   1
+  ],
+  "price": [
+   5
+  ],
+  "tech": [
+   5,
+   1
+  ],
+  "summary": [
+   5,
+   1
+  ],
+  "strengths": [
+   5
+  ],
+  "traction": [
+   4
+  ]
+ },
+ "reach": [
+  {
+   "n": 10000000,
+   "unit": "copies",
+   "year": 1999,
+   "text": "ten million copies sold in its first ten years",
+   "src": [
+    4
+   ]
+  },
+  {
+   "n": 4000000,
+   "unit": "users",
+   "year": 1999,
+   "text": "close to 4 million users, an undated figure in an encyclopedia entry whose latest facts are from 1999",
+   "src": [
+    2
+   ]
+  }
+ ],
+ "lastRelease": {
+  "date": "2026-12",
+  "what": "December 2026 update (version 27.3)",
+  "src": [
+   6
+  ]
+ },
+ "versions": [
+  {
+   "year": 1992,
+   "name": "3",
+   "what": "becomes a suite with Photo-Paint",
+   "src": [
+    1
+   ],
+   "shot": {
+    "file": "screens/coreldraw-3-1992.webp",
+    "w": 640,
+    "h": 480,
+    "alt": "CorelDRAW 3 on Windows with a clip-art woman in a green hat, a fly-out of line and fill choices, and a strip of colors below.",
+    "by": "Screenshot from WinWorld; software by Corel",
+    "url": "https://winworldpc.com/product/corel-draw/30",
+    "site": "winworldpc.com",
+    "how": "press",
+    "version": "version 3, 1992",
+    "read": "2026-12-23"
+   }
+  },
+  {
+   "year": 1995,
+   "name": "6",
+   "what": "32-bit Windows version",
+   "src": [
+    1
+   ],
+   "shot": {
+    "file": "screens/coreldraw-6-1995.webp",
+    "w": 640,
+    "h": 480,
+    "alt": "CorelDRAW 6 on Windows 95 with a sample drawing of a vintage car inside gold curved lettering.",
+    "by": "Screenshot from WinWorld; software by Corel",
+    "url": "https://winworldpc.com/product/corel-draw/60",
+    "site": "winworldpc.com",
+    "how": "press",
+    "version": "version 6, 1995",
+    "read": "2026-12-23"
+   }
+  },
+  {
+   "year": 1999,
+   "name": "9",
+   "what": "mesh fill and artistic media tools",
+   "src": [
+    1
+   ]
+  },
+  {
+   "year": 2002,
+   "name": "11",
+   "what": "pressure-sensitive vector brushes",
+   "src": [
+    1
+   ],
+   "shot": {
+    "file": "screens/coreldraw-11-2002.webp",
+    "w": 400,
+    "h": 291,
+    "alt": "CorelDRAW 11 on Windows with a sample drawing of an orange biplane flying over a city at night.",
+    "by": "Laurence Fenn, Orchard; software by Corel",
+    "url": "https://orchardoo.com/rev/rev94.htm",
+    "site": "orchardoo.com",
+    "how": "press",
+    "version": "version 11, 2002",
+    "read": "2026-12-23"
+   }
+  },
+  {
+   "year": 2006,
+   "name": "X3",
+   "what": "crop tool, PowerTrace bitmap tracing",
+   "src": [
+    1
+   ]
+  },
+  {
+   "year": 2012,
+   "name": "X6",
+   "what": "64-bit and multi-core support",
+   "src": [
+    1
+   ],
+   "shot": {
+    "file": "screens/coreldraw-x6-2012.webp",
+    "w": 844,
+    "h": 675,
+    "alt": "CorelDRAW X6 with a drawing of dark red flowers and a purple bird, and the color harmony wheel open at right.",
+    "by": "Expert Reviews; software by Corel",
+    "url": "https://www.expertreviews.co.uk/technology/software-services/coreldraw-graphics-suite-x6-review",
+    "site": "expertreviews.co.uk",
+    "how": "press",
+    "version": "CorelDRAW X6, 2012",
+    "read": "2026-12-23"
+   }
+  },
+  {
+   "year": 2017,
+   "name": "2017",
+   "what": "LiveSketch and real-time stylus support",
+   "src": [
+    1
+   ],
+   "shot": {
+    "file": "screens/coreldraw-2017-2017.webp",
+    "w": 1280,
+    "h": 853,
+    "alt": "CorelDRAW 2017 on Windows 10 with a glossy drawing of a blue and purple hummingbird and the list of its objects at right.",
+    "by": "Creative Bloq; software by Corel",
+    "url": "https://www.creativebloq.com/reviews/review-coreldraw-2017",
+    "site": "creativebloq.com",
+    "how": "press",
+    "version": "CorelDRAW 2017 (released 2017) beta",
+    "read": "2026-12-23"
+   }
+  },
+  {
+   "year": 2019,
+   "name": "2019",
+   "what": "returns to the Mac, non-destructive effects",
+   "src": [
+    1
+   ]
+  }
+ ],
+ "icon": {
+  "file": "icons/coreldraw.webp",
+  "url": "https://commons.wikimedia.org/wiki/File:CorelDraw_logo_(2).svg",
+  "title": "App icon",
+  "site": "Wikimedia Commons",
+  "read": "2026-12-23",
+  "note": "From Wikimedia Commons"
+ },
+ "orgs": [
+  "Corel"
+ ],
+ "byKind": "company",
+ "shot": {
+  "file": "screens/coreldraw-3-1992.webp",
+  "w": 640,
+  "h": 480,
+  "alt": "CorelDRAW 3 on Windows with a clip-art woman in a green hat, a fly-out of line and fill choices, and a strip of colors below.",
+  "by": "Screenshot from WinWorld; software by Corel",
+  "url": "https://winworldpc.com/product/corel-draw/30",
+  "site": "winworldpc.com",
+  "how": "press",
+  "version": "version 3, 1992",
+  "read": "2026-12-23"
+ },
+ "vector": true,
+ "tags": {
+  "platforms": [
+   "Windows",
+   "Mac",
+   "Linux",
+   "Web",
+   "Other"
+  ],
+  "cost": "paid",
+  "open": "no",
+  "license": "Proprietary",
+  "draw": true,
+  "ai": "no",
+  "systems": [
+   "OS/2",
+   "CTOS"
+  ]
+ },
+ "signals": {
+  "hn": 3,
+  "wiki": 87447,
+  "day": "2026-12-23"
+ },
+ "try": [
+  {
+   "url": "https://www.coreldraw.com/en/free-trials/",
+   "label": "Free 15-day trial",
+   "kind": "download",
+   "platform": "Computers only",
+   "price": "free trial",
+   "checked": "2026-12-23"
+  }
+ ]
+}

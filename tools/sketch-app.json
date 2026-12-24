@@ -1,0 +1,466 @@
+{
+ "id": "sketch-app",
+ "name": "Sketch",
+ "maker": "Sketch, formerly Bohemian Coding",
+ "kind": "app",
+ "status": "released",
+ "url": "https://www.sketch.com",
+ "platforms": "macOS; a web app and an iPhone and iPad app for viewing",
+ "price": "$12 a month per editor, billed yearly, or $120 once for one Mac",
+ "tech": "Native Mac app",
+ "summary": "A vector drawing program for the Mac that became a standard tool for designing apps and websites.",
+ "strengths": "Lighter and simpler than the big design suites.",
+ "traction": "More than one million customers by 2019, Sketch says",
+ "sources": [
+  {
+   "url": "https://www.sketch.com/blog/from-one-to-one-million/",
+   "title": "From one to one million: how we grew Sketch around our incredible community",
+   "by": "Sketch",
+   "site": "Sketch Blog",
+   "date": "2020-10-22",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://www.macstories.net/reviews/sketch-for-mac-reviewed/",
+   "title": "Sketch for Mac, Reviewed",
+   "by": "Raj Ramamurthy",
+   "site": "MacStories",
+   "date": "2010-09-16",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://nira.com/sketch-history/",
+   "title": "How Sketch Took on Adobe by Making a Faster, Leaner, Cheaper Image Editor",
+   "by": "Hiten Shah",
+   "site": "Nira",
+   "date": "2019-09-30",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Sketch_(software)",
+   "title": "Sketch (software)",
+   "by": "Wikipedia contributors",
+   "site": "Wikipedia",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://www.sketch.com/pricing/",
+   "title": "Pricing for individuals, agencies & teams",
+   "by": "Sketch",
+   "site": "Sketch",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://www.sketch.com/releases/mac/",
+   "title": "Download the latest Sketch software updates",
+   "by": "Sketch",
+   "site": "Sketch",
+   "date": "2026-12-07",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://www.sketch.com/about-us/",
+   "title": "About Sketch",
+   "by": "Sketch",
+   "site": "Sketch",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://apps.apple.com/us/app/sketch-view-and-mirror/id1609224699",
+   "title": "Sketch: View and Mirror",
+   "by": "Sketch",
+   "site": "App Store",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://www.sketch.com/updates/available-on-the-mac-app-store",
+   "title": "Available on the Mac App Store",
+   "by": "Sketch",
+   "site": "Sketch",
+   "date": "2023-10-12",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://www.sketch.com/docs/glossary/",
+   "title": "Glossary",
+   "by": "Sketch",
+   "site": "sketch.com",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://www.sketch.com/docs/designing/shapes/masking-shapes/",
+   "title": "Masking shapes",
+   "by": "Sketch",
+   "site": "sketch.com",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://www.sketch.com/docs/designing/images/",
+   "title": "Images",
+   "by": "Sketch",
+   "site": "sketch.com",
+   "read": "2026-12-23"
+  }
+ ],
+ "lastChecked": "2026-12-23",
+ "features": {
+  "browser": {
+   "v": "partial",
+   "note": "Viewing and comments only",
+   "src": [
+    5
+   ]
+  },
+  "ipad": {
+   "v": "partial",
+   "note": "Viewing only",
+   "src": [
+    8
+   ]
+  },
+  "iphone": {
+   "v": "no",
+   "note": "The iPhone app only views designs",
+   "src": [
+    8
+   ]
+  },
+  "android": {
+   "v": "no",
+   "note": "No Android app"
+  },
+  "desktop": {
+   "v": "yes",
+   "note": "macOS only",
+   "src": [
+    5
+   ]
+  },
+  "offline": {
+   "v": "yes",
+   "src": [
+    5
+   ]
+  },
+  "gpu": {
+   "v": "unknown"
+  },
+  "free": {
+   "v": "partial",
+   "note": "30-day trial",
+   "src": [
+    5
+   ]
+  },
+  "once": {
+   "v": "yes",
+   "note": "$120, with a year of updates",
+   "src": [
+    5
+   ]
+  },
+  "subscription": {
+   "v": "yes",
+   "note": "$12 a month per editor, billed yearly",
+   "src": [
+    5
+   ]
+  },
+  "opensource": {
+   "v": "no"
+  },
+  "noaitraining": {
+   "v": "unknown"
+  },
+  "aifeatures": {
+   "v": "unknown"
+  },
+  "noaccount": {
+   "v": "unknown"
+  },
+  "pigment": {
+   "v": "unknown"
+  },
+  "wetblend": {
+   "v": "unknown"
+  },
+  "watercolor": {
+   "v": "unknown"
+  },
+  "impasto": {
+   "v": "unknown"
+  },
+  "drying": {
+   "v": "unknown"
+  },
+  "ground": {
+   "v": "unknown"
+  },
+  "palette": {
+   "v": "unknown"
+  },
+  "knife": {
+   "v": "unknown"
+  },
+  "pressure": {
+   "v": "unknown"
+  },
+  "tilt": {
+   "v": "unknown"
+  },
+  "bristles": {
+   "v": "unknown"
+  },
+  "brusheditor": {
+   "v": "unknown"
+  },
+  "brushimport": {
+   "v": "unknown"
+  },
+  "smudge": {
+   "v": "unknown"
+  },
+  "smoothing": {
+   "v": "unknown"
+  },
+  "layers": {
+   "v": "unknown"
+  },
+  "infinite": {
+   "v": "unknown"
+  },
+  "vector": {
+   "v": "yes",
+   "src": [
+    2
+   ]
+  },
+  "guides": {
+   "v": "unknown"
+  },
+  "selection": {
+   "v": "unknown"
+  },
+  "animation": {
+   "v": "unknown"
+  },
+  "blendmodes": {
+   "v": "yes",
+   "src": [
+    10
+   ]
+  },
+  "layermasks": {
+   "v": "yes",
+   "src": [
+    11
+   ]
+  },
+  "symmetry": {
+   "v": "unknown"
+  },
+  "text": {
+   "v": "yes",
+   "src": [
+    2
+   ]
+  },
+  "photos": {
+   "v": "yes",
+   "src": [
+    12
+   ]
+  },
+  "filters": {
+   "v": "yes",
+   "note": "Color adjustments and blurs",
+   "src": [
+    12
+   ]
+  },
+  "undo": {
+   "v": "unknown"
+  },
+  "timelapse": {
+   "v": "unknown"
+  },
+  "replay": {
+   "v": "unknown"
+  },
+  "deterministic": {
+   "v": "unknown"
+  },
+  "editablestrokes": {
+   "v": "yes",
+   "src": [
+    2
+   ]
+  },
+  "psd": {
+   "v": "unknown"
+  },
+  "agentapi": {
+   "v": "yes",
+   "note": "MCP server",
+   "src": [
+    5
+   ]
+  },
+  "plugins": {
+   "v": "yes",
+   "src": [
+    5
+   ]
+  },
+  "cloudsync": {
+   "v": "yes",
+   "src": [
+    5
+   ]
+  },
+  "multiplayer": {
+   "v": "yes",
+   "src": [
+    5
+   ]
+  },
+  "gallery": {
+   "v": "unknown"
+  },
+  "chat": {
+   "v": "unknown"
+  },
+  "contests": {
+   "v": "unknown"
+  },
+  "game": {
+   "v": "unknown"
+  },
+  "boardpost": {
+   "v": "unknown"
+  },
+  "tones": {
+   "v": "unknown"
+  },
+  "masks": {
+   "v": "unknown"
+  }
+ },
+ "year": 2010,
+ "ended": null,
+ "era": "vector",
+ "oekaki": false,
+ "origin": "Netherlands",
+ "parents": [
+  {
+   "name": "DrawIt",
+   "rel": "same maker as",
+   "text": "Sketch rethought parts of DrawIt, and the two were offered side by side with different goals"
+  }
+ ],
+ "story": "Pieter Omvlee had made the Mac drawing program DrawIt, and rethought parts of it for Sketch, released in September 2010.[^2,4] Emanuel Sá is the other cofounder.[^1] Many Fireworks users moved to Sketch after Adobe ended that program in May 2013.[^3] Sketch left the Mac App Store in December 2015 and returned to it in October 2023.[^4,9] It has since added shared editing.[^5]",
+ "cites": {
+  "year": [
+   4,
+   2
+  ],
+  "maker": [
+   1,
+   7
+  ],
+  "parents": [
+   [
+    2
+   ]
+  ],
+  "platforms": [
+   5,
+   8
+  ],
+  "price": [
+   5
+  ],
+  "tech": [
+   5
+  ],
+  "summary": [
+   3
+  ],
+  "strengths": [
+   3
+  ],
+  "traction": [
+   1
+  ],
+  "origin": [
+   3,
+   4
+  ]
+ },
+ "reach": [
+  {
+   "n": 1000000,
+   "unit": "users",
+   "year": 2019,
+   "text": "passed one million customers in 2019, Sketch says",
+   "src": [
+    1
+   ]
+  }
+ ],
+ "lastRelease": {
+  "date": "2026-12-07",
+  "what": "version 2026.4.2",
+  "src": [
+   6
+  ]
+ },
+ "icon": {
+  "file": "icons/sketch-app.webp",
+  "url": "https://commons.wikimedia.org/wiki/File:Sketch_Logo.svg",
+  "title": "App icon",
+  "site": "Wikimedia Commons",
+  "read": "2026-12-23",
+  "note": "From Wikimedia Commons"
+ },
+ "orgs": [
+  "Sketch"
+ ],
+ "byKind": "company",
+ "shot": {
+  "file": "screens/sketch-app.webp",
+  "w": 960,
+  "h": 718,
+  "alt": "An early Sketch window on a Mac with a vector landscape of clouds, hills, and faceless men in ties under a toolbar.",
+  "by": "MacStories; program by Bohemian Coding",
+  "url": "https://www.macstories.net/mac/sneak-peek-sketch-vector-drawing-application-by-bohemian-coding/",
+  "site": "macstories.net",
+  "how": "press",
+  "version": "about 2010",
+  "read": "2026-12-23"
+ },
+ "vector": true,
+ "tags": {
+  "platforms": [
+   "Mac"
+  ],
+  "cost": "paid",
+  "open": "no",
+  "draw": true,
+  "ai": "no"
+ },
+ "signals": {
+  "wiki": 12049,
+  "day": "2026-12-23"
+ },
+ "try": [
+  {
+   "url": "https://www.sketch.com/pricing/",
+   "label": "Free 30-day trial",
+   "kind": "download",
+   "platform": "Mac",
+   "price": "free trial",
+   "checked": "2026-12-23"
+  }
+ ]
+}

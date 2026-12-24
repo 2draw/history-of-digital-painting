@@ -1,0 +1,481 @@
+{
+ "id": "mypaint",
+ "name": "MyPaint",
+ "maker": "Martin Renold and contributors",
+ "kind": "open-source project",
+ "status": "released",
+ "url": "https://mypaint.app/",
+ "platforms": "Linux, Windows, macOS",
+ "price": "Free",
+ "tech": "Python with the libmypaint C brush library",
+ "summary": "A free painting program with an unbounded canvas and a deep brush engine, for tablet users.",
+ "strengths": "Expressive brushes that other programs reuse through libmypaint.",
+ "traction": "Unknown",
+ "lastChecked": "2026-12-23",
+ "sources": [
+  {
+   "url": "https://log2.ch/2009/developer-monologue-short-history-of-mypaint/",
+   "title": "Developer Monologue: Short History of MyPaint",
+   "by": "Martin Renold",
+   "site": "log2",
+   "date": "2009-06-18",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/MyPaint",
+   "title": "MyPaint",
+   "by": "Wikipedia contributors",
+   "site": "Wikipedia",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://librearts.org/2010/01/mypaint-0-8-0-review/",
+   "title": "MyPaint 0.8.0 released",
+   "by": "Ilya Portnov",
+   "site": "Libre Arts",
+   "date": "2010-01-31",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://github.com/mypaint/mypaint/commits",
+   "title": "mypaint/mypaint commits",
+   "by": "mypaint",
+   "site": "GitHub",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://api.github.com/repos/mypaint/mypaint/releases",
+   "title": "mypaint/mypaint releases (repository API)",
+   "site": "GitHub",
+   "read": "2026-12-23"
+  },
+  {
+   "url": "https://flathub.org/api/v2/stats/org.mypaint.MyPaint",
+   "title": "MyPaint install statistics",
+   "site": "Flathub",
+   "read": "2026-12-23"
+  },
+  {
+   "title": "MyPaint alcanza la versión 1.0 - Genbeta",
+   "url": "https://www.genbeta.com/imagen-digital/mypaint-alcanza-la-version-10-con-una-interfaz-de-usuario-mejorada"
+  },
+  {
+   "title": "MyPaint 1.1.0 released - Libre Arts",
+   "url": "https://librearts.org/2013/01/mypaint-1-1-0-released/"
+  },
+  {
+   "title": "mypaint/mypaint release v1.2.0",
+   "url": "https://github.com/mypaint/mypaint/releases/tag/v1.2.0"
+  },
+  {
+   "title": "mypaint/mypaint release v2.0.0",
+   "url": "https://github.com/mypaint/mypaint/releases/tag/v2.0.0"
+  },
+  {
+   "url": "https://github.com/mypaint/mypaint/wiki/User-Manual-v0.9.0",
+   "title": "User Manual v0.9.0",
+   "by": "MyPaint contributors",
+   "site": "GitHub",
+   "read": "2026-12-23"
+  }
+ ],
+ "year": 2005,
+ "ended": null,
+ "era": "studio",
+ "oekaki": false,
+ "origin": null,
+ "parents": [],
+ "story": "Martin Renold started MyPaint in 2004 after getting a tablet, and released it in 2005.[^1,2] It offered a canvas with no fixed size and procedural brushes, later split out as libmypaint for use in other programs.[^2] The latest stable release listed is 2.0.1 from 2020.[^2]",
+ "features": {
+  "browser": {
+   "v": "no",
+   "src": [
+    2
+   ]
+  },
+  "ipad": {
+   "v": "unknown"
+  },
+  "iphone": {
+   "v": "no",
+   "note": "Desktop only"
+  },
+  "android": {
+   "v": "no",
+   "note": "Desktop only"
+  },
+  "desktop": {
+   "v": "yes",
+   "src": [
+    2
+   ]
+  },
+  "offline": {
+   "v": "yes"
+  },
+  "gpu": {
+   "v": "unknown"
+  },
+  "free": {
+   "v": "yes",
+   "src": [
+    2
+   ]
+  },
+  "once": {
+   "v": "no"
+  },
+  "subscription": {
+   "v": "no"
+  },
+  "opensource": {
+   "v": "yes",
+   "note": "GPL-2.0-or-later; libmypaint ISC",
+   "src": [
+    2
+   ]
+  },
+  "noaitraining": {
+   "v": "unknown"
+  },
+  "aifeatures": {
+   "v": "unknown"
+  },
+  "noaccount": {
+   "v": "yes"
+  },
+  "pigment": {
+   "v": "unknown"
+  },
+  "wetblend": {
+   "v": "unknown"
+  },
+  "watercolor": {
+   "v": "unknown"
+  },
+  "impasto": {
+   "v": "unknown"
+  },
+  "drying": {
+   "v": "unknown"
+  },
+  "ground": {
+   "v": "unknown"
+  },
+  "palette": {
+   "v": "unknown"
+  },
+  "knife": {
+   "v": "unknown"
+  },
+  "pressure": {
+   "v": "yes",
+   "src": [
+    2,
+    3
+   ]
+  },
+  "tilt": {
+   "v": "unknown"
+  },
+  "bristles": {
+   "v": "unknown"
+  },
+  "brusheditor": {
+   "v": "yes",
+   "src": [
+    1,
+    3
+   ]
+  },
+  "brushimport": {
+   "v": "unknown"
+  },
+  "smudge": {
+   "v": "yes",
+   "note": "Through smudge and blending brushes",
+   "src": [
+    11
+   ]
+  },
+  "smoothing": {
+   "v": "yes",
+   "src": [
+    9
+   ]
+  },
+  "layers": {
+   "v": "yes",
+   "src": [
+    2,
+    3
+   ]
+  },
+  "infinite": {
+   "v": "yes",
+   "src": [
+    2
+   ]
+  },
+  "vector": {
+   "v": "unknown"
+  },
+  "guides": {
+   "v": "yes",
+   "note": "Symmetry modes",
+   "src": [
+    2
+   ]
+  },
+  "selection": {
+   "v": "unknown"
+  },
+  "animation": {
+   "v": "unknown"
+  },
+  "blendmodes": {
+   "v": "yes",
+   "src": [
+    8
+   ]
+  },
+  "layermasks": {
+   "v": "yes",
+   "note": "Through layer modes",
+   "src": [
+    9
+   ]
+  },
+  "symmetry": {
+   "v": "yes",
+   "src": [
+    8
+   ]
+  },
+  "text": {
+   "v": "unknown"
+  },
+  "photos": {
+   "v": "partial",
+   "note": "As backgrounds",
+   "src": [
+    9
+   ]
+  },
+  "filters": {
+   "v": "no",
+   "src": [
+    3
+   ]
+  },
+  "undo": {
+   "v": "yes"
+  },
+  "timelapse": {
+   "v": "unknown"
+  },
+  "replay": {
+   "v": "unknown"
+  },
+  "deterministic": {
+   "v": "unknown"
+  },
+  "editablestrokes": {
+   "v": "unknown"
+  },
+  "psd": {
+   "v": "unknown"
+  },
+  "agentapi": {
+   "v": "unknown"
+  },
+  "plugins": {
+   "v": "unknown"
+  },
+  "cloudsync": {
+   "v": "unknown"
+  },
+  "multiplayer": {
+   "v": "unknown"
+  },
+  "gallery": {
+   "v": "unknown"
+  },
+  "chat": {
+   "v": "unknown"
+  },
+  "contests": {
+   "v": "unknown"
+  },
+  "game": {
+   "v": "unknown"
+  },
+  "boardpost": {
+   "v": "unknown"
+  },
+  "tones": {
+   "v": "unknown"
+  },
+  "masks": {
+   "v": "unknown"
+  }
+ },
+ "cites": {
+  "year": [
+   2
+  ],
+  "maker": [
+   1,
+   2,
+   3
+  ],
+  "platforms": [
+   2
+  ],
+  "price": [
+   2
+  ],
+  "tech": [
+   2
+  ],
+  "strengths": [
+   2,
+   3
+  ],
+  "summary": [
+   2,
+   3
+  ],
+  "parents": []
+ },
+ "icon": {
+  "file": "icons/mypaint.webp",
+  "url": "https://raw.githubusercontent.com/mypaint/mypaint/HEAD/data/pixmaps/mypaint_logo.svg",
+  "title": "Icon",
+  "by": "mypaint",
+  "site": "GitHub",
+  "read": "2026-12-23",
+  "note": "From GitHub"
+ },
+ "signals": {
+  "wiki": 7423,
+  "hn": 7,
+  "stars": 3036,
+  "day": "2026-12-23"
+ },
+ "lastRelease": {
+  "date": "2026-12-18",
+  "what": "last change to its code",
+  "src": [
+   4
+  ]
+ },
+ "reach": [
+  {
+   "n": 369890,
+   "unit": "downloads",
+   "year": 2026,
+   "text": "369,890 downloads of one file, the Windows installer of version 2.0.1, by GitHub’s count",
+   "src": [
+    5
+   ]
+  },
+  {
+   "n": 88714,
+   "unit": "downloads",
+   "year": 2026,
+   "text": "88,714 installs on Linux from Flathub, by Flathub’s count",
+   "src": [
+    6
+   ]
+  }
+ ],
+ "versions": [
+  {
+   "year": 2010,
+   "name": "0.8",
+   "what": "new color selector",
+   "src": [
+    3
+   ]
+  },
+  {
+   "year": 2011,
+   "name": "1.0",
+   "what": "improved interface, scratchpad",
+   "src": [
+    7
+   ]
+  },
+  {
+   "year": 2013,
+   "name": "1.1",
+   "what": "line and ellipse tools, blending modes",
+   "src": [
+    8
+   ]
+  },
+  {
+   "year": 2016,
+   "name": "1.2",
+   "what": "inking, flood fill, and layer groups",
+   "src": [
+    9
+   ]
+  },
+  {
+   "year": 2020,
+   "name": "2.0",
+   "what": "pigment blending, more symmetry modes",
+   "src": [
+    10
+   ]
+  }
+ ],
+ "orgs": [
+  "MyPaint contributors"
+ ],
+ "byKind": "community",
+ "shot": {
+  "file": "screens/mypaint.webp",
+  "w": 1048,
+  "h": 773,
+  "alt": "MyPaint window with the Wikipedia globe open and the word Wikipedia handwritten below it in pencil.",
+  "by": "LunaVorax, Wikimedia Commons",
+  "url": "https://commons.wikimedia.org/wiki/File:MyPaint_v1.1.0_screenshot.png",
+  "site": "commons.wikimedia.org",
+  "how": "free-license",
+  "license": "Public domain",
+  "version": "1.1.0 (2014)",
+  "read": "2026-12-23"
+ },
+ "tags": {
+  "platforms": [
+   "Linux",
+   "Windows",
+   "Mac"
+  ],
+  "cost": "free",
+  "open": "yes",
+  "license": "GPL-2.0-or-later (libmypaint: ISC)",
+  "draw": true,
+  "ai": "no"
+ },
+ "try": [
+  {
+   "url": "https://github.com/mypaint/mypaint/releases",
+   "label": "Free download",
+   "kind": "download",
+   "platform": "Windows, Linux",
+   "price": "free",
+   "checked": "2026-12-23"
+  },
+  {
+   "url": "https://github.com/mypaint/mypaint",
+   "label": "Source code",
+   "kind": "source",
+   "price": "free",
+   "checked": "2026-12-23"
+  }
+ ]
+}

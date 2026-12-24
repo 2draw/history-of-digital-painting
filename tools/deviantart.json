@@ -1,0 +1,496 @@
+{
+ "id": "deviantart",
+ "name": "DeviantArt",
+ "kind": "art site",
+ "era": "share",
+ "maker": "Scott Jarkoff, Matt Stephens, and Angelo Sotira",
+ "orgs": [
+  "deviantART",
+  "Wix"
+ ],
+ "byKind": "company",
+ "url": "https://www.deviantart.com/",
+ "status": "released",
+ "origin": "United States",
+ "year": 2000,
+ "yearNote": "August 2000; Wikipedia gives August 7, and a 2005 account says August 5",
+ "ended": null,
+ "summary": "A gallery and social network where members post artwork, comment on each other's pictures, and follow artists they like.",
+ "story": "Scott Jarkoff coded deviantART in 2000 as the skins section of Angelo Sotira's music site, and Matt Stephens proposed opening it to other art.[^1] Members got a gallery and comments, and some found paid work there.[^2,6] Wix bought it in 2017.[^3] Its November 2022 image generator, DreamUp, built on Stable Diffusion,[^5,8] drew an outcry. DeviantArt then labeled all members' work as not authorized for AI datasets.[^5,6] Three artists sued it and two AI companies in January 2023, and the case was still open in February 2026.[^6,9]",
+ "reach": [
+  {
+   "n": 2000000,
+   "unit": "users",
+   "year": 2005,
+   "text": "two million registered users, per a November 2005 article",
+   "src": [
+    1
+   ]
+  },
+  {
+   "n": 100000000,
+   "unit": "works",
+   "year": 2010,
+   "text": "passed 100 million submissions around its tenth birthday",
+   "src": [
+    11
+   ]
+  },
+  {
+   "n": 14000000,
+   "unit": "users",
+   "year": 2011,
+   "text": "more than 14 million members, per a January 2011 article",
+   "src": [
+    2
+   ]
+  },
+  {
+   "n": 40000000,
+   "unit": "users",
+   "year": 2017,
+   "text": "more than 40 million registered members when Wix bought it, per TechCrunch",
+   "src": [
+    3
+   ]
+  },
+  {
+   "n": 325000000,
+   "unit": "works",
+   "year": 2017,
+   "text": "some 325 million pieces of art when Wix bought it, per TechCrunch",
+   "src": [
+    3
+   ]
+  },
+  {
+   "n": 110000000,
+   "unit": "users",
+   "year": 2025,
+   "text": "nearly 110 million registered users in 2025, by its own count",
+   "src": [
+    4
+   ]
+  }
+ ],
+ "versions": [
+  {
+   "year": 2002,
+   "name": "Version 2",
+   "what": "Added picture thumbnails to the browse page",
+   "src": [
+    10
+   ]
+  },
+  {
+   "year": 2010,
+   "name": "muro",
+   "what": "Let members draw in the browser, including drawings left as comments",
+   "src": [
+    2,
+    12
+   ],
+   "shot": {
+    "file": "screens/deviantart-muro-2010.webp",
+    "w": 1087,
+    "h": 531,
+    "alt": "deviantART muro: an orange letter g drawn with the Webink brush, with layers on the right and colors and a row of brushes below.",
+    "by": "New Atlas (Gizmag)",
+    "url": "https://newatlas.com/deviantart-launches-free-html5-drawing-app/16027",
+    "site": "newatlas.com",
+    "how": "press",
+    "version": "August 2010",
+    "read": "2026-12-23"
+   }
+  },
+  {
+   "year": 2019,
+   "name": "Eclipse",
+   "what": "Redesigned the whole site; members made clear they preferred the old one, Slate reported",
+   "src": [
+    4,
+    6
+   ],
+   "shot": {
+    "file": "screens/deviantart-2019.webp",
+    "w": 1100,
+    "h": 850,
+    "alt": "DeviantArt's Eclipse design in near-black: a wall of popular art with a white stag, a planet, a Godzilla-style mammoth, and a red dragon.",
+    "by": "DeviantArt, via the Internet Archive; art by its members",
+    "url": "https://web.archive.org/web/20190814233405/https://www.deviantart.com/",
+    "site": "web.archive.org",
+    "how": "archive",
+    "version": "front page on August 14, 2019",
+    "read": "2026-12-23"
+   }
+  },
+  {
+   "year": 2022,
+   "name": "DreamUp",
+   "what": "Added an AI image generator, followed by a default label saying members' work is not authorized for AI datasets",
+   "src": [
+    5,
+    6
+   ]
+  }
+ ],
+ "parents": [
+  {
+   "name": "Dimension Music",
+   "rel": "grew out of",
+   "text": "It was planned as the application skins section of Angelo Sotira's MP3 site, Dimension Music, later called DMusic"
+  }
+ ],
+ "features": {
+  "browser": {
+   "v": "unknown"
+  },
+  "ipad": {
+   "v": "unknown"
+  },
+  "iphone": {
+   "v": "unknown"
+  },
+  "android": {
+   "v": "unknown"
+  },
+  "desktop": {
+   "v": "unknown"
+  },
+  "offline": {
+   "v": "unknown"
+  },
+  "gpu": {
+   "v": "unknown"
+  },
+  "free": {
+   "v": "unknown"
+  },
+  "once": {
+   "v": "unknown"
+  },
+  "subscription": {
+   "v": "unknown"
+  },
+  "opensource": {
+   "v": "unknown"
+  },
+  "noaitraining": {
+   "v": "unknown"
+  },
+  "aifeatures": {
+   "v": "unknown"
+  },
+  "noaccount": {
+   "v": "unknown"
+  },
+  "pigment": {
+   "v": "unknown"
+  },
+  "wetblend": {
+   "v": "unknown"
+  },
+  "watercolor": {
+   "v": "unknown"
+  },
+  "impasto": {
+   "v": "unknown"
+  },
+  "drying": {
+   "v": "unknown"
+  },
+  "ground": {
+   "v": "unknown"
+  },
+  "palette": {
+   "v": "unknown"
+  },
+  "knife": {
+   "v": "unknown"
+  },
+  "pressure": {
+   "v": "unknown"
+  },
+  "tilt": {
+   "v": "unknown"
+  },
+  "bristles": {
+   "v": "unknown"
+  },
+  "brusheditor": {
+   "v": "unknown"
+  },
+  "brushimport": {
+   "v": "unknown"
+  },
+  "smudge": {
+   "v": "unknown"
+  },
+  "smoothing": {
+   "v": "unknown"
+  },
+  "layers": {
+   "v": "unknown"
+  },
+  "infinite": {
+   "v": "unknown"
+  },
+  "vector": {
+   "v": "unknown"
+  },
+  "guides": {
+   "v": "unknown"
+  },
+  "selection": {
+   "v": "unknown"
+  },
+  "animation": {
+   "v": "unknown"
+  },
+  "blendmodes": {
+   "v": "unknown"
+  },
+  "layermasks": {
+   "v": "unknown"
+  },
+  "symmetry": {
+   "v": "unknown"
+  },
+  "text": {
+   "v": "unknown"
+  },
+  "photos": {
+   "v": "unknown"
+  },
+  "filters": {
+   "v": "unknown"
+  },
+  "undo": {
+   "v": "unknown"
+  },
+  "timelapse": {
+   "v": "unknown"
+  },
+  "replay": {
+   "v": "unknown"
+  },
+  "deterministic": {
+   "v": "unknown"
+  },
+  "editablestrokes": {
+   "v": "unknown"
+  },
+  "psd": {
+   "v": "unknown"
+  },
+  "agentapi": {
+   "v": "unknown"
+  },
+  "plugins": {
+   "v": "unknown"
+  },
+  "cloudsync": {
+   "v": "unknown"
+  },
+  "multiplayer": {
+   "v": "unknown"
+  },
+  "gallery": {
+   "v": "unknown"
+  },
+  "chat": {
+   "v": "unknown"
+  },
+  "contests": {
+   "v": "unknown"
+  },
+  "game": {
+   "v": "unknown"
+  },
+  "boardpost": {
+   "v": "unknown"
+  },
+  "tones": {
+   "v": "unknown"
+  },
+  "masks": {
+   "v": "unknown"
+  }
+ },
+ "sources": [
+  {
+   "read": "2026-12-23",
+   "title": "The story of an art corporation",
+   "by": "Maija \"DiamonDie\" Haavisto",
+   "site": "Hugi 31",
+   "date": "2005-11",
+   "url": "https://hugi.scene.org/online/hugi31/hugi%2031%20-%20demoscene%20forum%20diamondie%20the%20story%20of%20an%20art%20corporation.htm"
+  },
+  {
+   "read": "2026-12-23",
+   "title": "Innovator: DeviantART's Angelo Sotira",
+   "by": "Jennifer Wang",
+   "site": "Entrepreneur",
+   "date": "2011-01-25",
+   "url": "https://www.entrepreneur.com/leadership/innovator-deviantarts-angelo-sotira/217859"
+  },
+  {
+   "read": "2026-12-23",
+   "title": "Website builder Wix acquires art community DeviantArt for $36M",
+   "by": "Ingrid Lunden",
+   "site": "TechCrunch",
+   "date": "2017-02-23",
+   "url": "https://techcrunch.com/2017/02/23/website-builder-wix-acquires-art-community-deviantart-for-36m/"
+  },
+  {
+   "read": "2026-12-23",
+   "title": "DeviantArt at 25: Why deliberate growth matters",
+   "by": "DeviantArt Team",
+   "site": "DeviantArt",
+   "date": "2026-02-05",
+   "url": "https://www.deviantart.com/team/journal/DeviantArt-at-25-Why-deliberate-growth-matters-1295430763"
+  },
+  {
+   "read": "2026-12-23",
+   "title": "Create AI-Generated Art Fairly with DreamUp",
+   "by": "DeviantArt Team",
+   "site": "DeviantArt",
+   "date": "2022-11-11",
+   "url": "https://www.deviantart.com/team/journal/Create-AI-Generated-Art-Fairly-with-DreamUp-933537821"
+  },
+  {
+   "read": "2026-12-23",
+   "title": "The Tragic Downfall of the Internet's Art Gallery",
+   "by": "Nitish Pahwa",
+   "site": "Slate",
+   "date": "2024-05-16",
+   "url": "https://slate.com/technology/2024/05/deviantart-what-happened-ai-decline-lawsuit-stability.html"
+  },
+  {
+   "read": "2026-12-23",
+   "title": "DeviantArt",
+   "by": "Wikipedia contributors",
+   "site": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/DeviantArt"
+  },
+  {
+   "read": "2026-12-23",
+   "title": "DeviantArt provides a way for artists to opt out of AI art generators",
+   "by": "Kyle Wiggers",
+   "site": "TechCrunch",
+   "date": "2022-11-11",
+   "url": "https://techcrunch.com/2022/11/11/deviantart-provides-a-way-for-artists-to-opt-out-of-ai-art-generators/"
+  },
+  {
+   "read": "2026-12-23",
+   "title": "Sarah Andersen's copyright lawsuit, the 1st filed v. AI companies, gets pushed back again at her request",
+   "site": "Chat GPT Is Eating the World",
+   "date": "2026-02-03",
+   "url": "https://chatgptiseatingtheworld.com/2026/02/03/sarah-andersens-copyright-lawsuit-the-1st-filed-v-ai-companies-gets-pushed-back-again-at-her-request/"
+  },
+  {
+   "read": "2026-12-23",
+   "title": "Evolution of the DeviantArt Logo",
+   "by": "DeviantArt Team",
+   "site": "DeviantArt",
+   "date": "2023-07-31",
+   "url": "https://www.deviantart.com/team/journal/Evolution-of-the-DeviantArt-Logo-971262680"
+  },
+  {
+   "read": "2026-12-23",
+   "title": "Interview with Angelo Sotira, CEO of deviantART",
+   "by": "Cyan Banister",
+   "site": "TechCrunch",
+   "date": "2010-08-22",
+   "url": "https://techcrunch.com/2010/08/22/stop-being-weak-an-interview-with-angelo-sotira-ceo-of-deviantart-com-tctv/"
+  },
+  {
+   "read": "2026-12-23",
+   "title": "deviantART Announces Groundbreaking HTML5 Drawing Tool -- deviantART Muro",
+   "by": "deviantART",
+   "site": "PR Newswire",
+   "date": "2010-08-09",
+   "url": "https://prnewswire.com/news-releases/deviantart-announces-groundbreaking-html5-drawing-tool----deviantart-muro-100298909.html"
+  }
+ ],
+ "cites": {
+  "year": [
+   1,
+   7
+  ],
+  "maker": [
+   1,
+   7
+  ],
+  "origin": [
+   3,
+   12
+  ],
+  "summary": [
+   2,
+   7
+  ],
+  "parents": [
+   [
+    1
+   ]
+  ]
+ },
+ "lastChecked": "2026-12-23",
+ "icon": {
+  "file": "icons/deviantart.webp",
+  "url": "https://st.deviantart.net/eclipse/icons/android-192.png",
+  "title": "DeviantArt’s icon",
+  "by": "DeviantArt",
+  "site": "deviantart.com",
+  "read": "2026-12-23",
+  "note": "DeviantArt’s icon, from deviantart.com"
+ },
+ "signals": {
+  "hn": 54,
+  "wiki": 477189,
+  "day": "2026-12-23"
+ },
+ "shot": {
+  "file": "screens/deviantart-2000.webp",
+  "w": 752,
+  "h": 850,
+  "alt": "An early deviantART front page in gray-green, two months after launch: a DEVIANTART.COM banner, text lists of new application skins and art, and one small Daily Deviation picture.",
+  "by": "deviantART, via the Internet Archive",
+  "url": "https://web.archive.org/web/20001009050236/http://www.deviantart.com/",
+  "site": "web.archive.org",
+  "how": "archive",
+  "version": "front page on October 9, 2000",
+  "read": "2026-12-23"
+ },
+ "try": [
+  {
+   "url": "https://www.deviantart.com/",
+   "label": "The site itself",
+   "kind": "browser",
+   "price": "unknown",
+   "checked": "2026-12-23"
+  },
+  {
+   "url": "https://www.deviantart.com/studio/draw/",
+   "label": "DeviantArt Draw (needs login)",
+   "kind": "browser",
+   "price": "unknown",
+   "checked": "2026-12-23"
+  }
+ ],
+ "pics": [
+  {
+   "file": "screens/deviantart.webp",
+   "w": 1100,
+   "h": 900,
+   "alt": "deviantART front page in green-gray: rows of recent art, prints, and favorites, with a count of 12,647,314 deviations.",
+   "by": "deviantART, via the Internet Archive",
+   "url": "https://web.archive.org/web/20050601233126/http://www.deviantart.com/",
+   "site": "web.archive.org",
+   "how": "archive",
+   "version": "its front page in June 2005",
+   "read": "2026-12-23"
+  }
+ ]
+}
