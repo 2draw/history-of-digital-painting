@@ -345,11 +345,11 @@
  "icon": {
   "file": "icons/lascauxpro.webp",
   "url": "https://lascaux.studio/pro/",
-  "title": "Site icon",
-  "by": "Lascaux Studio",
+  "title": "App icon, painted in Lascaux Pro",
+  "by": "2draw.net",
   "site": "lascaux.studio",
-  "read": "2026-12-23",
-  "note": "Lascaux Studio’s icon"
+  "read": "2026-12-24",
+  "note": "From the author of Lascaux Pro"
  },
  "orgs": [
   "2draw.net"
