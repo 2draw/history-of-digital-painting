@@ -1,7 +1,7 @@
 // Writes what search engines and people without the script need, into dist/ of the history repo:
 //   tools/<id>/index.html  a plain page for every tool, made from the popup the main page draws, so the two always say the same
-//   tools/index.html       every tool by decade
-//   style.css, sitemap.xml, robots.txt, 404.html, and the head and A to Z list of the main page
+//   tools/index.html       every tool, by year or A to Z, with pictures or icons
+//   style.css, sitemap.xml, robots.txt, 404.html, and the head of the main page
 //   node pages.js          (after build.js, in the history repo; publish.sh runs it)
 const fs = require("fs"), os = require("os"), path = require("path"), { spawnSync } = require("child_process");
 const dir = __dirname, dist = path.join(dir, "dist"), SITE = "https://history-of-digital.2draw.net/", NAME = "A History of Digital Painting";
@@ -116,17 +116,26 @@ ${p.body}</article>
   map.push({ url, mod: mod.get(`tools/${t.id}.json`) || updated, pics });
 }
 
-// 3. Every tool on one page, by decade, and an A to Z list on the main page: plain links that need no script.
-const line = (t) => { const q = /<figure class="pic"><img[^>]* src="(?:screens|shots|thumbs)\/([^"]+)"[^>]*>/.exec(pop[t.id]?.body || "")?.[1], tall = (t.shot?.h || 0) > (t.shot?.w || 1); return `<li><a href="${href(t.id)}"><span class="ph${q ? "" : " no"}">${q ? `<img src="/thumbs/${esc(q)}" alt=""${tall ? ' style="object-position:50% 8%"' : ""} loading="lazy" decoding="async">` : (t.icon ? `<img src="/${t.icon.file}" alt="" loading="lazy" decoding="async">` : `<i aria-hidden="true">${esc(short(t.name)[0])}</i>`)}</span><b>${esc(short(t.name))}</b></a><i>${yr(t)}</i><small>${esc(plain(t.summary))}</small></li>`; }, dec = [...new Set(order.map((t) => Math.floor(t.year / 10) * 10))], rest = tools.filter((t) => !t.year);
-const allDesc = `All ${tools.length} paint programs, drawing apps, oekaki tools, and art websites in this history, by decade, each with its dates, pictures, and sources.`, allTitle = `All ${tools.length} Paint Programs, Drawing Apps, and Art Websites | ${NAME}`;
+// 3. Every tool on one page: plain links by decade that need no script. The script adds the A to Z order and the icons.
+const az = new Map([...tools].sort((a, b) => short(a.name).toLowerCase().localeCompare(short(b.name).toLowerCase())).map((t, i) => [t.id, i]));
+const line = (t) => {
+  const q = /<figure class="pic"><img[^>]* src="(?:screens|shots|thumbs)\/([^"]+)"[^>]*>/.exec(pop[t.id]?.body || "")?.[1], tall = (t.shot?.h || 0) > (t.shot?.w || 1);
+  const ic = t.icon ? `<img src="/${t.icon.file}" alt="" loading="lazy" decoding="async">` : `<i aria-hidden="true">${esc(short(t.name)[0])}</i>`;
+  return `<li data-n="${az.get(t.id)}"><a href="${href(t.id)}"><span class="ph${q ? "" : " no"}">${q ? `<img src="/thumbs/${esc(q)}" alt=""${tall ? ' style="object-position:50% 8%"' : ""} loading="lazy" decoding="async">` : ic}</span><span class="ico">${ic}</span><b>${esc(short(t.name))}</b></a><i>${yr(t)}</i><small>${esc(plain(t.summary))}</small></li>`;
+}, dec = [...new Set(order.map((t) => Math.floor(t.year / 10) * 10))], rest = tools.filter((t) => !t.year);
+const key = (k, v, l, on) => `<button class="key" data-${k}="${v}" aria-pressed="${on}">${l}</button>`;
+const SW = `<div class="picks" id="sw" hidden><div class="seg" role="group" aria-label="Order">${key("order", "", "By year", true)}${key("order", "name", "A to Z", false)}</div><div class="seg" role="group" aria-label="Show">${key("show", "", "Pictures", true)}${key("show", "icons", "Icons", false)}</div></div>`;
+// Both choices are kept in the address, so a link or the back button brings the same list again.
+const SWITCH = `(()=>{const $=i=>document.getElementById(i),sw=$("sw"),yrs=$("yrs"),az=$("az"),L=[...yrs.querySelectorAll("li")].map(li=>[li,li.parentNode]),q=new URLSearchParams(location.search),O={order:q.get("order")==="name"?"name":"",show:q.get("show")==="icons"?"icons":""};
+const draw=()=>{const n=O.order==="name";if(n)az.append(...L.map(x=>x[0]).sort((a,b)=>a.dataset.n-b.dataset.n));else if(az.firstChild)for(const [li,ul] of L)ul.append(li);az.hidden=!n;yrs.hidden=n;document.querySelector("main").classList.toggle("icons",O.show==="icons");for(const b of sw.querySelectorAll("button")){const k=b.dataset.order===undefined?"show":"order";b.setAttribute("aria-pressed",b.dataset[k]===O[k])}};
+sw.addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;const k=b.dataset.order===undefined?"show":"order";O[k]=b.dataset[k];draw();const s=new URLSearchParams(Object.entries(O).filter(x=>x[1])).toString();history.replaceState(null,"",s?"?"+s:location.pathname)});sw.hidden=false;draw()})()`;
+const allDesc = `All ${tools.length} paint programs, drawing apps, oekaki tools, and art websites in this history, by year or A to Z, each with its dates, pictures, and sources.`, allTitle = `All ${tools.length} Paint Programs, Drawing Apps, and Art Websites | ${NAME}`;
 fs.writeFileSync(path.join(dist, "tools", "index.html"), shell({ title: allTitle, desc: allDesc, url: SITE + "tools/", type: "website" }, json({ "@context": "https://schema.org", "@graph": [{ "@type": "CollectionPage", "@id": SITE + "tools/", url: SITE + "tools/", name: allTitle, description: allDesc, isPartOf: { "@id": SITE + "#site" }, dateModified: updated }, crumbs([[NAME, SITE], ["All tools", SITE + "tools/"]])] }),
-  `<nav class="crumb" aria-label="Where this is"><a href="/">History</a> › <span aria-current="page">All tools</span></nav><h1>All ${tools.length} tools and art websites</h1><p>By the year each came out.</p>${dec.map((d) => `<h2>${d}s</h2><ul class="all">${order.filter((t) => Math.floor(t.year / 10) * 10 === d).map(line).join("")}</ul>`).join("")}${rest.length ? `<h2>Year unknown</h2><ul class="all">${rest.map(line).join("")}</ul>` : ""}`));
-const az = [...tools].sort((a, b) => short(a.name).toLowerCase().localeCompare(short(b.name).toLowerCase()));
-const list = `<section id="all"><div class="wrap"><h2>All tools, A to Z</h2><p class="lead">Each has a page of its own. <a href="/tools/">See them by decade</a>.</p><ul class="az">${az.map((t) => `<li>${t.icon ? `<img src="${t.icon.file}" alt="" width="28" height="28" loading="lazy" decoding="async">` : `<i aria-hidden="true">${esc(short(t.name)[0])}</i>`}<span><a href="${href(t.id)}">${esc(short(t.name))}</a> ${yr(t)}</span></li>`).join("")}</ul></div></section>\n`;
-const EXTRA = ".az{list-style:none;margin:12px 0 0;padding:0;columns:200px;column-gap:28px;font-size:15px}.az li{break-inside:avoid;display:flex;align-items:center;gap:9px;min-height:28px;padding:5px 0;color:var(--mute);line-height:1.3}.az span{min-width:0}.az img,.az i{flex:none;width:28px;height:28px;object-fit:contain}.az i{display:grid;place-items:center;background:var(--key);color:var(--ink);font:400 17px/1 \"DotGothic16\",monospace}.az a{color:var(--ink)}";
+  `<nav class="crumb" aria-label="Where this is"><a href="/">History</a> › <span aria-current="page">All tools</span></nav><h1>All ${tools.length} tools and art websites</h1>${SW}<div id="yrs">${dec.map((d) => `<h2>${d}s</h2><ul class="all">${order.filter((t) => Math.floor(t.year / 10) * 10 === d).map(line).join("")}</ul>`).join("")}${rest.length ? `<h2>Year unknown</h2><ul class="all">${rest.map(line).join("")}</ul>` : ""}</div><ul class="all" id="az" hidden></ul>
+<script>${SWITCH}</script>`));
 const homeTitle = `${NAME}: Paint Programs from 1973 to Today`;
 const homeLd = json({ "@context": "https://schema.org", "@graph": [{ "@type": "WebSite", "@id": SITE + "#site", url: SITE, name: NAME, description: DESC, inLanguage: "en", publisher: ORG }, { "@type": "Article", "@id": SITE + "#article", headline: NAME, description: DESC, mainEntityOfPage: SITE, isPartOf: { "@id": SITE + "#site" }, author: ME, publisher: ORG, image: [card.url], datePublished: "2026-12-23T09:38:41-08:00", dateModified: updated + "T12:00:00-08:00", inLanguage: "en", isAccessibleForFree: true }] });
-let h = html.replace(/<meta name="claude:search"[^>]*>\n/, "").replace(/<title>[\s\S]*?<\/title>/, () => head({ title: homeTitle, og: NAME, desc: DESC, url: SITE, type: "website", css: false }) + "\n" + homeLd).replace("<style>", () => pre + '\n<link rel="preload" href="data.json" as="fetch" crossorigin>\n<style>').replace("</style>", () => EXTRA + "</style>").replace("<footer>", () => list + "<footer>");
+let h = html.replace(/<meta name="claude:search"[^>]*>\n/, "").replace(/<title>[\s\S]*?<\/title>/, () => head({ title: homeTitle, og: NAME, desc: DESC, url: SITE, type: "website", css: false }) + "\n" + homeLd).replace("<style>", () => pre + '\n<link rel="preload" href="data.json" as="fetch" crossorigin>\n<style>');
 // The turning points, so they can be read without the script; the page draws them again over these.
 h = h.replace('<p class="ld">Loading the moments…</p>', "").replace('<ul id="ev"></ul>', () => `<ul id="ev">${ev[0]}</ul>`).replace(/(<ul id="ev2"[^>]*>)<\/ul>/, (_, a) => a + ev[1] + "</ul>");
 // The data's address carries a fingerprint of its contents, so a browser never pairs this page with a data.json it saved earlier.
@@ -134,16 +143,18 @@ const stamp = "data.json?v=" + require("crypto").createHash("sha256").update(fs.
 h = h.replace('href="data.json" as="fetch"', () => `href="${stamp}" as="fetch"`).replace("fetch('data.json')", () => `fetch('${stamp}')`);
 if (h.split(stamp).length !== 3) bad.push("the data's address was not stamped in both places");
 if (!h.includes("SuperPaint turns pixels")) bad.push("the turning points were not added to the main page");
-if (!h.includes('id="all"') || !h.includes("application/ld+json")) bad.push("the main page's head or list was not added");
+if (!h.includes('href="/tools/"') || !h.includes("application/ld+json")) bad.push("the main page's head or its link to all tools is missing");
 fs.writeFileSync(path.join(dist, "index.html"), h);
 const css = [...html.matchAll(/<style>([\s\S]*?)<\/style>/g)].map((x) => x[1]).join("\n");
-fs.writeFileSync(path.join(dist, "style.css"), css + EXTRA + `
+fs.writeFileSync(path.join(dist, "style.css"), css + `
 .one header{padding:14px 16px;background:var(--desk);border-bottom:1px solid var(--edge)}.one .wrap{max-width:820px}.one main.wrap{max-width:852px;padding:14px 16px 40px}.one footer .note{margin:0 0 12px}.one footer p:last-child{margin:0}
 .home{margin:0;font-family:DotGothic16,"Plus fallback",sans-serif;font-size:20px;line-height:1.2}.home a{color:var(--ink);text-decoration:none}.crumb{font-size:14px;color:var(--mute);margin:0 0 18px}.crumb a{color:var(--mute)}.one main{overflow-wrap:anywhere}
 .top{display:flex;gap:16px;align-items:center;margin:0 0 12px}.top img{width:64px;height:64px;flex:none}.one h1{font-size:clamp(28px,5vw,42px);line-height:1.1;margin:0}.one h1 span{display:inline}.one h1 small{display:block;font-size:.5em;color:var(--mute)}.when{margin:4px 0 0;color:var(--acc);font-size:19px}
 .one h2{font-size:24px;margin:30px 0 8px}.sum{margin:0 0 18px;font-size:17px}.one .fl h3{margin-top:12px}.one .cell{display:inline-block}.one .refs li:target{background:var(--key)}.one li{scroll-margin:20px}
 .steps2{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:10px;margin:36px 0 0}.steps2 a{padding:10px 14px;border:1px solid var(--edge);background:var(--panel);color:var(--ink);text-decoration:none}.steps2 a:hover{background:var(--key)}.steps2 small{display:block;color:var(--mute);font-size:13px}
 .all{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(158px,1fr));gap:18px 12px}.one main.wrap:has(.all){max-width:1180px}.all li{min-width:0;color:var(--mute)}.all a{display:block;color:var(--ink);text-decoration:none}.all a:hover b{text-decoration:underline}.all b{display:block;margin-top:6px;font-weight:500;line-height:1.3;overflow-wrap:break-word}.all i{font:400 17px/1.2 "DotGothic16","Dot fallback",monospace;color:var(--acc)}.ph{display:grid;place-items:center;aspect-ratio:3/2;overflow:hidden;border:1px solid var(--edge);background:var(--key)}.ph>img{width:100%;height:100%;object-fit:cover;min-height:0}.ph.no>img{width:64px;height:64px;object-fit:contain}.all .ph i{font-size:44px;color:var(--ink)}.all small{display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:3;overflow:hidden;font-size:13.5px;line-height:1.4}
+.picks{display:flex;flex-wrap:wrap;gap:10px 18px;margin:16px 0 4px}.picks .seg{gap:0}.picks .key+.key{border-left:0}#az{margin-top:22px}.ico{display:none}
+.icons .all{grid-template-columns:repeat(auto-fill,minmax(min(230px,100%),1fr));gap:0 20px}.icons .all li{display:flex;align-items:center;gap:8px}.icons .all a{display:flex;align-items:center;gap:10px;min-height:44px;min-width:0}.icons .all b{margin:0}.icons .all li>i{flex:none;white-space:nowrap}.icons .all :is(.ph,small){display:none}.icons .ico{display:block;flex:none}.ico>img,.ico>i{display:block;width:30px;height:30px;object-fit:contain}.all .ico>i{display:grid;place-items:center;background:var(--key);border:1px solid var(--edge);color:var(--ink)}
 @media(max-width:600px){.one .fl{grid-template-columns:1fr}}
 `);
 

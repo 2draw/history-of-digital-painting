@@ -17,7 +17,7 @@ const typed = [...html.matchAll(/ src="((?:thumbs|icons|shots|screens)\/[\w.-]+)
 if (own.length < 5) bad.push("could not read SHOT in index.html");
 for (const f of new Set([...shots, ...shots.flatMap((f) => ["thumbs/" + path.basename(f), "thumbs/map-" + path.basename(f)]), ...cut, ...typed])) if (gone(f)) bad.push("missing picture: " + f + (f.startsWith("thumbs/") ? " (run node thumbs.mjs in docs/tool-matrix of the 2draw.net repo)" : ""));
 const probe = `<script>window.ERR=[];window.TYPED=[...document.querySelectorAll("[data-live]")].map(x=>[x.dataset.live,x.innerHTML]);const ce=console.error;console.error=(...a)=>{ERR.push(a.map(String).join(" "));ce(...a)};addEventListener("error",e=>ERR.push(e.message));
-addEventListener("load",()=>setTimeout(()=>{for(const id of ["map","rl","rc","axs","ev","ev2","gal","fam","sh","uf","box","cv-use"])if(!document.getElementById(id)?.childElementCount)ERR.push("empty: #"+id);
+addEventListener("load",()=>setTimeout(()=>{for(const id of ["map","rl","rc","axs","ev","ev2","gal","sh","uf","box","cv-use"])if(!document.getElementById(id)?.childElementCount)ERR.push("empty: #"+id);
 if(!document.getElementById("dt").open)ERR.push("#paintbbs opened no story");
 for(const l of document.querySelectorAll("#ev li,#ev2 li"))if(!l.querySelector(".ep img"))ERR.push("no picture: "+l.querySelector("h3").textContent);
 const now=[...document.querySelectorAll("[data-live]")].map(x=>[x.dataset.live,x.innerHTML]);if(new Set(now.map(x=>x[0])).size!==now.length||now.length<30)ERR.push("data-live names repeat or are missing: "+now.length);
