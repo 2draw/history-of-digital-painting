@@ -121,5 +121,5 @@ words from these lists and sentences over 40 words, but they can't hear a bad se
 ## Before you call it done
 
 1. Look at it, in a picture, at 320, 376, 700, and 1280 px, in light and dark. Tests don't see ugly.
-2. Read every label out loud. If two sound alike, or one wraps, fix it.
+2. Read every label out loud. If two sound alike, or one wraps, fix it. Words never wrap beside empty space: give an item the width it needs, not a fixed share of the row.
 3. Try to take something away. If nobody would miss it, leave it out.
