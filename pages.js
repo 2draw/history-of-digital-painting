@@ -4,7 +4,7 @@
 //   style.css, sitemap.xml, robots.txt, 404.html, and the head of the main page
 //   node pages.js          (after build.js, in the history repo; publish.sh runs it)
 const fs = require("fs"), os = require("os"), path = require("path"), { spawnSync } = require("child_process");
-const dir = __dirname, dist = path.join(dir, "dist"), SITE = "https://history-of-digital.2draw.net/", NAME = "A History of Digital Painting";
+const dir = __dirname, dist = process.env.DIST || path.join(dir, "dist"), SITE = "https://history-of-digital.2draw.net/", NAME = "A History of Digital Painting";
 const DESC = "An illustrated, sourced history of the tools people paint and draw with on computers, from SuperPaint in 1973 to today.";
 const extra = require("./extra.js");
 const chrome = process.env.CHROME || "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome";
@@ -20,16 +20,21 @@ const short = (n) => (/[\u3040-\u30ff\u4e00-\u9fff]/.test(n) ? n : n.replace(/ \
 const FULL = { "facebook-graffiti": "Graffiti (Facebook app)", pictionary: "Pictionary video games", flash: "Adobe Flash (now Animate)", twitter: "Twitter (now X)", "canvas-deneba": "Canvas, drawing program", paper: "Paper, sketching app", "layers-iphone": "Layers, iPhone painting app", "sketch-app": "Sketch, Mac vector drawing app" };
 for (const id in FULL) if (!by.has(id)) console.log("no such tool in FULL:", id);
 
-// 1. The popups, as the page draws them.
+// 1. The popups, as the page draws them: from POPUPS (draw.mjs) if that was made from this very preview.html, else drawn here in a hidden Chrome.
+const preview = fs.readFileSync(path.join(dir, "preview.html"), "utf8"); let drawn = null;
+if (process.env.POPUPS && fs.existsSync(process.env.POPUPS)) { const d = JSON.parse(fs.readFileSync(process.env.POPUPS, "utf8")); if (d.key === require("crypto").createHash("sha256").update(preview).digest("hex")) drawn = d; }
+if (!drawn) {
 const probe = `<script>addEventListener("load",()=>setTimeout(()=>{const o={},e=[],$=i=>document.getElementById(i);for(const id of ${JSON.stringify(tools.map((t) => t.id))}){try{openTool(id);if($("dt").dataset.id!==id)throw Error("did not open");o[id]={years:$("dty").textContent,icon:$("dti").innerHTML,name:$("dtn").innerHTML,sum:$("dts").innerHTML,body:$("dtb").innerHTML}}catch(x){e.push(id+": "+x.message)}}
 const ev=[$("ev").innerHTML,$("ev2").innerHTML];
 const p=document.createElement("pre");p.id="out";p.textContent=btoa(unescape(encodeURIComponent(JSON.stringify({o,e,ev}))));document.body.replaceChildren(p)},1200))</script>`;
 const page = path.join(dir, "pages.tmp.html"), prof = fs.mkdtempSync(path.join(os.tmpdir(), "pages-"));
-fs.writeFileSync(page, fs.readFileSync(path.join(dir, "preview.html"), "utf8").replace(/<\/body>|$/, () => probe));
+fs.writeFileSync(page, preview.replace(/<\/body>|$/, () => probe));
 const r = spawnSync(chrome, ["--headless=new", "--disable-gpu", "--no-first-run", "--window-size=1280,900", "--virtual-time-budget=8000", "--user-data-dir=" + prof, "--dump-dom", "file://" + page], { encoding: "utf8", maxBuffer: 1 << 29, timeout: 60000 });
 fs.unlinkSync(page); fs.rmSync(prof, { recursive: true, force: true });
 const m = /<pre id="out">([\s\S]*?)<\/pre>/.exec(r.stdout || ""); if (!m) { console.log("FAILED\nthe popups were not drawn"); process.exit(1); }
-const { o: pop, e: errs, ev } = JSON.parse(Buffer.from(m[1], "base64").toString("utf8")), bad = [...errs]; if (!Object.keys(pop).length) { console.log("FAILED\nno popup was read: " + errs[0]); process.exit(1); }
+drawn = JSON.parse(Buffer.from(m[1], "base64").toString("utf8"));
+}
+const { o: pop, e: errs, ev } = drawn, bad = [...errs]; if (!Object.keys(pop).length) { console.log("FAILED\nno popup was read: " + errs[0]); process.exit(1); }
 
 // 2. The same markup as a page: buttons that open popups become links, footnotes point at the page's own list.
 const href = (id) => `/tools/${id}/`;
