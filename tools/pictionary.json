@@ -399,14 +399,15 @@
  "try": [
   {
    "url": "https://archive.org/details/msdos_Pictionary_-_The_Game_of_Quick_Draw_1989",
-   "label": "1989 PC game, Internet Archive",
+   "label": "Pictionary, DOS",
    "kind": "emulation",
    "price": "free",
-   "checked": "2026-12-23"
+   "checked": "2026-12-23",
+   "year": 1989
   },
   {
    "url": "https://apps.apple.com/us/app/pictionary-air/id1447298940",
-   "label": "Pictionary Air, App Store",
+   "label": "Pictionary Air",
    "kind": "store",
    "platform": "iPhone, iPad",
    "price": "free",
@@ -414,7 +415,7 @@
   },
   {
    "url": "https://play.google.com/store/apps/details?id=com.mattel.pictionaryair",
-   "label": "Pictionary Air, Google Play",
+   "label": "Pictionary Air",
    "kind": "store",
    "platform": "Android",
    "price": "free",

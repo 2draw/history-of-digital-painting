@@ -345,7 +345,7 @@
  "try": [
   {
    "url": "https://archive.org/details/168_Koalapainter",
-   "label": "Apple II version, Internet Archive",
+   "label": "KoalaPainter, Apple II",
    "kind": "emulation",
    "price": "free",
    "checked": "2026-12-23"
@@ -355,7 +355,8 @@
    "label": "Micro Illustrator, sister program",
    "kind": "emulation",
    "price": "free",
-   "checked": "2026-12-23"
+   "checked": "2026-12-23",
+   "year": 1983
   }
  ],
  "size": "small"

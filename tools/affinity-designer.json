@@ -457,23 +457,7 @@
  "try": [
   {
    "url": "https://apps.apple.com/us/app/affinity-designer-2-for-ipad/id1616833418",
-   "label": "App Store",
-   "kind": "store",
-   "platform": "iPad",
-   "price": "free",
-   "checked": "2026-12-23"
-  },
-  {
-   "url": "https://apps.microsoft.com/detail/9nw9cx6h2jgl",
-   "label": "Affinity, its successor",
-   "kind": "store",
-   "platform": "Windows",
-   "price": "free",
-   "checked": "2026-12-23"
-  },
-  {
-   "url": "https://apps.apple.com/us/app/affinity-by-canva/id6751323445",
-   "label": "Affinity, its successor",
+   "label": "Affinity Designer 2, for iPad",
    "kind": "store",
    "platform": "iPad",
    "price": "free",
@@ -485,7 +469,8 @@
    "kind": "download",
    "platform": "Mac, Windows, and iPad",
    "price": "free",
-   "checked": "2026-12-23"
+   "checked": "2026-12-23",
+   "latest": true
   }
  ],
  "size": "large"

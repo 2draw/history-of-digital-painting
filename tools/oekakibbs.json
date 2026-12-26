@@ -452,7 +452,7 @@
  "try": [
   {
    "url": "https://2draw.net/draw/guest/?tool=oekakibbs",
-   "label": "Browser remaster on 2draw.net",
+   "label": "Remastered, on 2draw.net",
    "kind": "remake",
    "price": "free",
    "checked": "2026-12-23"

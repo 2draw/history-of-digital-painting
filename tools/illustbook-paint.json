@@ -8,7 +8,7 @@
  "platforms": "Flash and HTML5 versions",
  "price": "Free",
  "tech": "HTML5 canvas (ilbpaint); earlier Flash",
- "summary": "The paint tool of the Illustbook drawing community, also usable standalone.",
+ "summary": "The paint app of the Illustbook drawing community, also usable standalone.",
  "strengths": "A small HTML5 painter that runs standalone or inside a board.",
  "traction": "unknown",
  "lastChecked": "2026-12-23",
@@ -256,7 +256,7 @@
  "oekaki": true,
  "origin": null,
  "parents": [],
- "story": "Illustbook was running by June 2010 as a free service that rented out oekaki boards, with layers and pen pressure in its drawing tool.[^4] The tool came in Flash and HTML5 versions,[^2] and the HTML5 source was published on GitHub, in a repository created in 2012, under the MIT license.[^1,3] The service ended on January 31, 2023.[^5]",
+ "story": "Illustbook was running by June 2010 as a free service that rented out oekaki boards, with layers and pen pressure in its drawing app.[^4] The app came in Flash and HTML5 versions,[^2] and the HTML5 source was published on GitHub, in a repository created in 2012, under the MIT license.[^1,3] The service ended on January 31, 2023.[^5]",
  "cites": {
   "year": [
    4

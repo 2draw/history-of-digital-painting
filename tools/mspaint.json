@@ -581,11 +581,13 @@
  "try": [
   {
    "url": "https://www.pcjs.org/software/pcx86/sys/windows/1.01/ega/",
-   "label": "Paint in Windows 1.01, PCjs",
+   "label": "Windows 1.01 Paint",
    "kind": "emulation",
    "platform": "Browser",
    "price": "free",
-   "checked": "2026-12-23"
+   "checked": "2026-12-23",
+   "year": 1985,
+   "find": "double-click PAINT.EXE in the list"
   },
   {
    "url": "https://jspaint.app/",
@@ -597,7 +599,7 @@
   },
   {
    "url": "https://2draw.net/draw/guest/?tool=paint95",
-   "label": "JSPaint.exe on 2draw.net",
+   "label": "JSPaint.exe, on 2draw.net",
    "kind": "remake",
    "platform": "Browser",
    "price": "free",
@@ -605,11 +607,12 @@
   },
   {
    "url": "https://apps.microsoft.com/detail/9pcfs5b6t72h",
-   "label": "Microsoft Store",
+   "label": "Paint",
    "kind": "store",
    "platform": "Windows",
    "price": "free",
-   "checked": "2026-12-23"
+   "checked": "2026-12-23",
+   "latest": true
   }
  ],
  "size": "large"

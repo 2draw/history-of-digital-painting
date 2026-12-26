@@ -5,6 +5,11 @@ What changed on the site, newest first. Every edit, down to single words, is in 
 ## 2026-12-26
 
 - JTablet, the plug-in that gave Java applets pen pressure, is named on the page of each drawing program that used it: Lascaux Sketch, Shi-Painter, ChibiPaint, ArtGrounds Sketcher, RateMyDrawings, and PaintChat.
+- Lascaux Pro is described as both raster and vector.
+- Buttons that open an app show the site’s icon and the version’s year. Old versions in an emulator are beige, say where they run, and say how to find the app there.
+- Links to Wikipedia and to archived sites say so.
+- Buttons fit on one line, and no two read the same.
+- Apps and sites that are still being updated show their years as a range, such as 1987–present.
 
 ## 2026-12-25
 

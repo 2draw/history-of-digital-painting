@@ -14,7 +14,7 @@
  "platforms": "Java applet",
  "price": "Free",
  "tech": "Java applet; saves ASCII text",
- "summary": "A small experimental 2draw.net applet for drawing ASCII art, never released as a finished tool.",
+ "summary": "A small experimental 2draw.net applet for drawing ASCII art, never released as a finished app.",
  "strengths": "Drew ASCII art on a character grid instead of pixels.",
  "traction": "unknown",
  "lastChecked": "2026-12-23",

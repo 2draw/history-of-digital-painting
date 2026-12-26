@@ -349,7 +349,7 @@
    "rel": "fork of"
   }
  ],
- "story": "satopian, a developer of oekaki board scripts, forked ChickenPaint to move it off the unsupported Bootstrap 4.[^1,2,3] The repository is still named ChickenPaint_Be, but the tool was renamed litaChix.[^1] Updates in 2025 added pinch zoom and a mirrored view.[^4]",
+ "story": "satopian, a developer of oekaki board scripts, forked ChickenPaint to move it off the unsupported Bootstrap 4.[^1,2,3] The repository is still named ChickenPaint_Be, but the app was renamed litaChix.[^1] Updates in 2025 added pinch zoom and a mirrored view.[^4]",
  "cites": {
   "year": [
    5,

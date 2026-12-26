@@ -331,10 +331,13 @@
  "try": [
   {
    "url": "https://infinitemac.org/1991/System%206.0.8",
-   "label": "MacDraw 1.9 on Infinite Mac",
+   "label": "MacDraw 1.9",
    "kind": "emulation",
    "price": "free",
-   "checked": "2026-12-23"
+   "checked": "2026-12-23",
+   "year": 1987,
+   "approx": true,
+   "find": "open Infinite HD, then Graphics, then MacDraw 1.9"
   }
  ],
  "size": "large"

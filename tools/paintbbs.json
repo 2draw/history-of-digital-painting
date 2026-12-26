@@ -8,7 +8,7 @@
  "platforms": "Java applet in a web board; 2draw.net browser remaster",
  "price": "Free",
  "tech": "Java applet; records .pch animations",
- "summary": "A simple two-layer Java oekaki applet with halftones and animation playback, one of the standard tools of Japanese oekaki boards.",
+ "summary": "A simple two-layer Java oekaki applet with halftones and animation playback, one of the standard apps of Japanese oekaki boards.",
  "strengths": "Light, simple, and fast, with strong halftones, masks, and a replay of every drawing.",
  "traction": "unknown",
  "lastChecked": "2026-12-23",
@@ -440,7 +440,7 @@
  "try": [
   {
    "url": "https://2draw.net/draw/guest/?tool=paintbbs",
-   "label": "Remastered on 2draw.net",
+   "label": "Remastered, on 2draw.net",
    "kind": "remake",
    "platform": "Browser",
    "price": "free",
@@ -448,7 +448,7 @@
   },
   {
    "url": "https://github.com/funige/neo",
-   "label": "PaintBBS NEO, remake's source code",
+   "label": "PaintBBS NEO, source code of a remake",
    "kind": "source",
    "price": "free",
    "checked": "2026-12-23"

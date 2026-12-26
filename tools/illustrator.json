@@ -591,33 +591,38 @@
  "try": [
   {
    "url": "https://infinitemac.org/1992/System%207.1",
-   "label": "Illustrator 88 on Infinite Mac",
+   "label": "Illustrator 88",
    "kind": "emulation",
    "price": "free",
-   "checked": "2026-12-23"
+   "checked": "2026-12-23",
+   "year": 1988,
+   "find": "open Infinite HD, then Graphics, then Adobe Illustrator 88"
   },
   {
    "url": "https://archive.org/details/illustrator1-demo",
-   "label": "1991 Windows demo, Internet Archive",
+   "label": "Illustrator demo, Windows",
    "kind": "emulation",
    "price": "free",
-   "checked": "2026-12-23"
+   "checked": "2026-12-23",
+   "year": 1991
   },
   {
    "url": "https://apps.apple.com/us/app/adobe-illustrator-graphic-art/id1018784575",
-   "label": "App Store",
+   "label": "Illustrator",
    "kind": "store",
    "platform": "iPad",
    "price": "subscription",
-   "checked": "2026-12-23"
+   "checked": "2026-12-23",
+   "latest": true
   },
   {
    "url": "https://www.adobe.com/products/illustrator/free-trial-download.html",
-   "label": "Free 7-day trial",
+   "label": "Illustrator",
    "kind": "download",
    "platform": "Windows, Mac",
    "price": "free trial",
-   "checked": "2026-12-23"
+   "checked": "2026-12-23",
+   "latest": true
   }
  ],
  "size": "large"

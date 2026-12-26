@@ -560,19 +560,22 @@
  "try": [
   {
    "url": "https://archive.org/details/kid-pix-10",
-   "label": "1989 original, Internet Archive",
+   "label": "Kid Pix 1.0",
    "kind": "emulation",
    "platform": "Browser (classic Mac)",
    "price": "free",
-   "checked": "2026-12-23"
+   "checked": "2026-12-23",
+   "year": 1989
   },
   {
    "url": "https://archive.org/details/kid-pix-11",
-   "label": "Kid Pix 1.1, Internet Archive",
+   "label": "Kid Pix 1.1",
    "kind": "emulation",
    "platform": "Browser (classic Mac)",
    "price": "free",
-   "checked": "2026-12-23"
+   "checked": "2026-12-23",
+   "year": 1991,
+   "find": "press the power button, then open Kid Pix"
   },
   {
    "url": "https://kidpix.app/",
@@ -584,7 +587,7 @@
   },
   {
    "url": "https://github.com/chrissotraidis/kidpad",
-   "label": "KidPad for iPad, install it yourself",
+   "label": "KidPad, for iPad",
    "kind": "download",
    "platform": "iPad, iPhone, Mac",
    "price": "free",
@@ -592,11 +595,12 @@
   },
   {
    "url": "https://apps.apple.com/us/app/kid-pix-5-the-steam-edition/id1249381439",
-   "label": "App Store: Kid Pix 5",
+   "label": "Kid Pix 5",
    "kind": "store",
    "platform": "iPad",
    "price": "paid",
-   "checked": "2026-12-23"
+   "checked": "2026-12-23",
+   "latest": true
   }
  ],
  "size": "small"

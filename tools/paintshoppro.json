@@ -592,18 +592,20 @@
  "try": [
   {
    "url": "https://archive.org/details/PSP311",
-   "label": "1994 version, Internet Archive",
+   "label": "Paint Shop Pro 3.11",
    "kind": "emulation",
    "price": "free",
-   "checked": "2026-12-23"
+   "checked": "2026-12-23",
+   "year": 1994
   },
   {
    "url": "https://www.paintshoppro.com/en/free-trials/",
-   "label": "Free 30-day trial",
+   "label": "PaintShop Pro",
    "kind": "download",
    "platform": "Windows",
    "price": "free trial",
-   "checked": "2026-12-23"
+   "checked": "2026-12-23",
+   "latest": true
   },
   {
    "url": "https://www.paintshoppro.com/en/products/paintshop-pro/",

@@ -544,7 +544,7 @@
  {
   "year": 2010,
   "title": "A paint program built on web standards",
-  "text": "On August 7, 2010, deviantART launched muro, a drawing tool built on the browser’s own canvas instead of Flash.[^1] It was free to members, with layers, multiple brushes, and pressure through Wacom’s plug-in.[^2]",
+  "text": "On August 7, 2010, deviantART launched muro, a drawing app built on the browser’s own canvas instead of Flash.[^1] It was free to members, with layers, multiple brushes, and pressure through Wacom’s plug-in.[^2]",
   "sources": [
    {
     "url": "https://web.dev/html5-in-deviantart-muro",
@@ -1202,7 +1202,7 @@
    "w": 1280,
    "h": 800,
    "alt": "Tegaki with tools on the left and colors, size, and layers on the right.",
-   "cap": "Tegaki, a later drawing tool for imageboards"
+   "cap": "Tegaki, a later drawing app for imageboards"
   }
  },
  {

@@ -8,7 +8,7 @@
  "platforms": "Java applet; 2draw.net browser remaster on desktop, tablet, and phone",
  "price": "Free",
  "tech": "Java applet with its own UI toolkit; .lsd layered files",
- "summary": "2draw.net's own oekaki applet, a full painting tool with layers, blend modes, selections, text, and pen pressure.",
+ "summary": "2draw.net's own oekaki applet, a full painting app with layers, blend modes, selections, text, and pen pressure.",
  "strengths": "Far more of a paint program than the typical oekaki applet of its time.",
  "traction": "the most used tool in the history of 2draw.net",
  "lastChecked": "2026-12-23",
@@ -98,7 +98,7 @@
    "text": "written for 2draw.net"
   }
  ],
- "story": "Marcello Bastéa-Forte wrote Lascaux Sketch in Java for 2draw.net, unsatisfied with the drawing applets of the time; a v0.3 draft was up to try on July 9, 2002, and the first public beta followed on January 30, 2003.[^2] It offered unlimited layers, blend modes, smooth brushes, and pen pressure, which came through JTablet, a plugin built alongside it.[^2] More drawings on 2draw.net were made with it than with any other tool.[^3] It stopped running when browsers dropped Java applets, and returned in 2026 as Lascaux Classic, a TypeScript port that opens the original layered files.[^2,7]",
+ "story": "Marcello Bastéa-Forte wrote Lascaux Sketch in Java for 2draw.net, unsatisfied with the drawing applets of the time; a v0.3 draft was up to try on July 9, 2002, and the first public beta followed on January 30, 2003.[^2] It offered unlimited layers, blend modes, smooth brushes, and pen pressure, which came through JTablet, a plugin built alongside it.[^2] More drawings on 2draw.net were made with it than with any other app.[^3] It stopped running when browsers dropped Java applets, and returned in 2026 as Lascaux Classic, a TypeScript port that opens the original layered files.[^2,7]",
  "on2draw": {
   "from": "2003-01",
   "to": null,
@@ -503,7 +503,7 @@
   },
   {
    "url": "https://github.com/marcello3d/lascaux-classic",
-   "label": "Source of the browser port",
+   "label": "Source code, browser port",
    "kind": "source",
    "price": "free",
    "checked": "2026-12-23"

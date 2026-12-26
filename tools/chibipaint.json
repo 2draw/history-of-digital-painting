@@ -9,7 +9,7 @@
  "price": "Free",
  "tech": "Java applet; saves .chi layer files and PNG",
  "summary": "An open-source Java oekaki applet with layers, blend modes, textures, and pen pressure, made to be plugged into boards.",
- "strengths": "A real painting tool inside an oekaki board, under GPL.",
+ "strengths": "A real painting app inside an oekaki board, under GPL.",
  "traction": "small archival mirror on GitHub (7 stars)",
  "lastChecked": "2026-12-23",
  "sources": [
@@ -432,7 +432,7 @@
   },
   {
    "url": "https://github.com/thenickdude/chibipaint",
-   "label": "Source of the Java applet",
+   "label": "Source code, Java applet",
    "kind": "source",
    "price": "free",
    "checked": "2026-12-23"

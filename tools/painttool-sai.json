@@ -440,7 +440,7 @@
  "try": [
   {
    "url": "https://www.systemax.jp/en/sai/devdept.html",
-   "label": "Download from the maker",
+   "label": "Download",
    "kind": "download",
    "platform": "Windows",
    "price": "free trial",

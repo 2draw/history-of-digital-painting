@@ -375,24 +375,27 @@
  "try": [
   {
    "url": "https://archive.org/details/mac_Paint_2",
-   "label": "MacPaint 1.5, Internet Archive",
+   "label": "MacPaint 1.5",
    "kind": "emulation",
    "price": "free",
-   "checked": "2026-12-23"
+   "checked": "2026-12-23",
+   "year": 1985
   },
   {
    "url": "https://jamesfriend.com.au/pce-js/",
-   "label": "Emulated Mac with MacPaint",
+   "label": "MacPaint on a Mac Plus",
    "kind": "emulation",
    "price": "free",
    "checked": "2026-12-23"
   },
   {
-   "url": "https://infinitemac.org/1988/System%206.0",
-   "label": "Infinite Mac, System 6",
+   "url": "https://infinitemac.org/1991/System%206.0.8",
+   "label": "MacPaint 1.5",
    "kind": "emulation",
    "price": "free",
-   "checked": "2026-12-23"
+   "checked": "2026-12-23",
+   "year": 1985,
+   "find": "open Infinite HD, then Graphics, then MacPaint 1.5"
   }
  ],
  "size": "large"

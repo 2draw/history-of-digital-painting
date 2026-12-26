@@ -606,7 +606,7 @@
   },
   {
    "url": "https://capycanvas.art/download/",
-   "label": "Download from Capy Canvas",
+   "label": "Download",
    "kind": "download",
    "platform": "Linux, Windows, Mac, and Android",
    "price": "free",

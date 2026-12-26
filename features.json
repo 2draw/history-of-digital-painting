@@ -315,13 +315,13 @@
   "id": "chat",
   "group": "Community",
   "label": "Live chat",
-  "desc": "People can talk while they draw, inside the tool or site."
+  "desc": "People can talk while they draw, inside the app or site."
  },
  {
   "id": "contests",
   "group": "Community",
   "label": "Contests or prompts",
-  "desc": "The tool or site itself runs contests, challenges, or suggested topics."
+  "desc": "The app or site itself runs contests, challenges, or suggested topics."
  },
  {
   "id": "game",

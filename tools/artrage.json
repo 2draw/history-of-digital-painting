@@ -605,7 +605,7 @@
  "try": [
   {
    "url": "https://apps.apple.com/us/app/artrage-vitae-mobile-painting/id1521959252",
-   "label": "App Store (ArtRage Vitae)",
+   "label": "ArtRage Vitae",
    "kind": "store",
    "platform": "iPad, iPhone",
    "price": "paid",
@@ -613,7 +613,7 @@
   },
   {
    "url": "https://play.google.com/store/apps/details?id=com.ambientdesign.artrage.vitae.playstore",
-   "label": "Google Play (ArtRage Vitae)",
+   "label": "ArtRage Vitae",
    "kind": "store",
    "platform": "Android",
    "price": "paid",
@@ -621,7 +621,7 @@
   },
   {
    "url": "https://apps.microsoft.com/detail/9njk057nfzcp",
-   "label": "Microsoft Store (ArtRage Vitae)",
+   "label": "ArtRage Vitae",
    "kind": "store",
    "platform": "Windows",
    "price": "paid",

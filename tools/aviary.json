@@ -8,7 +8,7 @@
  "platforms": "Web browser (Flash)",
  "price": "Free, with a Pro account at $24.99 a year",
  "tech": "Flash; files saved on Aviary's servers",
- "summary": "A set of browser art tools, led by Phoenix for painting and photo editing and Raven for vector drawing.",
+ "summary": "A set of browser art apps, led by Phoenix for painting and photo editing and Raven for vector drawing.",
  "strengths": "Phoenix had layers, smudging, and filters in the browser.",
  "traction": "Used by millions, by the founder's account",
  "lastChecked": "2026-12-23",
@@ -97,7 +97,7 @@
  "oekaki": false,
  "origin": null,
  "parents": [],
- "story": "Avi Muchnick's New York team showed Phoenix and Raven in July 2007,[^1] and let the first readers into Phoenix in February 2008.[^2] Raven, its vector editor, opened in February 2009.[^3] Aviary retired the Flash tools on September 15, 2012, to work on photo editing for other people's apps.[^4,5] Adobe bought the company in 2014.[^6]",
+ "story": "Avi Muchnick's New York team showed Phoenix and Raven in July 2007,[^1] and let the first readers into Phoenix in February 2008.[^2] Raven, its vector editor, opened in February 2009.[^3] Aviary retired the Flash apps on September 15, 2012, to work on photo editing for other people's apps.[^4,5] Adobe bought the company in 2014.[^6]",
  "features": {
   "browser": {
    "v": "yes",

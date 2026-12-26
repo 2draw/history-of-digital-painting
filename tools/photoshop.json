@@ -632,33 +632,38 @@
  "try": [
   {
    "url": "https://www.adobe.com/products/photoshop/online.html",
-   "label": "Photoshop on the web",
+   "label": "Photoshop web",
    "kind": "browser",
    "price": "free",
-   "checked": "2026-12-23"
+   "checked": "2026-12-23",
+   "latest": true
   },
   {
    "url": "https://infinitemac.org/1992/System%207.1",
-   "label": "Photoshop 1.0 on Infinite Mac",
+   "label": "Photoshop 1.0",
    "kind": "emulation",
    "price": "free",
-   "checked": "2026-12-23"
+   "checked": "2026-12-23",
+   "year": 1990,
+   "find": "open Infinite HD, then Graphics, then Adobe Photoshop 1.0"
   },
   {
    "url": "https://apps.apple.com/us/app/adobe-photoshop-photo-editor/id1457771281",
-   "label": "App Store",
+   "label": "Photoshop",
    "kind": "store",
    "platform": "iPhone, iPad",
    "price": "free",
-   "checked": "2026-12-23"
+   "checked": "2026-12-23",
+   "latest": true
   },
   {
    "url": "https://play.google.com/store/apps/details?id=com.adobe.photoshop.retail",
-   "label": "Google Play",
+   "label": "Photoshop",
    "kind": "store",
    "platform": "Android",
    "price": "free",
-   "checked": "2026-12-23"
+   "checked": "2026-12-23",
+   "latest": true
   }
  ],
  "size": "large"

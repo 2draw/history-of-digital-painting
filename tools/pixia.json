@@ -431,7 +431,7 @@
  "try": [
   {
    "url": "https://www7b.biglobe.ne.jp/~pixia/download.html",
-   "label": "Download from the maker",
+   "label": "Download",
    "kind": "download",
    "platform": "Windows",
    "price": "free",

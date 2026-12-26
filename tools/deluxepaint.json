@@ -431,19 +431,21 @@
  "try": [
   {
    "url": "https://archive.org/details/Deluxe_Paint_II_1987_Electronic_Arts_PAL",
-   "label": "Deluxe Paint II, Internet Archive",
+   "label": "Deluxe Paint II, Amiga",
    "kind": "emulation",
    "platform": "Browser (Amiga)",
    "price": "free",
-   "checked": "2026-12-23"
+   "checked": "2026-12-23",
+   "year": 1987
   },
   {
    "url": "https://archive.org/details/wozaday_DeluxePaint_II_IIgs",
-   "label": "Apple IIGS version, Internet Archive",
+   "label": "DeluxePaint II, Apple IIGS",
    "kind": "emulation",
    "platform": "Browser (Apple IIGS)",
    "price": "free",
-   "checked": "2026-12-23"
+   "checked": "2026-12-23",
+   "year": 1987
   },
   {
    "url": "https://dpaint.app/",

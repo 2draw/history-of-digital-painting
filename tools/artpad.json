@@ -282,10 +282,11 @@
  "try": [
   {
    "url": "https://archive.org/details/artpad",
-   "label": "Internet Archive",
+   "label": "Artpad",
    "kind": "emulation",
    "price": "free",
-   "checked": "2026-12-23"
+   "checked": "2026-12-23",
+   "year": 2004
   }
  ],
  "shot": {

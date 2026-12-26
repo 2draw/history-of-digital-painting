@@ -76,7 +76,7 @@
  "yearNote": "first commit and version 1.0 on September 16, 2026",
  "era": "studio",
  "parents": [],
- "story": "Compositor is a free image editor for Mac, first released on September 16, 2026.[^4] Its maker, robbietilton, wrote that Photoshop cost too much and that tools like GIMP did not feel familiar enough.[^1] It is built around compositing photos, and it also has airbrush, pen, and pencil brushes that respond to pen pressure.[^1] Its commits credit Claude as a co-author, starting with the first one.[^3]",
+ "story": "Compositor is a free image editor for Mac, first released on September 16, 2026.[^4] Its maker, robbietilton, wrote that Photoshop cost too much and that apps like GIMP did not feel familiar enough.[^1] It is built around compositing photos, and it also has airbrush, pen, and pencil brushes that respond to pen pressure.[^1] Its commits credit Claude as a co-author, starting with the first one.[^3]",
  "cites": {
   "year": [
    3,

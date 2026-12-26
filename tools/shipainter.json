@@ -450,7 +450,7 @@
  "try": [
   {
    "url": "https://2draw.net/draw/guest/?tool=shipainter",
-   "label": "Remastered on 2draw.net",
+   "label": "Remastered, on 2draw.net",
    "kind": "remake",
    "platform": "Browser",
    "price": "free",

@@ -418,7 +418,7 @@
  "try": [
   {
    "url": "https://quantelpaintbox.com/quantel_paintbox.html",
-   "label": "Approved remake, free download",
+   "label": "Paintbox remake, approved · free download",
    "kind": "remake",
    "platform": "Mac",
    "price": "free",
@@ -426,7 +426,7 @@
   },
   {
    "url": "https://testflight.apple.com/join/bMuDsTZS",
-   "label": "Approved remake, TestFlight beta",
+   "label": "Paintbox remake, TestFlight beta",
    "kind": "remake",
    "platform": "iPad and iPhone",
    "price": "free",

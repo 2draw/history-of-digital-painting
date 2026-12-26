@@ -8,7 +8,7 @@
  "platforms": "Web",
  "price": "Free",
  "tech": "Browser drawing tool; drawing data stored as zlib-compressed AMF3",
- "summary": "A pixiv-run social site where every post and reply was a drawing made in a very limited in-browser tool.",
+ "summary": "A pixiv-run social site where every post and reply was a drawing made in a very limited in-browser app.",
  "strengths": "Strict limits kept the focus on freehand drawing and drawn replies.",
  "traction": "Drawing IDs reached about 7.17 million and user IDs about 359,000 by shutdown",
  "lastChecked": "2026-12-23",

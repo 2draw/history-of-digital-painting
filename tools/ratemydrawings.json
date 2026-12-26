@@ -106,7 +106,7 @@
  "oekaki": false,
  "origin": "United States",
  "parents": [],
- "story": "A front page for Rate My Drawings was up by January 2004.[^6] A 2010 article dates the drawing community’s launch to December 2005,[^1] while its company page says 2006.[^2] By August 2006 it held 9,068 drawings by 5,820 artists,[^7] and by November 2018 it counted 634,388.[^8] Its Java tool, JavaDraw, had layers, and pen pressure through the JTablet plug-in.[^12] In December 2020 the site said it was “currently napping,”[^9] and it never came back.[^10,3]",
+ "story": "A front page for Rate My Drawings was up by January 2004.[^6] A 2010 article dates the drawing community’s launch to December 2005,[^1] while its company page says 2006.[^2] By August 2006 it held 9,068 drawings by 5,820 artists,[^7] and by November 2018 it counted 634,388.[^8] Its Java app, JavaDraw, had layers, and pen pressure through the JTablet plug-in.[^12] In December 2020 the site said it was “currently napping,”[^9] and it never came back.[^10,3]",
  "features": {
   "browser": {
    "v": "yes",

@@ -8,7 +8,7 @@
  "platforms": "Browser; phones, tablets, and desktop",
  "price": "Free on 2draw.net",
  "tech": "JavaScript and TypeScript, canvas with WebGL brush dabs; .lsp input recording",
- "summary": "2draw.net's own ink tool: smooth pens, pencil, crayon, and calligraphy with three layers and a replay of every drawing.",
+ "summary": "2draw.net's own ink app: smooth pens, pencil, crayon, and calligraphy with three layers and a replay of every drawing.",
  "strengths": "Stylus feel, a phone-friendly toolbar, and a recording of the pen as the drawing format.",
  "traction": "new in 2026",
  "lastChecked": "2026-12-23",
@@ -62,7 +62,7 @@
    "rel": "successor to"
   }
  ],
- "story": "Lascaux Pocket began in 2026 as a test of how good ink can feel in a browser, smoothing and predicting every pen sample.[^1] It and Lascaux Pro are both successors to Lascaux Sketch 2.[^5] It joined 2draw.net in November 2026 as a beta tool and opened to everyone later that month, marked early access.[^1,2,3] Each drawing is a recording of the pen, so its page can replay it stroke by stroke.[^1]",
+ "story": "Lascaux Pocket began in 2026 as a test of how good ink can feel in a browser, smoothing and predicting every pen sample.[^1] It and Lascaux Pro are both successors to Lascaux Sketch 2.[^5] It joined 2draw.net in November 2026 as a beta app and opened to everyone later that month, marked early access.[^1,2,3] Each drawing is a recording of the pen, so its page can replay it stroke by stroke.[^1]",
  "on2draw": {
   "from": "2026-11",
   "to": null,

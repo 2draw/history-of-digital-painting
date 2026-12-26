@@ -2,7 +2,8 @@
 
 This repo is the page and data behind https://history-of-digital.2draw.net: one HTML file, one JSON file per tool, and a few
 Node scripts. There are no dependencies, no bundler, and nothing to install. Read [CONTRIBUTING.md](CONTRIBUTING.md) first: it
-has the rules for facts and the fields of a record, and they apply to you too.
+has the rules for facts and the fields of a record, and they apply to you too. Before you change any words or styles, read
+[STYLE.md](STYLE.md).
 
 ## Files
 

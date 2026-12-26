@@ -112,7 +112,7 @@
    "rel": "port of"
   }
  ],
- "story": "Nicholas Sherlock started ChickenPaint in 2016 to carry ChibiPaint into the browser as Java applet support disappeared, and it became the default painting tool on the Chicken Smoothie oekaki forum.[^1,2] 2draw.net moved from ChibiPaint to it in 2021 and runs a fork that records drawing timelapses.[^3,4,5]",
+ "story": "Nicholas Sherlock started ChickenPaint in 2016 to carry ChibiPaint into the browser as Java applet support disappeared, and it became the default painting app on the Chicken Smoothie oekaki forum.[^1,2] 2draw.net moved from ChibiPaint to it in 2021 and runs a fork that records drawing timelapses.[^3,4,5]",
  "on2draw": {
   "from": "2021-01",
   "to": null,

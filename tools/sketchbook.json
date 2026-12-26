@@ -716,7 +716,7 @@
   },
   {
    "url": "https://apps.microsoft.com/detail/9npqcdpgj6sz",
-   "label": "Sketchbook Pro, Microsoft Store",
+   "label": "Sketchbook Pro",
    "kind": "store",
    "platform": "Windows",
    "price": "paid",
@@ -724,7 +724,7 @@
   },
   {
    "url": "https://apps.apple.com/us/app/sketchbook-pro/id1570472288",
-   "label": "Sketchbook Pro, Mac App Store",
+   "label": "Sketchbook Pro, for Mac",
    "kind": "store",
    "platform": "Mac",
    "price": "paid",

@@ -483,10 +483,12 @@
  "try": [
   {
    "url": "https://archive.org/details/macromedia-flash-2",
-   "label": "Flash 2, Internet Archive",
+   "label": "Flash 2",
    "kind": "emulation",
    "price": "free",
-   "checked": "2026-12-23"
+   "checked": "2026-12-23",
+   "year": 1997,
+   "find": "press the power button, then open Flash 2"
   },
   {
    "url": "https://www.adobe.com/products/animate.html",
@@ -494,7 +496,8 @@
    "kind": "store",
    "platform": "Windows, Mac",
    "price": "free trial",
-   "checked": "2026-12-23"
+   "checked": "2026-12-23",
+   "latest": true
   }
  ],
  "size": "large"

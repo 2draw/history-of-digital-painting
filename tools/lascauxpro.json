@@ -8,7 +8,7 @@
  "platforms": "Browser with WebGPU (iPad, desktop, phone); native kept possible",
  "price": "Not released yet",
  "tech": "Rust, wgpu compiled to WebAssembly, DOM UI",
- "summary": "A full painting app in the works for the browser, with simulated watercolor, layers, masks, vector and text layers, and a stroke log shared by undo, timelapse, and autosave.",
+ "summary": "A full painting app in the works for the browser, both raster and vector, with simulated watercolor, masks, text, and a stroke log shared by undo, timelapse, and autosave.",
  "strengths": "Saved history and timelapse, stylus feel, and no install.",
  "traction": "In beta; not released yet",
  "sources": [
@@ -217,9 +217,10 @@
   },
   "vector": {
    "v": "yes",
-   "note": "vector and text layers",
+   "note": "shape layers; brush strokes on them stay editable",
    "src": [
-    6
+    6,
+    7
    ]
   },
   "guides": {
@@ -359,7 +360,7 @@
    "rel": "successor to"
   }
  ],
- "story": "Lascaux Pro is 2draw.net’s own painting app, begun in 2026 as a Rust and WebGPU engine compiled for the browser.[^1,2] Like Lascaux Pocket, it succeeds Lascaux Sketch 2, and it adds layers, masks, wet media, and a stroke log that drives undo and replay.[^2,3] Its watercolor spreads, granulates, and dries on simulated paper, and its paint mixes blue and yellow into green.[^7] It is in beta.[^4] A release is planned for 2027.[^5]",
+ "story": "Lascaux Pro is 2draw.net’s own painting app, begun in 2026 as a Rust and WebGPU engine compiled for the browser.[^1,2] Like Lascaux Pocket, it succeeds Lascaux Sketch 2, and it adds layers, masks, wet media, and a stroke log that drives undo and replay.[^2,3] Its watercolor spreads, granulates, and dries on simulated paper, and its paint mixes blue and yellow into green.[^7] It is both raster and vector: a picture can mix layers of pixels with layers of shapes, and a brush stroke on a shape layer stays an editable path.[^7] It is in beta.[^4] A release is planned for 2027.[^5]",
  "cites": {
   "year": [
    2,

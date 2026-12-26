@@ -190,7 +190,7 @@
  "try": [
   {
    "url": "https://getartcraft.com/apps/photocraft",
-   "label": "Download from ArtCraft",
+   "label": "Download",
    "kind": "download",
    "platform": "Mac, Windows, and Linux",
    "price": "free",

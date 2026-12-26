@@ -404,19 +404,23 @@
  "try": [
   {
    "url": "https://infinitemac.org/1996/System%207.5.3",
-   "label": "Canvas 3.5 in Infinite Mac",
+   "label": "Canvas 3.5",
    "kind": "emulation",
    "platform": "Browser",
    "price": "free",
-   "checked": "2026-12-23"
+   "checked": "2026-12-23",
+   "year": 1993,
+   "approx": true,
+   "find": "open Infinite HD, then Graphics, then Canvas 3.5"
   },
   {
    "url": "https://vectorgfx.net/free-trial/",
-   "label": "Canvas X Draw free trial",
+   "label": "Canvas X Draw",
    "kind": "download",
    "platform": "Mac and Windows",
    "price": "free trial",
-   "checked": "2026-12-23"
+   "checked": "2026-12-23",
+   "latest": true
   }
  ],
  "size": "small"
