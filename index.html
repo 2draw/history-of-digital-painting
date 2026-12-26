@@ -32,7 +32,7 @@ button,input,select{font:inherit;color:inherit}
 .wrap{max-width:1240px;margin:0 auto}
 /* Text on the gray desk needs a little more contrast than text on white. */
 header,.desk{--mute:light-dark(#484852,#b6b6c4);--acc:light-dark(#3939b4,#a6a6ff);background:var(--desk);background-image:linear-gradient(var(--grid) 1px,transparent 1px),linear-gradient(90deg,var(--grid) 1px,transparent 1px);background-size:16px 16px}
-header{padding:26px 16px 20px}#timeline{padding-top:24px}
+header{padding:18px 16px 20px}#timeline{padding-top:24px}
 .note{margin:10px 0 2px;padding:6px 12px 7px 10px;max-width:max-content;background:light-dark(#fff3b8,#3a3212);border-left:3px solid light-dark(#e0a400,#e8b93a);font-size:13px;line-height:1.5}.note b{font-weight:500}.note a{text-decoration-color:currentColor;padding:15px 0 8px}
 .by{margin:6px 0 12px;font-size:14px;line-height:1.45}.by a{padding:8px 0 15px}
 .hi{padding-top:14px;max-width:74ch}.hi .lead{margin:0 0 10px}#why .lead{margin:12px 0}
@@ -81,7 +81,7 @@ header{padding:26px 16px 20px}#timeline{padding-top:24px}
 @media(max-width:1199px){.nums i:nth-child(n+15){display:none}}
 @media(max-width:350px){.steps button>span{display:block}.steps b,.steps small{display:block}.nums i:nth-child(n+12){display:none}}
 @media(max-width:999px){.steps button>span{font-size:12px;gap:0 4px;padding:3px 4px 4px 5px;letter-spacing:-.02em}.steps b{font-size:15px;letter-spacing:0}}
-@media(max-width:759px){header{padding:12px 12px 16px}h1{font-size:32px;line-height:1.04}h1 span{display:block}.note{margin:7px 0 0;padding:4px 4px 5px 6px;font-size:12px;line-height:1.42;letter-spacing:-.012em}.by{margin:6px 0 10px;font-size:12.5px;line-height:1.42}.hi .lead{font-size:15px;line-height:1.5}#tcap{font-size:13px;line-height:1.45;flex-basis:100%}.fbox{flex-basis:100%;max-width:none}}
+@media(max-width:759px){header{padding:12px 12px 16px}h1{font-size:20px;line-height:34px;padding-right:46px}header .intro{margin:10px 0 0;font-size:14px;line-height:1.4}.note{margin:7px 0 0;padding:4px 4px 5px 6px;font-size:12px;line-height:1.42;letter-spacing:-.012em}.by{margin:6px 0 10px;font-size:12.5px;line-height:1.42}.hi .lead{font-size:15px;line-height:1.5}#tcap{font-size:13px;line-height:1.45;flex-basis:100%}.fbox{flex-basis:100%;max-width:none}}
 @media(max-width:374px){.rw strong{font-size:13px}.yrs .ev{font-size:14px;padding:8px}.note{margin-right:-8px}.steps button>span{padding:3px 2px 4px 4px;letter-spacing:-.035em}}
 @media(min-width:560px) and (max-width:759px){.steps img{height:132px}}
 @media(min-width:760px){.pal{grid-template-columns:repeat(4,minmax(0,1fr))}.pal>li{grid-column:span 1!important}.pal .c-time{grid-column:1/-1!important}.pal .c-oek,.pal .c-tab,.pal .c-src{grid-column:span 2!important}.steps{grid-template-columns:repeat(6,minmax(0,1fr))}.steps img{height:max(88px,11.5vw)}.c-time .lb b{font-size:28px}.c-time .lb small{font-size:15px}.lb b{font-size:18px}.hi{padding-top:18px}}
@@ -212,7 +212,7 @@ dialog::backdrop{background:#0009}
 .msg{color:var(--acc);font-size:14px;min-height:1.4em;margin-top:8px}
 .desc{color:var(--mute);font-size:14px;margin:4px 0 0}
 .acts{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0 12px}.acts a{display:inline-flex;align-items:center;min-height:40px;padding:4px 13px;border:1px solid var(--edge);background:var(--panel);color:var(--ink);text-decoration:none;font-size:14px;font-weight:700;line-height:1.2;box-shadow:2px 2px 0 var(--edge)}.acts a:hover{background:var(--key)}.acts a:active{transform:translate(2px,2px);box-shadow:none}
-@media(min-width:760px){.helprow{display:flex;flex-wrap:wrap;align-items:center;gap:8px 14px;margin:0 0 14px}.helprow>*{margin:0!important}}
+.sf{white-space:nowrap}.intro{margin:6px 0 0;font-size:16px;line-height:1.4}
 footer{padding:20px 16px 90px;color:var(--mute);font-size:14px}
 @media (prefers-reduced-motion:no-preference){.cell i{transition:transform .1s}.cell:hover i{transform:scale(1.2)}}
 @media(max-width:600px){td.tool button{width:168px}#rl{columns:1}.dh{padding-left:14px}.dh h2{font-size:25px}.dh h2.long{font-size:19px}.dh h2 small{font-size:14px}#dty{font-size:18px}.kv{grid-template-columns:6em minmax(0,1fr)}.kv .wd{grid-column:1/-1}.kv dt.wd{margin-top:6px}.kv dd.wd{margin-bottom:6px}}
@@ -238,9 +238,9 @@ section>.wrap>h2{position:sticky;top:0;z-index:5;margin:0 -16px 16px;padding:3px
 <body>
 <header id="top"><div class="hbar" hidden aria-hidden="true"><span>A History of Digital Painting</span></div><div class="wrap">
   <h1>A History of <span>Digital Painting</span></h1>
-  <p class="by">By Marcello Bastéa-Forte, maker of <a href="https://2draw.net/">2draw.net</a>, an art community with free web-based tools made for the love of it. <a href="#about" id="wl">Read more about this site…</a></p>
-  <div class="helprow"><p class="note" role="note"><b>Built/researched with Opus 5.6, guided and partially written by human.</b> I'm sure there are mistakes!</p>
-  <p class="acts"><a href="/feedback/">Send feedback</a><a href="https://github.com/2draw/history-of-digital-painting" target="_blank" rel="noopener">Open source on GitHub</a></p></div>
+  <p class="intro">An <a href="https://github.com/2draw/history-of-digital-painting" target="_blank" rel="noopener">open source</a> illustrated history of drawing and painting tools, 1973 to today.</p>
+  <p class="by">By Marcello, maker of <a href="https://2draw.net/">2draw.net</a>. <a href="#about" id="wl">Read more…</a></p>
+  <p class="note" role="note"><b>Built/researched with Opus 5.6, guided and partially written by human.</b> I'm sure there are mistakes! <a href="/feedback/" class="sf">Send feedback</a></p>
   <!-- The years, names, counts, and small drawings below are typed in so they show before data.json loads. covers() sets them again
        from the records, and check.js fails when the two differ; "node check.js --write" types in the new ones. -->
   <nav id="contents" aria-labelledby="cth"><h2 class="sr" id="cth">Contents</h2><ul class="pal" role="list">
@@ -885,7 +885,7 @@ let closing=false;addEventListener('keydown',e=>{if(e.key!=='Escape')return;unpi
 const secs=()=>[...document.querySelectorAll('#jl a')].map(a=>[a,$(a.hash.slice(1))]).filter(([a,x])=>x&&!x.hidden);
 function menu(open){$('jl').hidden=!open;$('jb').setAttribute('aria-expanded',open);where()}
 function where(){// It is always there: beside the title, then in the bar at the top.
-  const home=$('timeline').getBoundingClientRect().top>1,bar=home&&document.querySelector('h1').getBoundingClientRect().bottom<49;document.querySelector('.hbar').hidden=!bar;$('jump').classList.toggle('home',home);$('jump').classList.toggle('stuck',bar);
+  const home=$('timeline').getBoundingClientRect().top>1,hr=document.querySelector('h1').getBoundingClientRect(),bar=home&&hr.top<4&&hr.bottom<49;document.querySelector('.hbar').hidden=!bar;$('jump').classList.toggle('home',home);$('jump').classList.toggle('stuck',bar);
   const l=secs(),now=l.filter(([,x])=>x.getBoundingClientRect().top<innerHeight*.4).pop()||l[0];l.forEach(([a])=>a===now[0]?a.setAttribute('aria-current','true'):a.removeAttribute('aria-current'));$('jn').textContent=now[0].textContent;$('jb').setAttribute('aria-label','Sections, now at '+now[0].textContent);mark()}
 $('jb').addEventListener('click',()=>{menu($('jl').hidden);if(!$('jl').hidden)$('jl').querySelector('[aria-current]')?.scrollIntoView({block:'nearest'})});
 // Turning a phone or resizing a window changes every height, so the line being read is found again afterwards.
