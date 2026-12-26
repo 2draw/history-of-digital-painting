@@ -784,7 +784,7 @@
  {
   "year": 2022,
   "title": "AI code helpers reach programmers",
-  "text": "On June 21, 2022, GitHub made Copilot, which suggests code in the editor, generally available to individual developers.[^1] By October 2023 the Cursor editor could write code from a prompt.[^2] In January 2024 Ben Gillbanks, who had built paint tools before, said Brush Ninja’s drawing app might not have been made without AI.[^3]",
+  "text": "GitHub Copilot, an AI that suggests code in the editor, opened to all developers on June 21, 2022.[^1] By October 2023 the Cursor editor could write code from a prompt.[^2] In January 2024 Ben Gillbanks wrote that without AI he might not have built Brush Ninja’s drawing app at all, though he had built paint apps before.[^3]",
   "sources": [
    {
     "date": "2022-06-21",

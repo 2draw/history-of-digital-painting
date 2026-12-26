@@ -14,6 +14,10 @@ it. If it does, link or leave it out. Between two versions, publish the shorter 
 
 - Lead with the fact. Cut the sentence that introduces it, the one that sums it up, and the one that says why it matters.
 - Don't write about what didn't happen or which apps lack something. Say what is there.
+- Keep a verb next to the words that finish it. "GitHub made Copilot, which suggests code in the editor, generally available" first reads
+  as "GitHub made Copilot", and the reader has to start over. Write "GitHub Copilot, an AI that suggests code in the editor, opened to all
+  developers", or use two sentences.
+- No press release words: "opened to all developers", not "made generally available to individual developers".
 - One fact, one place. If a list, a picture, or a heading already says it, don't repeat it in a sentence, a caption, or a hover.
 - More than three things in a row is a bulleted list, not a sentence.
 - No praise and no drama: not "legendary", "groundbreaking", or "the whole story". Give a number, a date, or a quote instead.
