@@ -7,7 +7,7 @@ What changed on the site, newest first. Every edit, down to single words, is in 
 - The site is now an illustrated encyclopedia: a page for every app, feature, and picture, longer articles, a full-screen timeline, and search. Links to the old pages lead to the new ones.
 - An app’s kind and years share one line above its name, and a demo is a kind of its own.
 - The timeline has a menu of its sections and the same filters as the list of apps. On an iPhone, pages run on under Safari’s bars. A pinch replaces the zoom buttons on touch screens.
-- An under construction sign, saved from a GeoCities page by Archive Team.
+- An under construction sign signed Paul Horn and dated February 12, 1996, saved from a GeoCities page by Archive Team.
 - Buttons that open an app say which site they go to.
 - Every feature has an icon.
 - JTablet, the plug-in that gave Java applets pen pressure, is named on the page of each drawing program that used it: Lascaux Sketch, Shi-Painter, ChibiPaint, ArtGrounds Sketcher, RateMyDrawings, and PaintChat.
