@@ -1,47 +1,19 @@
 {
  "id": "adobe-sketch",
- "name": "Adobe Ideas, Illustrator Draw, and Photoshop Sketch",
+ "name": "Adobe Photoshop Sketch",
  "maker": "Adobe",
  "status": "abandoned",
- "url": "https://blog.adobe.com/en/publish/2014/11/04/adobe-ideas-a-new-name-a-new-look-a-new-app",
- "platforms": "iPad and iPhone; Android",
- "price": "Free; Adobe Ideas was a paid app for a time before May 2013",
- "tech": "Native mobile apps; vector brushes in Ideas and Draw, Photoshop brushes in Sketch",
- "summary": "Adobe’s drawing apps before Fresco: Ideas and its successor Illustrator Draw for vector drawing, and Photoshop Sketch for painting.",
- "strengths": "Drawings went on to Illustrator and Photoshop with their layers and paths.",
- "traction": "Adobe Ideas: over 2.2 million downloads from May 2013 to November 2014",
- "year": 2010,
- "yearNote": "Adobe Ideas, in the first days of the iPad, April 2010; Sketch in June 2014 and Draw in October 2014",
+ "url": "https://blog.adobe.com/en/publish/2018/10/15/introducing-project-gemini",
+ "platforms": "iPad and iPhone; Android from 2016",
+ "price": "Free",
+ "tech": "Native mobile app with Photoshop brushes",
+ "summary": "A free sketching and painting app for the iPad and phones, with watercolor, acrylic, ink, and pastel brushes.",
+ "strengths": "Layered drawings went straight to Photoshop.",
+ "year": 2014,
+ "yearNote": "Adobe Sketch, for the iPad, June 2014; renamed Photoshop Sketch that October",
  "ended": 2021,
  "endedNote": "withdrawn from the app stores on July 19, 2021; support was to end on January 10, 2022",
- "reach": [
-  {
-   "n": 2200000,
-   "unit": "downloads",
-   "year": 2014,
-   "text": "over 2.2 million downloads of Adobe Ideas since May 2013, Adobe says",
-   "src": [
-    2
-   ]
-  }
- ],
  "sources": [
-  {
-   "url": "https://blog.adobe.com/en/publish/2010/04/05/hey-weve-launched-an-ipad-app",
-   "title": "Hey, We’ve Launched an iPad App – Adobe Ideas",
-   "by": "Russell Brady",
-   "site": "Adobe Blog",
-   "date": "2010-04-05",
-   "read": "2026-12-23"
-  },
-  {
-   "url": "https://blog.adobe.com/en/publish/2014/11/04/adobe-ideas-a-new-name-a-new-look-a-new-app",
-   "title": "Adobe Ideas: A New Name, A New Look, A New App",
-   "by": "Sue Garibaldi",
-   "site": "Adobe Blog",
-   "date": "2014-11-04",
-   "read": "2026-12-23"
-  },
   {
    "url": "https://www.macstories.net/news/a-recap-of-adobes-creative-cloud-2014-announcements/",
    "title": "A Recap of Adobe’s Creative Cloud 2014 Announcements",
@@ -58,12 +30,20 @@
    "read": "2026-12-23"
   },
   {
-   "url": "https://www.macrumors.com/2021/06/26/adobe-removing-photoshop-sketch-illustrator-draw/",
-   "title": "Adobe Removing Photoshop Sketch and Illustrator Draw From App Store in July",
-   "by": "Joe Rossignol",
-   "site": "MacRumors",
-   "date": "2021-06-26",
-   "read": "2026-12-23"
+   "url": "https://www.iclarified.com/55410/adobe-photoshop-sketch-gets-support-for-layers-3d-touch-enhanced-brush-settings-more",
+   "title": "Adobe Photoshop Sketch Gets Support for Layers, 3D Touch, Enhanced Brush Settings, More",
+   "by": "Shalom Levytam",
+   "site": "iClarified",
+   "date": "2016-05-31",
+   "read": "2026-12-25"
+  },
+  {
+   "url": "https://web.archive.org/web/20161108002016/https://play.google.com/store/apps/details?id=com.adobe.creativeapps.sketch",
+   "title": "Adobe Photoshop Sketch",
+   "by": "Adobe",
+   "site": "Google Play",
+   "date": "2016-11-01",
+   "read": "2026-12-25"
   },
   {
    "url": "https://blog.adobe.com/en/publish/2018/10/15/introducing-project-gemini",
@@ -74,31 +54,15 @@
    "read": "2026-12-23"
   },
   {
-   "url": "https://www.iclarified.com/8676/adobe-releases-adobe-ideas-10-for-ipad",
-   "title": "Adobe Releases Adobe Ideas 1.0 for iPad",
-   "by": "Shalom Levytam",
-   "site": "iClarified",
-   "date": "2010-04-05",
-   "read": "2026-12-23"
-  },
-  {
-   "url": "https://www.iclarified.com/44413/new-adobe-illustrator-draw-app-now-available-for-ipad",
-   "title": "New Adobe Illustrator Draw App Now Available for iPad",
-   "by": "Shalom Levytam",
-   "site": "iClarified",
-   "date": "2014-10-06",
-   "read": "2026-12-23"
-  },
-  {
-   "url": "https://www.macwelt.de/article/953486/adobe-ideas-kostenlos-im-app-store.html",
-   "title": "Adobe Ideas kostenlos im App Store",
-   "by": "Halyna Kubiv",
-   "site": "Macwelt",
-   "date": "2013-05-08",
+   "url": "https://www.macrumors.com/2021/06/26/adobe-removing-photoshop-sketch-illustrator-draw/",
+   "title": "Adobe Removing Photoshop Sketch and Illustrator Draw From App Store in July",
+   "by": "Joe Rossignol",
+   "site": "MacRumors",
+   "date": "2021-06-26",
    "read": "2026-12-23"
   }
  ],
- "lastChecked": "2026-12-23",
+ "lastChecked": "2026-12-25",
  "features": {
   "browser": {
    "v": "no"
@@ -106,22 +70,23 @@
   "ipad": {
    "v": "yes",
    "src": [
-    2,
-    3
+    1
    ]
   },
   "iphone": {
    "v": "yes",
    "note": "Native app, until 2021",
    "src": [
-    2
+    3,
+    6
    ]
   },
   "android": {
    "v": "yes",
    "note": "Native app, until 2021",
    "src": [
-    5
+    4,
+    6
    ]
   },
   "desktop": {
@@ -136,7 +101,7 @@
   "free": {
    "v": "yes",
    "src": [
-    2,
+    1,
     3
    ]
   },
@@ -156,12 +121,7 @@
    "v": "unknown"
   },
   "noaccount": {
-   "v": "partial",
-   "note": "Optional in Adobe Ideas; later apps used an Adobe ID",
-   "src": [
-    9,
-    2
-   ]
+   "v": "unknown"
   },
   "pigment": {
    "v": "unknown"
@@ -170,7 +130,11 @@
    "v": "unknown"
   },
   "watercolor": {
-   "v": "unknown"
+   "v": "partial",
+   "note": "Watercolor brush",
+   "src": [
+    4
+   ]
   },
   "impasto": {
    "v": "unknown"
@@ -188,7 +152,10 @@
    "v": "unknown"
   },
   "pressure": {
-   "v": "unknown"
+   "v": "yes",
+   "src": [
+    3
+   ]
   },
   "tilt": {
    "v": "unknown"
@@ -197,13 +164,18 @@
    "v": "unknown"
   },
   "brusheditor": {
-   "v": "unknown"
+   "v": "yes",
+   "note": "Pressure and speed settings for each brush",
+   "src": [
+    3
+   ]
   },
   "brushimport": {
    "v": "partial",
-   "note": "Photoshop brushes",
+   "note": "Photoshop brushes, and brushes made in Capture CC",
    "src": [
-    6
+    5,
+    4
    ]
   },
   "smudge": {
@@ -214,32 +186,19 @@
   },
   "layers": {
    "v": "yes",
-   "note": "Up to 10 drawing layers in Draw",
+   "note": "Since 2016",
    "src": [
-    8
+    3
    ]
   },
   "infinite": {
-   "v": "partial",
-   "note": "Ideas had a very large canvas",
-   "src": [
-    7
-   ]
+   "v": "unknown"
   },
   "vector": {
-   "v": "yes",
-   "note": "Ideas and Illustrator Draw",
-   "src": [
-    2,
-    6
-   ]
+   "v": "unknown"
   },
   "guides": {
-   "v": "partial",
-   "note": "Straight lines, shapes, and French curves with a ruler tool",
-   "src": [
-    2
-   ]
+   "v": "unknown"
   },
   "selection": {
    "v": "unknown"
@@ -262,23 +221,19 @@
   "photos": {
    "v": "yes",
    "src": [
-    8
+    4
    ]
   },
   "filters": {
    "v": "unknown"
   },
   "undo": {
-   "v": "yes",
-   "note": "50 steps in Ideas",
-   "src": [
-    7
-   ]
+   "v": "unknown"
   },
   "timelapse": {
    "v": "yes",
    "src": [
-    6
+    5
    ]
   },
   "replay": {
@@ -292,9 +247,9 @@
   },
   "psd": {
    "v": "partial",
-   "note": "Sent drawings to the desktop programs",
+   "note": "Sent layered PSD files to Photoshop",
    "src": [
-    4
+    3
    ]
   },
   "agentapi": {
@@ -307,7 +262,7 @@
    "v": "yes",
    "note": "Creative Cloud",
    "src": [
-    2
+    4
    ]
   },
   "multiplayer": {
@@ -317,7 +272,7 @@
    "v": "yes",
    "note": "Behance, inside the app",
    "src": [
-    2
+    4
    ]
   },
   "chat": {
@@ -339,39 +294,36 @@
    "v": "unknown"
   }
  },
- "story": "Adobe released Adobe Ideas, a vector sketchbook, as the iPad went on sale in April 2010.[^1,6] Adobe Sketch, for free-form drawing, followed in June 2014.[^3] That October Adobe rebuilt Ideas as Illustrator Draw and renamed the other app Photoshop Sketch.[^2,4] Both left the app stores on July 19, 2021, and Adobe moved their projects to Fresco, its newer painting app.[^5]",
+ "story": "Adobe Sketch, for free-form drawing, came out for the iPad in June 2014, beside a drafting app called Adobe Line.[^1] That October Adobe renamed it Photoshop Sketch.[^2] Layers arrived in May 2016.[^3] The app left the stores on July 19, 2021, and Adobe moved its projects to Fresco, its newer painting app.[^6]",
  "cites": {
   "year": [
    1,
-   6
+   2
   ],
   "ended": [
-   5
+   6
   ],
   "maker": [
    1
   ],
   "platforms": [
-   2,
-   5
+   1,
+   3,
+   4
   ],
   "price": [
-   2,
-   9
+   1,
+   3
   ],
   "tech": [
-   6
-  ],
-  "traction": [
-   2
+   5
   ],
   "summary": [
-   2,
    3,
-   5,
-   6
+   4
   ],
   "strengths": [
+   3,
    4
   ]
  },
@@ -386,14 +338,14 @@
  "shot": {
   "file": "screens/adobe-sketch.webp",
   "w": 1280,
-  "h": 960,
-  "alt": "Adobe Illustrator Draw on an iPad: a red parrot's head in progress, with brush, size, opacity, and color controls at left.",
+  "h": 720,
+  "alt": "Three phone screens from Adobe Photoshop Sketch: a project list with a watercolor building, a painted portrait with its layer panel, and pressure and speed settings for an ink pen.",
   "by": "Adobe, via iClarified",
-  "url": "https://www.iclarified.com/44413/new-adobe-illustrator-draw-app-now-available-for-ipad",
+  "url": "https://www.iclarified.com/55410/adobe-photoshop-sketch-gets-support-for-layers-3d-touch-enhanced-brush-settings-more",
   "site": "iclarified.com",
   "how": "press",
-  "version": "Illustrator Draw, 2014",
-  "read": "2026-12-23"
+  "version": "Photoshop Sketch on the iPhone, 2016",
+  "read": "2026-12-25"
  },
  "tags": {
   "platforms": [
@@ -417,10 +369,6 @@
   "read": "2026-12-23",
   "note": "Photoshop Sketch's icon, from a 2016 news page"
  },
- "signals": {
-  "hn": 3,
-  "day": "2026-12-23"
- },
  "try": [
   {
    "url": "https://apps.apple.com/us/app/adobe-fresco-draw-paint-app/id1458660369",
@@ -431,5 +379,23 @@
    "checked": "2026-12-23"
   }
  ],
- "size": "large"
+ "size": "large",
+ "versions": [
+  {
+   "year": 2014,
+   "name": "Photoshop Sketch",
+   "what": "the new name for Adobe Sketch",
+   "src": [
+    2
+   ]
+  },
+  {
+   "year": 2016,
+   "name": "Layers",
+   "what": "layers, more brush settings, and acrylic, ink, and pastel brushes",
+   "src": [
+    3
+   ]
+  }
+ ]
 }

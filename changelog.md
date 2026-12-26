@@ -1,0 +1,40 @@
+# Changelog
+
+What changed on the site, newest first. Every edit, down to single words, is in the history on GitHub.
+
+## 2026-12-25
+
+- Tool pages are shorter. Each has one Family tree section, its versions and their pictures sit together, and a "no" is listed only with a note or a source.
+- Adobe Ideas / Illustrator Draw and Photoshop Sketch are two entries. They were one, which mixed up their dates and features.
+- Corrected ChickenPaint's count of drawings on 2draw.net, which gave two different numbers.
+- Section titles stay in view while you scroll.
+- Every page says when it last changed, and this changelog and a feedback page are new.
+
+## 2026-12-24
+
+- 30 more tools from 2026, most of them coded with AI, each with the maker's own statement.
+- OekakiPoteto joined the oekaki history, with its link to 2draw.net.
+- The map groups related tools together, and shows a line only for tools with several known updates.
+- Each maker is marked as independent, a small business, or a large business, with links to makers who are active on X.
+- Desktop programs and phone and tablet apps have their own headings.
+- Counts of copies sold that are more than ten years old are set apart from newer ones.
+- Family trees moved into each tool's own page, and the full list got its own page.
+- A guide for contributors, and one for their coding agents.
+
+## 2026-12-23
+
+- The site opened at history-of-digital.2draw.net, and its code and data opened on GitHub.
+- Vector programs, iPad and phone apps, drawing games, Flash-era sites, and art websites joined the oekaki tools.
+- Footnotes for every date and claim, and 112 corrections from two rounds of fact-checking.
+- Pictures of 138 tools, then older versions of many of them, credited to where they came from.
+- A page for every tool, with links to try the ones that still run.
+- Turning points for all of digital painting, and a separate history of oekaki.
+- Twelve more features to compare, rated for 162 tools.
+
+## 2026-12-22
+
+- Oekaki programs, a timeline, and the first family trees.
+
+## 2026-12-19
+
+- The first version: a table of 27 drawing tools and what they can do.

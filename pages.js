@@ -6,6 +6,7 @@
 const fs = require("fs"), os = require("os"), path = require("path"), { spawnSync } = require("child_process");
 const dir = __dirname, dist = path.join(dir, "dist"), SITE = "https://history-of-digital.2draw.net/", NAME = "A History of Digital Painting";
 const DESC = "An illustrated, sourced history of the tools people paint and draw with on computers, from SuperPaint in 1973 to today.";
+const extra = require("./extra.js");
 const chrome = process.env.CHROME || "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome";
 const { tools } = JSON.parse(fs.readFileSync(path.join(dir, "data.json"), "utf8")), by = new Map(tools.map((t) => [t.id, t]));
 const yr = (t) => (t.approx?.includes("year") ? "c.\u00a0" : "") + (t.year || "");
@@ -86,7 +87,7 @@ ${ld}
 <main class="wrap">
 ${body}
 </main>
-<footer><div class="wrap">${note}<p><a href="/">${NAME}</a> · <a href="/tools/">All ${tools.length} tools and art websites</a> · <a href="/#sources">Sources</a> · <a href="/data.json">Data</a> · <a href="https://github.com/2draw/history-of-digital-painting">GitHub</a></p></div></footer>
+<footer><div class="wrap">${note}<p><a href="/">${NAME}</a> · <a href="/tools/">All ${tools.length} tools and art websites</a> · <a href="/#sources">Sources</a> · <a href="/data.json">Data</a> · <a href="/changes/">Changelog</a> · <a href="/feedback/">Feedback and contributing</a> · <a href="${extra.REPO}">Open source on GitHub</a></p></div></footer>
 </body>
 </html>
 `;
@@ -97,6 +98,10 @@ const crumbs = (l) => ({ "@type": "BreadcrumbList", itemListElement: l.map(([nam
 const git = (...a) => spawnSync("git", a, { cwd: dir, encoding: "utf8", maxBuffer: 1 << 28 }).stdout || "", mod = new Map(); let day = "";
 for (const l of git("log", "--format=@%cs", "--name-only", "--", "tools").split("\n")) if (l[0] === "@") day = l.slice(1); else if (l && !mod.has(l)) mod.set(l, day);
 for (const l of git("status", "--porcelain", "--", "tools").split("\n")) if (l) mod.set(l.slice(3), updated);
+
+// Each page says when its record last changed, and where that history is.
+const CHECKED = /<p class="cap">Checked ([^<]*)\.<\/p>/;
+const dated = (h, t) => { const f = `tools/${t.id}.json`, l = `<p class="when2">Last updated ${extra.nice(mod.get(f) || updated)}, facts checked $1. <a href="${extra.REPO}/commits/main/${f}">What changed</a> · <a href="${extra.REPO}/blob/main/${f}">Edit this record on GitHub</a></p>`; if (!CHECKED.test(h)) { bad.push(t.id + ": no date it was checked"); return h; } return h.replace(CHECKED, l); };
 
 // Every section gets an address, and the menu of them stays in view (menu.js).
 const ids = new Set();
@@ -119,7 +124,7 @@ for (const t of tools) {
   const body = menu(renumber(still(`<nav class="crumb" aria-label="Where this is"><a href="/">History</a> › <a href="/tools/">All tools</a> › <span aria-current="page">${esc(name)}</span></nav>
 <article><div class="top">${p.icon}<div><h1>${p.name}</h1><p class="when">${esc(p.years)}</p></div></div>
 <div class="sum">${p.sum}</div>
-${p.body}</article>
+${dated(p.body, t)}</article>
 <nav class="steps2" aria-label="Neighbors in the list">${step(order[i - 1], "prev")}<a class="tl" href="/#timeline"><small>On the main page</small>See the timeline</a>${step(i < 0 ? null : order[i + 1], "next")}</nav>`, t.id)).replace(/<h3 style="[^"]*">Sources<\/h3>/, "<h2>Sources</h2>").replace(/<h3 class="vh">([^<]*)<\/h3>/g, '<h2 class="vh">$1</h2>').replace('<dl class="kv">', '<h2 class="vh">Facts</h2><dl class="kv">'));
   fs.mkdirSync(path.join(dist, "tools", t.id), { recursive: true }); fs.writeFileSync(path.join(dist, "tools", t.id, "index.html"), shell({ title, desc, url, pic }, ld, body));
   map.push({ url, mod: mod.get(`tools/${t.id}.json`) || updated, pics });
@@ -162,21 +167,25 @@ fs.writeFileSync(path.join(dist, "style.css"), css + `
 .home{margin:0;font-family:DotGothic16,"Plus fallback",sans-serif;font-size:20px;line-height:1.2}.home a{color:var(--ink);text-decoration:none}.crumb{font-size:14px;color:var(--mute);margin:0 0 18px}.crumb a{color:var(--mute)}.one main{overflow-wrap:anywhere}
 .top{display:flex;gap:16px;align-items:center;margin:0 0 12px}.top img{width:64px;height:64px;flex:none}.one h1{font-size:clamp(28px,5vw,42px);line-height:1.1;margin:0}.one h1 span{display:inline}.one h1 small{display:block;font-size:.5em;color:var(--mute)}.when{margin:4px 0 0;color:var(--acc);font-size:19px}
 .one h2{font-size:24px;margin:30px 0 8px}.sum{margin:0 0 18px;font-size:17px}.one .fl h3{margin-top:12px}.one .cell{display:inline-block}.one .refs li:target{background:var(--key)}.one li{scroll-margin:20px}
-.steps2{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:10px;margin:36px 0 0}@media(max-width:600px){.steps2{grid-template-columns:1fr 1fr}.steps2 .tl{display:none}}.steps2 a{padding:10px 14px;border:1px solid var(--edge);background:var(--panel);color:var(--ink);text-decoration:none}.steps2 a:hover{background:var(--key)}.steps2 small{display:block;color:var(--mute);font-size:13px}
+.when2{color:var(--mute);font-size:14px;margin:22px 0 0}.steps2{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:10px;margin:36px 0 0}@media(max-width:600px){.steps2{grid-template-columns:1fr 1fr}.steps2 .tl{display:none}}.steps2 a{padding:10px 14px;border:1px solid var(--edge);background:var(--panel);color:var(--ink);text-decoration:none}.steps2 a:hover{background:var(--key)}.steps2 small{display:block;color:var(--mute);font-size:13px}
 .all{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(158px,1fr));gap:18px 12px}.one main.wrap:has(.all){max-width:1180px}.all li{min-width:0;color:var(--mute)}.all a{display:block;color:var(--ink);text-decoration:none}.all a:hover b{text-decoration:underline}.all b{display:block;margin-top:6px;font-weight:500;line-height:1.3;overflow-wrap:break-word}.all i{font:400 17px/1.2 "DotGothic16","Dot fallback",monospace;color:var(--acc)}.ph{display:grid;place-items:center;aspect-ratio:3/2;overflow:hidden;border:1px solid var(--edge);background:var(--key)}.ph>img{width:100%;height:100%;object-fit:cover;min-height:0}.ph.no>img{width:64px;height:64px;object-fit:contain}.all .ph i{font-size:44px;color:var(--ink)}.all small{display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:3;overflow:hidden;font-size:13.5px;line-height:1.4}
 #yrs h2{position:sticky;top:0;z-index:3;margin:26px -16px 14px;padding:7px 16px 8px;background:var(--key);border-block:1px solid var(--edge)}.picks{display:flex;flex-wrap:wrap;gap:10px 18px;margin:16px 0 4px}.picks .seg{gap:0}.picks .key+.key{border-left:0}#az{margin-top:22px}.ico{display:none}
 .icons .all{grid-template-columns:repeat(auto-fill,minmax(min(230px,100%),1fr));gap:0 20px}.icons .all li{display:flex;align-items:center;gap:8px}.icons .all a{display:flex;align-items:center;gap:10px;min-height:44px;min-width:0}.icons .all b{margin:0}.icons .all li>i{flex:none;white-space:nowrap}.icons .all :is(.ph,small){display:none}.icons .ico{display:block;flex:none}.ico>img,.ico>i{display:block;width:30px;height:30px;object-fit:contain}.all .ico>i{display:grid;place-items:center;background:var(--key);border:1px solid var(--edge);color:var(--ink)}
 ` + fs.readFileSync(path.join(dir, "menu.css"), "utf8")); fs.copyFileSync(path.join(dir, "menu.js"), path.join(dist, "menu.js"));
 
+// Feedback and contributing, and the changelog (extra.js).
+const more = [["feedback", "Feedback and Contributing", "How to report a mistake, suggest a tool, or send a change to this open source history.", extra.feedback({ list: "/tools/", log: "/changes/" })], ["changes", "Changelog", "What changed in this history of digital painting, day by day.", extra.changes()]];
+for (const [k, t, d, b] of more) { fs.mkdirSync(path.join(dist, k), { recursive: true }); fs.writeFileSync(path.join(dist, k, "index.html"), shell({ title: `${t} | ${NAME}`, desc: d, url: SITE + k + "/", type: "website" }, "", `<nav class="crumb" aria-label="Where this is"><a href="/">History</a> › <span aria-current="page">${t}</span></nav>` + b)); }
+
 // 4. For crawlers, and for wrong addresses.
 const loc = (e) => `<url><loc>${e.url}</loc><lastmod>${e.mod}</lastmod>${(e.pics || []).map((p) => `<image:image><image:loc>${p}</image:loc></image:image>`).join("")}</url>`;
-fs.writeFileSync(path.join(dist, "sitemap.xml"), `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">\n${[{ url: SITE, mod: updated, pics: [card.url] }, { url: SITE + "tools/", mod: updated }, ...map].map(loc).join("\n")}\n</urlset>\n`);
+fs.writeFileSync(path.join(dist, "sitemap.xml"), `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">\n${[{ url: SITE, mod: updated, pics: [card.url] }, { url: SITE + "tools/", mod: updated }, ...more.map(([k]) => ({ url: SITE + k + "/", mod: updated })), ...map].map(loc).join("\n")}\n</urlset>\n`);
 fs.writeFileSync(path.join(dist, "robots.txt"), `User-agent: *\nAllow: /\n\nSitemap: ${SITE}sitemap.xml\n`);
 fs.writeFileSync(path.join(dist, "404.html"), shell({ title: `Page Not Found | ${NAME}`, desc: DESC, url: SITE }, "", `<h1>That page isn’t here</h1><p>Try the <a href="/">history itself</a> or the list of <a href="/tools/">all ${tools.length} tools</a>.</p>`).replace(/<link rel="canonical"[^>]*>\n/, "").replace("max-image-preview:large", "noindex"));
 fs.writeFileSync(path.join(dist, "_headers"), "/*\n  X-Content-Type-Options: nosniff\n  Referrer-Policy: strict-origin-when-cross-origin\n/data.json\n  Access-Control-Allow-Origin: *\n" + ["screens", "thumbs", "icons", "shots", "social", "fonts"].map((d) => `/${d}/*\n  Cache-Control: public, max-age=86400\n`).join(""));
 
 // Every local link and picture must lead somewhere.
 const has = (u) => { const f = path.join(dist, decodeURI(u.split(/[?#]/)[0])); return fs.existsSync(f) && (!fs.statSync(f).isDirectory() || fs.existsSync(path.join(f, "index.html"))); }, seen = new Set();
-for (const f of [...tools.map((t) => `tools/${t.id}/index.html`), "tools/index.html", "404.html"]) { const x = fs.existsSync(path.join(dist, f)) ? fs.readFileSync(path.join(dist, f), "utf8") : ""; for (const [, u] of x.matchAll(/ (?:src|href)="(\/[^"/][^"]*|\/)"/g)) if (!seen.has(u)) { seen.add(u); if (!has(u)) bad.push(f + " points at a missing file: " + u); }
+for (const f of [...tools.map((t) => `tools/${t.id}/index.html`), "tools/index.html", "feedback/index.html", "changes/index.html", "404.html"]) { const x = fs.existsSync(path.join(dist, f)) ? fs.readFileSync(path.join(dist, f), "utf8") : ""; for (const [, u] of x.matchAll(/ (?:src|href)="(\/[^"/][^"]*|\/)"/g)) if (!seen.has(u)) { seen.add(u); if (!has(u)) bad.push(f + " points at a missing file: " + u); }
   const ids = new Set([...x.matchAll(/ id="([^"]+)"/g)].map((y) => y[1])); for (const [, a] of x.matchAll(/href="#([^"]+)"/g)) if (!ids.has(a)) { bad.push(f + " has a dead footnote: #" + a); break; } if ((x.match(/<h1/g) || []).length !== 1) bad.push(f + " needs exactly one h1"); }
 console.log(bad.length ? "FAILED\n" + bad.slice(0, 40).join("\n") : `${map.length} tool pages, ${map.reduce((a, e) => a + e.pics.length, 0)} pictures in the sitemap`); process.exit(bad.length ? 1 : 0);

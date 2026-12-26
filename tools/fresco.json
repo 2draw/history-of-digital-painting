@@ -100,6 +100,14 @@
    "by": "Phil Galloway",
    "site": "Creative Bloq",
    "read": "2026-12-23"
+  },
+  {
+   "url": "https://www.macrumors.com/2021/06/26/adobe-removing-photoshop-sketch-illustrator-draw/",
+   "title": "Adobe Removing Photoshop Sketch and Illustrator Draw From App Store in July",
+   "by": "Joe Rossignol",
+   "site": "MacRumors",
+   "date": "2021-06-26",
+   "read": "2026-12-23"
   }
  ],
  "lastChecked": "2026-12-23",
@@ -388,8 +396,13 @@
   },
   {
    "id": "adobe-sketch",
-   "rel": "same maker as",
-   "text": "Adobe planned it to go beyond Photoshop Sketch and Illustrator Draw"
+   "rel": "successor to",
+   "text": "it has many of the same tools, and Adobe moved Photoshop Sketch projects over in 2021"
+  },
+  {
+   "id": "adobe-ideas",
+   "rel": "successor to",
+   "text": "it has many of the same tools, and Adobe moved Illustrator Draw projects over in 2021"
   }
  ],
  "story": "Adobe previewed the app as Project Gemini in 2018[^1] and released it as Adobe Fresco for iPad in September 2019.[^2,3] Its live watercolor and oil brushes simulate wet paint.[^3,4] It became free for everyone in October 2024.[^5,6]",
@@ -424,7 +437,10 @@
     1
    ],
    [
-    1
+    13
+   ],
+   [
+    13
    ]
   ]
  },

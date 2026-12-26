@@ -13,6 +13,7 @@ has the rules for facts and the fields of a record, and they apply to you too.
 | `features.json` | the 58 features and their groups | only if the pull request is about them: every record needs a rating for each |
 | `index.html` | the whole page: styles, markup, and script | yes |
 | `build.js`, `check.js`, `serve.js`, `pages.js` | the scripts | yes |
+| `extra.js`, `changelog.md` | the feedback and changelog pages | yes |
 | `data.json` | every record in one file, written by `build.js` | never by hand |
 | `PICTURES.md`, `thumbs/`, `fonts/` | made by scripts that aren't in this repo | no |
 | `signals.mjs`, `releases.mjs` | refresh popularity counts and last releases | don't run them: they expect a folder this repo doesn't have |
