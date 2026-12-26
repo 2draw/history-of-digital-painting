@@ -8,7 +8,7 @@
  "platforms": "Browser with WebGPU (iPad, desktop, phone); native kept possible",
  "price": "Not released yet",
  "tech": "Rust, wgpu compiled to WebAssembly, DOM UI",
- "summary": "A full painting app in the works for the browser, with layers, masks, vector and text layers, and a stroke log shared by undo, timelapse, and autosave. New wet and thick paint tools are being tried out.",
+ "summary": "A full painting app in the works for the browser, with simulated watercolor, layers, masks, vector and text layers, and a stroke log shared by undo, timelapse, and autosave.",
  "strengths": "Saved history and timelapse, stylus feel, and no install.",
  "traction": "In beta; not released yet",
  "sources": [
@@ -41,6 +41,12 @@
   {
    "title": "Per the author of 2draw.net, Lascaux, and JTablet",
    "by": "Marcello Bastéa-Forte"
+  },
+  {
+   "title": "Lascaux Pro’s own feature list, version 0.1.113",
+   "by": "Marcello Bastéa-Forte",
+   "date": "2026-12-25",
+   "read": "2026-12-25"
   }
  ],
  "lastChecked": "2026-12-23",
@@ -102,28 +108,55 @@
    "v": "unknown"
   },
   "pigment": {
-   "v": "unknown"
+   "v": "yes",
+   "note": "blue and yellow make green on Wet layers",
+   "src": [
+    7
+   ]
   },
   "wetblend": {
-   "v": "unknown"
+   "v": "yes",
+   "note": "watercolor on Wet layers",
+   "src": [
+    7
+   ]
   },
   "watercolor": {
-   "v": "unknown"
+   "v": "yes",
+   "note": "watercolor that spreads, blooms, granulates, and dries on paper",
+   "src": [
+    7
+   ]
   },
   "impasto": {
-   "v": "unknown"
+   "v": "yes",
+   "note": "raised paint that catches the light; thick oils with bristles are being tested",
+   "src": [
+    7
+   ]
   },
   "drying": {
-   "v": "unknown"
+   "v": "yes",
+   "note": "can be paused, slowed, sped up, or finished at once",
+   "src": [
+    7
+   ]
   },
   "ground": {
-   "v": "unknown"
+   "v": "yes",
+   "note": "hot press, cold press, rough, and two canvases",
+   "src": [
+    7
+   ]
   },
   "palette": {
    "v": "unknown"
   },
   "knife": {
-   "v": "unknown"
+   "v": "yes",
+   "src": [
+    7
+   ]
   },
   "pressure": {
    "v": "yes",
@@ -132,25 +165,45 @@
    ]
   },
   "tilt": {
-   "v": "unknown"
+   "v": "yes",
+   "src": [
+    7
+   ]
   },
   "bristles": {
-   "v": "unknown"
+   "v": "partial",
+   "note": "being tested in its Impasto brushes",
+   "src": [
+    7
+   ]
   },
   "brusheditor": {
-   "v": "unknown"
+   "v": "partial",
+   "note": "sliders on each brush, which can follow pressure, speed, or barrel roll",
+   "src": [
+    7
+   ]
   },
   "brushimport": {
-   "v": "no",
+   "v": "partial",
+   "note": "being tested for Procreate and Photoshop brushes",
    "src": [
-    6
+    7
    ]
   },
   "smudge": {
-   "v": "unknown"
+   "v": "yes",
+   "note": "smudge and blender",
+   "src": [
+    7
+   ]
   },
   "smoothing": {
-   "v": "unknown"
+   "v": "yes",
+   "note": "off, low, medium, or high",
+   "src": [
+    7
+   ]
   },
   "layers": {
    "v": "yes",
@@ -306,7 +359,7 @@
    "rel": "successor to"
   }
  ],
- "story": "Lascaux Pro is 2draw.net’s own painting app, begun in 2026 as a Rust and WebGPU engine compiled for the browser.[^1,2] Like Lascaux Pocket, it succeeds Lascaux Sketch 2, and it adds layers, masks, wet media, and a stroke log that drives undo and replay.[^2,3] It is in beta.[^4] A release is planned for 2027.[^5]",
+ "story": "Lascaux Pro is 2draw.net’s own painting app, begun in 2026 as a Rust and WebGPU engine compiled for the browser.[^1,2] Like Lascaux Pocket, it succeeds Lascaux Sketch 2, and it adds layers, masks, wet media, and a stroke log that drives undo and replay.[^2,3] Its watercolor spreads, granulates, and dries on simulated paper, and its paint mixes blue and yellow into green.[^7] It is in beta.[^4] A release is planned for 2027.[^5]",
  "cites": {
   "year": [
    2,

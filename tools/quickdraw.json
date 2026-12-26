@@ -4,6 +4,12 @@
  "maker": "Google (Creative Lab and Data Arts Team)",
  "kind": "web-app",
  "status": "released",
+ "demo": {
+  "why": "Google lists it among its Experiments.",
+  "src": [
+   7
+  ]
+ },
  "url": "https://quickdraw.withgoogle.com/",
  "platforms": "Web browser",
  "price": "Free",
@@ -53,6 +59,12 @@
    "title": "Quick, Draw!",
    "site": "Google",
    "read": "2026-12-23"
+  },
+  {
+   "url": "https://experiments.withgoogle.com/quick-draw",
+   "title": "Quick, Draw! by Google Creative Lab",
+   "site": "Experiments with Google",
+   "read": "2026-12-25"
   }
  ],
  "year": 2016,

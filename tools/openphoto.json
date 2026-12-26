@@ -4,6 +4,12 @@
  "maker": "yuanzhixiang",
  "kind": "app",
  "status": "beta",
+ "demo": {
+  "why": "Its public work ran for one week, October 6 to 13, 2026.",
+  "src": [
+   1
+  ]
+ },
  "url": "https://openphoto.si/",
  "platforms": "macOS 11 or later",
  "price": "Free",

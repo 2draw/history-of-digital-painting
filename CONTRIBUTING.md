@@ -66,6 +66,7 @@ Copy a record for a similar tool in `tools/`, rename it to a short lowercase id,
 | `features` | a rating for every id in `features.json`, such as `{"layers": {"v": "yes", "src": [2]}}` |
 | `sources` | the pages you read: `url`, `title`, `by`, `site`, `date`, and `read`, the day you read it |
 | `cites` | which sources back up each field, such as `{"year": [1], "maker": [2]}` |
+| `demo` | only for an app that is more of a demo than a supported app: `{"why": "One sentence.", "src": [1]}`. Its maker or publisher calls it a demo, an experiment, or a test, or all its public work took less than a month and then stopped |
 | `lastChecked` | today's date, such as `2026-12-24` |
 
 A new tool changes the counts on the page, so finish with `node build.js && node check.js --write && node build.js && node check.js`.

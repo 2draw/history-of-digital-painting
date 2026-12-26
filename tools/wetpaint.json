@@ -4,6 +4,12 @@
  "maker": "bgyss (GitHub)",
  "kind": "open-source project",
  "status": "prototype",
+ "demo": {
+  "why": "All of its commits fall within two weeks, ending November 10, 2026.",
+  "src": [
+   2
+  ]
+ },
  "url": "https://github.com/bgyss/wetpaint",
  "platforms": "Desktop (Rust) and browser via WebAssembly",
  "price": "Free",
@@ -340,7 +346,7 @@
  },
  "lastRelease": {
   "date": "2026-11-02",
-  "what": "last change to its code",
+  "what": "last change to its main branch",
   "src": [
    3
   ]

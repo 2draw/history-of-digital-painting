@@ -4,6 +4,13 @@
  "maker": "Matěj Zeman",
  "kind": "app",
  "status": "beta",
+ "demo": {
+  "why": "Its public work ran for two days, November 11 and 12, 2026, and its one release is marked alpha.",
+  "src": [
+   2,
+   3
+  ]
+ },
  "url": "https://github.com/MatejZeman02/sara",
  "platforms": "Windows, Linux, and Android tablets (early test build)",
  "price": "Free",

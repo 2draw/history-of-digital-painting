@@ -4,6 +4,13 @@
  "maker": "marktbaldridge (deposittag on Hacker News)",
  "kind": "open-source project",
  "status": "released",
+ "demo": {
+  "why": "All eight of its commits are from one day, November 14, 2026.",
+  "src": [
+   2,
+   6
+  ]
+ },
  "url": "https://github.com/marktbaldridge/paintpot",
  "platforms": "Windows and Linux, built from source",
  "price": "Free",

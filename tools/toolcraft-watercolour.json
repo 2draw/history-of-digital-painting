@@ -4,6 +4,13 @@
  "maker": "NSDesign",
  "kind": "web-app",
  "status": "prototype",
+ "demo": {
+  "why": "Its maker built it to try out a library for making interfaces, over a few days in July 2026.",
+  "src": [
+   2,
+   6
+  ]
+ },
  "url": "https://nsdesign.github.io/Watercolour/",
  "platforms": "Browsers with WebGL2",
  "price": "Free",

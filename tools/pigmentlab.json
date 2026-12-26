@@ -4,6 +4,12 @@
  "maker": "wieslawsoltes (GitHub user)",
  "kind": "open-source project",
  "status": "prototype",
+ "demo": {
+  "why": "All of its public work is from one day, September 20, 2026.",
+  "src": [
+   5
+  ]
+ },
  "url": "https://github.com/wieslawsoltes/PigmentLab",
  "platforms": "Browser (WebGPU, CPU fallback), touch",
  "price": "Free",

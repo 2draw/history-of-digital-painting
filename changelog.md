@@ -4,6 +4,9 @@ What changed on the site, newest first. Every edit, down to single words, is in 
 
 ## 2026-12-25
 
+- Headings no longer leave a wide gap after a comma.
+- Lascaux Pro's paint features are filled in, among them simulated watercolor.
+- Apps that are more of a demo than a supported app now say so, each with the reason and a source.
 - The home page gets to the pictures sooner, with a shorter introduction and a feedback link.
 - Tool pages are shorter. Each has one Family tree section, its versions and their pictures sit together, and a "no" is listed only with a note or a source.
 - Adobe Ideas / Illustrator Draw and Photoshop Sketch are two entries. They were one, which mixed up their dates and features.

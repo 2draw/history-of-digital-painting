@@ -4,6 +4,12 @@
  "maker": "ShinMegamiBoson (GitHub user); built by Claude in Claude Code",
  "kind": "open-source project",
  "status": "prototype",
+ "demo": {
+  "why": "Its code was published on one day, October 5, 2026, and has not changed since.",
+  "src": [
+   4
+  ]
+ },
  "url": "https://github.com/ShinMegamiBoson/claude-learns-to-paint",
  "platforms": "Browser (WebGL2)",
  "price": "Free",

@@ -4,6 +4,12 @@
  "maker": "Marcello Bastéa-Forte",
  "kind": "app",
  "status": "abandoned",
+ "demo": {
+  "why": "Its author calls it a test that was never finished.",
+  "src": [
+   1
+  ]
+ },
  "url": "https://2draw.net/",
  "platforms": "Java applet",
  "price": "Free",

@@ -4,6 +4,12 @@
  "maker": "Brady Starr (Brady UX)",
  "kind": "web-app",
  "status": "beta",
+ "demo": {
+  "why": "Its maker lists it as an experiment.",
+  "src": [
+   1
+  ]
+ },
  "url": "https://bradyux.com/experiments/impasto/",
  "platforms": "iPad with Apple Pencil (live beta at impasto.bradyux.com)",
  "price": "Not stated (beta)",

@@ -4,6 +4,13 @@
  "maker": "Joeflynn",
  "kind": "web-app",
  "status": "released",
+ "demo": {
+  "why": "Its public work ran for one week, November 13 to 20, 2026.",
+  "src": [
+   2,
+   6
+  ]
+ },
  "url": "https://joeflynn.github.io/DigitalPaintingApp/",
  "platforms": "Web, in browsers with WebGPU",
  "price": "Free",

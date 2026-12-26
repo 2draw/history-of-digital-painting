@@ -4,6 +4,12 @@
  "maker": "Mr.doob",
  "kind": "open-source project",
  "status": "released",
+ "demo": {
+  "why": "Google lists it among its Chrome Experiments.",
+  "src": [
+   2
+  ]
+ },
  "url": "https://github.com/mrdoob/harmony",
  "platforms": "Web browser",
  "price": "Free",

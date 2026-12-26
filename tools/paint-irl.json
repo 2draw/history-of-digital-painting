@@ -4,6 +4,13 @@
  "maker": "Lingdong Huang (LingDong-)",
  "kind": "app",
  "status": "released",
+ "demo": {
+  "why": "Its public work ran for three days, October 29 to 31, 2026.",
+  "src": [
+   2,
+   7
+  ]
+ },
  "url": "https://paint-irl.netlify.app/",
  "platforms": "macOS, and browsers with WebGPU",
  "price": "Free",

@@ -4,6 +4,12 @@
  "maker": "Remotional; code written by the HY4 model",
  "kind": "open-source project",
  "status": "prototype",
+ "demo": {
+  "why": "It was published in a single commit on August 31, 2026.",
+  "src": [
+   1
+  ]
+ },
  "url": "https://github.com/Remotional/impasto-oil-painting-simulator",
  "platforms": "Browsers with WebGL2, run from source",
  "price": "Free",

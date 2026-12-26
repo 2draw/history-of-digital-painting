@@ -4,6 +4,12 @@
  "maker": "Jaineil Rana (jaineil32624)",
  "kind": "web-app",
  "status": "released",
+ "demo": {
+  "why": "All of its public work is from one day, October 22, 2026.",
+  "src": [
+   6
+  ]
+ },
  "url": "https://jaineil32624.github.io/Art-Studio/",
  "platforms": "Web; also a ZIP that runs offline",
  "price": "Free",

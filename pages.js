@@ -71,7 +71,7 @@ const head = ({ title, og, desc, url, pic = card, type = "article", css = true }
 <meta name="twitter:creator" content="@marcello3d">
 <link rel="icon" type="image/png" sizes="96x96" href="/icon-96.png">
 <link rel="apple-touch-icon" href="/icon-180.png">${css ? '\n<link rel="stylesheet" href="/style.css">' : ""}`;
-const pre = ["dotgothic16-400", "mplus1p-400"].map((f) => `<link rel="preload" href="/fonts/${f}-latin.woff2" as="font" type="font/woff2" crossorigin>`).join("\n");
+const pre = ["dotgothic16n-400", "mplus1p-400"].map((f) => `<link rel="preload" href="/fonts/${f}-latin.woff2" as="font" type="font/woff2" crossorigin>`).join("\n");
 const note = /<p class="note"[\s\S]*?<\/p>/.exec(html)[0], updated = /<time id="upd" datetime="([\d-]+)"/.exec(html)[1];
 const shell = (meta, ld, body) => `<!DOCTYPE html>
 <html lang="en">

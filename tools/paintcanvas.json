@@ -4,6 +4,12 @@
  "maker": "Matt Scheurich (lvl99)",
  "kind": "sdk",
  "status": "released",
+ "demo": {
+  "why": "The app is the demo of a library for people who build websites.",
+  "src": [
+   1
+  ]
+ },
  "url": "https://lvl99.github.io/paintcanvas/app/",
  "platforms": "Web",
  "price": "Free",
