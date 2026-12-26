@@ -470,12 +470,12 @@
   "file": "screens/2draw-2002.webp",
   "w": 1024,
   "h": 768,
-  "alt": "The first 2draw.net front page in lavender: latest entries from its OekakiBBS, PaintBBS, and AsciiBBS boards on the left, a welcome and news in the middle, and a login box on the right. Its logo and welcome picture were not archived.",
-  "url": "https://web.archive.org/web/20020605135221/http://cellosoft.com/2draw/",
+  "alt": "The first 2draw.net front page in lavender: latest entries from its boards on the left, a red brush-lettered 2draw logo with the words Draw. Online. in the middle above news, a login box on the right, and a phone version of the site to try. Its pictures are the archive’s copies from June to December 2002.",
+  "url": "https://web.archive.org/web/20021001090451/http://cellosoft.com/2draw/",
   "site": "cellosoft.com",
   "how": "archive",
-  "version": "June 5, 2002",
-  "read": "2026-12-23",
+  "version": "October 1, 2002",
+  "read": "2026-12-26",
   "by": "2draw.net, via the Internet Archive"
  },
  "tags": {
