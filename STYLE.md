@@ -57,6 +57,8 @@ it. If it does, link or leave it out. Between two versions, publish the shorter 
 - Only real screenshots and photographs, with their source. No mock-ups, no generated pictures, no pretend apps.
 - Show the whole picture. Crop only small thumbnails, and look at every crop.
 - Pictures side by side have the same height.
+- A link's card shows the page's own picture, whole. A card for a list never shows an app from before the thing the list is about: no
+  1990 Photoshop for "iPad".
 
 **One look.** Use what is already here before you make something new.
 
