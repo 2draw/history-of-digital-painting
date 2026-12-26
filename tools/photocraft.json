@@ -8,7 +8,7 @@
  "platforms": "macOS, Windows, Linux, and FreeBSD; a web build to host yourself",
  "price": "Free",
  "tech": "Rust; canvas drawn on the GPU with wgpu",
- "summary": "An open-source photo editor and paint program that reimplements Adobe Photoshop in Rust. It is an early alpha.",
+ "summary": "An open-source photo editor and paint program that recreates Adobe Photoshop. It is an early alpha.",
  "strengths": "It opens and saves layered Photoshop files, with menus, tools, and shortcuts laid out as in Photoshop.",
  "traction": "85,822 GitHub stars",
  "sources": [
@@ -122,7 +122,7 @@
    "rel": "remake of"
   }
  ],
- "story": "PhotoCraft is an open-source reimplementation of Adobe Photoshop in Rust, first released by ArtCraft in October 2026.[^1,9] Its maker, Brandon Thomas, said that AI was used to recreate Photoshop and six other Adobe programs, and named the model as Claude Opus 5.5; Al Jazeera noted that there was little information about how much of the code it wrote.[^3,4,5] Gizmodo and Digital Trends found the layout familiar and simple edits workable, with bugs and unfinished tools.[^3,4] The project calls itself an early alpha and says it is not yet a replacement for Photoshop in daily professional work.[^1,7]",
+ "story": "PhotoCraft is an open-source remake of Adobe Photoshop in the Rust language. ArtCraft first released it in October 2026.[^1,9] Its maker, Brandon Thomas, said that AI was used to recreate Photoshop and six other Adobe programs, and named the model as Claude Opus 5.5. Al Jazeera wrote that there was little information about how much of the code the AI wrote.[^3,4,5] Gizmodo and Digital Trends found the layout familiar and simple edits workable, with bugs and unfinished tools.[^3,4] The project calls itself an early alpha and says it is not yet a replacement for Photoshop in daily professional work.[^1,7]",
  "cites": {
   "year": [
    8,

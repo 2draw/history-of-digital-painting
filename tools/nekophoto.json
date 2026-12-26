@@ -60,7 +60,7 @@
    "rel": "port of"
   }
  ],
- "story": "NekoPhoto began as a Linux port of Compositor, the Mac image editor, and was called compositor-linux until version 1.0.[^1] Its first release came out on September 19, 2026.[^3] It added a Windows version and painting tools, with 196 MyPaint brushes and brush import from Photoshop, Procreate, and Clip Studio.[^1,2] Its commits credit Claude as a co-author.[^5]",
+ "story": "NekoPhoto began as a Linux port of Compositor, the Mac image editor, and was called compositor-linux until version 1.0.[^1] Its first release came out on September 19, 2026.[^3] It added a Windows version and painting tools, with 196 MyPaint brushes and brush import from Photoshop, Procreate, and Clip Studio.[^1,2] Its code changes credit Claude as a co-author.[^5]",
  "cites": {
   "year": [
    3

@@ -8,7 +8,7 @@
  "platforms": "Browser, embeddable in a host page",
  "price": "Free",
  "tech": "JavaScript, HTML canvas; .tgkr replay files",
- "summary": "A small embeddable oekaki editor in the imageboard tradition, with pencil, pen, airbrush, tone, blur, layers, and replay.",
+ "summary": "A small oekaki editor for web pages, in the imageboard tradition, with pencil, pen, airbrush, tone, blur, layers, and replay.",
  "strengths": "Tiny and easy to embed, with pressure and recorded replays.",
  "traction": "129 GitHub stars",
  "lastChecked": "2026-12-23",
@@ -96,7 +96,7 @@
  "oekaki": true,
  "origin": null,
  "parents": [],
- "story": "Maxime Youdine started Tegaki in 2015 as a lightweight drawing box that a web page can open, in the oekaki style used on imageboards, and it can record a replay of the drawing.[^1,2,3,4] 2draw.net added a fork in 2026 with posting, device drafts, and a phone layout.[^4,5]",
+ "story": "Maxime Youdine started Tegaki in 2015 as a small drawing box that a web page can open, in the oekaki style of imageboards. It can record a replay of the drawing.[^1,2,3,4] 2draw.net added its own version in 2026 with posting, drafts saved on the device, and a phone layout.[^4,5]",
  "on2draw": {
   "from": "2026-10",
   "to": null,

@@ -8,19 +8,50 @@ a rule and a habit of yours disagree, the rule wins. When a page breaks a rule, 
 **Short, simple, and said once.** Before you add anything, check whether the page, the menu, or a page one click away already says
 it. If it does, link or leave it out. Between two versions, publish the shorter one. Every rule below serves this one.
 
-## Text
+## Writing
 
-**Say less.**
+**Nobody should have to read a sentence twice.** Much of this comes from Wikipedia's
+[Manual of Style](https://en.wikipedia.org/wiki/Wikipedia:Manual_of_Style) and its pages on
+[better articles](https://en.wikipedia.org/wiki/Wikipedia:Writing_better_articles),
+[words to watch](https://en.wikipedia.org/wiki/Wikipedia:Manual_of_Style/Words_to_watch), and
+[signs of AI writing](https://en.wikipedia.org/wiki/Wikipedia:Signs_of_AI_writing).
 
+**Sentences**
+
+- Say who did what, in that order, and keep a verb next to the words that finish it.
+  - No: "GitHub made Copilot, which suggests code in the editor, generally available to individual developers in June 2022." It first
+    reads as "GitHub made Copilot", and the reader has to start over.
+  - Yes: "GitHub Copilot, an AI that suggests code in the editor, opened to all developers in June 2022."
+- One idea in a sentence. Past 30 words, make it two. A sentence with three commas or a semicolon is often two already.
+- "It" and "this" point at the last thing named. If they could mean something else, repeat the name.
 - Lead with the fact. Cut the sentence that introduces it, the one that sums it up, and the one that says why it matters.
+
+**Words**
+
+- Use the plain word a person would say: "use", "before", "many", "opened to everyone", not "utilize", "prior to", "numerous", "made
+  generally available".
+- A thing "is" or "has". It doesn't "serve as", "feature", "boast", or "represent".
+- Write for someone who draws, not someone who codes. Explain a technical word the first time, or link to where it is explained.
+- No praise and no drama: not "legendary", "iconic", "groundbreaking", "powerful", or "the whole story". Give a number, a date, or a
+  quote instead.
+- No filler: "notably", "additionally", "in fact", "not just X but Y", or an ending such as ", making it a favorite of artists".
+
+**Facts**
+
+- Begin with what the thing is, then who made it and when.
+- Say who says so: not "is regarded as the best", but "Creative Bloq called it the best". People "said" or "wrote" it. "Claimed",
+  "admitted", and "noted" take sides.
+- Give the date, not "recently", "currently", or "today". For something that may change, say when we looked: "still up in December 2026".
+- Tell a history in date order, but as a story. If every sentence opens with a date, turn it into a list or say how one thing followed
+  another.
 - Don't write about what didn't happen or which apps lack something. Say what is there.
-- Keep a verb next to the words that finish it. "GitHub made Copilot, which suggests code in the editor, generally available" first reads
-  as "GitHub made Copilot", and the reader has to start over. Write "GitHub Copilot, an AI that suggests code in the editor, opened to all
-  developers", or use two sentences.
-- No press release words: "opened to all developers", not "made generally available to individual developers".
 - One fact, one place. If a list, a picture, or a heading already says it, don't repeat it in a sentence, a caption, or a hover.
 - More than three things in a row is a bulleted list, not a sentence.
-- No praise and no drama: not "legendary", "groundbreaking", or "the whole story". Give a number, a date, or a quote instead.
+
+**Before you publish a sentence,** read it out loud once. If you stumble, or have to go back, rewrite it. The site's own tests catch
+words from these lists and sentences over 40 words, but they can't hear a bad sentence.
+
+## Names, dates, and labels
 
 **Use the same word every time.**
 
@@ -37,7 +68,7 @@ it. If it does, link or leave it out. Between two versions, publish the shorter 
 - Dates: `1987–present` if it is still being updated, `2010–2021` if it ended, `~1993` if the year is an estimate. Never "until".
 - Versions: `Photoshop 1.0 (1990)`, and `(latest)` for the current one.
 - One app "inspired" another only if its maker said so, with a source. Otherwise they "share an idea". Never "led to".
-- Tell a history in date order, and put the years in the section headings.
+- Put the years in the section headings of a history.
 - American spelling and the Oxford comma. Japanese gets its translation next to it.
 - Claims need a footnote. A price or a sales figure also needs its year, and "by one account" if there is only one.
 - Text that Marcello wrote (`manualEdits`, the introduction, the note) stays as it is. Don't write new "I" sentences for him.

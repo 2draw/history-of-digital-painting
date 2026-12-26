@@ -8,7 +8,7 @@
  "platforms": "Web browser",
  "price": "Free tier",
  "tech": "Browser app with a multiplayer raster engine",
- "summary": "A browser shared canvas that friends joined by link, without signing up.",
+ "summary": "A shared browser canvas that friends joined by link, without signing up.",
  "strengths": "Instant collaborative painting from a link.",
  "traction": "Unknown",
  "lastChecked": "2026-12-23",
@@ -72,7 +72,7 @@
  "oekaki": false,
  "origin": null,
  "parents": [],
- "story": "Radek Eichler made Aggie in 2016 to draw with friends abroad, then published it.[^1] Its collaborative canvas technology was the first version of what became Magma, which the team committed to full time in 2020.[^1] Aggie.io was folded into Magma on March 15, 2024.[^2,3]",
+ "story": "Radek Eichler made Aggie in 2016 to draw with friends abroad, then published it.[^1] Its shared canvas was the first version of what became Magma, which the team went full time on in 2020.[^1] Aggie.io was folded into Magma on March 15, 2024.[^2,3]",
  "features": {
   "browser": {
    "v": "yes",

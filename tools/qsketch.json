@@ -375,7 +375,7 @@
  "era": "studio",
  "oekaki": false,
  "parents": [],
- "story": "qsketch appeared on GitHub on September 10, 2026, already at version 0.10.1.[^2] It is a small project written from scratch in Rust, for sketching, painting, pixel art, and animation on Windows and Linux.[^1] People can draw on one canvas together through a separate program, Leyline.[^6] By December 24, 2026, 246 of its 388 commits credited Claude as a co-author.[^2,3]",
+ "story": "qsketch appeared on GitHub on September 10, 2026, already at version 0.10.1.[^2] It is a small project written from scratch in Rust, for sketching, painting, pixel art, and animation on Windows and Linux.[^1] People can draw on one canvas together through a separate program, Leyline.[^6] By December 24, 2026, 246 of its 388 code changes credited Claude as a co-author.[^2,3]",
  "cites": {
   "year": [
    2

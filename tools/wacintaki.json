@@ -8,7 +8,7 @@
  "platforms": "Self-hosted PHP board; draws in the browser",
  "price": "Free",
  "tech": "PHP with Java applet (Shi-Painter) and HTML5 support",
- "summary": "Oekaki board software forked from OekakiPoteto, for people hosting their own drawing board.",
+ "summary": "Oekaki board software based on OekakiPoteto, for people hosting their own drawing board.",
  "strengths": "A maintained, traditional board that accepts both applet drawings and uploads.",
  "traction": "Unknown",
  "lastChecked": "2026-12-23",
@@ -53,7 +53,7 @@
    "rel": "fork of"
   }
  ],
- "story": "Marc A. Leveille built Wacintaki on the OekakiPoteto 5.1.0a source, released with permission from Theo Chakkapark.[^1] OekakiPoteto 5.x was copyrighted by Chakkapark and Marcello Bastéa-Forte,[^1] who collaborated with RanmaGuy on it and brought in lessons from building 2draw.net.[^4] The changes in Wacintaki are copyrighted from 2004.[^1] The 1.6 line includes HTML5 support and runs on PHP 5.2 through 8.0.[^1] Support continues, but no new features are planned.[^1]",
+ "story": "Marc A. Leveille built Wacintaki on the OekakiPoteto 5.1.0a source, released with permission from Theo Chakkapark.[^1] OekakiPoteto 5.x was copyrighted by Chakkapark and Marcello Bastéa-Forte.[^1] Bastéa-Forte collaborated with RanmaGuy on it and brought in lessons from building 2draw.net.[^4] The changes in Wacintaki are copyrighted from 2004.[^1] The 1.6 line includes HTML5 support and runs on PHP 5.2 through 8.0.[^1] Support continues, but no new features are planned.[^1]",
  "features": {
   "browser": {
    "v": "yes",

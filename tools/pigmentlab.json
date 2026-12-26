@@ -14,7 +14,7 @@
  "platforms": "Browser (WebGPU, CPU fallback), touch",
  "price": "Free",
  "tech": "JavaScript ESM packages, WebGPU WGSL compute, CPU fallback",
- "summary": "Editable natural-media painting studio with wet-pigment simulation, watercolor, ink, oil/acrylic and knife, 23 brush presets, layers and a lossless .pigment project format.",
+ "summary": "A painting app that simulates wet pigment, with watercolor, ink, oil, acrylic, a knife, 23 brush presets, and layers. It saves to its own lossless .pigment format.",
  "strengths": "Wide natural-media feature set in a dependency-free browser app.",
  "traction": "3 stars",
  "sources": [
@@ -372,7 +372,7 @@
    "text": "its readme names Rebelle as the reference for what to cover"
   }
  ],
- "story": "A GitHub user, wieslawsoltes, published PigmentLab in September 2026.[^4] It is a WebGPU natural-media painting studio with wet pigment simulation and layers, described by its README as an independent implementation.[^1]",
+ "story": "A GitHub user, wieslawsoltes, published PigmentLab in September 2026.[^4] It simulates wet pigment, has layers, and uses WebGPU to paint on the graphics card.[^1]",
  "cites": {
   "year": [
    4

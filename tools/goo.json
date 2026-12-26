@@ -356,7 +356,7 @@
  "era": "studio",
  "oekaki": false,
  "parents": [],
- "story": "goo appeared on GitHub in November 2026.[^1] It treats watercolor and oil as one material, a thin layer of pigment in water or oil, and has scripts rather than a person move the brush.[^2,3] Its commits credit Claude as a co-author.[^1] Later that month the first engine was frozen, and a new one was begun in Rust.[^5,7]",
+ "story": "goo appeared on GitHub in November 2026.[^1] It treats watercolor and oil as one material, a thin layer of pigment in water or oil, and scripts move the brush, not a person.[^2,3] Its code changes credit Claude as a co-author.[^1] Later that month work moved from the first engine to a new one in Rust.[^5,7]",
  "cites": {
   "year": [
    1

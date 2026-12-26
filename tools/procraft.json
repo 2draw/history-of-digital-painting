@@ -8,7 +8,7 @@
  "platforms": "Android tablets and phones (Pocket), Windows, Linux, iPad (sideloaded .ipa)",
  "price": "Free",
  "tech": "Rust engine, wgpu renderer, Kotlin/Compose UI on Android, egui on desktop, SwiftUI on iPad",
- "summary": "Open-source Procreate-style painting app with its own Rust engine and GPU renderer, imports Procreate and other apps brushes, with animation and 3D painting in progress.",
+ "summary": "Open-source app in the style of Procreate that paints on the graphics card. It imports brushes from Procreate and other apps. Animation and 3D painting are in progress.",
  "strengths": "Procreate-class feature set, free and cross-platform, with many brush-format importers.",
  "traction": "1,639 GitHub stars in two months",
  "sources": [

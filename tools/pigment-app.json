@@ -440,7 +440,7 @@
  "era": "browser",
  "oekaki": false,
  "parents": [],
- "story": "Joeflynn put Pigment on GitHub in November 2026 as a painting app that runs in the browser.[^3,4] Its brushes were rewritten for WebGPU that month, with bristles, wet paint that bleeds, and pigment-style mixing.[^5,8] It is a small project of 19 commits, with no license and a README left over from its starter template.[^1,2] The commits that added the app and its WebGPU brushes credit Claude as a co-author.[^4,5]",
+ "story": "Joeflynn put Pigment on GitHub in November 2026 as a painting app that runs in the browser.[^3,4] Its brushes were rewritten for the graphics card that month, with bristles, wet paint that bleeds, and pigment-style mixing.[^5,8] It is a small project of 19 commits, with no license and a README left over from its starter template.[^1,2] The commits that added the app and its WebGPU brushes credit Claude as a co-author.[^4,5]",
  "cites": {
   "year": [
    3,

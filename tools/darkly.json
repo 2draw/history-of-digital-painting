@@ -447,7 +447,7 @@
    "rel": "inspired by"
   }
  ],
- "story": "TheTechromancer began Darkly in February 2026 because Krita and Photoshop felt like work, and version 0.1.0 came out in June.[^1,3,4] Its veils are shader layers that blur or distort the view without changing the painting beneath.[^1] The README names GIMP, Krita, and Graphite as influences.[^1] The project allows AI for writing code if a person first understands every change, bans careless use, and is unlikely to accept generative AI features.[^1] Its itch.io page says AI helped in development, mainly with compositing and shaders.[^6]",
+ "story": "TheTechromancer began Darkly in February 2026 because Krita and Photoshop felt like work, and version 0.1.0 came out in June.[^1,3,4] It has layers called veils, which blur or distort the view without changing the painting beneath.[^1] The README names GIMP, Krita, and Graphite as influences.[^1] The project allows AI for writing code if a person first understands every change, bans careless use, and is unlikely to accept generative AI features.[^1] Its itch.io page says AI helped in development, mainly with compositing and shaders.[^6]",
  "cites": {
   "year": [
    3,

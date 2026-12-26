@@ -14,7 +14,7 @@
  "platforms": "Web browser",
  "price": "Free",
  "tech": "JavaScript, HTML5 canvas",
- "summary": "A small procedural drawing toy with brushes that web strokes together.",
+ "summary": "A small drawing toy whose brushes join strokes with a web of lines.",
  "strengths": "Distinctive generative brushes in very little code.",
  "traction": "245 GitHub stars",
  "lastChecked": "2026-12-23",
@@ -92,7 +92,7 @@
  "oekaki": false,
  "origin": null,
  "parents": [],
- "story": "Mr.doob published Harmony in March 2010 as an HTML5 canvas experiment with procedural brushes.[^1,2,4] Its open code was forked and ported by others, including to iPad and Max/MSP.[^6,7] After a long gap from April 2010, new revisions followed in 2023, 2024, and 2025, and its code last changed in July 2026.[^1,9]",
+ "story": "Mr.doob published Harmony in March 2010 as an experiment with the canvas that HTML5 gave web pages.[^1,2,4] Its code is open, and others adapted it, including for iPad and Max/MSP.[^6,7] After a long gap from April 2010, new revisions followed in 2023, 2024, and 2025, and its code last changed in July 2026.[^1,9]",
  "features": {
   "browser": {
    "v": "yes",

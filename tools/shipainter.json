@@ -108,7 +108,7 @@
    "rel": "extends"
   }
  ],
- "story": "Shi-Painter is Shi-chan’s larger applet, first seen in summer 2003: more layers, tones and textures, watercolor and airbrush tools, and the same .pch recording as PaintBBS.[^1] Pen pressure came through JTablet, a plug-in for Java, which it supported by September 2003.[^10] It reached version 1.114 by December 2005.[^1] The next spring Shi-chan’s diary promised scaling and rotation tools that never shipped.[^1] 2draw.net has offered it since August 2003 and rebuilt 1.114 for the browser in 2026.[^2,3]",
+ "story": "Shi-Painter is Shi-chan’s larger applet, first seen in summer 2003: more layers, tones and textures, watercolor and airbrush tools, and the same .pch recording as PaintBBS.[^1] By September 2003 it had pen pressure, through JTablet, a plug-in for Java.[^10] It reached version 1.114 by December 2005.[^1] The next spring Shi-chan’s diary promised scaling and rotation tools that never shipped.[^1] 2draw.net has offered it since August 2003 and rebuilt 1.114 for the browser in 2026.[^2,3]",
  "on2draw": {
   "from": "2003-08",
   "to": null,

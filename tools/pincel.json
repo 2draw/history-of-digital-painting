@@ -383,7 +383,7 @@
  "era": "browser",
  "oekaki": false,
  "parents": [],
- "story": "Pincel is a pixel art and image editor from amigo-labs, who started its code in May 2026 and released version 0.1.0 in July.[^4,5] It works with Aseprite's file format but has no tie to Aseprite.[^2] Its image mode began as Fineliner, a separate editor in the style of Paint.NET.[^3] Its commits credit Claude as a co-author.[^7,8]",
+ "story": "Pincel is a pixel art and image editor from amigo-labs, who started its code in May 2026 and released version 0.1.0 in July.[^4,5] It works with Aseprite's file format but has no tie to Aseprite.[^2] Its image mode began as Fineliner, a separate editor in the style of Paint.NET.[^3] Its code changes credit Claude as a co-author.[^7,8]",
  "cites": {
   "year": [
    4,

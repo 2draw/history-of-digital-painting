@@ -14,7 +14,7 @@
  "platforms": "Browsers with WebGL2, run from source",
  "price": "Free",
  "tech": "TypeScript and WebGL2",
- "summary": "An oil painting engine for the browser with four brushes, a palette knife, thick paint that catches the light, and a script interface. Its controls are in Chinese.",
+ "summary": "An oil painting engine for the browser with four brushes, a palette knife, and thick paint that catches the light. Scripts can use it too. Its controls are in Chinese.",
  "strengths": "Colors mix on the canvas as the brush drags wet paint, by the same formula as its mixing panel.",
  "traction": "3 GitHub stars",
  "sources": [

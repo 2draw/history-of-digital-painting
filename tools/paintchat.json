@@ -285,7 +285,7 @@
  "oekaki": true,
  "origin": "Japan",
  "parents": [],
- "story": "Shi-chan distributed PaintChatApp, a free Java drawing chat with its own built-in HTTP server, through the Japanese software library Vector.[^1] Its drawing logs can be replayed on a web page with PCHViewer, an applet Shi-chan wrote for PaintChat-family tools.[^2] Its copyright line starts in 2000,[^5] and it was already on the author’s site when PaintBBS, which shares its drawing engine, arrived in late 2000.[^3] Version 3.35 was the download in June 2003,[^6] and versions 2 and 3 were still offered in 2007.[^7] Version 3.66 could read pen pressure through JTablet, a plug-in for Java.[^8]",
+ "story": "PaintChatApp was Shi-chan’s free Java drawing chat with a web server built in, offered through the Japanese software library Vector.[^1] Its drawing logs can be replayed on a web page with PCHViewer, an applet Shi-chan wrote for PaintChat’s family of apps.[^2] PaintChat’s copyright line starts in 2000,[^5] and it was already on the author’s site when PaintBBS, which shares its drawing engine, arrived in late 2000.[^3] Version 3.35 was the download in June 2003,[^6] and versions 2 and 3 were still offered in 2007.[^7] Version 3.66 could read pen pressure through JTablet, a plug-in for Java.[^8]",
  "cites": {
   "year": [
    5,

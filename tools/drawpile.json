@@ -128,7 +128,7 @@
    "text": "parts of its painting code are based on GIMP’s"
   }
  ],
- "story": "Drawpile 0.1.0 was released on December 27, 2006,[^3] and gained networked sessions in January 2007.[^3] After a hiatus, callaa announced version 1.0 in July 2015, with layers and multiuser undo.[^4] It is still developed and now runs on desktop, Android, and the web.[^1]",
+ "story": "Drawpile 0.1.0 was released on December 27, 2006,[^3] and let people draw together over a network from January 2007.[^3] After a hiatus, callaa announced version 1.0 in July 2015, with layers and multiuser undo.[^4] It is still developed and now runs on desktop, Android, and the web.[^1]",
  "features": {
   "browser": {
    "v": "yes",

@@ -8,7 +8,7 @@
  "platforms": "Browser on desktop, tablet, and phone; embeddable",
  "price": "Free",
  "tech": "TypeScript, canvas, WebGL filters; PSD files",
- "summary": "A free browser painting app by bitbof, with Klecks as its open-source release that other sites can embed.",
+ "summary": "A free browser painting app by bitbof. Other sites can embed its open-source release, Klecks.",
  "strengths": "Easy to start, with layers, filters, PSD, and a good touch interface.",
  "traction": "Klecks has 404 GitHub stars; Kleki traffic unknown",
  "lastChecked": "2026-12-23",
@@ -102,7 +102,7 @@
    "text": "its Chemy brush comes from Webchemy, by the same author"
   }
  ],
- "story": "bitbof started Kleki in 2010, first under the name PaintCraft, as a painting app that runs in the browser.[^1,2] It had basic layers from the start, gained iPad touch support in 2011, PSD import in 2012, and PSD export in 2020, and in 2022 was released as open source under the name Klecks.[^2] That year it also gained the Chemy brush from Webchemy, bitbof’s earlier sketching app.[^2] 2draw.net worked with bitbof to offer it in 2021, and it has been the site’s most used app every year since.[^3,4] Marcello Bastéa-Forte of 2draw.net has collaborated lightly on it too, mainly by exchanging notes with bitbof.[^9]",
+ "story": "bitbof started Kleki in 2010, first under the name PaintCraft, as a painting app that runs in the browser.[^1,2] It had basic layers from the start, and gained iPad touch support in 2011, PSD import in 2012, and PSD export in 2020.[^2] In 2022 it became open source under the name Klecks.[^2] That year it also gained the Chemy brush from Webchemy, bitbof’s earlier sketching app.[^2] 2draw.net worked with bitbof to offer the app in 2021, and it has been the site’s most used app every year since.[^3,4] Marcello Bastéa-Forte of 2draw.net has collaborated lightly on it too, mainly by exchanging notes with bitbof.[^9]",
  "on2draw": {
   "from": "2021-02",
   "to": null,

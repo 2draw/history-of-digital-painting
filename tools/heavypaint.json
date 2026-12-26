@@ -8,7 +8,7 @@
  "platforms": "iPad, iPhone (iOS 16+), Mac (Apple Silicon), Apple Vision",
  "price": "Free; $9.99 full unlock; Gallery Sync $2.99/month or $19.99/year",
  "tech": "Native Apple app",
- "summary": "Raw digital painting app with unique brushes and color chaos, focused on thick oil-like paint. Aimed at painterly artists on iPad.",
+ "summary": "Digital painting app focused on thick, oil-like paint and unruly color. Aimed at painterly artists on iPad.",
  "strengths": "Impasto and dry-brush oil brushes with paint load that responds to pressure.",
  "traction": "73 App Store ratings, 4.1 average",
  "sources": [
@@ -307,7 +307,7 @@
  "era": "mobile",
  "oekaki": false,
  "parents": [],
- "story": "HEAVYPOLY released the first HEAVYPAINT on the App Store in June 2019. It focused on pure color and shape.[^1] The original was renamed HEAVYPAINT Classic in September 2024,[^1] and a new app followed in October,[^3] with a November 2024 release described as rebuilt from the ground up.[^2]",
+ "story": "HEAVYPOLY released the first HEAVYPAINT on the App Store in June 2019. It focused on pure color and shape.[^1] The original was renamed HEAVYPAINT Classic in September 2024.[^1] A new app followed in October,[^3] and its November release was described as rebuilt from the ground up.[^2]",
  "cites": {
   "year": [
    1

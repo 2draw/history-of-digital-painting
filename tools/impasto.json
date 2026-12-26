@@ -14,7 +14,7 @@
  "platforms": "iPad with Apple Pencil (live beta at impasto.bradyux.com)",
  "price": "Not stated (beta)",
  "tech": "Not specified; built with an AI engineering partner",
- "summary": "An iPad and Apple Pencil oil painting experiment with ten pigments, real-clock drying, and medium, turps, sanding and varnish. Made for painters who want paint that behaves like oil.",
+ "summary": "An iPad and Apple Pencil oil painting experiment with ten pigments, real-time drying, medium, turps, sanding, and varnish. Made for painters who want paint that behaves like oil.",
  "strengths": "Paint dries on a real clock, from the top down, so thick passages stay workable for months.",
  "traction": "Unknown; live for testers, no counts given",
  "sources": [
@@ -282,7 +282,7 @@
  "era": "browser",
  "oekaki": false,
  "parents": [],
- "story": "Brady Starr, a trained painter, built impasto in 2026 with an AI engineering partner to get back into painting.[^1] It is an iPad oil painting experiment with real-time drying that went to testers within two days of the first feel test.[^1]",
+ "story": "Brady Starr, a trained painter, built impasto in 2026 with an AI engineering partner to get back into painting.[^1] Its paint dries in real time, and testers had the app within two days of the first test of how it felt.[^1]",
  "cites": {
   "year": [
    1

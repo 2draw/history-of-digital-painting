@@ -8,7 +8,7 @@
  "platforms": "Browser, incl. iPhone/iPad Safari",
  "price": "Free (no license file found)",
  "tech": "WebGL2 fragment-shader passes, RGBA32F/16F ping-pong textures",
- "summary": "Real-time wet watercolor simulator following Curtis et al. 1997, with Kubelka-Munk optics and 12 real pigments.",
+ "summary": "A live simulation of wet watercolor with 12 real pigments, based on a 1997 research paper.",
  "strengths": "Physically-based watercolor with measured pigment K/S, granulation and backruns.",
  "traction": "1 star",
  "sources": [
@@ -277,7 +277,7 @@
    "text": "takes its pencil and finger controls from Procreate, Fresco, and Art Set"
   }
  ],
- "story": "A GitHub user, miapritchina, started Paintwheel in July 2026.[^2] It is a browser wet watercolor simulator based on a 1997 SIGGRAPH model, with brush and workflow ideas taken from Adobe Fresco and Art Set 4.[^1]",
+ "story": "A GitHub user, miapritchina, started Paintwheel in July 2026.[^2] It simulates wet watercolor in the browser from a 1997 SIGGRAPH model, with brush and workflow ideas taken from Adobe Fresco and Art Set 4.[^1]",
  "cites": {
   "year": [
    2

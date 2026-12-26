@@ -8,7 +8,7 @@
  "platforms": "Browser, no Java",
  "price": "Unknown",
  "tech": "Browser-native rebuilds of OekakiBBS and Shi-Painter",
- "summary": "An oekaki drawing community with boards and galleries that rebuilt OekakiBBS 1.31 and Shi-Painter 1.114 without Java in 2026, checked pixel for pixel against the originals.",
+ "summary": "An oekaki drawing community with boards and galleries. In 2026 it rebuilt OekakiBBS 1.31 and Shi-Painter 1.114 without Java, and checked them pixel for pixel against the originals.",
  "strengths": "Keeps old oekaki drawings replayable via the original .pch recordings.",
  "traction": "Unknown; oekaki board running since January 2004",
  "sources": [
@@ -276,7 +276,7 @@
    "rel": "runs a rewrite of"
   }
  ],
- "story": "10 Eastern is an oekaki community whose first saved drawing dates to January 2004.[^1] It ran OekakiBBS 1.31 and Shi-Painter, and was rebuilt as a single application in October 2007.[^1] In August and September 2026 it replaced both Java applets with browser rebuilds checked against the originals, including replay of older Shi-Painter recordings.[^1]",
+ "story": "10 Eastern is an oekaki community whose first saved drawing dates to January 2004.[^1] It ran OekakiBBS 1.31 and Shi-Painter, and was rebuilt as a single application in October 2007.[^1] In August and September 2026 it replaced both Java applets with browser versions, checked against the originals, that also replay older Shi-Painter recordings.[^1]",
  "cites": {
   "year": [
    1

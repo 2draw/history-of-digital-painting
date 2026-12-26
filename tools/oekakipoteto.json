@@ -75,7 +75,7 @@
  "oekaki": true,
  "origin": null,
  "parents": [],
- "story": "OekakiPoteto let people run an oekaki board in English, with the Japanese applets OekakiBBS and PaintBBS doing the drawing.[^1] Its 5.x versions are copyrighted 2001 to 2003 by Theo Chakkapark and Marcello Bastéa-Forte,[^2] and boards credited them to “RanmaGuy and Marcello”.[^7] Lessons from building 2draw.net went into it.[^8] Version 3.5.1a was current in April 2002,[^6] 5.0.0 came out on September 14, 2002,[^3] and 5.1.0 on December 31.[^4] Version 5.1.5 followed in 2005 with security work by Waccoon of NineChime,[^1] whose Wacintaki Poteto is built on its code.[^2]",
+ "story": "OekakiPoteto let people run an oekaki board in English, with the Japanese applets OekakiBBS and PaintBBS doing the drawing.[^1] Its 5.x versions are copyrighted 2001 to 2003 by Theo Chakkapark and Marcello Bastéa-Forte,[^2] and boards credited them to “RanmaGuy and Marcello”.[^7] Lessons from building 2draw.net went into it.[^8] Version 3.5.1a was current in April 2002,[^6] 5.0.0 came out on September 14, 2002,[^3] and 5.1.0 on December 31.[^4] Version 5.1.5 followed in 2005 with security work by Waccoon of NineChime.[^1] Waccoon’s Wacintaki Poteto is built on its code.[^2]",
  "features": {
   "browser": {
    "v": "yes",

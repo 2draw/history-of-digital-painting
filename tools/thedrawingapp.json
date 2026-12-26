@@ -306,7 +306,7 @@
  ],
  "status": "beta",
  "strengths": "Built-in 3D reference tool with 3,058 motion clips, plus Photoshop brush import the maker says matches within 99%.",
- "summary": "An all-in-one drawing app with a reference board, timed poses, painting, perspective grids, flipbook animation, recording and a posable 3D figure tool. Its site calls it a canvas for artists.",
+ "summary": "A drawing app with a reference board, timed poses, painting, perspective grids, flipbook animation, recording, and a posable 3D figure.",
  "tech": "GPU brush engine; sculpt mode based on SculptGL; text based on Pretext; MetaHuman face rig",
  "traction": "Unknown; beta open to a small group of artists by request",
  "url": "https://thedrawing.app/all-in-one",

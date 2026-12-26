@@ -8,7 +8,7 @@
  "platforms": "Not stated; probably browser (WebGPU)",
  "price": "unknown",
  "tech": "WebGPU, the maker’s own SKTCH engine (SDF renderer)",
- "summary": "A drawing app in beta, with GPU brushes made of threads and trails, a mix of raster and vector, and infinite zoom shown in its teasers.",
+ "summary": "A drawing app in beta, with brushes made of threads and trails and a mix of raster and vector. Its teasers show infinite zoom.",
  "strengths": "Organic GPU brushes with trail controls.",
  "traction": "unknown",
  "sources": [
@@ -235,7 +235,7 @@
  "era": "browser",
  "oekaki": false,
  "parents": [],
- "story": "Gabriel Suchowolski, known as microbians, began showing Sumie on X on November 24, 2026, with tests of GPU brushes made of threads.[^4] A 1.0 beta test followed on December 8, and beta 2, with a new brush shader, on December 13.[^4] Suchowolski has also published code for variable-width Bézier strokes and a sketch canvas framework called SKTCH.[^1,2,3]",
+ "story": "Gabriel Suchowolski, known as microbians, began showing Sumie on X on November 24, 2026, with tests of GPU brushes made of threads.[^4] A 1.0 beta test followed on December 8, and beta 2, with a new brush shader, on December 13.[^4] Suchowolski has also published code for drawing curves that vary in width, and SKTCH, a sketch canvas framework.[^1,2,3]",
  "cites": {
   "maker": [
    1

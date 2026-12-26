@@ -329,7 +329,7 @@
  "era": "browser",
  "oekaki": false,
  "parents": [],
- "story": "Jaineil Rana published Art Studio on October 22, 2026, as a free painting app for beginners.[^1,2,4] It has an infinite canvas, layers, symmetry, and brushes for watercolor, oil, and pixel art.[^1] It is a very small project: five commits, all from that day, and each credits Claude as a co-author.[^2,6]",
+ "story": "Jaineil Rana published Art Studio on October 22, 2026, as a free painting app for beginners.[^1,2,4] It has an infinite canvas, layers, symmetry, and brushes for watercolor, oil, and pixel art.[^1] It is very small: five sets of code changes, all from that day, each crediting Claude as a co-author.[^2,6]",
  "cites": {
   "year": [
    2

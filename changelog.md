@@ -6,6 +6,7 @@ What changed on the site, newest first. Every edit, down to single words, is in 
 
 - The site is now an illustrated encyclopedia: a page for every app, feature, and picture, longer articles, a full-screen timeline, and search. Links to the old pages lead to the new ones.
 - A link to any page shows a card of its own on social sites and in messages.
+- About 200 sentences are clearer, by a new [writing guide](https://github.com/2draw/history-of-digital-painting/blob/main/STYLE.md).
 - The main page opens a list of everything new in 2026.
 - An app’s kind and years share one line above its name, and a demo is a kind of its own.
 - The timeline has a menu of its sections and the same filters as the list of apps. On an iPhone, pages run on under Safari’s bars. A pinch replaces the zoom buttons on touch screens.

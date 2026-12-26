@@ -8,7 +8,7 @@
  "platforms": "macOS, Windows, and iPad; NeXT, Ultrix, IRIX, and Solaris in the early 1990s",
  "price": "Subscription, $22.99 a month on a yearly plan",
  "tech": "Vector paths, first built on PostScript",
- "summary": "The professional standard for vector drawing: logos, lettering, icons, and packaging.",
+ "summary": "Adobe’s vector drawing program, for logos, lettering, icons, and packaging.",
  "strengths": "Precise curves that stay sharp at any size.",
  "traction": "Adobe calls it the industry standard, but publishes no user count for it",
  "sources": [
@@ -376,7 +376,7 @@
  "oekaki": false,
  "origin": null,
  "parents": [],
- "story": "John Warnock, a cofounder of Adobe, conceived Illustrator, and Adobe put it on sale for the Macintosh in March 1987.[^1,2] It drew with the curves of PostScript, Adobe’s printing language.[^3] The first Windows version, in 1989, flopped, the next, in 1992, was judged no match for CorelDRAW, and the Mac and Windows editions only matched from version 7 in 1997.[^4,3] It has been sold only by subscription since 2013, and there is now an iPad edition too.[^4,5]",
+ "story": "John Warnock, a cofounder of Adobe, conceived Illustrator, and Adobe put it on sale for the Macintosh in March 1987.[^1,2] It drew with the curves of PostScript, Adobe’s printing language.[^3] The first Windows version flopped in 1989, and the next, in 1992, was judged no match for CorelDRAW.[^4,3] The Mac and Windows editions only matched from version 7 in 1997.[^4,3] It has been sold only by subscription since 2013, and there is now an iPad edition too.[^4,5]",
  "cites": {
   "year": [
    1,

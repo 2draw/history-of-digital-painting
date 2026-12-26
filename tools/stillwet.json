@@ -8,7 +8,7 @@
  "platforms": "Rust CLI/easel; desktop (macOS tooling)",
  "price": "Free",
  "tech": "Rust engine, Lua sessions, Python viewer",
- "summary": "A physical oil-paint simulator in Rust with an easel that LLM agents paint with, publishing paintings, logs and timelapses.",
+ "summary": "An oil paint simulator that AI agents paint with. Their paintings, logs, and timelapses are published.",
  "strengths": "Kubelka-Munk oil model with bristles, drying and cracks, controlled entirely by agents.",
  "traction": "168 stars, 20 forks on GitHub",
  "sources": [
@@ -280,7 +280,7 @@
  "era": "studio",
  "oekaki": false,
  "parents": [],
- "story": "A GitHub user, aliceisjustplaying, began claude-paint in September 2026 to teach Claude models to paint.[^1,2] Its Rust engine simulates bristles, drying, and pigment layers, and agents paint through a scripted easel.[^1] The results are published as Stillwet.[^1,3]",
+ "story": "A GitHub user, aliceisjustplaying, began claude-paint in September 2026 to teach Claude models to paint.[^1,2] Its Rust engine simulates bristles, drying, and pigment layers, and AI agents paint through an easel run by scripts.[^1] The results are published as Stillwet.[^1,3]",
  "cites": {
   "year": [
    2

@@ -8,7 +8,7 @@
  "platforms": "Web; bundled with the Petit Note board script",
  "price": "Free",
  "tech": "JavaScript fork of ChickenPaint",
- "summary": "A modified ChickenPaint for Japanese oekaki boards, with updated interface code, Japanese text and new touch controls.",
+ "summary": "A modified ChickenPaint for Japanese oekaki boards, with updated interface code, Japanese text, and new touch controls.",
  "strengths": "Keeps a full layered painter working on current phones, tablets and pen displays.",
  "traction": "unknown",
  "lastChecked": "2026-12-23",
@@ -349,7 +349,7 @@
    "rel": "fork of"
   }
  ],
- "story": "satopian, a developer of oekaki board scripts, forked ChickenPaint to move it off the unsupported Bootstrap 4.[^1,2,3] The repository is still named ChickenPaint_Be, but the app was renamed litaChix.[^1] Updates in 2025 added pinch zoom and a mirrored view.[^4]",
+ "story": "satopian, who writes oekaki board scripts, adapted ChickenPaint to drop Bootstrap 4, an unsupported web toolkit.[^1,2,3] The repository is still named ChickenPaint_Be, but the app was renamed litaChix.[^1] Updates in 2025 added pinch zoom and a mirrored view.[^4]",
  "cites": {
   "year": [
    5,

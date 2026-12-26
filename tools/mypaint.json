@@ -8,7 +8,7 @@
  "platforms": "Linux, Windows, macOS",
  "price": "Free",
  "tech": "Python with the libmypaint C brush library",
- "summary": "A free painting program with an unbounded canvas and a deep brush engine, for tablet users.",
+ "summary": "A free painting program with an endless canvas and very adjustable brushes, for tablet users.",
  "strengths": "Expressive brushes that other programs reuse through libmypaint.",
  "traction": "Unknown",
  "lastChecked": "2026-12-23",

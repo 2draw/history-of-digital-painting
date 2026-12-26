@@ -349,7 +349,7 @@
  "era": "studio",
  "oekaki": false,
  "parents": [],
- "story": "entropybrush began on GitHub in June 2026 as a desktop oil painting simulator, and reached the App Store in September.[^1,2,5] The brush is a set of springy bristles, each with its own load of paint, and the paint levels, drips, and dries into relief.[^2,6] Its README says it was built with Claude Code, and its commits credit Claude as a co-author.[^1,2] The maker's longer aim is to have a painting machine repeat a recorded session with real paint.[^2]",
+ "story": "entropybrush began on GitHub in June 2026 as a desktop oil painting simulator, and reached the App Store in September.[^1,2,5] The brush is a set of springy bristles, each with its own load of paint, and the paint levels, drips, and dries into relief.[^2,6] Its README says it was built with Claude Code, and its code changes credit Claude as a co-author.[^1,2] The maker's longer aim is to have a painting machine repeat a recorded session with real paint.[^2]",
  "cites": {
   "year": [
    1

@@ -8,7 +8,7 @@
  "platforms": "iPad (Pencil); Procreate Pocket on iPhone; Procreate Dreams (animation) is a separate iPad app",
  "price": "One-time purchase from the App Store (about $12.99 US; check store); no subscription",
  "tech": "Native iPadOS app on its Valkyrie engine",
- "summary": "The best-known iPad painting app, with a large brush library and a fast engine. Aimed at illustrators and hobbyists. Procreate Dreams is a separate animation app; Procreate itself has animation assist.",
+ "summary": "An iPad painting app with a large brush library and a fast engine. Aimed at illustrators and hobbyists. Procreate Dreams is a separate animation app; Procreate itself has animation assist.",
  "strengths": "Polished touch and Pencil workflow with brushes on its fast Valkyrie engine.",
  "traction": "Millions of users; widely cited as the top paid iPad art app",
  "sources": [
@@ -355,7 +355,7 @@
  "oekaki": false,
  "origin": "Australia",
  "parents": [],
- "story": "Savage Interactive, a company from Tasmania, released Procreate for iPad in March 2011.[^2,3] It is known for its fast engine, its one-time price, and its Apple Pencil support,[^1,2] and in 2018 it became the best-selling iPad app.[^3] An iPhone edition, Procreate Pocket, followed in 2014.[^3]",
+ "story": "Savage Interactive, a company from Tasmania, released Procreate for iPad in March 2011.[^2,3] It is known for its fast engine, its one-time price, and its Apple Pencil support.[^1,2] An iPhone edition, Procreate Pocket, followed in 2014,[^3] and in 2018 Procreate became the best-selling iPad app.[^3]",
  "cites": {
   "year": [
    3,

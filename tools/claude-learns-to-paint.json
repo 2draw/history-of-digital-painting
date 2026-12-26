@@ -14,7 +14,7 @@
  "platforms": "Browser (WebGL2)",
  "price": "Free",
  "tech": "WebGL2, plain JS, Kubelka-Munk pigments; Node CLI and Claude Code skill",
- "summary": "A WebGL paint simulator (watercolor, sumi-e ink, pencil, gouache) plus a Claude Code skill that paints with it from reference images, with every finished painting replaying exactly.",
+ "summary": "A WebGL paint simulator (watercolor, sumi-e ink, pencil, gouache) plus a Claude Code skill that paints with it from reference images. Every finished painting replays exactly.",
  "strengths": "Agent-driven painting with a stroke-action CLI and deterministic replays.",
  "traction": "7 stars",
  "sources": [
@@ -284,7 +284,7 @@
  "era": "browser",
  "oekaki": false,
  "parents": [],
- "story": "A GitHub user published this project in October 2026: a WebGL paint simulator and a skill that Claude, working in Claude Code, built and then used to teach itself to paint.[^1,2,3] Every finished painting is recorded and replays exactly.[^1]",
+ "story": "A GitHub user published this project in October 2026. Claude, working in Claude Code, built a paint simulator and a skill, a set of written instructions, then used them to teach itself to paint.[^1,2,3] Every finished painting is recorded and replays exactly.[^1]",
  "cites": {
   "year": [
    3,

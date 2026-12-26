@@ -30,7 +30,7 @@
  {
   "year": 1981,
   "title": "Paintbox takes over television graphics",
-  "text": "Quantel showed its $250,000 Paintbox, worked with a pressure-sensitive pen, at the 1981 NAB Show. Unions at first let only technicians use it, but by the mid-1980s most television graphics worldwide were made on it, according to Paintbox artist Adrian Wilson.[^1]",
+  "text": "Quantel showed its $250,000 Paintbox at the 1981 NAB Show, a trade show for broadcasters. People drew on it with a pressure-sensitive pen. Unions at first let only technicians use it, but by the mid-1980s most television graphics worldwide were made on it, according to Paintbox artist Adrian Wilson.[^1]",
   "sources": [
    {
     "url": "https://www.tvtechnology.com/opinion/how-quantels-paintbox-revolutionized-tv-graphics-40-years-ago",
@@ -139,7 +139,7 @@
  {
   "year": 1990,
   "title": "Photoshop comes to the desktop",
-  "text": "Adobe began shipping Photoshop 1.0, written by the brothers Thomas and John Knoll, early in 1990.[^1] Creative Bloq credits it with opening professional-level image processing to the public.[^2]",
+  "text": "The brothers Thomas and John Knoll wrote Photoshop, and Adobe began shipping version 1.0 early in 1990.[^1] Creative Bloq says it opened professional-level image editing to the public.[^2]",
   "sources": [
    {
     "url": "https://computerhistory.org/blog/adobe-photoshop-source-code/",
@@ -167,7 +167,7 @@
  {
   "year": 1991,
   "title": "Painter imitates real art materials",
-  "text": "Fractal Design shipped Painter in August 1991, with pencils, felt pens, chalk, and a set of paper textures. Mark Zimmer began writing it after finding no program whose drawings looked close to traditional ones.[^1]",
+  "text": "Fractal Design shipped Painter in August 1991, with pencils, felt pens, chalk, and a set of paper textures. Mark Zimmer began writing it because no program he found made drawings that looked like traditional ones.[^1]",
   "sources": [
    {
     "url": "https://www.paintboxtv.com/wp-content/uploads/2012/11/2011-05-The_Origins_of_Painter_by_Mark_Zimmer.pdf",
@@ -220,7 +220,7 @@
  {
   "year": 1996,
   "title": "GIMP arrives as free software",
-  "text": "In February 1996 Peter Mattis announced GIMP 0.54, made with Spencer Kimball, after a beta in November 1995.[^1] It had brushes, an airbrush, and plug-ins,[^1] and its GPL license[^2] let anyone share and change it.[^3]",
+  "text": "Peter Mattis and Spencer Kimball made GIMP. A beta came out in November 1995, and version 0.54 in February 1996.[^1] It had brushes, an airbrush, and plug-ins,[^1] and its GPL license[^2] let anyone share and change it.[^3]",
   "sources": [
    {
     "url": "https://www.gimp.org/about/prehistory.html",
@@ -408,7 +408,7 @@
  {
   "year": 2001,
   "title": "Drawing directly on the screen",
-  "text": "Wacom announced the Cintiq, a 15-inch display drawn on with a pressure-sensitive pen, on September 17, 2001.[^1] Priced at $1,899,[^2] it was a consumer version of pen displays that in Japan had gone mainly to users such as hospitals and pizza delivery firms.[^1]",
+  "text": "On September 17, 2001, Wacom announced the Cintiq, a 15-inch display drawn on with a pressure-sensitive pen.[^1] It cost $1,899[^2] and was meant for consumers. In Japan, pen displays had gone mainly to users such as hospitals and pizza delivery firms.[^1]",
   "sources": [
    {
     "url": "https://www.itmedia.co.jp/news/0109/17/wacom.html",
@@ -444,7 +444,7 @@
  {
   "year": 2007,
   "title": "pixiv opens for illustrators",
-  "text": "pixiv opened in September 2007, built by an illustrator who wanted a Flickr for illustrations.[^1] Within about two years it had more than a million members and more than five million pictures.[^2]",
+  "text": "An illustrator who wanted a Flickr for illustrations built pixiv, which opened in September 2007.[^1] Within about two years it had more than a million members and more than five million pictures.[^2]",
   "sources": [
    {
     "url": "https://www.itmedia.co.jp/news/article/0812/25/1081225052/",
@@ -573,7 +573,7 @@
  {
   "year": 2013,
   "title": "Photoshop goes subscription-only",
-  "text": "In May 2013 Adobe said CS6 would be the last Creative Suite, with new versions of Photoshop offered only by subscription.[^1][^2] Almost 14,000 people signed a petition against the change in about 10 days.[^1][^2]",
+  "text": "In May 2013 Adobe said CS6 would be the last Creative Suite. New versions of Photoshop would be offered only by subscription.[^1][^2] Almost 14,000 people signed a petition against the change in about 10 days.[^1][^2]",
   "sources": [
    {
     "url": "https://www.computerworld.com/article/1410670/backlash-begins-against-adobe-s-subscription-only-plan.html",
@@ -609,7 +609,7 @@
  {
   "year": 2015,
   "title": "Apple makes a pencil for the iPad",
-  "text": "Apple introduced the iPad Pro and, sold separately, the Apple Pencil, which senses pressure and tilt, on September 9, 2015.[^1] Procreate 3 followed by early November, with all 128 of its brushes designed to use both.[^2]",
+  "text": "On September 9, 2015, Apple introduced the iPad Pro and the Apple Pencil, which was sold separately and senses pressure and tilt.[^1] Procreate 3 followed by early November, with all 128 of its brushes designed to use both.[^2]",
   "sources": [
    {
     "url": "https://www.apple.com/newsroom/2015/09/09Apple-Introduces-iPad-Pro-Featuring-Epic-12-9-inch-Retina-Display/",
@@ -637,7 +637,7 @@
  {
   "year": 2020,
   "title": "The plug-in era ends",
-  "text": "Chrome set September 2015 for removing the plug-in system that Java used,[^1] and Adobe ended Flash support on December 31, 2020.[^2] PaintBBS NEO, an HTML5 remake of a Java drawing applet, was added to a Futaba oekaki board in January 2017.[^3]",
+  "text": "Google planned for Chrome to drop the plug-in system behind Java applets in September 2015,[^1] and Adobe ended Flash support on December 31, 2020.[^2] PaintBBS NEO, an HTML5 remake of a Java drawing applet, was added to a Futaba oekaki board in January 2017.[^3]",
   "sources": [
    {
     "url": "https://blog.chromium.org/2014/11/the-final-countdown-for-npapi.html",
@@ -676,7 +676,7 @@
  {
   "year": 2022,
   "title": "An open image generator goes public",
-  "text": "On August 22, 2022, Stability AI released Stable Diffusion,[^1] a text-to-image model people could run on their own computers with a powerful enough graphics card.[^2] Programmer Simon Willison noted it was trained on images scraped from the web without their makers’ consent.[^2]",
+  "text": "On August 22, 2022, Stability AI released Stable Diffusion,[^1] which makes pictures from a written description and could run on a home computer with a powerful enough graphics card.[^2] The programmer Simon Willison wrote that it was trained on images scraped from the web without their makers’ consent.[^2]",
   "sources": [
    {
     "url": "https://stability.ai/news-updates/stable-diffusion-public-release",
@@ -927,7 +927,7 @@
  {
   "year": 2026,
   "title": "People build paint programs with AI agents",
-  "text": "In 2026 a GitHub user asked Claude for a watercolor simulator; in four days it added ink, pencil, and gouache,[^1] built in Claude Code.[^2] Brady Starr, a trained painter, made impasto with “an AI engineering partner.”[^3] Brandon Thomas used Claude to imitate Photoshop; Gizmodo found it glitchy but much like the original.[^4]",
+  "text": "In 2026 a GitHub user asked Claude for a watercolor simulator, built in Claude Code.[^2] Within four days it also had ink, pencil, and gouache.[^1] Brady Starr, a trained painter, made impasto with “an AI engineering partner.”[^3] Brandon Thomas used Claude to imitate Photoshop; Gizmodo found it glitchy but much like the original.[^4]",
   "sources": [
    {
     "date": "2026-10",
@@ -1152,7 +1152,7 @@
  {
   "year": 2002,
   "title": "English oekaki board software",
-  "text": "OekakiPoteto, an English-language PHP board platform hosting the Japanese applets,[^1] released version 5.1.0 on December 31, 2002.[^2] Marcello Bastéa-Forte collaborated on it with RanmaGuy, and lessons from building 2draw.net went into it.[^3]",
+  "text": "OekakiPoteto was English-language software for running a board with the Japanese applets.[^1] Version 5.1.0 came out on December 31, 2002.[^2] Marcello Bastéa-Forte collaborated on it with RanmaGuy, and lessons from building 2draw.net went into it.[^3]",
   "sources": [
    {
     "url": "https://10eastern.com/oekaki-history",
@@ -1208,7 +1208,7 @@
  {
   "year": 2004,
   "title": "Apple introduces canvas",
-  "text": "Apple introduced the canvas element in WebKit, which later let browsers draw without plug-ins.[^1]",
+  "text": "Apple introduced canvas, a part of a web page that a program can draw on. It later let browsers do without plug-ins for drawing.[^1]",
   "sources": [
    {
     "url": "https://en.wikipedia.org/wiki/Canvas_element",
@@ -1235,7 +1235,7 @@
  {
   "year": 2015,
   "title": "Pointer Events becomes a standard",
-  "text": "W3C published Pointer Events as a Recommendation on February 24, 2015, covering pen input including pressure.[^1]",
+  "text": "The W3C, which sets web standards, published Pointer Events on February 24, 2015. It tells web pages what a pen is doing, pressure included.[^1]",
   "sources": [
    {
     "url": "https://www.w3.org/TR/2015/REC-pointerevents-20150224/",
@@ -1263,7 +1263,7 @@
  {
   "year": 2015,
   "title": "Chrome drops the Java plug-in",
-  "text": "Chrome set September 2015 for permanently removing NPAPI, the plug-in system that Java applets relied on.[^1]",
+  "text": "Google planned to remove NPAPI, the plug-in system that Java applets relied on, from Chrome in September 2015.[^1]",
   "sources": [
    {
     "url": "https://blog.chromium.org/2014/11/the-final-countdown-for-npapi.html",
@@ -1291,7 +1291,7 @@
  {
   "year": 2017,
   "title": "Futaba adopts PaintBBS NEO",
-  "text": "In January 2017 Futaba added PaintBBS NEO, an HTML5 rewrite, to one of its boards.[^1]",
+  "text": "In January 2017 Futaba added PaintBBS NEO to one of its boards. It is a rewrite of PaintBBS that needs no plug-in.[^1]",
   "sources": [
    {
     "url": "https://github.com/funige/neo",
@@ -1314,7 +1314,7 @@
  {
   "year": 2017,
   "title": "Java deprecates the Applet API",
-  "text": "Java 9 deprecated the Applet API as browser vendors removed support for Java plug-ins.[^1]",
+  "text": "Java 9 began phasing out applets, as browsers were dropping the Java plug-in.[^1]",
   "sources": [
    {
     "url": "https://openjdk.org/jeps/289",
@@ -1383,7 +1383,7 @@
  {
   "year": 2023,
   "title": "WebGPU ships in Chrome",
-  "text": "Chrome 113 made WebGPU available by default.[^1]",
+  "text": "Chrome 113 turned on WebGPU, which lets web pages use the graphics card directly.[^1]",
   "sources": [
    {
     "url": "https://developer.chrome.com/blog/webgpu-release",

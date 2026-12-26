@@ -493,7 +493,7 @@
    "rel": "built on"
   }
  ],
- "story": "LanRhyme began ReveriePaint in August 2026 and released a first preview that month.[^3,4] It puts a touch interface for Android tablets over the brush and layer engine of Krita.[^1] People can paint together in shared rooms, a feature still in beta.[^12] The maker's pull requests say OpenAI's Codex built the tablet workspace, with tests and documents, and helped with the pigment mixing.[^6,7]",
+ "story": "LanRhyme began ReveriePaint in August 2026 and released a first preview that month.[^3,4] It puts a touch interface for Android tablets over the brush and layer engine of Krita.[^1] People can paint together in shared rooms, a feature still in beta.[^12] The maker's notes on GitHub say OpenAI's Codex built the tablet workspace, with tests and documents, and helped with the pigment mixing.[^6,7]",
  "cites": {
   "year": [
    3,

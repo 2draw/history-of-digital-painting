@@ -8,7 +8,7 @@
  "platforms": "Browser; installable web app and Electron desktop app",
  "price": "Free",
  "tech": "JavaScript, HTML canvas, Electron",
- "summary": "A faithful web remake of the classic Windows Paint, with extras such as themes, unlimited undo, and accessibility input.",
+ "summary": "A faithful web remake of the classic Windows Paint, with extras such as themes, unlimited undo, and accessibility options.",
  "strengths": "Recreates MS Paint almost exactly and adds a branching history and accessibility features.",
  "traction": "7952 GitHub stars",
  "lastChecked": "2026-12-23",
@@ -81,7 +81,7 @@
    "id": "mspaint"
   }
  ],
- "story": "Isaiah Odhner began JS Paint in 2014 to bring the Windows 95 era Paint into the browser, menus and all, with improvements such as unlimited undo.[^1,2,3] It is open source and widely starred.[^2] 2draw.net added a fork called JSPaint.exe in 2026 that saves to the site and records a replay.[^3,4]",
+ "story": "Isaiah Odhner began JS Paint in 2014 to bring the Windows 95 era Paint into the browser, menus and all, with improvements such as unlimited undo.[^1,2,3] It is open source.[^2] In 2026, 2draw.net added its own version, JSPaint.exe, which saves to the site and records a replay.[^3,4]",
  "on2draw": {
   "from": "2026-10",
   "to": null,

@@ -419,7 +419,7 @@
    "rel": "inspired by"
   }
  ],
- "story": "Matěj Zeman published Sara on GitHub in November 2026, with a first alpha for Windows, Linux, and Android tablets.[^2,3] It is made with Godot, paints on the graphics card, and gives paint a height that is lit live on the canvas.[^1] Its stamp brush follows the Krita pixel brush engine, and it imports Krita presets.[^1] Its README says it was written with the help of AI coding agents.[^1]",
+ "story": "Matěj Zeman published Sara on GitHub in November 2026, with a first alpha for Windows, Linux, and Android tablets.[^2,3] It is made with Godot, paints on the graphics card, and gives paint a raised surface, lit live on the canvas.[^1] Its stamp brush follows the Krita pixel brush engine, and it imports Krita presets.[^1] Its README says it was written with the help of AI coding agents.[^1]",
  "cites": {
   "year": [
    2

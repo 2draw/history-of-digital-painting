@@ -8,7 +8,7 @@
  "platforms": "Java applet",
  "price": "Free",
  "tech": "Java applet with CGI board script",
- "summary": "An oekaki board applet with layers, an airbrush, curve tools and reopening of posted pictures.",
+ "summary": "An oekaki board applet with layers, an airbrush, and curve tools. Posted pictures can be reopened.",
  "strengths": "The earliest known oekaki applet not written by poo, with layers within weeks of launch.",
  "traction": "unknown",
  "lastChecked": "2026-12-23",

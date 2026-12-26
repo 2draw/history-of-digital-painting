@@ -357,7 +357,7 @@
  "era": "studio",
  "oekaki": false,
  "parents": [],
- "story": "aibrush was published on GitHub in November 2026.[^1] People do not draw in it: a person hands the project to an AI model, which paints by writing Python, stroke by stroke.[^2] The commits in its repository are made in Claude's name, and its README carries painting advice signed by Claude.[^2,7] It paints in oil so far, with gouache, acrylic, and watercolor planned.[^2]",
+ "story": "aibrush was published on GitHub in November 2026.[^1] People do not draw in it: a person hands the project to an AI model, which paints by writing Python, stroke by stroke.[^2] Code changes in its repository are made in Claude’s name, and its README carries painting advice signed by Claude.[^2,7] It paints in oil so far, with gouache, acrylic, and watercolor planned.[^2]",
  "cites": {
   "year": [
    1

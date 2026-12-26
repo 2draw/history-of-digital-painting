@@ -107,7 +107,7 @@
    "rel": "remake of"
   }
  ],
- "story": "VectorCraft is an open-source vector drawing program in Rust, first released by ArtCraft in October 2026.[^1,8] Gizmodo reported that its maker, Brandon Thomas, recreated Illustrator and six other Adobe programs using Claude Opus 5.5, and early commits credit Claude as a co-author.[^3,10] The project measures itself against Illustrator feature by feature.[^11] The maker called the apps very early alphas in October 2026,[^6] and in December the project still rated VectorCraft an alpha, about 70% ready for real work by its own estimate.[^1]",
+ "story": "VectorCraft is an open-source vector drawing program in Rust, first released by ArtCraft in October 2026.[^1,8] Gizmodo reported that its maker, Brandon Thomas, recreated Illustrator and six other Adobe programs using Claude Opus 5.5. Early code changes credit Claude as a co-author.[^3,10] The project measures itself against Illustrator feature by feature.[^11] The maker called the apps very early alphas in October 2026,[^6] and in December the project still rated VectorCraft an alpha, about 70% ready for real work by its own estimate.[^1]",
  "cites": {
   "year": [
    7,

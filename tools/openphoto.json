@@ -74,7 +74,7 @@
    "rel": "remake of"
   }
  ],
- "story": "OpenPhoto is a free photo editor for Mac by yuanzhixiang, first released in October 2026.[^1,4] It recreates the interface of Photoshop 2026, and the project treats any difference from Photoshop as a bug.[^1] It has brushes, layers, and PSD files, while layer styles, adjustment layers, and editable type were still on its roadmap.[^1] Its commits credit Claude as a co-author.[^3]",
+ "story": "OpenPhoto is a free photo editor for Mac by yuanzhixiang, first released in October 2026.[^1,4] It recreates the interface of Photoshop 2026, and the project treats any difference from Photoshop as a bug.[^1] It has brushes, layers, and PSD files, while layer styles, adjustment layers, and editable type were still on its roadmap.[^1] Its code changes credit Claude as a co-author.[^3]",
  "cites": {
   "year": [
    3,

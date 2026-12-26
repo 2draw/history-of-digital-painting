@@ -107,7 +107,7 @@
  "oekaki": false,
  "origin": null,
  "parents": [],
- "story": "Julian Descottes started Piskel in 2012 as a browser editor for sprites and pixel animation, later maintained with volunteers under the Apache license.[^1,2,3]",
+ "story": "Julian Descottes started Piskel in 2012 as a browser editor for sprites and pixel animation. Volunteers later helped maintain it, under the Apache license.[^1,2,3]",
  "features": {
   "browser": {
    "v": "yes",

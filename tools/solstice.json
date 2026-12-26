@@ -8,7 +8,7 @@
  "platforms": "Windows 11, 64-bit",
  "price": "Free",
  "tech": "C++ and Qt, from the Krita 6 code; optional Vulkan engine",
- "summary": "A desktop painting program derived from Krita, with an experimental Vulkan engine and brush strokes that stay editable on vector layers.",
+ "summary": "A desktop painting program derived from Krita. Brush strokes can stay editable on vector layers. An experimental engine uses the graphics card.",
  "strengths": "Strokes drawn on a vector layer can be erased, reshaped, recolored, and scaled without blur.",
  "traction": "10 GitHub stars",
  "sources": [
@@ -499,7 +499,7 @@
    "rel": "inspired by"
   }
  ],
- "story": "Solstice was first published on GitHub on October 3, 2026, as a painting program derived from the Krita 6 code.[^1,3] It is maintained separately and is not affiliated with Krita or KDE.[^1] Version 1.2.0 added brush strokes that stay editable on vector layers, and an experimental Vulkan engine does part of the work on some graphics cards.[^1] By December 24, 2026, 413 of its 600 commits credited Claude as a co-author.[^4,5]",
+ "story": "Solstice was first published on GitHub on October 3, 2026, as a painting program derived from the Krita 6 code.[^1,3] It is maintained separately and is not affiliated with Krita or KDE.[^1] Version 1.2.0 added brush strokes that stay editable on vector layers. An experimental engine, built on Vulkan, does part of the work on some graphics cards.[^1] By December 24, 2026, 413 of its 600 code changes credited Claude as a co-author.[^4,5]",
  "cites": {
   "year": [
    3

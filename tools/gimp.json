@@ -427,7 +427,7 @@
    "text": "planned as “akin to photoshop”; layers followed after its makers saw Photoshop 3.0"
   }
  ],
- "story": "Spencer Kimball and Peter Mattis wrote GIMP as students at Berkeley, and announced a beta in November 1995.[^1,2] Version 0.54 followed in early 1996.[^1,2] GTK, a toolkit that other Linux programs took up, was first written for it.[^2] Version 1.0 brought layers in June 1998, and version 3.0 brought editable filters in March 2025.[^3,4]",
+ "story": "Spencer Kimball and Peter Mattis wrote GIMP as students at Berkeley, and announced a beta in November 1995.[^1,2] Version 0.54 followed in early 1996.[^1,2] GTK, a kit of buttons and menus that other Linux programs took up, was first written for GIMP.[^2] Version 1.0 brought layers in June 1998, and version 3.0 brought editable filters in March 2025.[^3,4]",
  "cites": {
   "origin": [
    2,

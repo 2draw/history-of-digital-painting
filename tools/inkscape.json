@@ -354,7 +354,7 @@
    "rel": "fork of"
   }
  ],
- "story": "Four developers of the vector editor Sodipodi, Bryce Harrington, MenTaLguY, Nathan Hurst, and Ted Gould, split off Inkscape in late 2003 to build a full editor for the web's SVG format, with a friendlier screen and open development.[^1] Version 0.43 of November 2005 added pen pressure and angle.[^5] Version 1.0 took more than 16 years and came out in May 2020.[^7,5]",
+ "story": "Inkscape split from the vector editor Sodipodi in late 2003. Four of its developers, Bryce Harrington, MenTaLguY, Nathan Hurst, and Ted Gould, wanted a full editor for the web’s SVG format, with a friendlier screen and open development.[^1] Version 0.43 of November 2005 added pen pressure and angle.[^5] Version 1.0 took more than 16 years and came out in May 2020.[^7,5]",
  "cites": {
   "year": [
    1,

@@ -347,7 +347,7 @@
  "era": "browser",
  "oekaki": false,
  "parents": [],
- "story": "PaintIRL appeared on GitHub in October 2026 as a Mac program, with a nearly identical version that runs in the browser.[^1,5] It models a painter's desk: paint is squeezed from tubes, mixed on a palette, and carried to the canvas by brushes made of a few hundred simulated tufts.[^3] Its README describes the program as mostly vibe-coded.[^2] A later update let other programs control the brush.[^2,6]",
+ "story": "PaintIRL appeared on GitHub in October 2026 as a Mac program, with a nearly identical version that runs in the browser.[^1,5] It models a painter's desk: paint is squeezed from tubes, mixed on a palette, and carried to the canvas by brushes made of a few hundred simulated tufts.[^3] Its README says it was mostly vibe-coded.[^2] A later update let other programs control the brush.[^2,6]",
  "cites": {
   "year": [
    1

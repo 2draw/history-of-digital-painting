@@ -491,7 +491,7 @@
  "era": "studio",
  "oekaki": false,
  "parents": [],
- "story": "Capy Atelier published the code for Capy Canvas in September 2026.[^3] It began with the idea of using a graphics card to imitate pencil on paper and ink soaking into a page.[^1] Version 1.1 brought it to phones in November.[^5] In GitHub issues, its main developer describes giving the work to coding agents, such as the brush editor and a rewrite of its memory use, and names Claude and Codex.[^6,7,8] The project turns away commits that list an AI agent as a co-author.[^21]",
+ "story": "Capy Atelier published the code for Capy Canvas in September 2026.[^3] It began with the idea of using a graphics card to imitate pencil on paper and ink soaking into a page.[^1] Version 1.1 brought it to phones in November.[^5] In GitHub issues, its main developer describes giving coding agents work such as the brush editor and a rewrite of its memory use, and names Claude and Codex.[^6,7,8] The project turns away code changes that list an AI agent as a co-author.[^21]",
  "cites": {
   "year": [
    3

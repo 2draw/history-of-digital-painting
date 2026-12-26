@@ -368,7 +368,7 @@
    "rel": "built on"
   }
  ],
- "story": "Dan McCabe at Microsoft adapted ZSoft’s PC Paintbrush into the Paint of Windows 1.0, released in November 1985.[^1] Windows 3.0 brought a new version, Paintbrush, again licensed from ZSoft, and Microsoft rewrote the program for Windows 95.[^1] In July 2017 Microsoft listed Paint as deprecated, and after a public outcry said that it would stay.[^1,2] Layers and transparency arrived in 2023, followed by image generation with AI.[^3,1,4]",
+ "story": "Dan McCabe at Microsoft adapted ZSoft’s PC Paintbrush into the Paint of Windows 1.0, released in November 1985.[^1] Windows 3.0 brought a new version, Paintbrush, again licensed from ZSoft, and Microsoft rewrote the program for Windows 95.[^1] In July 2017 Microsoft said it would stop developing Paint, but after a public outcry said it would stay.[^1,2] Layers and transparency arrived in 2023, followed by image generation with AI.[^3,1,4]",
  "cites": {
   "year": [
    1

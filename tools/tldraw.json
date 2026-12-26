@@ -8,7 +8,7 @@
  "platforms": "Web (React SDK)",
  "price": "Source available; commercial license for production use (pricing page)",
  "tech": "React, TypeScript, custom sync engine",
- "summary": "An infinite-canvas SDK for React used to build whiteboards, diagrams and canvas tools. Includes a simple freehand draw tool.",
+ "summary": "An endless canvas that programmers use to build whiteboard and diagram apps. It includes a simple freehand drawing tool.",
  "strengths": "A mature, extensible canvas with real-time multiplayer.",
  "traction": "About 51.9K GitHub stars",
  "sources": [
@@ -326,7 +326,7 @@
  "era": "browser",
  "oekaki": false,
  "parents": [],
- "story": "The tldraw repository opened in May 2021.[^1] The project is an infinite canvas with freehand drawing, offered as a React SDK that others build whiteboards and diagram tools on.[^2,3]",
+ "story": "The tldraw repository opened in May 2021.[^1] The project is an endless canvas with freehand drawing, offered as a React kit for building whiteboards and diagram apps.[^2,3]",
  "cites": {
   "year": [
    1

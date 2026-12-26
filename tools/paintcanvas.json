@@ -341,7 +341,7 @@
  "era": "browser",
  "oekaki": false,
  "parents": [],
- "story": "Matt Scheurich released PaintCanvas as its own package in November 2026, separate from an earlier project called LiveCanvas.[^2,4] It is mainly a library for people who build websites, and its public demo is a working drawing app with layers, custom brushes, and pen pressure and tilt.[^1,5,6] By December 24, 2026, 202 of its 235 commits credited Claude as a co-author.[^2,3]",
+ "story": "Matt Scheurich released PaintCanvas as its own package in November 2026, separate from an earlier project called LiveCanvas.[^2,4] It is mainly a library for people who build websites, and its public demo is a working drawing app with layers, custom brushes, and pen pressure and tilt.[^1,5,6] By December 24, 2026, 202 of its 235 code changes credited Claude as a co-author.[^2,3]",
  "cites": {
   "year": [
    2,

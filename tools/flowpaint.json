@@ -234,7 +234,7 @@
  "era": "studio",
  "oekaki": false,
  "parents": [],
- "story": "A developer known on GitHub as zzorn began Flowpaint in November 2008[^3] as a Scala paint program focused on usability and procedural features.[^1,2] The last push was in June 2012.[^2]",
+ "story": "A developer known on GitHub as zzorn began Flowpaint in November 2008[^3] as a paint program written in the Scala language.[^1,2] Its code last changed in June 2012.[^2]",
  "cites": {
   "year": [
    3
