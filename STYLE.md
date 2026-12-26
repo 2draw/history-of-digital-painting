@@ -3,6 +3,11 @@
 For anyone, person or agent, who changes words or looks on this site. Most of these come from corrections Marcello has made. When
 a rule and a habit of yours disagree, the rule wins. When a page breaks a rule, fix the page.
 
+## The first rule
+
+**Short, simple, and said once.** Before you add anything, check whether the page, the menu, or a page one click away already says
+it. If it does, link or leave it out. Between two versions, publish the shorter one. Every rule below serves this one.
+
 ## Text
 
 **Say less.**
@@ -21,7 +26,7 @@ a rule and a habit of yours disagree, the rule wins. When a page breaks a rule, 
 | tool | something inside an app, such as an eraser | |
 | featureset | what an app can do | features |
 | article | a story or an explainer | feature, post |
-| art website | a place to share pictures | |
+| App, Webapp, or Site | the badge: a webapp runs in a browser first, a site is a place to post drawings | |
 | 2draw.net | the site | 2draw |
 | Opus 5.6 | the model that built this ("with", never "by") | Claude |
 
@@ -61,13 +66,15 @@ a rule and a habit of yours disagree, the rule wins. When a page breaks a rule, 
 - Boxes have square corners, a 1 px dark border, and a hard shadow if they can be pressed. No blur, no rounded cards, no gradients
   except the fade behind words on a picture.
 - Lavender is something to press. Beige, with the small computer, is an emulated copy. Yellow is only the note about mistakes.
-- Articles and apps look different: articles have a masthead and the black "Article" label, and apps have an icon and a facts box.
+- Articles and apps look different: articles have a masthead, and apps have an icon and a facts box. A picture that opens one has a black badge in its top left
+  corner: Article, App, Webapp, or Site.
 - Icons are the app's own or the site's favicon. Drawn icons are 24 by 24, with a 2 px line, in one color. If one item in a row has an
   icon, they all do.
 
 **Layout.**
 
 - No section repeats another section or a page in the menu. Before you add a list, look for it on Apps and Articles.
+- The top menu holds the main ways in. The footer holds only what the menu doesn't: About, Changelog, and GitHub with the licenses.
 - Long pages keep a bar of sections in view.
 - Two columns on a folding phone and wider, and for small cards on any phone.
 - Nothing scrolls sideways except a wide table or the map.
