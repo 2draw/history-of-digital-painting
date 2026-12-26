@@ -194,6 +194,14 @@
    "by": "Corel",
    "site": "Corel Painter Help",
    "read": "2026-12-23"
+  },
+  {
+   "url": "https://relativisticobserver.blogspot.com/2012/01/painter-can.html",
+   "title": "The Painter Can",
+   "by": "Mark Zimmer",
+   "site": "relativistic observer",
+   "date": "2012-01-27",
+   "read": "2026-12-25"
   }
  ],
  "lastChecked": "2026-12-23",
@@ -601,6 +609,27 @@
  ],
  "versions": [
   {
+   "year": 1991,
+   "name": "1.0",
+   "what": "sold in a paint can, with the can on its label painted in Painter by Mark Zimmer",
+   "src": [
+    1,
+    28
+   ],
+   "shot": {
+    "file": "screens/painter-can-1991.webp",
+    "w": 900,
+    "h": 1200,
+    "alt": "A metal paint can seen from above, with Fractal Design Painter in pink brush script on its dark lid and a label showing a red paint can full of brushes.",
+    "by": "Mark Zimmer",
+    "url": "https://relativisticobserver.blogspot.com/2012/01/painter-can.html",
+    "site": "relativisticobserver.blogspot.com",
+    "how": "developer",
+    "version": "version 1.0, in its paint can, 1991",
+    "read": "2026-12-25"
+   }
+  },
+  {
    "year": 1994,
    "name": "3",
    "what": "animation frames with onion skinning, the Image Hose, multiple undo",
@@ -775,5 +804,6 @@
    "checked": "2026-12-23"
   }
  ],
- "size": "large"
+ "size": "large",
+ "storyShot": "1.0"
 }

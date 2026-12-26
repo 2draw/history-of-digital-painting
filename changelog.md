@@ -4,6 +4,7 @@ What changed on the site, newest first. Every edit, down to single words, is in 
 
 ## 2026-12-25
 
+- Corel Painter’s first paint can, in a photo by Mark Zimmer, who wrote the program.
 - Headings no longer leave a wide gap after a comma.
 - Lascaux Pro's paint features are filled in, among them simulated watercolor.
 - Apps that are more of a demo than a supported app now say so, each with the reason and a source.
