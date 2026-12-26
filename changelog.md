@@ -2,6 +2,9 @@
 
 What changed on the site, newest first. Every edit, down to single words, is in the history on GitHub.
 
+## 2026-12-26
+
+
 ## 2026-12-25
 
 - Corel Painter’s first paint can, in a photo by Mark Zimmer, who wrote the program.
