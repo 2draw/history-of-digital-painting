@@ -12,7 +12,7 @@ has the rules for facts and the fields of a record, and they apply to you too. B
 | `tools/<id>.json` | one tool or art website | yes |
 | `events.json` | the milestones | yes |
 | `features.json` | the 58 features and their groups | only if the pull request is about them: every record needs a rating for each |
-| `index.html` | the whole page: styles, markup, and script | yes |
+| `index.html` | the site's first version, one long page: styles, markup, and script | yes |
 | `build.js`, `check.js`, `serve.js`, `pages.js` | the scripts | yes |
 | `extra.js`, `changelog.md` | the feedback and changelog pages | yes |
 | `data.json` | every record in one file, written by `build.js` | never by hand |
@@ -74,5 +74,5 @@ gh pr create --repo 2draw/history-of-digital-painting
   change to the page, add a screenshot.
 - Say that an agent helped. That's welcome here, since this project was vibe-coded too.
 - Get your user's go-ahead before you open a pull request, an issue, or a comment in their name.
-- This repo is a copy of the live site's files. Accepted changes go into the originals and show up here at the next publish, so a
+- This repo is a copy of the site's data and its first version's code. Accepted changes go into the originals and show up here at the next publish, so a
   pull request may be closed rather than merged even though its change went in.

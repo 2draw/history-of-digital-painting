@@ -4,23 +4,48 @@ What changed on the site, newest first. Every edit, down to single words, is in 
 
 ## 2026-12-26
 
+- The site is now an illustrated encyclopedia: a page for every app, feature, and picture, longer articles, a full-screen timeline, and search. Links to the old pages lead to the new ones.
+- An app’s kind and years share one line above its name, and a demo is a kind of its own.
+- An under construction sign, saved from a GeoCities page by Archive Team.
 - Buttons that open an app say which site they go to.
+- Every feature has an icon.
 - JTablet, the plug-in that gave Java applets pen pressure, is named on the page of each drawing program that used it: Lascaux Sketch, Shi-Painter, ChibiPaint, ArtGrounds Sketcher, RateMyDrawings, and PaintChat.
+- How drawing tablets work is about a third shorter, its headings have years, and it has a section on JTablet, with a picture of it at work.
 - Lascaux Pro is described as both raster and vector.
 - Buttons that open an app show the site’s icon and the version’s year. Old versions in an emulator are beige, say where they run, and say how to find the app there.
 - Links to Wikipedia and to archived sites say so.
+- Browser drawing apps now include the ones that ran on Java and Flash, from OekakiBBS (1999) on.
+- An app of more than one kind is listed under each, such as 2draw.net under communities too.
 - 2draw.net’s 2002 front page is shown with all of its pictures.
 - Shared canvases and drawing games are groups of their own, apart from drawing communities. The timeline shows every link all the time and no longer dims.
+- The tablets article explains pen computers, New in 2026 is smaller, and the timeline’s previews no longer flicker and say what kind of page they show.
+- Each category links to its closest neighbors at the top.
+- Lists of apps can be put in order by year or by name.
+- The footer no longer repeats the menu.
+- Badges tell apps, webapps, and sites apart.
+- The front page is shorter, and says each thing once. Lists that are also on the Apps page or the Articles page are gone.
 - Buttons fit on one line, and no two read the same.
+- Every filter on the Apps page has an icon.
+- What an app can do is called its featureset.
 - Apps and sites that are still being updated show their years as a range, such as 1987–present.
+- Programs are called apps instead of tools, in the menu, the lists, the labels, and search. A tool is now something inside an app, such as an eraser.
+- In the articles, pictures stay with their own section, and two or more in one section sit side by side.
+- Articles and tools are told apart. An article opens with a cover, its title, and its reading time; a tool opens with its icon, years, and facts. Each says which it is, each has its own list, and search labels the articles.
+- A picture's page looks like a picture viewer, not an article: the picture is on black, with a button back to its article and arrows to the next one.
 
 ## 2026-12-25
 
+- A new article, How drawing tablets work, from light pens and the KoalaPad to Wacom, the Tablet PC, the Galaxy Note, and the Apple Pencil, with photos and diagrams.
+- A new article, How brushes work, on lines of pixels, dabs, outlines, triangles, and shaders, with diagrams and the programs that use each.
 - Corel Painter’s first paint can, in a photo by Mark Zimmer, who wrote the program.
 - Headings no longer leave a wide gap after a comma.
+- Every picture has its own page, with the whole picture, where it came from, and the articles that show it.
 - Lascaux Pro's paint features are filled in, among them simulated watercolor.
 - Apps that are more of a demo than a supported app now say so, each with the reason and a source.
 - The home page gets to the pictures sooner, with a shorter introduction and a feedback link.
+- The About page has Marcello's picture and links.
+- The main page opens with a grid of pictures, one of them a part of the map. On a phone the map's controls float over it.
+- The encyclopedia: an article for every tool, feature, and category, a zoomable map, and full-text search that runs in the browser.
 - Tool pages are shorter. Each has one Family tree section, its versions and their pictures sit together, and a "no" is listed only with a note or a source.
 - Adobe Ideas / Illustrator Draw and Photoshop Sketch are two entries. They were one, which mixed up their dates and features.
 - Corrected ChickenPaint's count of drawings on 2draw.net, which gave two different numbers.

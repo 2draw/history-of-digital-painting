@@ -35,7 +35,7 @@ for animation or diagrams are left out, to keep this from getting too broad.
 4. Run `node serve.js` and look at your change at http://localhost:8080.
 5. Open a pull request that says what changed and which page backs it up.
 
-This repo is a copy of the live site's files. We put accepted changes into the originals, and they appear here the next time the
+This repo is a copy of the site's data and its first version's code. We put accepted changes into the originals, and they appear here the next time the
 site is published, so your pull request may be closed rather than merged even though the change went in.
 
 ## Rules for facts

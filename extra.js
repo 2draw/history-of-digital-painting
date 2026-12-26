@@ -14,7 +14,6 @@ exports.feedback = ({ list, log, what = "tool" }) => `<h1>Feedback and contribut
 <ul><li><b>Code:</b> free to use under the <a href="${REPO}/blob/main/LICENSE">MIT license</a>.</li><li><b>Text and data:</b> free to reuse with credit, under <a href="${REPO}/blob/main/LICENSE-DATA">CC BY 4.0</a>. All of it is in one file, <a href="/data.json">data.json</a>.</li><li><b>Pictures and app icons:</b> these belong to their makers, unless <a href="${REPO}/blob/main/PICTURES.md">listed as open</a>.</li></ul>
 <h2 id="changes">What changed</h2>
 <p>The <a href="${log}">changelog</a> lists changes by day.</p>`;
-// A line that starts with (encyclopedia) shows only there.
-exports.changes = (all) => { const [top, ...days] = fs.readFileSync(path.join(__dirname, "changelog.md"), "utf8").replace(/^- \(encyclopedia\) (.*\n)/gm, all ? "- $1" : "").split(/^## /m), dates = days.map((d) => d.slice(0, 10));
+exports.changes = () => { const [top, ...days] = fs.readFileSync(path.join(__dirname, "changelog.md"), "utf8").split(/^## /m), dates = days.map((d) => d.slice(0, 10));
   if (!days.length || dates.some((d, i) => !/^\d{4}-\d\d-\d\d$/.test(d) || (i && d >= dates[i - 1]))) throw Error("changelog.md needs days as ## YYYY-MM-DD, newest first");
   return `<h1>Changelog</h1>\n<p>${typeset(top.replace(/^# .*\n/, "").trim()).replace("history on GitHub", `<a href="${REPO}/commits/main">history on GitHub</a>`)}</p>\n` + days.map((d) => `<h2 id="d-${d.slice(0, 10)}">${nice(d.slice(0, 10))}</h2><ul>${[...d.matchAll(/^- (.*)$/gm)].map((m) => `<li>${typeset(m[1])}</li>`).join("")}</ul>`).join("\n"); };

@@ -3,7 +3,8 @@
 The programs, applets, and websites people have drawn with, from SuperPaint in 1973 to today: when each one ran, what it
 grew from, how many people it reached, and what it can do.
 
-**See it at [history-of-digital.2draw.net](https://history-of-digital.2draw.net).** This repo holds the page and its data.
+**See it at [history-of-digital.2draw.net](https://history-of-digital.2draw.net).** This repo holds its data, and the code of
+its first version, one long page. The code of the encyclopedia that replaced that page is not here yet.
 
 **This was vibe-coded with Opus 5.6.** It did the research and wrote the code and most of the text, guided by a human who wrote
 some of it too. There are surely mistakes, so corrections are very welcome: open an issue or a pull request
@@ -30,12 +31,12 @@ node check.js   # opens the page in a hidden Chrome and looks for errors
 node serve.js   # shows it at http://localhost:8080
 ```
 
-- `index.html`: the whole page.
-- `pages.js`: writes the live site's plain page for every tool. It is here to read; it needs the full set of pictures.
+- `index.html`: the whole page, as it was before the encyclopedia.
+- `pages.js`: wrote that version's plain page for every tool. It is here to read; it needs the full set of pictures.
 - `menu.js`, `menu.css`: the menu of sections that stays in view on each tool’s page.
 - `signals.mjs` and `releases.mjs`: refresh popularity counts and last releases.
 
-This repo is a copy of the live site's files, updated when the site is. Accepted changes are made in the original first, then
+This repo is a copy, updated when the site is. Accepted changes are made in the original first, then
 appear here.
 
 ## Licenses
