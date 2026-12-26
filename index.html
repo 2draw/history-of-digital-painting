@@ -34,7 +34,7 @@ button,input,select{font:inherit;color:inherit}
 header,.desk{--mute:light-dark(#484852,#b6b6c4);--acc:light-dark(#3939b4,#a6a6ff);background:var(--desk);background-image:linear-gradient(var(--grid) 1px,transparent 1px),linear-gradient(90deg,var(--grid) 1px,transparent 1px);background-size:16px 16px}
 header{padding:18px 16px 20px}#timeline{padding-top:24px}
 .note{margin:10px 0 2px;padding:6px 12px 7px 10px;max-width:max-content;background:light-dark(#fff3b8,#3a3212);border-left:3px solid light-dark(#e0a400,#e8b93a);font-size:13px;line-height:1.5}.note b{font-weight:500}.note a{text-decoration-color:currentColor;padding:15px 0 8px}
-.by{margin:6px 0 12px;font-size:14px;line-height:1.45}.by a{padding:8px 0 15px}
+.by{margin:6px 0 12px;font-size:14px;line-height:1.45}.by a{padding:8px 0 15px;white-space:nowrap}
 .hi{padding-top:14px;max-width:74ch}.hi .lead{margin:0 0 10px}#why .lead{margin:12px 0}
 /* The contents, laid out like a paint program's tool palette: one box, square cells, and the first tool picked. */
 .pal{list-style:none;margin:0;padding:3px;display:grid;gap:3px;background:var(--edge);grid-template-columns:repeat(12,minmax(0,1fr));grid-auto-rows:minmax(136px,auto)}
@@ -239,7 +239,7 @@ section>.wrap>h2{position:sticky;top:0;z-index:5;margin:0 -16px 16px;padding:3px
 <header id="top"><div class="hbar" hidden aria-hidden="true"><span>A History of Digital Painting</span></div><div class="wrap">
   <h1>A History of <span>Digital Painting</span></h1>
   <p class="intro">An <a href="https://github.com/2draw/history-of-digital-painting" target="_blank" rel="noopener">open source</a> illustrated history of drawing and painting tools, 1973 to today.</p>
-  <p class="by">By Marcello, maker of <a href="https://2draw.net/">2draw.net</a>. <a href="#about" id="wl">Read more…</a></p>
+  <p class="by">By Marcello Bastéa-Forte, maker of <a href="https://2draw.net/">2draw.net</a>. <a href="#about" id="wl">Read more…</a></p>
   <p class="note" role="note"><b>Built/researched with Opus 5.6, guided and partially written by human.</b> I'm sure there are mistakes! <a href="/feedback/" class="sf">Send feedback</a></p>
   <!-- The years, names, counts, and small drawings below are typed in so they show before data.json loads. covers() sets them again
        from the records, and check.js fails when the two differ; "node check.js --write" types in the new ones. -->
