@@ -324,7 +324,7 @@
  "try": [
   {
    "url": "https://www.ninechime.com/products/",
-   "label": "Download, for your own server",
+   "label": "Download, to self-host",
    "kind": "download",
    "price": "unknown",
    "checked": "2026-12-23"

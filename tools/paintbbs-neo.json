@@ -352,7 +352,7 @@
  "try": [
   {
    "url": "https://paintbbs.sakura.ne.jp/",
-   "label": "Petit Note, a Japanese board",
+   "label": "Petit Note, a board",
    "kind": "browser",
    "price": "free",
    "checked": "2026-12-23"
