@@ -34,7 +34,7 @@ const { o: pop, e: errs, ev } = JSON.parse(Buffer.from(m[1], "base64").toString(
 const href = (id) => `/tools/${id}/`;
 const still = (h, id) => {
   h = h.replace(/<button class="bk"[\s\S]*?<\/button>/g, "").replace(/<button[^>]*class="cell ([\w-]+)"[^>]*>([\s\S]*?)<\/button>/g, '<span class="cell $1">$2</span>');
-  h = h.replace(/<button[^>]*data-tool="([\w-]+)"[^>]*>([\s\S]*?)<\/button>/g, (_, x, t) => `<a href="${href(x)}">${t}</a>`);
+  h = h.replace(/<button([^>]*)data-tool="([\w-]+)"[^>]*>([\s\S]*?)<\/button>/g, (_, a, x, t) => `<a${/class="node/.test(a) ? ' class="node"' : ""} href="${href(x)}">${t}</a>`);
   h = h.replace(/ (src|href)="((?:icons|screens|shots|thumbs)\/)/g, ' $1="/$2').replace(/href="#([\w-]+)"/g, (a, x) => (by.has(x) ? `href="${href(x)}"` : a));
   const own = new Set([...h.matchAll(/id="d-source-(\d+)"/g)].map((x) => x[1]));
   h = h.replace(/href="#source-(\d+)" data-ref="\d+"/g, (_, n) => `href="${own.has(n) ? "#s" : "/#source-"}${n}"`).replace(/id="d-source-/g, 'id="s').replace(/ tabindex="-1"/g, "");
@@ -76,7 +76,7 @@ ${head(meta)}
 ${pre}
 ${ld}
 </head>
-<body class="one">
+<body class="one" id="top">
 <header><div class="wrap"><p class="home"><a href="/">${NAME}</a></p></div></header>
 <main class="wrap">
 ${body}
@@ -93,6 +93,9 @@ const git = (...a) => spawnSync("git", a, { cwd: dir, encoding: "utf8", maxBuffe
 for (const l of git("log", "--format=@%cs", "--name-only", "--", "tools").split("\n")) if (l[0] === "@") day = l.slice(1); else if (l && !mod.has(l)) mod.set(l, day);
 for (const l of git("status", "--porcelain", "--", "tools").split("\n")) if (l) mod.set(l.slice(3), updated);
 
+// Every section gets an address, and the menu of them stays in view (menu.js).
+const menu = (h) => { const l = [["top", "Overview"]]; h = h.replace(/<h2([^>]*)>([^<]+)<\/h2>/g, (_, a, t) => { const id = t.toLowerCase().replace(/[^a-z0-9]+/g, "-"); l.push([id, t]); return `<h2 id="${id}"${a}>${t}</h2>`; });
+  return l.length < 3 ? h : h.replace('<div class="sum">', () => `<nav class="toc" aria-label="Sections" data-small="700" data-wide="row"><details open><summary>Sections</summary><ol>${l.map(([id, t]) => `<li><a href="#${id}">${t}</a></li>`).join("")}</ol></details></nav>\n<div class="sum">`).replace(/$/, '\n<script src="/menu.js" defer></script>'); };
 const order = tools.filter((t) => t.year).sort((a, b) => a.year - b.year || short(a.name).localeCompare(short(b.name))), titles = new Map(), map = [];
 fs.rmSync(path.join(dist, "tools"), { recursive: true, force: true });
 for (const t of tools) {
@@ -107,11 +110,11 @@ for (const t of tools) {
   const about = { "@type": web ? "WebSite" : "SoftwareApplication", name: t.name, ...(/>(?:Website|Project page|Archived page)\b/.test(p.body) ? { url: t.url } : /en\.wikipedia\.org/.test(t.url || "") ? { sameAs: t.url } : {}), ...(t.year && !t.approx?.includes("year") ? { datePublished: String(t.year) } : {}), ...(web ? {} : { applicationCategory: "MultimediaApplication", ...(t.platforms ? { operatingSystem: plain(t.platforms) } : {}) }) };
   const ld = json({ "@context": "https://schema.org", "@graph": [{ "@type": "WebPage", "@id": url, url, name: title, description: desc, inLanguage: "en", isPartOf: { "@id": SITE + "#site" }, about, author: ME, publisher: ORG, dateModified: mod.get(`tools/${t.id}.json`) || updated, ...(pics.length ? { primaryImageOfPage: { "@type": "ImageObject", url: pics[0] } } : {}) }, crumbs([[NAME, SITE], ["All tools", SITE + "tools/"], [t.name, url]])] });
   const step = (x, k) => (x ? `<a href="${href(x.id)}" rel="${k}"><small>${k === "prev" ? "Previous" : "Next"}</small>${esc(short(x.name))}, ${yr(x)}</a>` : "<span></span>");
-  const body = still(`<nav class="crumb" aria-label="Where this is"><a href="/">History</a> › <a href="/tools/">All tools</a> › <span aria-current="page">${esc(name)}</span></nav>
+  const body = menu(still(`<nav class="crumb" aria-label="Where this is"><a href="/">History</a> › <a href="/tools/">All tools</a> › <span aria-current="page">${esc(name)}</span></nav>
 <article><div class="top">${p.icon}<div><h1>${p.name}</h1><p class="when">${esc(p.years)}</p></div></div>
 <div class="sum">${p.sum}</div>
 ${p.body}</article>
-<nav class="steps2" aria-label="Neighbors in the list">${step(order[i - 1], "prev")}<a href="/#timeline"><small>On the main page</small>See the timeline</a>${step(i < 0 ? null : order[i + 1], "next")}</nav>`, t.id).replace(/<h3 style="[^"]*">Sources<\/h3>/, "<h2>Sources</h2>").replace(/<h3 class="vh">/g, '<h2 class="vh">').replace(/Through the years<\/h3>/, "Through the years</h2>").replace('<div class="fl">', "<h2>What it can do</h2><div class=\"fl\">");
+<nav class="steps2" aria-label="Neighbors in the list">${step(order[i - 1], "prev")}<a href="/#timeline"><small>On the main page</small>See the timeline</a>${step(i < 0 ? null : order[i + 1], "next")}</nav>`, t.id).replace(/<h3 style="[^"]*">Sources<\/h3>/, "<h2>Sources</h2>").replace(/<h3 class="vh">([^<]*)<\/h3>/g, '<h2 class="vh">$1</h2>').replace('<div class="fl">', "<h2>What it can do</h2><div class=\"fl\">").replace('<dl class="kv">', '<h2 class="vh">Facts</h2><dl class="kv">'));
   fs.mkdirSync(path.join(dist, "tools", t.id), { recursive: true }); fs.writeFileSync(path.join(dist, "tools", t.id, "index.html"), shell({ title, desc, url, pic }, ld, body));
   map.push({ url, mod: mod.get(`tools/${t.id}.json`) || updated, pics });
 }
@@ -156,7 +159,7 @@ fs.writeFileSync(path.join(dist, "style.css"), css + `
 .picks{display:flex;flex-wrap:wrap;gap:10px 18px;margin:16px 0 4px}.picks .seg{gap:0}.picks .key+.key{border-left:0}#az{margin-top:22px}.ico{display:none}
 .icons .all{grid-template-columns:repeat(auto-fill,minmax(min(230px,100%),1fr));gap:0 20px}.icons .all li{display:flex;align-items:center;gap:8px}.icons .all a{display:flex;align-items:center;gap:10px;min-height:44px;min-width:0}.icons .all b{margin:0}.icons .all li>i{flex:none;white-space:nowrap}.icons .all :is(.ph,small){display:none}.icons .ico{display:block;flex:none}.ico>img,.ico>i{display:block;width:30px;height:30px;object-fit:contain}.all .ico>i{display:grid;place-items:center;background:var(--key);border:1px solid var(--edge);color:var(--ink)}
 @media(max-width:600px){.one .fl{grid-template-columns:1fr}}
-`);
+` + fs.readFileSync(path.join(dir, "menu.css"), "utf8")); fs.copyFileSync(path.join(dir, "menu.js"), path.join(dist, "menu.js"));
 
 // 4. For crawlers, and for wrong addresses.
 const loc = (e) => `<url><loc>${e.url}</loc><lastmod>${e.mod}</lastmod>${(e.pics || []).map((p) => `<image:image><image:loc>${p}</image:loc></image:image>`).join("")}</url>`;

@@ -32,6 +32,7 @@ node serve.js   # shows it at http://localhost:8080
 
 - `index.html`: the whole page.
 - `pages.js`: writes the live site's plain page for every tool. It is here to read; it needs the full set of pictures.
+- `menu.js`, `menu.css`: the menu of sections that stays in view on each tool’s page.
 - `signals.mjs` and `releases.mjs`: refresh popularity counts and last releases.
 
 This repo is a copy of the live site's files, updated when the site is. Accepted changes are made in the original first, then
