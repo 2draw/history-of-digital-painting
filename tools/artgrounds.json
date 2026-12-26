@@ -146,6 +146,14 @@
    "site": "Polycount forum",
    "date": "2010-05-07",
    "read": "2026-12-23"
+  },
+  {
+   "url": "https://web.archive.org/web/20101227195527/http://blog.artgrounds.com/2010_05_01_archive.html",
+   "title": "JTablet2 Alpha Test",
+   "by": "Thor Harald Johansen",
+   "site": "ArtGrounds blog",
+   "date": "2010-05-27",
+   "read": "2026-12-26"
   }
  ],
  "year": 2004,
@@ -156,7 +164,7 @@
  "oekaki": false,
  "origin": "Norway",
  "parents": [],
- "story": "Sketcher was a Java paint chat by Thor Harald Johansen (Thor), first released as open source on October 29, 2004,[^1] and working on Thor's new art site, ArtGrounds, by January 14, 2005.[^4] By December 2006 the site had 4,867 registered users and public rooms for 12 people each,[^5] and by January 2007 Sketcher was a commercial product too, with rooms for rent and licenses to run your own.[^6] Jotun Technologies released a complete rewrite, Sketcher 2, on March 8, 2010, with a larger canvas, no limit on people per room, and PSD saving.[^9] In May 2013 the team called version 3.0 of the site 75% done;[^16] by May 2016, the last working capture, the front page said the team wanted to reinvent both ArtGrounds and Sketcher.[^17]",
+ "story": "Sketcher was a Java paint chat by Thor Harald Johansen (Thor), first released as open source on October 29, 2004,[^1] and working on Thor's new art site, ArtGrounds, by January 14, 2005.[^4] By December 2006 the site had 4,867 registered users and public rooms for 12 people each,[^5] and by January 2007 Sketcher was a commercial product too, with rooms for rent and licenses to run your own.[^6] Sketcher read pen pressure through the JTablet plug-in,[^2] and was testing JTablet 2 in May 2010.[^20] Jotun Technologies released a complete rewrite, Sketcher 2, on March 8, 2010, with a larger canvas, no limit on people per room, and PSD saving.[^9] In May 2013 the team called version 3.0 of the site 75% done;[^16] by May 2016, the last working capture, the front page said the team wanted to reinvent both ArtGrounds and Sketcher.[^17]",
  "reach": [
   {
    "n": 4867,

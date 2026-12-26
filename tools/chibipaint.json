@@ -106,7 +106,7 @@
  "oekaki": true,
  "origin": null,
  "parents": [],
- "story": "Marc Schefer wrote ChibiPaint from 2006 as an open-source oekaki applet with layers and textured brushes, released under GPL-3.0.[^1,2] Its site was up by January 2007[^11] and hosted its own oekaki board.[^10] Releases appear to stop around 2008.[^1] Because the source was open, Nicholas Sherlock could later port it to the browser as ChickenPaint.[^3] 2draw.net offered it from 2009 until it switched to that port.[^4,5]",
+ "story": "Marc Schefer wrote ChibiPaint from 2006 as an open-source oekaki applet with layers and textured brushes, released under GPL-3.0.[^1,2] Its site was up by January 2007[^11] and hosted its own oekaki board.[^10] Pen pressure came through the JTablet plug-in.[^10] Releases appear to stop around 2008.[^1] Because the source was open, Nicholas Sherlock could later port it to the browser as ChickenPaint.[^3] 2draw.net offered it from 2009 until it switched to that port.[^4,5]",
  "on2draw": {
   "from": "2009-01",
   "to": "2021-01",

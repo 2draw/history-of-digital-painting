@@ -91,6 +91,14 @@
    "by": "2draw.net",
    "site": "2draw.net",
    "read": "2026-12-23"
+  },
+  {
+   "url": "https://2draw.net/view/45881/",
+   "title": "JTablet v0.9.5 Released!",
+   "by": "Marcello Bastéa-Forte",
+   "site": "2draw.net forums",
+   "date": "2005-05-24",
+   "read": "2026-12-26"
   }
  ],
  "year": 2000,
@@ -197,7 +205,11 @@
    "v": "no"
   },
   "pressure": {
-   "v": "no"
+   "v": "no",
+   "note": "Version 2.20 has no code for JTablet, the plug-in that Shi-Painter used",
+   "src": [
+    12
+   ]
   },
   "tilt": {
    "v": "no"

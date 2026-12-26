@@ -4,6 +4,7 @@ What changed on the site, newest first. Every edit, down to single words, is in 
 
 ## 2026-12-26
 
+- JTablet, the plug-in that gave Java applets pen pressure, is named on the page of each drawing program that used it: Lascaux Sketch, Shi-Painter, ChibiPaint, ArtGrounds Sketcher, RateMyDrawings, and PaintChat. PaintBBS and OekakiBBS say they did not.
 
 ## 2026-12-25
 

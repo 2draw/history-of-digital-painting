@@ -78,6 +78,21 @@
    "by": "2draw.net",
    "site": "2draw.net",
    "read": "2026-12-23"
+  },
+  {
+   "url": "https://2draw.net/view/9222/",
+   "title": "New JTablet v0.9.1 BETA!",
+   "by": "Marcello Bastéa-Forte",
+   "site": "2draw.net forums",
+   "date": "2003-09-07",
+   "read": "2026-12-26"
+  },
+  {
+   "url": "http://fuduki-s.com/special/press/no04.html",
+   "title": "どうやって使うの？",
+   "titleEn": "How do you use it?",
+   "site": "fuduki-s.com",
+   "read": "2026-12-26"
   }
  ],
  "year": 2003,
@@ -93,7 +108,7 @@
    "rel": "extends"
   }
  ],
- "story": "Shi-Painter is Shi-chan’s larger applet, first seen in summer 2003: more layers, tones and textures, watercolor and airbrush tools, and the same .pch recording as PaintBBS.[^1] It reached version 1.114 by December 2005.[^1] The next spring Shi-chan’s diary promised scaling and rotation tools that never shipped.[^1] 2draw.net has offered it since August 2003 and rebuilt 1.114 for the browser in 2026.[^2,3]",
+ "story": "Shi-Painter is Shi-chan’s larger applet, first seen in summer 2003: more layers, tones and textures, watercolor and airbrush tools, and the same .pch recording as PaintBBS.[^1] Pen pressure came through JTablet, a plug-in for Java, which it supported by September 2003.[^10] It reached version 1.114 by December 2005.[^1] The next spring Shi-chan’s diary promised scaling and rotation tools that never shipped.[^1] 2draw.net has offered it since August 2003 and rebuilt 1.114 for the browser in 2026.[^2,3]",
  "on2draw": {
   "from": "2003-08",
   "to": null,
@@ -192,9 +207,10 @@
   },
   "pressure": {
    "v": "yes",
-   "note": "tablet support; size and density",
+   "note": "Through the JTablet plug-in; the P at the top right of the canvas turns it on for opacity and size",
    "src": [
-    2
+    10,
+    11
    ]
   },
   "tilt": {
