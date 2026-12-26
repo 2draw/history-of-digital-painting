@@ -60,7 +60,7 @@ Copy a record for a similar tool in `tools/`, rename it to a short lowercase id,
 |---|---|
 | `id`, `name`, `maker`, `url` | the file's name, the tool's name, who made it, and its main page |
 | `year`, `ended` | first public release, and the year it ended, or `null` if it is still around |
-| `era` | its group: `applet`, `browser`, `social`, `studio`, `mobile`, `console`, `vector`, or `share` for an art website |
+| `era` | its group: `applet`, `browser`, `canvas`, `game`, `social`, `studio`, `mobile`, `console`, `vector`, or `share` for an art website |
 | `summary`, `story` | one or two plain sentences, then two to four with dates and footnotes |
 | `parents` | what it grew from, such as `[{"id": "paintbbs", "rel": "inspired by"}]`, or `[]` |
 | `features` | a rating for every id in `features.json`, such as `{"layers": {"v": "yes", "src": [2]}}` |

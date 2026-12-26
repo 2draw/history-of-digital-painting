@@ -8,6 +8,8 @@ What changed on the site, newest first. Every edit, down to single words, is in 
 - Lascaux Pro is described as both raster and vector.
 - Buttons that open an app show the site’s icon and the version’s year. Old versions in an emulator are beige, say where they run, and say how to find the app there.
 - Links to Wikipedia and to archived sites say so.
+- 2draw.net’s 2002 front page is shown with all of its pictures.
+- Shared canvases and drawing games are groups of their own, apart from drawing communities. The timeline shows every link all the time and no longer dims.
 - Buttons fit on one line, and no two read the same.
 - Apps and sites that are still being updated show their years as a range, such as 1987–present.
 
