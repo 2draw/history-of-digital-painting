@@ -35,7 +35,7 @@ const href = (id) => `/tools/${id}/`;
 const still = (h, id) => {
   h = h.replace(/<button class="bk"[\s\S]*?<\/button>/g, "").replace(/<button[^>]*class="cell ([\w-]+)"[^>]*>([\s\S]*?)<\/button>/g, '<span class="cell $1">$2</span>');
   h = h.replace(/<button([^>]*)data-tool="([\w-]+)"[^>]*>([\s\S]*?)<\/button>/g, (_, a, x, t) => `<a${/class="node/.test(a) ? ' class="node"' : ""} href="${href(x)}">${t}</a>`);
-  h = h.replace(/ (src|href)="((?:icons|screens|shots|thumbs)\/)/g, ' $1="/$2').replace(/href="#([\w-]+)"/g, (a, x) => (by.has(x) ? `href="${href(x)}"` : a));
+  h = h.replace(/ (src|href)="((?:icons|screens|shots|thumbs)\/)/g, ' $1="/$2').replace(/href="#([\w-]+)"/g, (a, x) => (by.has(x) ? `href="${href(x)}"` : x === "table" ? 'href="/#table"' : a));
   const own = new Set([...h.matchAll(/id="d-source-(\d+)"/g)].map((x) => x[1]));
   h = h.replace(/href="#source-(\d+)" data-ref="\d+"/g, (_, n) => `href="${own.has(n) ? "#s" : "/#source-"}${n}"`).replace(/id="d-source-/g, 'id="s').replace(/ tabindex="-1"/g, "");
   h = h.replace("See its drawings by year on this page", 'See <a href="/#on-2draw">its drawings by year</a>');
@@ -45,6 +45,11 @@ const still = (h, id) => {
   h = h.replace(/(<div class="vs"[^>]*>)([\s\S]*?)<\/div>/, (_, a, f) => a + f.replace(/src="\/thumbs\/([^"]+)"/g, 'src="/screens/$1" srcset="/thumbs/$1"') + "</div>");
   if (/<button/.test(h)) bad.push(id + ": a button is left on its page"); return h;
 };
+// The main page numbers its sources once for everything. A page of its own counts from 1, in the order it cites them.
+const renumber = (h) => { const n = new Map(), at = h.indexOf('<ol class="refs">'), to = (x) => (n.has(x) || n.set(x, n.size + 1), n.get(x)); if (at < 0) return h;
+  const top = h.slice(0, at).replace(/<sup class="fn">([\s\S]*?)<\/sup>/g, (_, l) => `<sup class="fn">${[...l.matchAll(/<a href="#s(\d+)"([^>]*?) aria-label="Source \d+">\[\d+\]<\/a>/g)].map((m) => [to(m[1]), m[2]]).sort((a, b) => a[0] - b[0]).map(([k, a]) => `<a href="#s${k}"${a} aria-label="Source ${k}">[${k}]</a>`).join("")}</sup>`);
+  const end = h.indexOf("</ol>", at), li = [...h.slice(at, end).matchAll(/<li id="s(\d+)"([^>]*)><i>\d+<\/i>([\s\S]*?)<\/li>/g)].map((m) => [to(m[1]), m[2], m[3]]).sort((a, b) => a[0] - b[0]);
+  return top + '<ol class="refs">' + li.map(([k, a, x]) => `<li id="s${k}"${a}><i>${k}</i>${x}</li>`).join("") + h.slice(end); };
 const cut = (s, n) => { if (s.length <= n) return s; const c = s.slice(0, n + 1), dot = Math.max(-1, ...[...c.matchAll(/(?<!\b(?:[A-Z]|Mr|Mrs|Ms|Dr|Jr|Sr|St|vs|No))\. /g)].map((m) => m.index)); return dot > n * 0.55 ? c.slice(0, dot + 1) : c.slice(0, c.lastIndexOf(" ")).replace(/[,;:]$/, "") + "…"; };
 const described = (t) => { const a = plain(t.summary), b = plain(t.story); return cut(a.length > 110 || b.startsWith(a.slice(0, 40)) ? a : a + " " + b, 158); };
 const card = { url: SITE + "social/card.jpg", w: 1200, h: 630, alt: `${NAME}, brushed onto the canvas of an old paint program beside screenshots of MacPaint, Deluxe Paint, PaintBBS, and Procreate.` };
@@ -94,7 +99,8 @@ for (const l of git("log", "--format=@%cs", "--name-only", "--", "tools").split(
 for (const l of git("status", "--porcelain", "--", "tools").split("\n")) if (l) mod.set(l.slice(3), updated);
 
 // Every section gets an address, and the menu of them stays in view (menu.js).
-const menu = (h) => { const l = [["top", "Overview"]]; h = h.replace(/<h2([^>]*)>([^<]+)<\/h2>/g, (_, a, t) => { const id = t.toLowerCase().replace(/[^a-z0-9]+/g, "-"); l.push([id, t]); return `<h2 id="${id}"${a}>${t}</h2>`; });
+const ids = new Set();
+const menu = (h) => { const l = [["top", "Overview"]]; h = h.replace(/<h2([^>]*)>([^<]+)<\/h2>/g, (_, a, t) => { const id = t.toLowerCase().replace(/[^a-z0-9]+/g, "-"); l.push([id, t]); ids.add(id); return `<h2 id="${id}"${a}>${t}</h2>`; });
   return l.length < 3 ? h : h.replace('<div class="sum">', () => `<nav class="toc" aria-label="Sections" data-small="700" data-wide="row"><details open><summary>Sections</summary><ol>${l.map(([id, t]) => `<li><a href="#${id}">${t}</a></li>`).join("")}</ol></details></nav>\n<div class="sum">`).replace(/$/, '\n<script src="/menu.js" defer></script>'); };
 const order = tools.filter((t) => t.year).sort((a, b) => a.year - b.year || short(a.name).localeCompare(short(b.name))), titles = new Map(), map = [];
 fs.rmSync(path.join(dist, "tools"), { recursive: true, force: true });
@@ -110,11 +116,11 @@ for (const t of tools) {
   const about = { "@type": web ? "WebSite" : "SoftwareApplication", name: t.name, ...(/>(?:Website|Project page|Archived page)\b/.test(p.body) ? { url: t.url } : /en\.wikipedia\.org/.test(t.url || "") ? { sameAs: t.url } : {}), ...(t.year && !t.approx?.includes("year") ? { datePublished: String(t.year) } : {}), ...(web ? {} : { applicationCategory: "MultimediaApplication", ...(t.platforms ? { operatingSystem: plain(t.platforms) } : {}) }) };
   const ld = json({ "@context": "https://schema.org", "@graph": [{ "@type": "WebPage", "@id": url, url, name: title, description: desc, inLanguage: "en", isPartOf: { "@id": SITE + "#site" }, about, author: ME, publisher: ORG, dateModified: mod.get(`tools/${t.id}.json`) || updated, ...(pics.length ? { primaryImageOfPage: { "@type": "ImageObject", url: pics[0] } } : {}) }, crumbs([[NAME, SITE], ["All tools", SITE + "tools/"], [t.name, url]])] });
   const step = (x, k) => (x ? `<a href="${href(x.id)}" rel="${k}"><small>${k === "prev" ? "Previous" : "Next"}</small>${esc(short(x.name))}, ${yr(x)}</a>` : "<span></span>");
-  const body = menu(still(`<nav class="crumb" aria-label="Where this is"><a href="/">History</a> › <a href="/tools/">All tools</a> › <span aria-current="page">${esc(name)}</span></nav>
+  const body = menu(renumber(still(`<nav class="crumb" aria-label="Where this is"><a href="/">History</a> › <a href="/tools/">All tools</a> › <span aria-current="page">${esc(name)}</span></nav>
 <article><div class="top">${p.icon}<div><h1>${p.name}</h1><p class="when">${esc(p.years)}</p></div></div>
 <div class="sum">${p.sum}</div>
 ${p.body}</article>
-<nav class="steps2" aria-label="Neighbors in the list">${step(order[i - 1], "prev")}<a href="/#timeline"><small>On the main page</small>See the timeline</a>${step(i < 0 ? null : order[i + 1], "next")}</nav>`, t.id).replace(/<h3 style="[^"]*">Sources<\/h3>/, "<h2>Sources</h2>").replace(/<h3 class="vh">([^<]*)<\/h3>/g, '<h2 class="vh">$1</h2>').replace('<div class="fl">', "<h2>What it can do</h2><div class=\"fl\">").replace('<dl class="kv">', '<h2 class="vh">Facts</h2><dl class="kv">'));
+<nav class="steps2" aria-label="Neighbors in the list">${step(order[i - 1], "prev")}<a class="tl" href="/#timeline"><small>On the main page</small>See the timeline</a>${step(i < 0 ? null : order[i + 1], "next")}</nav>`, t.id)).replace(/<h3 style="[^"]*">Sources<\/h3>/, "<h2>Sources</h2>").replace(/<h3 class="vh">([^<]*)<\/h3>/g, '<h2 class="vh">$1</h2>').replace('<dl class="kv">', '<h2 class="vh">Facts</h2><dl class="kv">'));
   fs.mkdirSync(path.join(dist, "tools", t.id), { recursive: true }); fs.writeFileSync(path.join(dist, "tools", t.id, "index.html"), shell({ title, desc, url, pic }, ld, body));
   map.push({ url, mod: mod.get(`tools/${t.id}.json`) || updated, pics });
 }
@@ -149,16 +155,17 @@ if (!h.includes("SuperPaint turns pixels")) bad.push("the turning points were no
 if (!h.includes('href="/tools/"') || !h.includes("application/ld+json")) bad.push("the main page's head or its link to all tools is missing");
 fs.writeFileSync(path.join(dist, "index.html"), h);
 const css = [...html.matchAll(/<style>([\s\S]*?)<\/style>/g)].map((x) => x[1]).join("\n");
+// The main page's styles come along, so a section's address must not be one that those style by itself.
+for (const id of ids) if (new RegExp("(^|[},\\s])#" + id + "(?![\\w-])[^{}]*\\{", "m").test(css)) bad.push("the main page styles #" + id + ", which is also a section's address on the tool pages");
 fs.writeFileSync(path.join(dist, "style.css"), css + `
 .one header{padding:14px 16px;background:var(--desk);border-bottom:1px solid var(--edge)}.one .wrap{max-width:820px}.one main.wrap{max-width:852px;padding:14px 16px 40px}.one footer .note{margin:0 0 12px}.one footer p:last-child{margin:0}
 .home{margin:0;font-family:DotGothic16,"Plus fallback",sans-serif;font-size:20px;line-height:1.2}.home a{color:var(--ink);text-decoration:none}.crumb{font-size:14px;color:var(--mute);margin:0 0 18px}.crumb a{color:var(--mute)}.one main{overflow-wrap:anywhere}
 .top{display:flex;gap:16px;align-items:center;margin:0 0 12px}.top img{width:64px;height:64px;flex:none}.one h1{font-size:clamp(28px,5vw,42px);line-height:1.1;margin:0}.one h1 span{display:inline}.one h1 small{display:block;font-size:.5em;color:var(--mute)}.when{margin:4px 0 0;color:var(--acc);font-size:19px}
 .one h2{font-size:24px;margin:30px 0 8px}.sum{margin:0 0 18px;font-size:17px}.one .fl h3{margin-top:12px}.one .cell{display:inline-block}.one .refs li:target{background:var(--key)}.one li{scroll-margin:20px}
-.steps2{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:10px;margin:36px 0 0}.steps2 a{padding:10px 14px;border:1px solid var(--edge);background:var(--panel);color:var(--ink);text-decoration:none}.steps2 a:hover{background:var(--key)}.steps2 small{display:block;color:var(--mute);font-size:13px}
+.steps2{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:10px;margin:36px 0 0}@media(max-width:600px){.steps2{grid-template-columns:1fr 1fr}.steps2 .tl{display:none}}.steps2 a{padding:10px 14px;border:1px solid var(--edge);background:var(--panel);color:var(--ink);text-decoration:none}.steps2 a:hover{background:var(--key)}.steps2 small{display:block;color:var(--mute);font-size:13px}
 .all{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(158px,1fr));gap:18px 12px}.one main.wrap:has(.all){max-width:1180px}.all li{min-width:0;color:var(--mute)}.all a{display:block;color:var(--ink);text-decoration:none}.all a:hover b{text-decoration:underline}.all b{display:block;margin-top:6px;font-weight:500;line-height:1.3;overflow-wrap:break-word}.all i{font:400 17px/1.2 "DotGothic16","Dot fallback",monospace;color:var(--acc)}.ph{display:grid;place-items:center;aspect-ratio:3/2;overflow:hidden;border:1px solid var(--edge);background:var(--key)}.ph>img{width:100%;height:100%;object-fit:cover;min-height:0}.ph.no>img{width:64px;height:64px;object-fit:contain}.all .ph i{font-size:44px;color:var(--ink)}.all small{display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:3;overflow:hidden;font-size:13.5px;line-height:1.4}
-.picks{display:flex;flex-wrap:wrap;gap:10px 18px;margin:16px 0 4px}.picks .seg{gap:0}.picks .key+.key{border-left:0}#az{margin-top:22px}.ico{display:none}
+#yrs h2{position:sticky;top:0;z-index:3;margin:26px -16px 14px;padding:7px 16px 8px;background:var(--key);border-block:1px solid var(--edge)}.picks{display:flex;flex-wrap:wrap;gap:10px 18px;margin:16px 0 4px}.picks .seg{gap:0}.picks .key+.key{border-left:0}#az{margin-top:22px}.ico{display:none}
 .icons .all{grid-template-columns:repeat(auto-fill,minmax(min(230px,100%),1fr));gap:0 20px}.icons .all li{display:flex;align-items:center;gap:8px}.icons .all a{display:flex;align-items:center;gap:10px;min-height:44px;min-width:0}.icons .all b{margin:0}.icons .all li>i{flex:none;white-space:nowrap}.icons .all :is(.ph,small){display:none}.icons .ico{display:block;flex:none}.ico>img,.ico>i{display:block;width:30px;height:30px;object-fit:contain}.all .ico>i{display:grid;place-items:center;background:var(--key);border:1px solid var(--edge);color:var(--ink)}
-@media(max-width:600px){.one .fl{grid-template-columns:1fr}}
 ` + fs.readFileSync(path.join(dir, "menu.css"), "utf8")); fs.copyFileSync(path.join(dir, "menu.js"), path.join(dist, "menu.js"));
 
 // 4. For crawlers, and for wrong addresses.
