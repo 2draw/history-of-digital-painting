@@ -12,6 +12,7 @@ What changed on the site, newest first. Every edit, down to single words, is in 
 - The timeline has a menu of its sections and the same filters as the list of apps. On an iPhone, pages run on under Safari’s bars. A pinch replaces the zoom buttons on touch screens.
 - An under construction sign signed Paul Horn and dated February 12, 1996, saved from a GeoCities page by Archive Team.
 - The odd facts on the main page change on each visit, and there are 24 of them.
+- In dark mode the lines are black.
 - On a computer, the main page has its search and menu under the title. The under construction sign is in the yellow note.
 - The letters on the list of apps are one strip at the top, to tap or slide along.
 - The long history article is now called [A journey through time](https://history-of-digital.2draw.net/wiki/history).

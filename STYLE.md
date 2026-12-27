@@ -103,6 +103,7 @@ words from these lists and sentences over 40 words, but they can't hear a bad se
 - The pixel font is for headings, years, and menus. Sentences and lists use the reading font: the pixel font leaves a wide gap after
   a comma.
 - The dark lines between tiles are 6 px. Lines between the pictures inside a tile are 1 px, so each tile reads as one item.
+- Lines around boxes are black in dark mode too. The grays there are light enough for them to show.
 - Boxes have square corners, a 1 px dark border, and a hard shadow if they can be pressed. No blur, no rounded cards, no gradients
   except the fade behind words on a picture.
 - Lavender is something to press. Beige, with the small computer, is an emulated copy. Yellow is only the note about mistakes.
