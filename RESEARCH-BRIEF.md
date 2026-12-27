@@ -33,6 +33,7 @@ Rules:
   area and it is absent, or the platform rules it out. Otherwise "unknown". Don't guess.
 - One rule for every app: a page that needed a plug-in runs in a browser "partial". Something only planned is "no". Several apps rated the
   same way get the same words. If the note would say the app doesn't have it, the answer is "no".
+- An app gets a page only if we could read a source about it. A search engine's description isn't one.
 - `tags.platforms` names only what `platforms` says it runs on.
 - Notes: short, factual, American spelling. Prices in USD with period.
 - Never put personal data beyond a public maker name.

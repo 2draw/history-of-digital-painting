@@ -83,7 +83,7 @@ const ALSO = {
     "slimber",
     "sumopaint",
   ],
-  canvas: ["paintchat", "drawpile", "opencanvas", "webpaint", "tldraw", "reveriepaint", "figma"],
+  canvas: ["paintchat", "drawpile", "opencanvas", "tldraw", "reveriepaint", "figma"],
   game: ["quickdraw", "drawesome"],
   console: ["drawful", "pictionary"],
   social: ["2draw", "flipnote", "colors-ds", "miiverse", "penup", "sketchclub"],

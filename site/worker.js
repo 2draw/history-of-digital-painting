@@ -14,6 +14,7 @@ const CATEGORY = {
 /** Where an old address leads now, or "". */
 export const moved = (p) => {
   if (/^\/wiki(\/(index(\.html)?)?)?$/.test(p)) return "/";
+  if (p === "/wiki/webpaint") return "/wiki/all"; // taken out: no source we could read
   let m;
   if ((m = /^\/(changes|feedback)\/?$/.exec(p))) return "/wiki/" + m[1];
   if ((m = /^\/tools(?:\/([\w-]*)\/?)?$/.exec(p))) return "/wiki/" + (m[1] || "all");
