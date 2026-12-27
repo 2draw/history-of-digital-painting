@@ -200,7 +200,9 @@ function push() {
 
 /** GitHub's tests can only get the private pictures that the live site already has. */
 function same() {
-  const was = JSON.parse(execFileSync("git", ["-C", root, "show", "origin/main:data/pictures.json"], { encoding: "utf8", maxBuffer: 1 << 28 })),
+  const was = JSON.parse(
+      execFileSync("git", ["-C", root, "show", "origin/main:data/pictures.json"], { encoding: "utf8", maxBuffer: 1 << 28 }),
+    ),
     shared = open().files,
     fresh = Object.entries(read("data/pictures.json")).filter(([f, h]) => was[f] !== h && !shared.has(f));
   if (fresh.length) console.log(`${fresh.length} new private pictures, such as ${fresh[0][0]}`);
