@@ -53,6 +53,7 @@ words from these lists and sentences over 40 words, but they can't hear a bad se
 
 ## Names, dates, and labels
 
+- An article's title doesn't repeat the site's name. The history article is "A journey through time".
 **Use the same word every time.**
 
 | Say | For | Not |
