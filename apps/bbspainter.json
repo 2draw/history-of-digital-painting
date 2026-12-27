@@ -272,5 +272,17 @@
  "approx": [
   "ended"
  ],
- "size": "indie"
+ "size": "indie",
+ "shot": {
+  "file": "screens/bbspainter.webp",
+  "w": 1280,
+  "h": 960,
+  "alt": "A lavender help page in Japanese listing BBSPainter’s tools beside their icons: draw, eraser, dodge, burn, curve, blur, fill, and eyedropper.",
+  "by": "harumanx, via the Internet Archive",
+  "url": "https://web.archive.org/web/20021208185510/http://www.geocities.co.jp/SiliconValley-SanJose/8609/java/bbspainter/hlp2.html",
+  "site": "web.archive.org",
+  "how": "archive",
+  "version": "its help page in December 2002",
+  "read": "2026-12-27"
+ }
 }

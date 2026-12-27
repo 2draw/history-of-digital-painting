@@ -14,6 +14,7 @@ and all app icons belong to their makers and are not in this repo; their credits
 | `screens/ibispaint.webp` | ibisPaint | 씰Seal, Wikimedia Commons | CC BY 3.0 | [commons.wikimedia.org](https://commons.wikimedia.org/wiki/File:IbisPaint_X_on_iPad.jpg) |
 | `screens/illustbook-paint.webp` | イラブペイント (Illustbook paint) | abars, illustbook project | MIT (illustbook repository) | [GitHub](https://github.com/abars/illustbook_ipad) |
 | `screens/inkscape-1_0-2020.webp` | Inkscape | Rizky Djati Munggaran / Inkscape developers | CC BY-SA 3.0 | [inkscape.org](https://inkscape.org/~bryce/%E2%98%85screenshot-freedom-machine-inkscape-10) |
+| `screens/mobicat-paint.webp` | Mobicat Paint | shaarmander | MIT | [GitHub](https://github.com/shaarmander/mobicat-paint/blob/main/studio/easel/hero.png) |
 | `screens/mypaint.webp` | MyPaint | LunaVorax, Wikimedia Commons | Public domain | [commons.wikimedia.org](https://commons.wikimedia.org/wiki/File:MyPaint_v1.1.0_screenshot.png) |
 | `screens/procraft.webp` | ProCraft | bearcraft-studios | MIT or Apache-2.0 (repository license) | [GitHub](https://github.com/bearcraft-studios/procraft) |
 | `screens/sodipodi.webp` | Sodipodi | Sodipodi Community (software), Michael Krahe (drawing), via Wikimedia Commons | GPL | [commons.wikimedia.org](https://commons.wikimedia.org/wiki/File:Sodipodi.png) |
@@ -35,6 +36,7 @@ We took these and made the drawings in them. Our part is CC BY 4.0; the programs
 | File | App |
 |---|---|
 | `screens/allaprima.webp` | Alla Prima |
+| `screens/ascii2draw.webp` | ascii2draw |
 | `screens/boxysvg.webp` | Boxy SVG |
 | `screens/drawesome.webp` | Drawesome |
 | `screens/drawpile.webp` | Drawpile |

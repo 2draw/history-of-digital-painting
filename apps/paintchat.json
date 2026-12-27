@@ -360,5 +360,17 @@
    "checked": "2026-12-23"
   }
  ],
- "size": "indie"
+ "size": "indie",
+ "shot": {
+  "file": "screens/paintchat.webp",
+  "w": 606,
+  "h": 470,
+  "alt": "The PaintChat window with notes in Japanese pointing to its tools, palette, blank canvas, chat, list of participants, and leave button.",
+  "by": "Shi-chan, via the Internet Archive",
+  "url": "https://web.archive.org/web/20030325105319/http://hp.vector.co.jp:80/authors/VA016309/paintchat/document/pchat_help/template/client.gif",
+  "site": "web.archive.org",
+  "how": "archive",
+  "version": "its help pages in March 2003",
+  "read": "2026-12-27"
+ }
 }

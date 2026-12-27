@@ -36,7 +36,7 @@ const wrangler = (...a) => {
 
 // Our own screenshots that show only our own drawing. Ones with other people's art in them (front pages of sites, sample paintings) stay out of git.
 const OURS =
-  "allaprima boxysvg drawesome drawpile excalidraw futaba-tegaki harmony letsdrawit litachix magicaldraw magma multidraw paintbbs-neo paintwheel pixiv-sketch queeky quickdraw rapier-watercolor scribbler sketchport skribbl sumopaint svg-edit tldraw webchemy".split(
+  "allaprima ascii2draw boxysvg drawesome drawpile excalidraw futaba-tegaki harmony letsdrawit litachix magicaldraw magma multidraw paintbbs-neo paintwheel pixiv-sketch queeky quickdraw rapier-watercolor scribbler sketchport skribbl sumopaint svg-edit tldraw webchemy".split(
     " ",
   );
 const OURS_ON_2DRAW =

@@ -380,5 +380,17 @@
   "draw": true,
   "ai": "no"
  },
- "size": "large"
+ "size": "large",
+ "shot": {
+  "file": "screens/nico-oekakiko.webp",
+  "w": 1280,
+  "h": 932,
+  "alt": "The first drawing on the Oekakiko board, from May 14, 2008: the word test handwritten three ways, above a button for drawing over it.",
+  "by": "Niconico Pedia, via the Internet Archive",
+  "url": "https://web.archive.org/web/20121207120101/http://dic.nicovideo.jp/b/a/%E3%81%8A%E7%B5%B5%E3%82%AB%E3%82%AD%E3%82%B3/1-",
+  "site": "web.archive.org",
+  "how": "archive",
+  "version": "a drawing from May 2008, on the board in 2012",
+  "read": "2026-12-27"
+ }
 }

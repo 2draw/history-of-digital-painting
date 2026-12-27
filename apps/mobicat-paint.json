@@ -439,5 +439,18 @@
    "checked": "2026-12-24"
   }
  ],
- "size": "indie"
+ "size": "indie",
+ "shot": {
+  "file": "screens/mobicat-paint.webp",
+  "w": 1080,
+  "h": 1320,
+  "alt": "Mobicat Paint’s rendered studio: a blank canvas on a wooden easel, with nine tubes of paint on the tray below it.",
+  "by": "shaarmander",
+  "url": "https://github.com/shaarmander/mobicat-paint/blob/main/studio/easel/hero.png",
+  "site": "GitHub",
+  "license": "MIT",
+  "how": "free-license",
+  "version": "2026",
+  "read": "2026-12-27"
+ }
 }

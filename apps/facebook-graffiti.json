@@ -327,5 +327,17 @@
  "approx": [
   "ended"
  ],
- "size": "indie"
+ "size": "indie",
+ "shot": {
+  "file": "screens/facebook-graffiti.webp",
+  "w": 525,
+  "h": 352,
+  "alt": "The Graffiti drawing window with the words What Apps painted on its canvas, and controls for brush, color, width, and opacity.",
+  "by": "WhatApps",
+  "url": "https://www.whatapps.com/2007/12/04/graffiti/",
+  "site": "whatapps.com",
+  "how": "press",
+  "version": "December 2007",
+  "read": "2026-12-27"
+ }
 }

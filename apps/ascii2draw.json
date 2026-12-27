@@ -287,5 +287,16 @@
    "name": "Marcello Bastéa-Forte",
    "seen": "2026-12-24"
   }
- ]
+ ],
+ "shot": {
+  "file": "screens/ascii2draw.webp",
+  "w": 600,
+  "h": 460,
+  "alt": "The ascii2draw applet: a night landscape of mountains, moon, and sailboat typed in characters on a grid, under a toolbar with Submit, undo, and zoom.",
+  "url": "https://2draw.net/about/",
+  "site": "2draw.net",
+  "how": "captured",
+  "version": "the 2003 applet in a browser emulator, December 27, 2026",
+  "read": "2026-12-27"
+ }
 }
