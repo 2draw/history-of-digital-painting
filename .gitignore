@@ -1,5 +1,6 @@
 dist/
 captures/
+/social/
 .cache/
 node_modules/
 .wrangler/

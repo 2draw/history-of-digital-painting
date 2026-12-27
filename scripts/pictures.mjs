@@ -2,7 +2,7 @@
 // other people, stay out of git, and are kept in a private Cloudflare R2 bucket.
 //   node scripts/pictures.mjs pull     gets the pictures you don't have, from the live site (and the bucket, for whoever may read it)
 //   node scripts/pictures.mjs list     after adding, changing, or removing a picture: writes data/pictures.json and PICTURES.md, and tells git
-//   node scripts/pictures.mjs push     sends new and changed pictures and saved web pages (captures/) to the bucket
+//   node scripts/pictures.mjs push     sends new and changed pictures, saved web pages (captures/), and pictures for posts (social/) to the bucket
 import fs from "node:fs";
 import os from "node:os";
 import path from "node:path";
@@ -161,7 +161,8 @@ async function pull() {
 function push() {
   const local = {};
   for (const [f] of Object.entries(read("data/pictures.json"))) local["pictures/" + f] = path.join(dir, f);
-  for (const f of files(path.join(root, "captures"))) if (!f.startsWith(".")) local["captures/" + f] = path.join(root, "captures", f);
+  for (const d of ["captures", "social"])
+    for (const f of files(path.join(root, d))) if (!f.startsWith(".")) local[`${d}/${f}`] = path.join(root, d, f);
   // The bucket's own list says what it already has.
   let had = {};
   try {

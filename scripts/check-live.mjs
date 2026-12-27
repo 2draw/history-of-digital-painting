@@ -61,7 +61,6 @@ await Promise.all(
       broken: [...document.images].filter((i) => i.complete && !i.naturalWidth).length,
     }));
     ok(s.gif === 40 && /Under construction/.test(s.says) && s.over <= 0 && !s.no && !s.broken, id + JSON.stringify(s));
-    await p.screenshot({ path: `${S}/rev/l5-${w}.png` });
     await p.goto(L + "/#paintbbs");
     await p.reload();
     await p.waitForURL(L + "/wiki/paintbbs", { timeout: 6000 }).catch(() => {});
