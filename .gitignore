@@ -1,6 +1,6 @@
-preview.html
-check.html
-pages.tmp.html
 dist/
-.draw-cache/
+.cache/
 node_modules/
+.wrangler/
+# Pictures that are not ours to share stay out of git (PICTURES.md). An open one is added with git add -f.
+pictures/

@@ -1,0 +1,380 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "title": "The records behind A History of Digital Painting",
+ "$comment": "Checked by schema.js, which knows only the keywords used here and stops at one it does not know. A $comment beside a rule is what is printed when the rule is broken. What needs a look at another record, a file, or a list’s length is checked in records.js.",
+ "$defs": {
+  "date": { "type": "string", "pattern": "^\\d{4}-(0[1-9]|1[0-2])-(0[1-9]|[12]\\d|3[01])$", "$comment": "needs a date as YYYY-MM-DD" },
+  "someDate": {
+   "type": "string",
+   "pattern": "^\\d{4}(-(0[1-9]|1[0-2])(-(0[1-9]|[12]\\d|3[01]))?)?$",
+   "$comment": "needs a date as YYYY, YYYY-MM, or YYYY-MM-DD"
+  },
+  "year": { "type": "integer", "minimum": 1950, "maximum": 2100 },
+  "url": { "type": "string", "pattern": "^https?://[^\\s<>\"]+$", "$comment": "needs a web address" },
+  "id": { "type": "string", "pattern": "^[a-z0-9][a-z0-9-]*$", "$comment": "needs small letters, digits, and hyphens" },
+  "yesNo": { "enum": ["yes", "no", "unknown"] },
+  "src": { "type": "array", "items": { "type": "integer", "minimum": 1 }, "uniqueItems": true },
+  "screen": { "type": "string", "pattern": "^screens/[\\w.-]+\\.webp$" },
+  "manualEdits": { "type": "object", "additionalProperties": { "$ref": "#/$defs/date" } },
+  "note": { "type": "string", "minLength": 1, "not": { "pattern": "^([Cc]\\.|[Aa]bout|[Aa]pprox)" }, "$comment": "starts with c.: use approx instead" },
+  "source": {
+   "type": "object",
+   "properties": {
+    "url": { "$ref": "#/$defs/url" },
+    "title": { "type": "string", "minLength": 1 },
+    "site": { "type": "string", "minLength": 1 },
+    "read": { "$ref": "#/$defs/date" },
+    "date": { "anyOf": [{ "$ref": "#/$defs/someDate" }, { "const": "" }], "$comment": "needs a date as YYYY, YYYY-MM, or YYYY-MM-DD" },
+    "by": { "type": "string" },
+    "titleEn": { "type": "string", "minLength": 1 },
+    "siteEn": { "type": "string", "minLength": 1 },
+    "byEn": { "type": "string", "minLength": 1 }
+   },
+   "required": ["title"],
+   "additionalProperties": false
+  },
+  "shot": {
+   "type": "object",
+   "properties": {
+    "file": { "$ref": "#/$defs/screen" },
+    "w": { "type": "integer", "minimum": 1 },
+    "h": { "type": "integer", "minimum": 1 },
+    "alt": { "type": "string", "minLength": 1 },
+    "url": { "$ref": "#/$defs/url" },
+    "site": { "type": "string", "minLength": 1 },
+    "how": { "enum": ["captured", "archive", "press", "developer", "free-license", "store", "encyclopedia", "other"] },
+    "version": { "type": "string", "minLength": 1 },
+    "read": { "$ref": "#/$defs/date" },
+    "by": { "type": "string", "minLength": 1 },
+    "license": { "type": "string", "minLength": 1 }
+   },
+   "required": ["file", "w", "h", "alt", "url", "site", "how", "read"],
+   "additionalProperties": false,
+   "if": { "properties": { "how": { "const": "captured" } } },
+   "else": { "required": ["by"] }
+  },
+  "rating": {
+   "type": "object",
+   "properties": {
+    "v": { "enum": ["yes", "partial", "no", "unknown"] },
+    "src": { "$ref": "#/$defs/src" },
+    "note": { "type": "string", "minLength": 1 },
+    "manualEdits": { "$ref": "#/$defs/manualEdits" }
+   },
+   "required": ["v"],
+   "additionalProperties": false
+  },
+  "tool": {
+   "type": "object",
+   "properties": {
+    "id": { "$ref": "#/$defs/id" },
+    "name": { "type": "string", "minLength": 1 },
+    "maker": { "type": "string", "minLength": 1 },
+    "kind": { "enum": ["community", "app", "web-app", "open-source project", "art site", "board software", "sdk"] },
+    "status": { "enum": ["released", "abandoned", "unknown", "prototype", "beta"] },
+    "url": { "$ref": "#/$defs/url" },
+    "platforms": { "type": "string", "minLength": 1 },
+    "price": { "type": "string", "minLength": 1 },
+    "tech": { "type": "string", "minLength": 1 },
+    "summary": { "type": "string", "minLength": 1 },
+    "strengths": { "type": "string", "minLength": 1 },
+    "traction": { "type": "string" },
+    "origin": { "type": ["string", "null"], "minLength": 1 },
+    "sources": { "type": "array", "items": { "$ref": "#/$defs/source" }, "minItems": 1 },
+    "lastChecked": { "$ref": "#/$defs/date" },
+    "features": { "type": "object", "additionalProperties": { "$ref": "#/$defs/rating" } },
+    "year": { "$ref": "#/$defs/year" },
+    "yearNote": { "$ref": "#/$defs/note" },
+    "ended": { "type": ["integer", "null"], "minimum": 1950, "maximum": 2100 },
+    "endedNote": { "$ref": "#/$defs/note" },
+    "endKind": { "enum": ["shutdown", "last release", "withdrawn"] },
+    "revived": { "$ref": "#/$defs/year" },
+    "revivedNote": { "type": "string", "minLength": 1 },
+    "approx": { "type": "array", "items": { "enum": ["year", "ended"] }, "minItems": 1, "uniqueItems": true },
+    "era": { "enum": ["applet", "browser", "canvas", "game", "social", "studio", "vector", "mobile", "console", "share"] },
+    "oekaki": { "type": "boolean" },
+    "vector": { "type": "boolean" },
+    "parents": {
+     "type": "array",
+     "items": {
+      "type": "object",
+      "properties": {
+       "id": { "$ref": "#/$defs/id" },
+       "name": { "type": "string", "minLength": 1 },
+       "rel": { "type": "string", "minLength": 1 },
+       "year": { "$ref": "#/$defs/year" },
+       "text": { "type": "string", "minLength": 1 },
+       "manualEdits": { "$ref": "#/$defs/manualEdits" }
+      },
+      "required": ["rel"],
+      "additionalProperties": false,
+      "anyOf": [{ "required": ["id"] }, { "required": ["name"] }],
+      "$comment": "needs an id or a name"
+     }
+    },
+    "story": { "type": "string", "minLength": 1 },
+    "cites": {
+     "type": "object",
+     "properties": {
+      "year": { "$ref": "#/$defs/src" },
+      "ended": { "$ref": "#/$defs/src" },
+      "revived": { "$ref": "#/$defs/src" },
+      "maker": { "$ref": "#/$defs/src" },
+      "platforms": { "$ref": "#/$defs/src" },
+      "price": { "$ref": "#/$defs/src" },
+      "tech": { "$ref": "#/$defs/src" },
+      "origin": { "$ref": "#/$defs/src" },
+      "summary": { "$ref": "#/$defs/src" },
+      "strengths": { "$ref": "#/$defs/src" },
+      "traction": { "$ref": "#/$defs/src" },
+      "lastRelease": { "$ref": "#/$defs/src" },
+      "on2draw": { "$ref": "#/$defs/src" },
+      "parents": { "type": "array", "items": { "$ref": "#/$defs/src" } }
+     },
+     "required": [],
+     "additionalProperties": false
+    },
+    "icon": {
+     "type": "object",
+     "properties": {
+      "file": { "type": "string", "pattern": "^icons/[\\w.-]+\\.(webp|png)$" },
+      "url": { "$ref": "#/$defs/url" },
+      "title": { "type": "string", "minLength": 1 },
+      "by": { "type": "string", "minLength": 1 },
+      "site": { "type": "string", "minLength": 1 },
+      "read": { "$ref": "#/$defs/date" },
+      "note": { "type": "string", "minLength": 1 },
+      "date": { "$ref": "#/$defs/someDate" }
+     },
+     "required": ["file", "url", "title", "site", "read"],
+     "additionalProperties": false
+    },
+    "lastRelease": {
+     "type": "object",
+     "properties": { "date": { "$ref": "#/$defs/someDate" }, "what": { "type": "string", "minLength": 1 }, "src": { "$ref": "#/$defs/src" } },
+     "required": ["date", "what", "src"],
+     "additionalProperties": false
+    },
+    "orgs": { "type": "array", "items": { "type": "string", "minLength": 1 }, "uniqueItems": true },
+    "byKind": { "enum": ["company", "people", "community", "unknown"] },
+    "size": { "enum": ["indie", "small", "large", "community", "unknown"] },
+    "shot": { "$ref": "#/$defs/shot" },
+    "demo": {
+     "type": "object",
+     "properties": { "why": { "type": "string", "pattern": "^[A-Z].+\\.$", "$comment": "needs a reason that is a sentence" }, "src": { "$ref": "#/$defs/src", "minItems": 1 } },
+     "required": ["why", "src"],
+     "additionalProperties": false
+    },
+    "storyShot": { "type": "string", "minLength": 1 },
+    "now": { "$ref": "#/$defs/shot" },
+    "pics": { "type": "array", "items": { "$ref": "#/$defs/shot" }, "minItems": 1 },
+    "versions": {
+     "type": "array",
+     "items": {
+      "type": "object",
+      "properties": {
+       "year": { "$ref": "#/$defs/year" },
+       "name": { "type": "string", "minLength": 1 },
+       "what": { "type": "string", "minLength": 1 },
+       "src": { "$ref": "#/$defs/src" },
+       "shot": { "$ref": "#/$defs/shot" },
+       "manualEdits": { "$ref": "#/$defs/manualEdits" }
+      },
+      "required": ["year", "name", "what", "src"],
+      "additionalProperties": false
+     },
+     "minItems": 1
+    },
+    "tags": {
+     "type": "object",
+     "properties": {
+      "platforms": {
+       "type": "array",
+       "items": { "enum": ["Web", "Mac", "Windows", "Linux", "iPad", "iPhone", "Android", "Console", "Other"] },
+       "uniqueItems": true
+      },
+      "systems": { "type": "array", "items": { "type": "string", "minLength": 1 }, "minItems": 1, "uniqueItems": true },
+      "cost": { "enum": ["free", "free with paid extras", "paid", "unknown"] },
+      "open": { "$ref": "#/$defs/yesNo" },
+      "license": { "type": "string", "minLength": 1 },
+      "draw": { "type": "boolean" },
+      "ai": { "$ref": "#/$defs/yesNo" },
+      "aiSrc": { "$ref": "#/$defs/src" }
+     },
+     "required": ["platforms", "cost", "open", "draw", "ai"],
+     "additionalProperties": false,
+     "if": { "properties": { "platforms": { "contains": { "const": "Other" } } } },
+     "then": { "required": ["systems"], "$comment": "runs on another system: name it in tags.systems" }
+    },
+    "try": {
+     "type": "array",
+     "items": {
+      "type": "object",
+      "properties": {
+       "url": { "$ref": "#/$defs/url" },
+       "label": { "type": "string", "minLength": 1 },
+       "kind": { "enum": ["browser", "emulation", "remake", "store", "download", "source"] },
+       "platform": { "type": "string", "minLength": 1 },
+       "price": { "enum": ["free", "paid", "subscription", "free trial", "unknown"] },
+       "checked": { "$ref": "#/$defs/date" },
+       "year": { "type": "integer", "minimum": 1973, "description": "The year of the version it opens." },
+       "approx": { "const": true, "description": "The year is an estimate, shown with ~." },
+       "latest": { "const": true, "description": "It opens the current version, beside older ones." },
+       "find": { "type": "string", "minLength": 1, "description": "How to reach the app once an emulator has started." }
+      },
+      "required": ["url", "label", "kind", "price", "checked"],
+      "additionalProperties": false
+     },
+     "minItems": 1
+    },
+    "reach": {
+     "type": "array",
+     "items": {
+      "type": "object",
+      "properties": {
+       "n": { "type": "number", "exclusiveMinimum": 0 },
+       "unit": { "enum": ["users", "active", "copies", "downloads", "works", "boards"] },
+       "year": { "$ref": "#/$defs/year" },
+       "text": { "type": "string", "minLength": 1 },
+       "src": { "$ref": "#/$defs/src", "minItems": 1 },
+       "manualEdits": { "$ref": "#/$defs/manualEdits" }
+      },
+      "required": ["n", "unit", "year", "text", "src"],
+      "additionalProperties": false
+     }
+    },
+    "signals": {
+     "type": "object",
+     "properties": {
+      "day": { "$ref": "#/$defs/date" },
+      "wiki": { "type": "integer", "minimum": 0 },
+      "ios": { "type": "integer", "minimum": 0 },
+      "stars": { "type": "integer", "minimum": 0 },
+      "hn": { "type": "integer", "minimum": 0 }
+     },
+     "required": ["day"],
+     "additionalProperties": false
+    },
+    "x": {
+     "type": "array",
+     "items": {
+      "type": "object",
+      "properties": { "handle": { "type": "string", "pattern": "^\\w{1,15}$" }, "name": { "type": "string", "minLength": 1 }, "seen": { "$ref": "#/$defs/date" } },
+      "required": ["handle", "seen"],
+      "additionalProperties": false
+     },
+     "minItems": 1
+    },
+    "on2draw": {
+     "type": "object",
+     "properties": {
+      "from": { "$ref": "#/$defs/someDate" },
+      "to": { "type": ["string", "null"], "pattern": "^\\d{4}(-\\d\\d)?$" },
+      "note": { "type": "string", "minLength": 1 }
+     },
+     "required": ["from", "to", "note"],
+     "additionalProperties": false
+    },
+    "manualEdits": { "$ref": "#/$defs/manualEdits" }
+   },
+   "required": [
+    "id",
+    "name",
+    "maker",
+    "kind",
+    "status",
+    "url",
+    "summary",
+    "era",
+    "story",
+    "year",
+    "features",
+    "sources",
+    "cites",
+    "parents",
+    "orgs",
+    "byKind",
+    "size",
+    "lastChecked"
+   ],
+   "additionalProperties": false,
+   "allOf": [
+    { "properties": { "cites": { "required": ["year"], "properties": { "year": { "minItems": 1 } } } }, "$comment": "has a year without a footnote" },
+    {
+     "if": { "required": ["ended"], "properties": { "ended": { "type": "integer" } } },
+     "then": {
+      "properties": { "cites": { "required": ["ended"], "properties": { "ended": { "minItems": 1 } } } },
+      "$comment": "has an end year without a footnote"
+     }
+    },
+    {
+     "if": { "required": ["approx"], "properties": { "approx": { "contains": { "const": "year" } } } },
+     "then": { "required": ["year", "yearNote"], "$comment": "approx needs a year and a note that says why" }
+    },
+    {
+     "if": { "required": ["approx"], "properties": { "approx": { "contains": { "const": "ended" } } } },
+     "then": {
+      "required": ["ended", "endedNote"],
+      "properties": { "ended": { "type": "integer" } },
+      "$comment": "approx needs an end year and a note that says why"
+     }
+    },
+    {
+     "if": { "properties": { "era": { "const": "share" } } },
+     "else": { "required": ["platforms", "price", "tech", "strengths", "tags", "oekaki"] }
+    }
+   ]
+  },
+  "event": {
+   "type": "object",
+   "properties": {
+    "year": { "$ref": "#/$defs/year" },
+    "title": { "type": "string", "minLength": 1 },
+    "text": { "type": "string", "minLength": 1 },
+    "sources": { "type": "array", "items": { "$ref": "#/$defs/source" } },
+    "mark": { "const": true },
+    "tools": { "type": "array", "items": { "$ref": "#/$defs/id" }, "uniqueItems": true },
+    "show": { "$ref": "#/$defs/id" },
+    "theme": { "const": "oekaki" },
+    "manualEdits": { "$ref": "#/$defs/manualEdits" },
+    "pic": {
+     "type": "object",
+     "properties": {
+      "file": { "type": "string", "pattern": "^(screens|shots)/[\\w.-]+\\.webp$" },
+      "w": { "type": "integer", "minimum": 1 },
+      "h": { "type": "integer", "minimum": 1 },
+      "alt": { "type": "string", "minLength": 1 },
+      "cap": { "type": "string", "minLength": 1 },
+      "by": { "type": "string", "minLength": 1 },
+      "license": { "type": "string", "minLength": 1 },
+      "url": { "$ref": "#/$defs/url" },
+      "site": { "type": "string", "minLength": 1 },
+      "read": { "$ref": "#/$defs/date" },
+      "tool": { "$ref": "#/$defs/id" },
+      "how": { "const": "page" },
+      "manualEdits": { "$ref": "#/$defs/manualEdits" }
+     },
+     "required": ["file", "w", "h", "alt", "cap"],
+     "additionalProperties": false,
+     "anyOf": [{ "required": ["tool"] }, { "required": ["by", "url"] }],
+     "$comment": "needs a tool, or a maker and an address to credit"
+    }
+   },
+   "required": ["year", "title", "text", "sources"],
+   "additionalProperties": false
+  },
+  "events": { "type": "array", "items": { "$ref": "#/$defs/event" }, "minItems": 1 },
+  "feature": {
+   "type": "object",
+   "properties": {
+    "id": { "$ref": "#/$defs/id" },
+    "group": { "type": "string", "minLength": 1 },
+    "label": { "type": "string", "minLength": 1 },
+    "desc": { "type": "string", "minLength": 1 }
+   },
+   "required": ["id", "group", "label", "desc"],
+   "additionalProperties": false
+  },
+  "features": { "type": "array", "items": { "$ref": "#/$defs/feature" }, "minItems": 1 }
+ }
+}

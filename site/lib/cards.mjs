@@ -1,8 +1,8 @@
 // The card a link shows on social sites and in messages: 1200 by 630, one for each page, in the style of the front page's painted one.
 //   cards(root)  →  { card(spec): its address with a version, make(out): draws what is new and puts them all in <out>/cards }
 // A spec is { at, badge, title, sub, say, icon, svg, stage }. The stage, on the right, is one picture, a few in windows, icons, words, or the map.
-// Drawn cards are kept in cards/ (not in git) under a hash of all they are made from, so a build only draws the ones that changed.
-import { createHash } from "node:crypto"; import fs from "node:fs"; import path from "node:path"; import { pathToFileURL } from "node:url"; import { browser } from "../browser.mjs";
+// Drawn cards are kept in .cache/cards/ under a hash of all they are made from, so a build only draws the ones that changed.
+import { createHash } from "node:crypto"; import fs from "node:fs"; import path from "node:path"; import { pathToFileURL } from "node:url"; import { browser } from "../../scripts/browser.mjs";
 const esc = (s) => String(s ?? "").replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
 const CSS = `*{box-sizing:border-box}body{margin:0;width:1200px;height:630px;overflow:hidden;color:#16161d;font:500 27px/1.35 "M PLUS 1p",sans-serif;background:#c8c8c8 linear-gradient(#d4d4d4 1px,transparent 1px) 0 0/16px 16px}
 body::before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#d4d4d4 1px,transparent 1px) 0 0/16px 16px}
@@ -19,9 +19,9 @@ body::before{content:"";position:absolute;inset:0;background:linear-gradient(90d
 .px{image-rendering:pixelated;width:440px;height:440px}.dg svg{width:660px;height:auto}.dg circle{fill:#16161d}.dg .ring circle{fill:#a9a9ff;stroke:#16161d;stroke-width:1.1}.dg{border:3px solid #16161d;background:#fff;box-shadow:9px 9px 0 #16161d40;padding:26px 14px}
 .map .l{top:auto;right:0;width:auto;height:178px;border:0;border-top:4px solid #16161d;padding:16px 34px 20px;display:grid;grid-template-columns:1fr auto;align-content:center;align-items:center;column-gap:30px}.map .ty{display:none}.map h1{font-size:70px}.map .sub{margin:0;font-weight:500;grid-column:1}.map .me{grid-column:2;grid-row:1/3;margin:0;padding:0}.map .r{left:0;bottom:178px;padding:0;display:block;background:#fff;overflow:hidden}.map .r img{width:1200px;display:block;margin-top:-48px}`;
 export const cards = (root) => {
-  const has = (f) => fs.existsSync(path.join(root, f)), src = (f) => esc(pathToFileURL(path.join(root, f)).href), store = path.join(root, "cards"), all = new Map(), sums = new Map(), self = fs.readFileSync(import.meta.filename);
-  const fonts = fs.readFileSync(path.join(root, "index.html"), "utf8").match(/@font-face\{[^}]*\}/g).join("").replaceAll("url(fonts/", `url(${pathToFileURL(root).href.replace(/\/?$/, "/")}fonts/`);
-  const sum = (f) => { if (!sums.has(f)) sums.set(f, createHash("sha256").update(fs.readFileSync(path.join(root, f))).digest("hex")); return sums.get(f); };
+  const has = (f) => fs.existsSync(path.join(root, "pictures", f)), src = (f) => esc(pathToFileURL(path.join(root, "pictures", f)).href), store = path.join(root, ".cache/cards"), all = new Map(), sums = new Map(), self = fs.readFileSync(import.meta.filename);
+  const fonts = fs.readFileSync(path.join(root, "site/styles/fonts.css"), "utf8").replaceAll("url(/fonts/", `url(${pathToFileURL(path.join(root, "site/fonts")).href}/`);
+  const sum = (f) => { if (!sums.has(f)) sums.set(f, createHash("sha256").update(fs.readFileSync(path.join(root, "pictures", f))).digest("hex")); return sums.get(f); };
   const files = (s) => [s.icon, "social/icon-180.png", ...(s.stage.pics || []).map((x) => x.f), s.stage.big].filter(Boolean);
   const stage = (g) => g.map ? `<img src="${src(g.pics[0].f)}">` : g.icons ? g.pics.map((x) => `<img src="${src(x.f)}">`).join("") : g.words || g.list ? `<div class="tx">${g.big ? `<img class="big" src="${src(g.big)}">` : ""}${g.list ? `<ul>${g.list.map((x) => `<li>${esc(x)}</li>`).join("")}</ul>` : esc(g.words)}</div>` : g.html ? `<div class="dg">${g.html}</div>`
     : g.pics.length === 1 ? `<img class="${g.pixels ? "px" : "one"}" src="${src(g.pics[0].f)}">` : g.pics.map((x) => `<div class="w"><b><span>${esc(x.name)}</span>${x.year ? `<i>${esc(x.year)}</i>` : ""}</b><img src="${src(x.f)}"></div>`).join("");

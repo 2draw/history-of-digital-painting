@@ -1,0 +1,11 @@
+{
+ "about": "Marcello wrote or edited these by hand. Don’t reword them unless asked. scripts/edit.mjs edits them.",
+ "note": "<b>Built/researched with Opus 5.6, guided and partially written by human.</b> I'm sure there are mistakes! <a href=\"/wiki/feedback\" class=\"sf\">Send feedback</a>",
+ "byline": "By Marcello Bastéa-Forte, maker of <a href=\"https://2draw.net/\">2draw.net</a>. <a href=\"/wiki/about\">About this site</a>",
+ "introduction": [
+  "Hey, I’m Marcello. In 2002 I launched an oekaki site, <a href=\"https://2draw.net/\">2draw.net</a>, where folks draw in the browser and share their work.",
+  "I then built a drawing applet for it (in Java): Lascaux Sketch, and JTablet, a plug-in that let all Java applets access tablet pressure.",
+  "This site was unashamedly inspired by AI: it's now much faster to build software, and now anyone can build a drawing app. I came across a bunch of new drawing applets, and decided to start documenting them. I then extended it backwards to cover all the digital drawing apps I could think of and find!",
+  "This site focuses on three things: <b>web-based drawing tools</b>, traditional <b>native apps</b>, and <b>art websites</b> where people post their work."
+ ]
+}
