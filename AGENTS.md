@@ -42,7 +42,9 @@ node test/run.mjs --all   # every test
   `node scripts/pictures.mjs pull` gets them from the live site. Don't add them with `git add -f`.
 - `scripts/signals.mjs`, `releases.mjs`, and `size.mjs` refresh popularity counts, last releases, and makers. Run them only when the
   task is about those.
-- Only Marcello can publish: `bash scripts/publish.sh "What changed"`, on `main`.
+- GitHub runs every test on each pushed branch and pull request (`.github/workflows/test.yml`), in about two minutes.
+- Only Marcello can publish: `bash scripts/publish.sh "What changed"`, on `main`. It waits for GitHub's tests, or runs them here with
+  `LOCAL=1` or when a private picture is new.
 
 ## Working on the data
 

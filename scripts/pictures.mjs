@@ -3,6 +3,7 @@
 //   node scripts/pictures.mjs pull     gets the pictures you don't have, from the live site (and the bucket, for whoever may read it)
 //   node scripts/pictures.mjs list     after adding, changing, or removing a picture: writes data/pictures.json and PICTURES.md, and tells git
 //   node scripts/pictures.mjs push     sends new and changed pictures, saved web pages (captures/), and pictures for posts (social/) to the bucket
+//   node scripts/pictures.mjs same     fails when a private picture is new or changed since the last publish
 import fs from "node:fs";
 import os from "node:os";
 import path from "node:path";
@@ -197,11 +198,20 @@ function push() {
   console.log(`${send.length} files sent to the bucket, ${Object.keys(now).length - send.length} were there`);
 }
 
+/** GitHub's tests can only get the private pictures that the live site already has. */
+function same() {
+  const was = JSON.parse(execFileSync("git", ["-C", root, "show", "origin/main:data/pictures.json"], { encoding: "utf8", maxBuffer: 1 << 28 })),
+    shared = open().files,
+    fresh = Object.entries(read("data/pictures.json")).filter(([f, h]) => was[f] !== h && !shared.has(f));
+  if (fresh.length) console.log(`${fresh.length} new private pictures, such as ${fresh[0][0]}`);
+  process.exitCode = fresh.length ? 1 : 0;
+}
+
 if (import.meta.main)
   await (
-    { pull, list, push }[process.argv[2]] ||
+    { pull, list, push, same }[process.argv[2]] ||
     (() => {
-      console.log("node scripts/pictures.mjs pull | list | push");
+      console.log("node scripts/pictures.mjs pull | list | push | same");
       process.exitCode = 1;
     })
   )();
