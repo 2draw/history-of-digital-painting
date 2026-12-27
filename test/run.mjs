@@ -3,6 +3,7 @@
 //   --all        every check, whatever passed before (before a publish)      --list   says what would run, and why
 //   --quick      only the quick ones: records, structure, the first screens at two widths, and the changed articles (a few if there are many)
 //   --no-build   the site as it is in dist/
+//   SHARD=1/3    a third of them, for several computers at once
 //   JOBS=4       how many at once      SHOTS=<folder>   keeps pictures to look at
 // Exits 1 when anything fails.
 import fs from "node:fs";
@@ -68,6 +69,10 @@ export async function run({ only = [], all = false, list = false, say = console.
   if (quick) {
     const n = todo.length;
     todo.splice(0, n, ...todo.filter((x) => x.j.quick || /^(records|structure)$/.test(x.s)));
+  }
+  if (process.env.SHARD) {
+    const [k, n] = process.env.SHARD.split("/").map(Number);
+    todo.splice(0, todo.length, ...todo.filter((_, i) => i % n === k - 1));
   }
   if (list) {
     for (const x of todo) say(`${x.j.name}: ${x.why}`);

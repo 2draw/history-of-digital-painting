@@ -1,0 +1,51 @@
+# Runs every test on GitHub's computers. scripts/publish.sh waits for this before it puts anything on the site.
+name: Tests
+on:
+  push:
+    branches-ignore: [main] # publish.sh tests a commit on the branch "next" before it reaches main
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: tests-${{ github.ref }}
+  cancel-in-progress: true
+jobs:
+  test:
+    name: Tests, part ${{ matrix.part }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    strategy:
+      fail-fast: false
+      matrix:
+        part: [1, 2, 3]
+    env:
+      PLAYWRIGHT: 1.64.1
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          fetch-depth: 0 # a page's "Updated" day comes from git's history
+          persist-credentials: false
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 26
+      - uses: actions/cache@v6
+        with:
+          path: |
+            pictures
+            .cache
+            !.cache/tests
+          key: pictures-${{ hashFiles('data/pictures.json') }}-${{ github.sha }}
+          restore-keys: |
+            pictures-${{ hashFiles('data/pictures.json') }}-
+            pictures-
+      - name: Get the pictures that git doesn't have from the live site
+        run: git checkout -- pictures && node scripts/pictures.mjs pull
+      - name: Install Playwright, with Safari's engine
+        run: |
+          npm install --no-save --no-package-lock playwright@$PLAYWRIGHT playwright-core@$PLAYWRIGHT
+          npx playwright install --with-deps webkit
+      - name: Build the site and run the tests
+        run: node test/run.mjs --all
+        env:
+          SHARD: ${{ matrix.part }}/3
