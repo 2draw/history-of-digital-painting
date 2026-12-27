@@ -129,7 +129,6 @@ h2:has(+.th){clear:both}.trio{display:grid;grid-template-columns:repeat(auto-fit
 
 /* The timeline's filters, a pinch in place of buttons on a touch screen, and on an iPhone or iPad a map that runs on under Safari's bars, with room to scroll its last rows clear of them. */
 #mapw .mf .lg{display:grid;gap:9px;width:min(600px,calc(100vw - 20px))}#mapw .mf.on summary{background:var(--ink);color:var(--bg)}.fs{display:flex;align-items:center;gap:10px;min-height:34px;margin:0!important;font-size:14px}#fclr{font:inherit;min-height:34px;padding:4px 12px;color:var(--ink);background:var(--key);border:1px solid var(--edge);cursor:pointer}#fclr[hidden]{display:none}
-.map .no{opacity:.13;pointer-events:none}.map .lk2.no{opacity:.06}
 @media(pointer:coarse){#mapw .zm{display:none}}
 @media(max-width:700px){#mapw .mk{position:static}#mapw .mt{width:66px;right:calc(7px + env(safe-area-inset-right,0px))}#mapw .mk .lg{right:72px;width:min(340px,calc(100vw - 92px - env(safe-area-inset-right,0px)));max-height:calc(100dvh - 130px);overscroll-behavior:contain}#mapw .mf .lg{padding:8px 10px 12px}.mf .tg button{min-height:38px;padding:4px 8px}}
 .tl-page .bar{padding-left:max(8px,env(safe-area-inset-left,0px));padding-right:max(4px,env(safe-area-inset-right,0px))}#mapw{padding-left:env(safe-area-inset-left,0px)}

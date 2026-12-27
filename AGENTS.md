@@ -15,8 +15,7 @@ has the rules for facts and the fields of a record, and they apply to you too. B
 | `wiki/articles.md`, `wiki/extra.json` | the longer articles, and their sources and photos | yes |
 | `wiki/build.mjs` and the other files in `wiki/` | the encyclopedia: how its pages are made, look, and work | yes |
 | `wiki/search/engine.wasm` | the search, built by `wiki/search/build.sh` from `src/` | never by hand |
-| `draw.mjs`, `browser.mjs` | draw the timeline in a hidden Chrome | yes |
-| `index.html` | the site's first version, one long page. The encyclopedia uses its map, colors, and introduction | yes |
+| `index.html` | the site's first version, one long page. The encyclopedia uses its colors, its introduction, and its map: the parts between `//<map>` and `//</map>` | yes |
 | `build.js`, `check.js`, `serve.js`, `pages.js` | the scripts | yes |
 | `extra.js`, `changelog.md` | the feedback and changelog pages | yes |
 | `menu.js`, `menu.css` | the menu of sections that stays in view | yes |
@@ -33,8 +32,6 @@ node check.js              # opens the first version in a hidden Chrome, fails o
 node serve.js              # the encyclopedia at http://localhost:8080; `node serve.js first` shows the first version
 ```
 
-- The timeline's drawing comes from the live site unless `playwright-core` is installed (`npm install --no-save playwright-core`).
-  Install it to see a change to the map or to an app's dates or connections there. Don't commit a `package.json`.
 - Run `node build.js` after every change to the data or `index.html`: the other two read its output.
 - `build.js` prints problems but still exits 0. Read what it prints. A good run ends with only the counts.
 - `check.js` looks for Chrome where a Mac keeps it. Elsewhere, set `CHROME` to its path.

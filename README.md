@@ -31,14 +31,13 @@ node wiki/build.mjs dist   # builds the encyclopedia in dist/
 node serve.js              # shows it at http://localhost:8080
 ```
 
-There is nothing to install. Pictures that aren't ours to share come from the live site, and so does the timeline's drawing. To
-draw the timeline from your own changes, run `npm install --no-save playwright-core` first. It uses the Chrome you have.
+There is nothing to install. Pictures that aren't ours to share come from the live site.
 
 - `wiki/articles.md`: the longer articles. `wiki/extra.json` has their sources and photos.
 - `wiki/build.mjs`: makes every page. It stops on a dead link, a missing picture, or a footnote that points at nothing.
 - `wiki/wiki.css`, `wiki/wiki.js`, `wiki/map.js`: the look of the pages, the search box, and the timeline.
 - `wiki/search/`: the search, in Rust, with the built `engine.wasm`.
-- `draw.mjs`: draws the timeline. It uses the map code in `index.html`.
+- `wiki/map.mjs`: puts the timeline's script together. The drawing code is in `index.html`, between `//<map>` and `//</map>`.
 - `wiki/cards.mjs`: draws the picture a link shows when it's shared. It needs the full set of pictures.
 - `index.html`: the site's first version, one long page. The encyclopedia still uses its map, colors, and introduction. See it with
   `node serve.js first`, and check it with `node check.js`.

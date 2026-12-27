@@ -53,7 +53,7 @@
    "rel": "fork of"
   }
  ],
- "story": "Marc A. Leveille built Wacintaki on the source of OekakiPoteto 5.1.0a and released it with Theo Chakkapark’s permission.[^1] OekakiPoteto 5.x was copyrighted by Chakkapark and Marcello Bastéa-Forte.[^1] Bastéa-Forte collaborated with RanmaGuy on it and brought in lessons from building 2draw.net.[^4] The changes in Wacintaki are copyrighted from 2004.[^1] The 1.6 line includes HTML5 support and runs on PHP 5.2 through 8.0.[^1] Support continues, but no new features are planned.[^1]",
+ "story": "Marc A. Leveille built Wacintaki on the source of OekakiPoteto 5.1.0a and released it with Theo Gravity’s permission.[^1] OekakiPoteto 5.x was copyrighted by Gravity and Marcello Bastéa-Forte.[^1] Bastéa-Forte collaborated with Gravity on it and brought in lessons from building 2draw.net.[^4] The changes in Wacintaki are copyrighted from 2004.[^1] The 1.6 line includes HTML5 support and runs on PHP 5.2 through 8.0.[^1] Support continues, but no new features are planned.[^1]",
  "features": {
   "browser": {
    "v": "yes",

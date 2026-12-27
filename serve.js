@@ -1,5 +1,4 @@
-// Shows the encyclopedia at http://localhost:8080. Pictures this repo leaves out (see PICTURES.md) come from the live site, and so does
-// the timeline's drawing when it wasn't made here.
+// Shows the encyclopedia at http://localhost:8080. Pictures this repo leaves out (see PICTURES.md) come from the live site.
 //   node build.js && node wiki/build.mjs dist && node serve.js
 //   node serve.js first      shows the site's first version instead, which needs only build.js
 const http = require("http"), fs = require("fs"), path = require("path"), port = process.env.PORT || 8080, LIVE = "https://history-of-digital.2draw.net";
@@ -10,7 +9,7 @@ const find = (u) => { for (const r of roots) for (const f of [u === "/" ? "/inde
 http.createServer(async (q, r) => {
   let u; try { u = decodeURIComponent(new URL(q.url, "http://x").pathname); } catch { return r.writeHead(400).end(); }
   const f = !u.includes("/.") && find(u); if (f) { r.writeHead(200, { "Content-Type": types[path.extname(f)] || "application/octet-stream" }); return fs.createReadStream(f).pipe(r); }
-  if (/^\/(icons|screens|shots|thumbs|social|cards)\/[\w./-]+$|^\/icon-\d+\.png$|^\/wiki\/([\w-]+\.(webp|png|gif)|(part|map)\/[\w.-]+)$/.test(u) && !u.includes("..")) try {
+  if (/^\/(icons|screens|shots|thumbs|social|cards)\/[\w./-]+$|^\/icon-\d+\.png$|^\/wiki\/([\w-]+\.(webp|png|gif)|part\/[\w.-]+)$/.test(u) && !u.includes("..")) try {
     const a = await fetch(LIVE + u); if (a.ok) return r.writeHead(200, { "Content-Type": a.headers.get("content-type"), "Cache-Control": "max-age=3600" }).end(Buffer.from(await a.arrayBuffer()));
   } catch { /* offline: the page works without it */ }
   r.writeHead(404).end("Not found");

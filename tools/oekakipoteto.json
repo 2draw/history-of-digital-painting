@@ -1,7 +1,7 @@
 {
  "id": "oekakipoteto",
  "name": "OekakiPoteto",
- "maker": "Theo Chakkapark and Marcello Bastéa-Forte",
+ "maker": "Theo Gravity and Marcello Bastéa-Forte",
  "kind": "board software",
  "status": "abandoned",
  "url": "https://web.archive.org/web/20030220193118/http://www.suteki.nu/",
@@ -66,6 +66,13 @@
   {
    "title": "Per the author of 2draw.net, Lascaux, and JTablet",
    "by": "Marcello Bastéa-Forte"
+  },
+  {
+   "url": "https://web.archive.org/web/20050217111736/http://www.pinkpt.com:80/oekaki/",
+   "title": "PPT Oekaki, an OekakiPoteto board",
+   "site": "pinkpt.com",
+   "date": "2005-02-17",
+   "read": "2026-12-26"
   }
  ],
  "year": 2001,
@@ -75,7 +82,7 @@
  "oekaki": true,
  "origin": null,
  "parents": [],
- "story": "OekakiPoteto let people run an oekaki board in English, with the Japanese applets OekakiBBS and PaintBBS doing the drawing.[^1] Its 5.x versions are copyrighted 2001 to 2003 by Theo Chakkapark and Marcello Bastéa-Forte,[^2] and boards credited them to “RanmaGuy and Marcello”.[^7] Lessons from building 2draw.net went into it.[^8] Version 3.5.1a was current in April 2002,[^6] 5.0.0 came out on September 14, 2002,[^3] and 5.1.0 on December 31.[^4] Version 5.1.5 followed in 2005 with security work by Waccoon of NineChime.[^1] Waccoon’s Wacintaki Poteto is built on its code.[^2]",
+ "story": "OekakiPoteto let people run an oekaki board in English, with the Japanese applets OekakiBBS and PaintBBS doing the drawing.[^1] Its 5.x versions are copyrighted 2001 to 2003 by Theo Gravity and Marcello Bastéa-Forte,[^2] and boards credited them to “RanmaGuy and Marcello”.[^7][^9] Lessons from building 2draw.net went into it.[^8] Version 3.5.1a was current in April 2002,[^6] 5.0.0 came out on September 14, 2002,[^3] and 5.1.0 on December 31.[^4] Version 5.1.5 followed in 2005 with security work by Waccoon of NineChime.[^1] Waccoon’s Wacintaki Poteto is built on its code.[^2]",
  "features": {
   "browser": {
    "v": "yes",
@@ -307,7 +314,7 @@
   ]
  },
  "orgs": [
-  "Theo Chakkapark"
+  "Theo Gravity"
  ],
  "byKind": "people",
  "tags": {
@@ -322,5 +329,31 @@
  "approx": [
   "year"
  ],
- "size": "indie"
+ "size": "indie",
+ "shot": {
+  "file": "screens/oekakipoteto.webp",
+  "w": 1000,
+  "h": 780,
+  "alt": "Two posts on a blue OekakiPoteto board: a blue and purple dragon by ChildDragon, drawn in 58 minutes, and a grinning purple creature by Heartless Sora, each beside its comments.",
+  "url": "https://web.archive.org/web/20040618063438/http://www.pinkpt.com:80/oekaki/",
+  "by": "PPT (pinkpt.com), via the Internet Archive",
+  "site": "web.archive.org",
+  "how": "archive",
+  "read": "2026-12-26",
+  "version": "the PPT Oekaki board in June 2004"
+ },
+ "pics": [
+  {
+   "file": "screens/oekakipoteto-2005.webp",
+   "w": 1000,
+   "h": 560,
+   "alt": "A post on the same board, now pink: a blue starry fox by Gfaerie, drawn in 90 minutes, with comments and a View Animation link.",
+   "url": "https://web.archive.org/web/20050217111736/http://www.pinkpt.com:80/oekaki/",
+   "by": "PPT (pinkpt.com), via the Internet Archive",
+   "site": "web.archive.org",
+   "how": "archive",
+   "read": "2026-12-26",
+   "version": "the same board, now pink, in February 2005"
+  }
+ ]
 }

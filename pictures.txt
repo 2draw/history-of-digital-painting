@@ -410,6 +410,8 @@ screens/mypaint.webp
 screens/myrling.webp
 screens/nekophoto.webp
 screens/odosketch.webp
+screens/oekakipoteto-2005.webp
+screens/oekakipoteto.webp
 screens/opencanvas-2.webp
 screens/opencanvas-3.webp
 screens/opencanvas-4.webp
@@ -875,6 +877,7 @@ thumbs/map-nekophoto.webp
 thumbs/map-odosketch.webp
 thumbs/map-oekakibbs-desk-archive.webp
 thumbs/map-oekakibbs-desk-editor.webp
+thumbs/map-oekakipoteto.webp
 thumbs/map-opencanvas.webp
 thumbs/map-openphoto.webp
 thumbs/map-paint-irl.webp
@@ -978,6 +981,8 @@ thumbs/odosketch.webp
 thumbs/oekakibbs-desk-archive.webp
 thumbs/oekakibbs-desk-editor.webp
 thumbs/oekakibbs-desk-replay.webp
+thumbs/oekakipoteto-2005.webp
+thumbs/oekakipoteto.webp
 thumbs/opencanvas-2.webp
 thumbs/opencanvas-3.webp
 thumbs/opencanvas-4.webp

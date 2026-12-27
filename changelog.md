@@ -11,7 +11,9 @@ The site is now an illustrated encyclopedia, with a page for every app and pictu
 - An app of more than one kind is listed under each, and shared canvases and drawing games are groups of their own.
 - Programs are called apps, what an app can do is its featureset, and badges tell apps, webapps, sites, and demos apart.
 - Apps and sites that are still being updated show their years as a range, such as 1987–present.
-- The timeline has the same filters as the list of apps, and a menu of its sections.
+- The timeline has the same filters as the list of apps, laid out again for the apps that are left, and a menu of its sections.
+- [How this site works](https://history-of-digital.2draw.net/wiki/how-this-site-works) is a new page.
+- OekakiPoteto has pictures from 2004 and 2005.
 - The tablets article covers pen computers and JTablet, the plug-in that gave Java applets pen pressure. The six programs that used JTablet say so.
 - The long history article is now called [A journey through time](https://history-of-digital.2draw.net/wiki/history).
 - Buttons that open an app say which site they go to and show the version's year. For old versions in an emulator, they say how to find the app there.
