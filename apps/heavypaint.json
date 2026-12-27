@@ -402,11 +402,11 @@
  },
  "tags": {
   "platforms": [
-   "Web",
    "iPhone",
    "iPad",
    "Android",
-   "Mac"
+   "Mac",
+   "Web"
   ],
   "cost": "free with paid extras",
   "open": "no",
