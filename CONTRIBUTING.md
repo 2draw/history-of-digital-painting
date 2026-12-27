@@ -26,16 +26,16 @@ for animation or diagrams are left out, to keep this from getting too broad.
 1. Fork the repo and edit the right file:
    - `tools/<id>.json` for a tool or art website,
    - `events.json` for a milestone,
-   - `index.html` for the page itself.
+   - `wiki/articles.md` for a longer article,
+   - `wiki/` for how the site looks and works.
 
    Leave `data.json` and `PICTURES.md` alone. They are made by scripts.
 2. Run `node build.js`. It names any record with a missing field or a footnote that points nowhere.
-3. Run `node check.js`. It opens the page in a hidden Chrome and looks for errors. Not on a Mac? Put the path to
-   Chrome in `CHROME`, as in `CHROME=/usr/bin/google-chrome node check.js`.
+3. Run `node wiki/build.mjs dist`. It stops on a dead link, a missing picture, or a footnote that points at nothing.
 4. Run `node serve.js` and look at your change at http://localhost:8080.
 5. Open a pull request that says what changed and which page backs it up.
 
-This repo is a copy of the site's data and its first version's code. We put accepted changes into the originals, and they appear here the next time the
+This repo is a copy of the site's data, articles, and code. We put accepted changes into the originals, and they appear here the next time the
 site is published, so your pull request may be closed rather than merged even though the change went in.
 
 ## Rules for facts
@@ -69,7 +69,8 @@ Copy a record for a similar tool in `tools/`, rename it to a short lowercase id,
 | `demo` | only for an app that is more of a demo than a supported app: `{"why": "One sentence.", "src": [1]}`. Its maker or publisher calls it a demo, an experiment, or a test, or all its public work took less than a month and then stopped |
 | `lastChecked` | today's date, such as `2026-12-24` |
 
-A new tool changes the counts on the page, so finish with `node build.js && node check.js --write && node build.js && node check.js`.
+A new tool changes the counts on the page, so finish with `node build.js && node check.js --write && node build.js && node check.js`. That needs Chrome. Not on a Mac?
+Put its path in `CHROME`, as in `CHROME=/usr/bin/google-chrome node check.js`.
 
 Delete `icon`, `shot`, `signals`, and `reach` from your copy. We add icons and popularity counts ourselves.
 

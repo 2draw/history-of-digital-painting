@@ -22,6 +22,7 @@ The site is now an illustrated encyclopedia, with a page for every app and pictu
 - The under construction sign is signed Paul Horn and dated February 12, 1996. Archive Team saved it from a GeoCities page.
 - The [About page](https://history-of-digital.2draw.net/wiki/about) says how the site is made with AI.
 - In dark mode the lines are black.
+- The encyclopedia's code and articles are [on GitHub](https://github.com/2draw/history-of-digital-painting).
 
 ## 2026-12-25
 

@@ -18,6 +18,15 @@ their makers and are not in this repo; their credits are in each record's `shot`
 | `screens/procraft.webp` | ProCraft | bearcraft-studios | MIT OR Apache-2.0 (repository license) | [github.com](https://github.com/bearcraft-studios/procraft) |
 | `screens/sodipodi.webp` | Sodipodi | Sodipodi Community (software), Michael Krahe (drawing), via Wikimedia Commons | GPL | [commons.wikimedia.org](https://commons.wikimedia.org/wiki/File:Sodipodi.png) |
 | `screens/tuxpaint.webp` | Tux Paint | Bill Kendrick, via Wikimedia Commons | Public domain | [commons.wikimedia.org](https://commons.wikimedia.org/wiki/File:Tuxpaint-drawing.png) |
+| `wiki/applepencil.webp` | Apple Pencil | FASTILY | CC BY-SA 4.0 | [commons.wikimedia.org](https://commons.wikimedia.org/wiki/File:Apple_Pencil_1_2019-01-27_(cropped).jpg) |
+| `wiki/cintiq.webp` | Wacom Cintiq 13HD | David Revoy | CC BY 4.0 | [commons.wikimedia.org](https://commons.wikimedia.org/wiki/File:Penciling_on_Wacom_Cintiq_13HD_by_David_Revoy.jpg) |
+| `wiki/galaxynote.webp` | Samsung Galaxy Note II | Beamish4 | CC BY 4.0 | [commons.wikimedia.org](https://commons.wikimedia.org/wiki/File:Samsung_Galaxy_Note_II_(with_S-Pen)_-_Front.jpg) |
+| `wiki/intuos.webp` | Wacom Intuos4 | Joe Ravi | CC BY-SA 3.0 | [commons.wikimedia.org](https://commons.wikimedia.org/wiki/File:Wacom_Intuos4_Pen_Tablet.jpg) |
+| `wiki/koalapad.webp` | KoalaPad | Alex Lozupone | CC BY-SA 4.0 | [commons.wikimedia.org](https://commons.wikimedia.org/wiki/File:Koalapad_loz_CIMG1891.jpg) |
+| `wiki/lightpen.webp` | Light pen | Gregory Lloyd | CC BY 2.0 | [commons.wikimedia.org](https://commons.wikimedia.org/wiki/File:HypertextEditingSystemConsoleBrownUniv1969.jpg) |
+| `wiki/pencomputer.webp` | GRiD Convertible 2260 | ressedue | CC BY 2.0 | [commons.wikimedia.org](https://commons.wikimedia.org/wiki/File:GRiD_2260_134241_Padenrich_Ave.jpg) |
+| `wiki/plotter.webp` | IBM 1627 plotter | Marcin Wichary | CC BY 2.0 | [commons.wikimedia.org](https://commons.wikimedia.org/wiki/File:IBM_1627_plotter.mw.jpg) |
+| `wiki/tabletpc.webp` | HP Compaq Tablet PC TC1100 | Lozère | public domain | [commons.wikimedia.org](https://commons.wikimedia.org/wiki/File:Tablet_HP_TC-1100.jpg) |
 
 ## Our own screenshots
 

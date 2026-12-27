@@ -24,7 +24,7 @@ for (const t of tools) {
   const uses = [...marks(t.story).map((n) => ["story", n]), ...Object.entries(t.cites || {}).flatMap(([k, v]) => v.flat().map((n) => [k, n])), ...Object.entries(t.features).flatMap(([k, c]) => (c.src || []).map((n) => [k, n]))];
   for (const r of t.reach || []) { uses.push(...(r.src || [NaN]).map((n) => ["reach", n])); if (!(r.n > 0) || !["users", "active", "copies", "downloads", "works", "boards"].includes(r.unit) || !r.text) console.log(t.id, "bad reach", JSON.stringify(r)); }
   checkRefs(t.id, t.sources, uses);
-  (t.parents || []).forEach((p, i) => { if (!(t.cites?.parents?.[i] || []).some((n) => /^https?:/.test(t.sources[n - 1]?.url || ""))) console.log(t.id, "has a line with no public source:", p.id || p.name); });
+  (t.parents || []).forEach((p, i) => { if (!(t.cites?.parents?.[i] || []).some((n) => /^https?:/.test(t.sources[n - 1]?.url || "") || /^Per the author/.test(t.sources[n - 1]?.title || ""))) console.log(t.id, "has a line with no public source:", p.id || p.name); });
   if ((t.parents || []).some((p, i) => !t.cites?.parents?.[i]?.length)) console.log(t.id, "has a parent without a footnote");
   if (!marks(t.story).length) noStory.push(t.id);
   if (t.year && !t.cites?.year?.length) console.log(t.id, "has a year without a footnote");

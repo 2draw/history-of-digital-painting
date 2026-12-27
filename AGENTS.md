@@ -1,7 +1,7 @@
 # Notes for coding agents
 
-This repo is the page and data behind https://history-of-digital.2draw.net: one HTML file, one JSON file per tool, and a few
-Node scripts. There are no dependencies, no bundler, and nothing to install. Read [CONTRIBUTING.md](CONTRIBUTING.md) first: it
+This repo is the encyclopedia at https://history-of-digital.2draw.net: one JSON file per app, the longer articles, and the Node
+scripts that turn them into pages. There are no dependencies, no bundler, and nothing to install. Read [CONTRIBUTING.md](CONTRIBUTING.md) first: it
 has the rules for facts and the fields of a record, and they apply to you too. Before you change any words or styles, read
 [STYLE.md](STYLE.md).
 
@@ -12,22 +12,30 @@ has the rules for facts and the fields of a record, and they apply to you too. B
 | `tools/<id>.json` | one tool or art website | yes |
 | `events.json` | the milestones | yes |
 | `features.json` | the 58 features and their groups | only if the pull request is about them: every record needs a rating for each |
-| `index.html` | the site's first version, one long page: styles, markup, and script | yes |
+| `wiki/articles.md`, `wiki/extra.json` | the longer articles, and their sources and photos | yes |
+| `wiki/build.mjs` and the other files in `wiki/` | the encyclopedia: how its pages are made, look, and work | yes |
+| `wiki/search/engine.wasm` | the search, built by `wiki/search/build.sh` from `src/` | never by hand |
+| `draw.mjs`, `browser.mjs` | draw the timeline in a hidden Chrome | yes |
+| `index.html` | the site's first version, one long page. The encyclopedia uses its map, colors, and introduction | yes |
 | `build.js`, `check.js`, `serve.js`, `pages.js` | the scripts | yes |
 | `extra.js`, `changelog.md` | the feedback and changelog pages | yes |
+| `menu.js`, `menu.css` | the menu of sections that stays in view | yes |
 | `data.json` | every record in one file, written by `build.js` | never by hand |
-| `PICTURES.md`, `thumbs/`, `fonts/` | made by scripts that aren't in this repo | no |
+| `PICTURES.md`, `pictures.txt`, `thumbs/`, `fonts/` | made by scripts that aren't in this repo | no |
 | `signals.mjs`, `releases.mjs` | refresh popularity counts and last releases | don't run them: they expect a folder this repo doesn't have |
 
 ## Build and check
 
 ```bash
-node build.js            # checks the records, writes data.json and preview.html
-node check.js            # opens preview.html in a hidden Chrome, fails on any error
-node serve.js            # http://localhost:8080
+node build.js              # checks the records, writes data.json and preview.html
+node wiki/build.mjs dist   # builds the encyclopedia, fails on a dead link, a missing picture, or a bad footnote
+node check.js              # opens the first version in a hidden Chrome, fails on any error
+node serve.js              # the encyclopedia at http://localhost:8080; `node serve.js first` shows the first version
 ```
 
-- Run `node build.js` after every change, to the page as well as the data: `check.js` reads its output.
+- The timeline's drawing comes from the live site unless `playwright-core` is installed (`npm install --no-save playwright-core`).
+  Install it to see a change to the map or to an app's dates or connections there. Don't commit a `package.json`.
+- Run `node build.js` after every change to the data or `index.html`: the other two read its output.
 - `build.js` prints problems but still exits 0. Read what it prints. A good run ends with only the counts.
 - `check.js` looks for Chrome where a Mac keeps it. Elsewhere, set `CHROME` to its path.
 - Some counts, years, and names are typed into `index.html` in `data-live` elements so they show before the data loads. When
@@ -49,8 +57,8 @@ node serve.js            # http://localhost:8080
 
 ## Working on the page
 
-- It is plain HTML, CSS, and JavaScript. Keep it that way: no frameworks, packages, or build step.
-- Check it at 375 px and 1280 px wide, in light and dark. Under 1000 px, each section's title is a bar that sticks to the top.
+- It is plain HTML, CSS, and JavaScript. Keep it that way: no frameworks, packages, or bundlers.
+- Check it at 375 px and 1280 px wide, in light and dark.
 - Keep text at 12 px or larger, touch targets at 44 px or larger, and contrast at 4.5 to 1 or better.
 - The note under the title, the line by Marcello, and the introduction are Marcello's own words. Don't reword them.
 - Text from a record goes through `esc()` before it becomes HTML.
@@ -63,7 +71,7 @@ gh repo fork 2draw/history-of-digital-painting --clone
 cd history-of-digital-painting
 git switch -c fix-paintbbs-date
 # make the change
-node build.js && node check.js
+node build.js && node wiki/build.mjs dist && node check.js
 git add -A && git commit -m "PaintBBS: correct the release year"
 git push -u origin HEAD
 gh pr create --repo 2draw/history-of-digital-painting
@@ -74,5 +82,5 @@ gh pr create --repo 2draw/history-of-digital-painting
   change to the page, add a screenshot.
 - Say that an agent helped. That's welcome here, since this project was vibe-coded too.
 - Get your user's go-ahead before you open a pull request, an issue, or a comment in their name.
-- This repo is a copy of the site's data and its first version's code. Accepted changes go into the originals and show up here at the next publish, so a
+- This repo is a copy of the site's data, articles, and code. Accepted changes go into the originals and show up here at the next publish, so a
   pull request may be closed rather than merged even though its change went in.

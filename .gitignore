@@ -2,3 +2,5 @@ preview.html
 check.html
 pages.tmp.html
 dist/
+.draw-cache/
+node_modules/
