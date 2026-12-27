@@ -53,6 +53,7 @@ words from these lists and sentences over 40 words, but they can't hear a bad se
 
 ## Names, dates, and labels
 
+- Each day in the changelog opens with an overview of a sentence or two. The details are under it, closed. List what a visitor would notice and every correction of a fact, and describe how the site is now, not the steps there.
 - The site's name shows once on a screen: in the bar, or as the main page's title.
 - An article's title doesn't repeat the site's name. The history article is "A journey through time".
 **Use the same word every time.**
