@@ -31,6 +31,9 @@ Rules:
 - "yes" only with evidence (a page says so, a video/screenshot shows it, or it is
   general knowledge for big apps like Photoshop). "no" when the docs clearly cover the
   area and it is absent, or the platform rules it out. Otherwise "unknown". Don't guess.
+- One rule for every app: a page that needed a plug-in runs in a browser "partial". Something only planned is "no". Several apps rated the
+  same way get the same words. If the note would say the app doesn't have it, the answer is "no".
+- `tags.platforms` names only what `platforms` says it runs on.
 - Notes: short, factual, American spelling. Prices in USD with period.
 - Never put personal data beyond a public maker name.
 - Do not open x.com / twitter.com (needs login; the main session reads those).

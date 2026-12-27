@@ -68,13 +68,16 @@ words from these lists and sentences over 40 words, but they can't hear a bad se
 | 2draw.net | the site | 2draw |
 | Opus 5.6 | the model that built this ("with", never "by") | Claude |
 
-- Dates: `1987–present` if it is still being updated, `2010–2021` if it ended, `~1993` if the year is an estimate. Never "until".
+- Dates: `1987–present` if it is still updated, offered, or back, `2010–2021` if it ended, `2009–2010` if it was left after its last update, `~1993` if the year is an estimate. Never "until".
+- One date a caption: the picture’s. Two dates in a row need words between them.
 - Versions: `Photoshop 1.0 (1990)`, and `(latest)` for the current one.
 - One app "inspired" another only if its maker said so, with a source. Otherwise they "share an idea". Never "led to".
 - Put the years in the section headings of a history.
 - American spelling and the Oxford comma. Japanese gets its translation next to it.
 - Claims need a footnote. A price or a sales figure also needs its year, and "by one account" if there is only one.
 - Text that Marcello wrote (`manualEdits`, the introduction, the note) stays as it is. Don't write new "I" sentences for him.
+
+- No notes to self on a page: no "check store", "unverified", or "not stated". Leave the row out.
 
 **Labels and buttons.**
 
