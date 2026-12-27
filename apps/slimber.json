@@ -73,7 +73,7 @@
  "story": "Its developer created Slimber in 2009 as a Flash drawing site[^1,4] with replays, ratings, and comments.[^2] By January 2021 an HTML5 painter was the default, with the Flash one still offered.[^5] The developer says the site closed when Flash was discontinued,[^1] but it was still online in September 2023, with news from May 2022.[^7] By that November its address belonged to someone else.[^6] A rebuilt successor, SlimberPaint, was released in 2026.[^1]",
  "features": {
   "browser": {
-   "v": "yes",
+   "v": "partial",
    "note": "Needed Flash",
    "src": [
     1,

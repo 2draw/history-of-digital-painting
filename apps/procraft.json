@@ -202,7 +202,7 @@
   },
   "guides": {
    "v": "yes",
-   "note": "perspective, isometric, symmetry",
+   "note": "Perspective and isometric",
    "src": [
     1
    ]
@@ -291,7 +291,7 @@
   },
   "plugins": {
    "v": "yes",
-   "note": ".procraft-plugin, WGSL filters and WASM",
+   "note": "Plug-ins and filters",
    "src": [
     1
    ]
@@ -303,8 +303,7 @@
    "v": "unknown"
   },
   "gallery": {
-   "v": "partial",
-   "note": "local gallery of artworks",
+   "v": "no",
    "src": [
     1
    ]

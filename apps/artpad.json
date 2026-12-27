@@ -46,7 +46,7 @@
  "story": "Art.com had artPad online by October 2004.[^1] Visitors painted with a brush, added text, or splashed paint from a bucket, and could save a picture, email it, or replay how it was made.[^2] The last saved copy of the page is from April 2016.[^3]",
  "features": {
   "browser": {
-   "v": "yes",
+   "v": "partial",
    "note": "Needed Flash",
    "src": [
     1

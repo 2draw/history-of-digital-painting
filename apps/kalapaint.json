@@ -50,8 +50,7 @@
    "v": "unknown"
   },
   "ipad": {
-   "v": "partial",
-   "note": "Planned",
+   "v": "no",
    "src": [
     1,
     2
@@ -108,8 +107,8 @@
    "v": "unknown"
   },
   "noaitraining": {
-   "v": "yes",
-   "note": "No Generative AI, ever",
+   "v": "partial",
+   "note": "Says it will never have generative AI",
    "src": [
     1
    ]
@@ -140,7 +139,7 @@
   },
   "impasto": {
    "v": "yes",
-   "note": "Impasto brushes added 2026-12-18; height/wetness/blend sliders",
+   "note": "Impasto brushes since December 18, 2026",
    "src": [
     4
    ]
@@ -206,8 +205,7 @@
    "v": "unknown"
   },
   "guides": {
-   "v": "yes",
-   "note": "Per-layer symmetry",
+   "v": "no",
    "src": [
     1
    ]

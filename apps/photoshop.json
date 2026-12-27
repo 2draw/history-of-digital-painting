@@ -173,8 +173,7 @@
    ]
   },
   "pigment": {
-   "v": "partial",
-   "note": "Mixer brush wetness and mix"
+   "v": "unknown"
   },
   "wetblend": {
    "v": "yes",
@@ -313,8 +312,7 @@
    "note": "History panel"
   },
   "timelapse": {
-   "v": "partial",
-   "note": "Via actions or third-party tools"
+   "v": "unknown"
   },
   "replay": {
    "v": "no"

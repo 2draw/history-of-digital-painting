@@ -204,7 +204,7 @@
   },
   "guides": {
    "v": "yes",
-   "note": "Guides, isometric grids, symmetry, perspective",
+   "note": "Guides, isometric grids, perspective",
    "src": [
     3
    ]

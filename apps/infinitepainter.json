@@ -196,7 +196,7 @@
    ]
   },
   "impasto": {
-   "v": "partial"
+   "v": "unknown"
   },
   "drying": {
    "v": "no"
@@ -229,7 +229,7 @@
    ]
   },
   "bristles": {
-   "v": "partial"
+   "v": "unknown"
   },
   "brusheditor": {
    "v": "yes",
@@ -266,15 +266,14 @@
    ]
   },
   "infinite": {
-   "v": "partial",
-   "note": "Name suggests it, but canvas is bounded"
+   "v": "no"
   },
   "vector": {
-   "v": "partial"
+   "v": "unknown"
   },
   "guides": {
    "v": "yes",
-   "note": "Perspective, symmetry",
+   "note": "Perspective",
    "src": [
     2,
     3
@@ -361,7 +360,7 @@
    "v": "no"
   },
   "cloudsync": {
-   "v": "partial"
+   "v": "unknown"
   },
   "multiplayer": {
    "v": "no"

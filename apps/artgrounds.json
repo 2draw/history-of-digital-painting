@@ -178,8 +178,8 @@
  ],
  "features": {
   "browser": {
-   "v": "yes",
-   "note": "Java applet; needed the Java plug-in",
+   "v": "partial",
+   "note": "Needed Java",
    "src": [
     2,
     11

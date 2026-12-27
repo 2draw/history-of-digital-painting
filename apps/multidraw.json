@@ -85,7 +85,7 @@
    ]
   },
   "ipad": {
-   "v": "partial",
+   "v": "yes",
    "note": "Web app; Apple Pencil pressure works",
    "src": [
     4
@@ -232,7 +232,7 @@
   },
   "guides": {
    "v": "yes",
-   "note": "Symmetry, rulers, and grid",
+   "note": "Rulers and grid",
    "src": [
     5
    ]

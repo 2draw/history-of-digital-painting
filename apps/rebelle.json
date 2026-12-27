@@ -237,7 +237,7 @@
   },
   "guides": {
    "v": "yes",
-   "note": "Ruler, perspective, symmetry",
+   "note": "Ruler and perspective",
    "src": [
     4
    ]
@@ -303,8 +303,7 @@
    ]
   },
   "replay": {
-   "v": "partial",
-   "note": "Time-lapse recording",
+   "v": "no",
    "src": [
     4
    ]

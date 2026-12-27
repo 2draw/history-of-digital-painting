@@ -3,13 +3,13 @@
   "id": "browser",
   "group": "Platform",
   "label": "Runs in a browser",
-  "desc": "Usable as a web page with no install."
+  "desc": "Works as a web page. One that needed a plug-in counts as in part."
  },
  {
   "id": "ipad",
   "group": "Platform",
   "label": "iPad",
-  "desc": "Native or well-supported iPad app with Pencil."
+  "desc": "You can draw with it on an iPad, in an app or the browser."
  },
  {
   "id": "iphone",
@@ -27,7 +27,7 @@
   "id": "desktop",
   "group": "Platform",
   "label": "Desktop app",
-  "desc": "Native Windows, macOS or Linux app."
+  "desc": "A Windows, macOS, or Linux app."
  },
  {
   "id": "offline",
@@ -105,7 +105,7 @@
   "id": "impasto",
   "group": "Paint model",
   "label": "Impasto / paint height",
-  "desc": "Thick paint with height, lit ridges or bristle grooves."
+  "desc": "Thick paint with height, lit ridges, or bristle grooves."
  },
  {
   "id": "drying",
@@ -177,7 +177,7 @@
   "id": "layers",
   "group": "Canvas",
   "label": "Layers",
-  "desc": "Multiple layers with blend modes."
+  "desc": "Keeps parts of the picture on separate layers."
  },
  {
   "id": "infinite",
@@ -195,7 +195,7 @@
   "id": "guides",
   "group": "Canvas",
   "label": "Rulers and guides",
-  "desc": "Perspective guides, rulers, symmetry."
+  "desc": "Rulers, grids, and perspective guides."
  },
  {
   "id": "selection",
@@ -219,7 +219,7 @@
   "id": "layermasks",
   "group": "Canvas",
   "label": "Layer masks and clipping",
-  "desc": "Hides or limits part of a layer without erasing it, with a mask or clipping. Only a lock on its transparent areas is partial."
+  "desc": "Hides or limits part of a layer without erasing it, with a mask or clipping. A lock on transparent areas alone counts as in part."
  },
  {
   "id": "symmetry",
@@ -249,7 +249,7 @@
   "id": "undo",
   "group": "History",
   "label": "Undo",
-  "desc": "Unlimited or deep undo."
+  "desc": "Steps back through what you did."
  },
  {
   "id": "timelapse",

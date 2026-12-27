@@ -134,7 +134,7 @@
   },
   "drying": {
    "v": "yes",
-   "note": "Edge darkening, granulation",
+   "note": "Watercolor evaporates",
    "src": [
     2
    ]
@@ -254,7 +254,7 @@
   },
   "deterministic": {
    "v": "yes",
-   "note": "Headless runs advance only by step; same pixels",
+   "note": "Runs without a window repaint the same pixels",
    "src": [
     2
    ]
@@ -271,7 +271,7 @@
   },
   "agentapi": {
    "v": "yes",
-   "note": "MCP, --agent, --listen JSON",
+   "note": "AI agents can paint with it, over MCP or a command line",
    "src": [
     2
    ]

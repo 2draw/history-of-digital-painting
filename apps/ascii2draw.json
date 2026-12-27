@@ -52,7 +52,7 @@
  "features": {
   "browser": {
    "v": "partial",
-   "note": "Java applet; needed the Java plug-in",
+   "note": "Needed Java",
    "src": [
     1
    ]

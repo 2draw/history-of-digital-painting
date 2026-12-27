@@ -296,8 +296,7 @@
    ]
   },
   "brushimport": {
-   "v": "partial",
-   "note": "Brushes made in Sketchbook",
+   "v": "no",
    "src": [
     12,
     13
@@ -329,7 +328,7 @@
   },
   "guides": {
    "v": "yes",
-   "note": "Perspective, symmetry, rulers",
+   "note": "Perspective and rulers",
    "src": [
     14,
     12

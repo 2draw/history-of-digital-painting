@@ -116,7 +116,7 @@
   },
   "pigment": {
    "v": "partial",
-   "note": "The listing claims realistic pigment blending",
+   "note": "The listing says realistic pigment blending",
    "src": [
     1
    ]
@@ -201,7 +201,7 @@
   },
   "guides": {
    "v": "yes",
-   "note": "Symmetry, grid, and perspective grid",
+   "note": "Grid and perspective grid",
    "src": [
     1
    ]

@@ -107,7 +107,7 @@
  "features": {
   "browser": {
    "v": "partial",
-   "note": "Java applet in the page; needed the Java plug-in",
+   "note": "Needed Java before 2026",
    "src": [
     1
    ]
@@ -228,8 +228,7 @@
    "v": "no"
   },
   "guides": {
-   "v": "partial",
-   "note": "line, shape, and curve tools; no rulers or symmetry"
+   "v": "no"
   },
   "selection": {
    "v": "yes",

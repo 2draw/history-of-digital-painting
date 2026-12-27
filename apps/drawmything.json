@@ -62,7 +62,7 @@
  "story": "Charles Forman and E. J. Mablekos created Draw My Thing, OMGPOP's first drawing game.[^1] It was on the company's site by September 2010.[^3] It ran on a timer, with guesses typed into a chat room.[^1] OMGPOP based its 2012 phone game Draw Something on it.[^5] OMGPOP’s site closed on September 30, 2013.[^4]",
  "features": {
   "browser": {
-   "v": "yes",
+   "v": "partial",
    "note": "Needed Flash",
    "src": [
     3

@@ -122,8 +122,7 @@
    "v": "unknown"
   },
   "palette": {
-   "v": "partial",
-   "note": "A color palette to pick from, not a surface to mix on",
+   "v": "no",
    "src": [
     5,
     1

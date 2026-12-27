@@ -107,24 +107,28 @@
  "features": {
   "browser": {
    "v": "partial",
-   "note": "Java applet in the page; needed the Java plug-in",
+   "note": "Needed Java before 2026",
    "src": [
     2
    ]
   },
   "ipad": {
-   "v": "no"
+   "v": "yes",
+   "note": "In the 2026 browser port",
+   "src": [
+    7
+   ]
   },
   "iphone": {
    "v": "yes",
-   "note": "The 2026 browser port; the Java applet never did",
+   "note": "In the 2026 browser port",
    "src": [
     7
    ]
   },
   "android": {
    "v": "yes",
-   "note": "The 2026 browser port; the Java applet never did",
+   "note": "In the 2026 browser port",
    "src": [
     7
    ]
@@ -254,8 +258,7 @@
    "v": "no"
   },
   "guides": {
-   "v": "partial",
-   "note": "line, shape, and Bezier tools",
+   "v": "no",
    "src": [
     4
    ]

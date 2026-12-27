@@ -166,7 +166,7 @@
   },
   "drying": {
    "v": "yes",
-   "note": "Edge darkening, bleed, granulation",
+   "note": "Washes dry with darker edges",
    "src": [
     1
    ]

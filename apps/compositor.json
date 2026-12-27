@@ -369,8 +369,8 @@
    "v": "unknown"
   },
   "psd": {
-   "v": "partial",
-   "note": "Opens PSD and PSB; no PSD export listed",
+   "v": "yes",
+   "note": "Opens PSD and PSB",
    "src": [
     1
    ]

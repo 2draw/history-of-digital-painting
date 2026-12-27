@@ -115,7 +115,7 @@
  "features": {
   "browser": {
    "v": "partial",
-   "note": "Java applet in the page; needed the Java plug-in",
+   "note": "Needed Java",
    "src": [
     1
    ]
@@ -333,8 +333,7 @@
    "v": "unknown"
   },
   "masks": {
-   "v": "no",
-   "note": "no color mask"
+   "v": "no"
   }
  },
  "cites": {

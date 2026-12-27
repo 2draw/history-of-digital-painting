@@ -57,7 +57,7 @@
  "story": "Drawball started in 2005 as a shared art project and turned into a contest between online communities for space on the ball.[^1] Each visitor could cover about one ten-thousandth of it a day.[^2] The first ball was later locked to approved artists, and a second one stayed open to everyone.[^1] By April 2025 the drawing board was gone from the address.[^5]",
  "features": {
   "browser": {
-   "v": "yes",
+   "v": "partial",
    "note": "Needed Flash",
    "src": [
     4

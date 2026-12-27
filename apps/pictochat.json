@@ -196,8 +196,8 @@
    "v": "unknown"
   },
   "multiplayer": {
-   "v": "yes",
-   "note": "Local chat; drawings are sent as messages, not a shared canvas",
+   "v": "partial",
+   "note": "Drawings are sent as messages",
    "src": [
     1
    ]

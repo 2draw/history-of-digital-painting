@@ -96,7 +96,12 @@
    ]
   },
   "ipad": {
-   "v": "partial"
+   "v": "yes",
+   "note": "In the browser",
+   "src": [
+    2,
+    3
+   ]
   },
   "iphone": {
    "v": "partial",

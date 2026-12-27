@@ -201,8 +201,7 @@
    "v": "unknown"
   },
   "smudge": {
-   "v": "partial",
-   "note": "Smear tool reshapes vector objects, not paint",
+   "v": "no",
    "src": [
     1
    ]
@@ -230,7 +229,7 @@
   },
   "guides": {
    "v": "yes",
-   "note": "Symmetry mode and perspective drawing",
+   "note": "Perspective drawing",
    "src": [
     1
    ]
@@ -333,8 +332,7 @@
    ]
   },
   "multiplayer": {
-   "v": "partial",
-   "note": "Shared comments and markup, not drawing together",
+   "v": "no",
    "src": [
     1
    ]

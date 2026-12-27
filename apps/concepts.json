@@ -271,8 +271,8 @@
    ]
   },
   "psd": {
-   "v": "partial",
-   "note": "Export only",
+   "v": "yes",
+   "note": "Export",
    "src": [
     2
    ]

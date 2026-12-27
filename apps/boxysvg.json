@@ -64,7 +64,7 @@
   },
   "android": {
    "v": "yes",
-   "note": "Native app on Google Play; some users find it slow",
+   "note": "Native app",
    "src": [
     4
    ]

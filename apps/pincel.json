@@ -325,8 +325,8 @@
    "v": "unknown"
   },
   "psd": {
-   "v": "partial",
-   "note": "Opens PSD files only",
+   "v": "yes",
+   "note": "Opens",
    "src": [
     2,
     9

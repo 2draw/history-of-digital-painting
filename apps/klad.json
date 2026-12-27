@@ -323,7 +323,7 @@
   },
   "plugins": {
    "v": "partial",
-   "note": "Agent skills; klad-client crate",
+   "note": "Skills for AI agents, and a code package",
    "src": [
     5
    ]

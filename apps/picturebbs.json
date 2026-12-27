@@ -46,7 +46,7 @@
  "features": {
   "browser": {
    "v": "partial",
-   "note": "Java applet",
+   "note": "Needed Java",
    "src": [
     1
    ]

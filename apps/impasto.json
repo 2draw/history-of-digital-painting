@@ -39,7 +39,7 @@
  "features": {
   "browser": {
    "v": "partial",
-   "note": "Beta served at impasto.bradyux.com; iPad focus",
+   "note": "A beta, made for the iPad",
    "src": [
     1
    ]
@@ -245,15 +245,13 @@
    ]
   },
   "multiplayer": {
-   "v": "partial",
-   "note": "Planned",
+   "v": "no",
    "src": [
     1
    ]
   },
   "gallery": {
-   "v": "partial",
-   "note": "Planned",
+   "v": "no",
    "src": [
     1
    ]

@@ -101,7 +101,8 @@
    "v": "partial",
    "src": [
     4
-   ]
+   ],
+   "note": "Exports have a watermark until you subscribe"
   },
   "once": {
    "v": "yes",

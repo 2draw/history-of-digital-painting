@@ -138,7 +138,7 @@
   },
   "opensource": {
    "v": "yes",
-   "note": "GPL v3 or later per the repository; a 2010 post said MIT",
+   "note": "GPL v3 or later",
    "src": [
     3,
     5

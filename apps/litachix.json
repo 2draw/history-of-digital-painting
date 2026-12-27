@@ -206,7 +206,7 @@
    "v": "no"
   },
   "brusheditor": {
-   "v": "partial"
+   "v": "unknown"
   },
   "brushimport": {
    "v": "no"
@@ -237,7 +237,7 @@
    "v": "no"
   },
   "guides": {
-   "v": "partial"
+   "v": "unknown"
   },
   "selection": {
    "v": "yes",
@@ -279,7 +279,7 @@
    ]
   },
   "undo": {
-   "v": "partial"
+   "v": "unknown"
   },
   "timelapse": {
    "v": "unknown"

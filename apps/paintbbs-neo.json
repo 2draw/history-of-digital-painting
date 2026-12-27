@@ -170,8 +170,7 @@
    "v": "unknown"
   },
   "smudge": {
-   "v": "partial",
-   "note": "Blur tool only"
+   "v": "no"
   },
   "smoothing": {
    "v": "yes",

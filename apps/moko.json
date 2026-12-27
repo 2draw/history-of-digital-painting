@@ -79,7 +79,8 @@
    ]
   },
   "free": {
-   "v": "no"
+   "v": "partial",
+   "note": "60-day trial"
   },
   "once": {
    "v": "yes",
@@ -101,7 +102,7 @@
   },
   "noaitraining": {
    "v": "yes",
-   "note": "Claims your art never trains an AI model",
+   "note": "Says your art never trains an AI model",
    "src": [
     3
    ]
@@ -204,7 +205,10 @@
    "v": "unknown"
   },
   "layers": {
-   "v": "unknown"
+   "v": "yes",
+   "src": [
+    3
+   ]
   },
   "infinite": {
    "v": "unknown"

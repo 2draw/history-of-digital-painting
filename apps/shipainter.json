@@ -117,7 +117,7 @@
  "features": {
   "browser": {
    "v": "partial",
-   "note": "Java applet in the page; needed the Java plug-in",
+   "note": "Needed Java before 2026",
    "src": [
     4
    ]
@@ -226,8 +226,7 @@
    "v": "no"
   },
   "smudge": {
-   "v": "partial",
-   "note": "Blur tool softens paint, does not drag it"
+   "v": "no"
   },
   "smoothing": {
    "v": "no"
@@ -247,8 +246,7 @@
    "v": "no"
   },
   "guides": {
-   "v": "partial",
-   "note": "line, shape, and Bezier tools only"
+   "v": "no"
   },
   "selection": {
    "v": "partial",

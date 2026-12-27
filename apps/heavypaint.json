@@ -75,7 +75,7 @@
   },
   "desktop": {
    "v": "partial",
-   "note": "Mac with Apple Silicon (unverified)",
+   "note": "The iPad app also runs on Apple silicon Macs",
    "src": [
     2
    ]

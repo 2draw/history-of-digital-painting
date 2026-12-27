@@ -126,7 +126,8 @@
    ]
   },
   "ipad": {
-   "v": "partial",
+   "v": "yes",
+   "note": "In the browser",
    "src": [
     6
    ]
@@ -227,10 +228,7 @@
    "v": "no"
   },
   "brusheditor": {
-   "v": "partial",
-   "src": [
-    2
-   ]
+   "v": "unknown"
   },
   "brushimport": {
    "v": "no"

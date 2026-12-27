@@ -68,7 +68,7 @@
  },
  "features": {
   "browser": {
-   "v": "yes",
+   "v": "partial",
    "note": "Needed Shockwave until 2026",
    "src": [
     1,

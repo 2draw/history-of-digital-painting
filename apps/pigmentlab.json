@@ -234,8 +234,7 @@
    "v": "unknown"
   },
   "guides": {
-   "v": "partial",
-   "note": "symmetry, no rulers found",
+   "v": "no",
    "src": [
     2
    ]
@@ -260,8 +259,8 @@
    ]
   },
   "layermasks": {
-   "v": "yes",
-   "note": "Alpha lock and masking fluid; no clipping",
+   "v": "partial",
+   "note": "Alpha lock and masking fluid",
    "src": [
     2
    ]
@@ -322,7 +321,7 @@
   },
   "plugins": {
    "v": "partial",
-   "note": "nine ESM packages, no plugin ABI",
+   "note": "Code packages for other apps",
    "src": [
     2
    ]

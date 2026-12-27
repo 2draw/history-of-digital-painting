@@ -48,7 +48,7 @@
    ]
   },
   "ipad": {
-   "v": "partial",
+   "v": "yes",
    "note": "Works with Apple Pencil",
    "src": [
     3

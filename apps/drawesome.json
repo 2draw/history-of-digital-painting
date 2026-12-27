@@ -65,7 +65,7 @@
    ]
   },
   "ipad": {
-   "v": "partial",
+   "v": "yes",
    "note": "In the browser; Apple Pencil supported",
    "src": [
     1
@@ -214,7 +214,7 @@
   },
   "guides": {
    "v": "yes",
-   "note": "Symmetry and a perspective grid",
+   "note": "Perspective grid",
    "src": [
     1
    ]

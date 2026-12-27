@@ -223,7 +223,7 @@
    "v": "yes"
   },
   "gpu": {
-   "v": "yes",
+   "v": "partial",
    "note": "OpenGL canvas",
    "src": [
     2,
@@ -280,7 +280,7 @@
    "v": "no"
   },
   "wetblend": {
-   "v": "yes",
+   "v": "partial",
    "note": "Color Smudge engine",
    "src": [
     5,
@@ -310,7 +310,7 @@
    "note": "Mixer brushes and docker, no separate surface"
   },
   "knife": {
-   "v": "partial"
+   "v": "unknown"
   },
   "pressure": {
    "v": "yes",
@@ -381,7 +381,7 @@
   },
   "guides": {
    "v": "yes",
-   "note": "Assistants, symmetry, perspective",
+   "note": "Assistants and perspective",
    "src": [
     5,
     2

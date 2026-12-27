@@ -103,7 +103,11 @@
    ]
   },
   "ipad": {
-   "v": "partial"
+   "v": "yes",
+   "note": "In the browser",
+   "src": [
+    3
+   ]
   },
   "iphone": {
    "v": "partial",
@@ -212,8 +216,7 @@
    "v": "unknown"
   },
   "layers": {
-   "v": "partial",
-   "note": "multiple layers, paint and erase only",
+   "v": "yes",
    "src": [
     3
    ]

@@ -221,7 +221,7 @@
    "v": "yes"
   },
   "bristles": {
-   "v": "partial"
+   "v": "unknown"
   },
   "brusheditor": {
    "v": "partial",
@@ -267,7 +267,7 @@
   },
   "guides": {
    "v": "yes",
-   "note": "Perspective and symmetry",
+   "note": "Perspective",
    "src": [
     8
    ]
@@ -331,8 +331,7 @@
    "note": "Process replay export"
   },
   "replay": {
-   "v": "partial",
-   "note": "Time-lapse video"
+   "v": "no"
   },
   "deterministic": {
    "v": "no"

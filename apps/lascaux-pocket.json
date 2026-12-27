@@ -76,7 +76,12 @@
    ]
   },
   "ipad": {
-   "v": "partial"
+   "v": "yes",
+   "note": "In the browser, with a phone layout",
+   "src": [
+    1,
+    5
+   ]
   },
   "iphone": {
    "v": "yes",
@@ -199,8 +204,8 @@
    ]
   },
   "layers": {
-   "v": "partial",
-   "note": "three layers, no layer blend modes",
+   "v": "yes",
+   "note": "Three",
    "src": [
     5
    ]

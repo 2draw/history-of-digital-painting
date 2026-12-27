@@ -39,7 +39,8 @@
  "story": "ハルマンX (harumanx) released BBSPainter on September 30, 2000.[^1] It was a Java drawing applet made to bolt onto ordinary message-board scripts.[^1,2] A GeoCities edition came with its Java source under the GPL, in files dated August 2001.[^1] BBSPainter 2, a rewrite with layers, has a build date of February 2002.[^1]",
  "features": {
   "browser": {
-   "v": "unknown"
+   "v": "partial",
+   "note": "Needed Java"
   },
   "ipad": {
    "v": "unknown"
@@ -133,7 +134,7 @@
   },
   "layers": {
    "v": "yes",
-   "note": "Real layer model in BBSPainter 2",
+   "note": "Since BBSPainter 2",
    "src": [
     1
    ]

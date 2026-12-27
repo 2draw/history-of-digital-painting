@@ -22,8 +22,8 @@
  "endedNote": "closing announced for the end of August 2013",
  "features": {
   "browser": {
-   "v": "yes",
-   "note": "Flash",
+   "v": "partial",
+   "note": "Needed Flash",
    "src": [
     2
    ]

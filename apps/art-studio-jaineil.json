@@ -224,7 +224,7 @@
   },
   "guides": {
    "v": "partial",
-   "note": "Symmetry and a pixel grid",
+   "note": "Pixel grid",
    "src": [
     1
    ]
@@ -241,7 +241,7 @@
   },
   "blendmodes": {
    "v": "yes",
-   "note": "16",
+   "note": "16 modes",
    "src": [
     1
    ]

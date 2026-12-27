@@ -51,8 +51,8 @@
  "lastChecked": "2026-12-24",
  "features": {
   "browser": {
-   "v": "yes",
-   "note": "No public copy found; run it from source",
+   "v": "partial",
+   "note": "Run it from source",
    "src": [
     2
    ]

@@ -132,8 +132,8 @@
    "v": "no"
   },
   "noaitraining": {
-   "v": "yes",
-   "note": "Public statement that it will not add generative AI",
+   "v": "partial",
+   "note": "Says it will not add generative AI",
    "src": [
     4
    ]
@@ -292,8 +292,7 @@
    ]
   },
   "replay": {
-   "v": "partial",
-   "note": "Time-lapse video only",
+   "v": "no",
    "src": [
     2
    ]

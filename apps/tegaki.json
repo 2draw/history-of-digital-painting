@@ -110,7 +110,11 @@
    ]
   },
   "ipad": {
-   "v": "partial"
+   "v": "yes",
+   "note": "In the browser",
+   "src": [
+    4
+   ]
   },
   "iphone": {
    "v": "partial",
@@ -209,8 +213,7 @@
    "v": "no"
   },
   "smudge": {
-   "v": "partial",
-   "note": "Blur tool only",
+   "v": "no",
    "src": [
     4
    ]
@@ -219,8 +222,7 @@
    "v": "no"
   },
   "layers": {
-   "v": "partial",
-   "note": "multiple layers with opacity, no blend modes",
+   "v": "yes",
    "src": [
     4
    ]

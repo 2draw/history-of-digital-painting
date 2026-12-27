@@ -122,7 +122,7 @@
    ]
   },
   "brushimport": {
-   "note": "ABR; claims 99% matching behavior",
+   "note": "Photoshop ABR files; its site says 99% behave the same",
    "v": "yes",
    "src": [
     1
@@ -152,7 +152,7 @@
    "v": "unknown"
   },
   "guides": {
-   "note": "1/2/3-point, isometric and fisheye grids, perspective brush, symmetry",
+   "note": "Perspective, isometric, and fisheye grids, and a perspective brush",
    "v": "yes",
    "src": [
     1
@@ -179,8 +179,7 @@
    "v": "unknown"
   },
   "symmetry": {
-   "v": "partial",
-   "note": "Listed as in progress",
+   "v": "no",
    "src": [
     1
    ]

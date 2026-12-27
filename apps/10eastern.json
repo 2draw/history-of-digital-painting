@@ -219,8 +219,7 @@
    "v": "unknown"
   },
   "cloudsync": {
-   "v": "partial",
-   "note": "Members post to boards"
+   "v": "no"
   },
   "multiplayer": {
    "v": "unknown"

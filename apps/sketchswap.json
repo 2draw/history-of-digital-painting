@@ -68,7 +68,7 @@
  "features": {
   "browser": {
    "v": "partial",
-   "note": "Needs Flash, which browsers no longer run",
+   "note": "Needs Flash",
    "src": [
     4
    ]

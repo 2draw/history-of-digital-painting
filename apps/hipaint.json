@@ -160,8 +160,7 @@
    ]
   },
   "brushimport": {
-   "v": "partial",
-   "note": "Its own brush sets",
+   "v": "no",
    "src": [
     2
    ]
@@ -197,7 +196,7 @@
   },
   "guides": {
    "v": "yes",
-   "note": "Perspective, isometric, and symmetry",
+   "note": "Perspective and isometric",
    "src": [
     2
    ]

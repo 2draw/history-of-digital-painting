@@ -253,7 +253,7 @@
   },
   "blendmodes": {
    "v": "yes",
-   "note": "20",
+   "note": "20 modes",
    "src": [
     1
    ]
@@ -286,7 +286,7 @@
   },
   "filters": {
    "v": "yes",
-   "note": "43",
+   "note": "43 filters",
    "src": [
     1
    ]

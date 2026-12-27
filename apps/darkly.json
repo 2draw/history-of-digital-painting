@@ -334,7 +334,7 @@
   },
   "layermasks": {
    "v": "yes",
-   "note": "No clipping yet",
+   "note": "Layer masks",
    "src": [
     1,
     10

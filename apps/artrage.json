@@ -277,7 +277,7 @@
   },
   "guides": {
    "v": "yes",
-   "note": "Grids, perspective, symmetry, stencils",
+   "note": "Grids, perspective, stencils",
    "src": [
     7
    ]

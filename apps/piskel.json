@@ -229,8 +229,7 @@
    "v": "no"
   },
   "layers": {
-   "v": "partial",
-   "note": "layers with opacity, no blend modes",
+   "v": "yes",
    "src": [
     5
    ]
@@ -242,8 +241,7 @@
    "v": "no"
   },
   "guides": {
-   "v": "partial",
-   "note": "mirror pen for symmetry"
+   "v": "no"
   },
   "selection": {
    "v": "yes",

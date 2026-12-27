@@ -187,7 +187,7 @@
   },
   "guides": {
    "v": "partial",
-   "note": "Mirror symmetry and perspective, Atari ST version",
+   "note": "Perspective, Atari ST version",
    "src": [
     3
    ]
@@ -284,7 +284,7 @@
   },
   "masks": {
    "v": "yes",
-   "note": "Stencils protect chosen colors, from version III",
+   "note": "Stencils protect chosen colors",
    "src": [
     3
    ]

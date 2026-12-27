@@ -276,8 +276,7 @@
    "v": "unknown"
   },
   "chat": {
-   "v": "partial",
-   "note": "Comments on finished drawings, since April 2012",
+   "v": "no",
    "src": [
     8
    ]

@@ -101,8 +101,8 @@
    "note": "Apple devices only"
   },
   "desktop": {
-   "v": "partial",
-   "note": "Mac only",
+   "v": "yes",
+   "note": "macOS only",
    "src": [
     3
    ]
@@ -136,7 +136,7 @@
    "v": "unknown"
   },
   "aifeatures": {
-   "v": "yes",
+   "v": "partial",
    "note": "Background removal",
    "src": [
     3
@@ -317,10 +317,7 @@
    "v": "unknown"
   },
   "masks": {
-   "v": "yes",
-   "src": [
-    3
-   ]
+   "v": "unknown"
   }
  },
  "year": 2017,

@@ -169,8 +169,7 @@
    "v": "unknown"
   },
   "aifeatures": {
-   "v": "partial",
-   "note": "Optional Clip Studio Assets AI-related features exist; not generative in core"
+   "v": "unknown"
   },
   "noaccount": {
    "v": "partial",
@@ -181,7 +180,10 @@
   },
   "pigment": {
    "v": "yes",
-   "note": "Color mixing brushes (Mixbox-style Watercolor/Oil)"
+   "note": "Realistic color mixing, since version 2.0",
+   "src": [
+    11
+   ]
   },
   "wetblend": {
    "v": "yes",
@@ -256,7 +258,7 @@
   },
   "guides": {
    "v": "yes",
-   "note": "Rulers, perspective, symmetry",
+   "note": "Rulers and perspective",
    "src": [
     2
    ]
@@ -312,8 +314,7 @@
    "note": "Timelapse recording and export"
   },
   "replay": {
-   "v": "partial",
-   "note": "Time-lapse video only"
+   "v": "no"
   },
   "deterministic": {
    "v": "no"

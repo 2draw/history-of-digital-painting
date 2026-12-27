@@ -168,8 +168,7 @@
    ]
   },
   "guides": {
-   "v": "partial",
-   "note": "horizontal and vertical symmetry",
+   "v": "no",
    "src": [
     1
    ]

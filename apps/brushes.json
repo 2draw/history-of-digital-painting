@@ -321,8 +321,8 @@
    "v": "unknown"
   },
   "psd": {
-   "v": "partial",
-   "note": "Export in Brushes Redux",
+   "v": "yes",
+   "note": "Export, in Brushes Redux",
    "src": [
     9
    ]

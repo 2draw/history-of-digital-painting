@@ -174,7 +174,10 @@
    "note": "Stabilizer setting, in the 2022 version"
   },
   "layers": {
-   "v": "unknown"
+   "v": "yes",
+   "src": [
+    6
+   ]
   },
   "infinite": {
    "v": "unknown"
