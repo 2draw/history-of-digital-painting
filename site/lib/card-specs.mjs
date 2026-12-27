@@ -6,7 +6,8 @@ import { KIND } from "./catalog.mjs";
 import { cards } from "./cards.mjs";
 import { featIcon } from "./buttons.mjs";
 import { linked } from "./written.mjs";
-export const C = FULL && !process.env.NO_CARDS ? cards(root) : { card: (s) => `cards/${s.at}.jpg`, make: () => ({ wrong: [], drawn: 0, all: 0 }) },
+export const C =
+    FULL && !process.env.NO_CARDS ? cards(root) : { card: (s) => `cards/${s.at}.jpg`, make: () => ({ wrong: [], drawn: 0, all: 0 }) },
   usedPic = new Map(),
   shown1 = (t) => {
     const s = shotOf(t);

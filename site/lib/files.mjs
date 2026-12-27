@@ -58,8 +58,9 @@ export const writeFiles = () => {
   fs.writeFileSync(path.join(W, "search.js"), read("scripts/search.js").replace("TEXT_NAME", size.name));
   fs.writeFileSync(path.join(W, "wiki.css"), ["fonts", "base", "page", "menu"].map((f) => read(`styles/${f}.css`)).join(""));
   // Pictures keep their path, and the two icons that browsers ask for by name are at the top too. The files behind the map's tile and the pages' photos go in /wiki.
-  for (const d of ["icons", "screens", "shots", "thumbs"]) mirror(root + "pictures/" + d, path.join(out, d));
-  mirror(root + "site/fonts", path.join(out, "fonts"), { only: (n) => n !== "chars.json" || true });
+  for (const d of ["icons", "screens", "shots", "thumbs"])
+    if (fs.existsSync(root + "pictures/" + d)) mirror(root + "pictures/" + d, path.join(out, d));
+  mirror(root + "site/fonts", path.join(out, "fonts"));
   for (const d of ["social", "wiki"])
     if (fs.existsSync(root + "pictures/" + d)) fs.cpSync(root + "pictures/" + d, path.join(out, d), { recursive: true });
   for (const f of ["icon-96.png", "icon-180.png"])

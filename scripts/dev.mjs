@@ -107,8 +107,11 @@ export function apply(changes) {
 // ---- building ----
 const build = () =>
   new Promise((done) =>
-    execFile(process.execPath, [path.join(root, "site/build.mjs"), dist], { cwd: root, maxBuffer: 1 << 26, env: { ...process.env, NO_CARDS: "1" } }, (e, out, err) =>
-      done({ ok: !e, said: (out + err).trim() }),
+    execFile(
+      process.execPath,
+      [path.join(root, "site/build.mjs"), dist],
+      { cwd: root, maxBuffer: 1 << 26, env: { ...process.env, NO_CARDS: "1" } },
+      (e, out, err) => done({ ok: !e, said: (out + err).trim() }),
     ),
   );
 let queue = Promise.resolve(),
@@ -246,6 +249,11 @@ export async function start(port = PORT) {
         if (!(e instanceof Refused)) console.error(e);
         return send({ error: e.message });
       }
+    }
+    // A picture that git leaves out comes from the live site.
+    if (!file(u.pathname) && u.pathname.slice(1) in json("data/pictures.json")) {
+      a.writeHead(302, { location: "https://history-of-digital.2draw.net" + u.pathname });
+      return a.end();
     }
     const f = file(u.pathname) || file("/404.html");
     if (!f) {

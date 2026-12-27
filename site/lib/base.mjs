@@ -4,7 +4,7 @@ import path from "node:path";
 import { load } from "./records.mjs";
 import { NOW, going } from "../timeline/rules.mjs";
 export const root = path.resolve(import.meta.dirname, "../..") + "/",
-  out = path.resolve(process.argv[2] || root + "dist"),
+  out = path.resolve((process.argv[2]?.[0] !== "-" && process.argv[2]) || root + "dist"),
   W = path.join(out, "wiki");
 export const { tools, features, events } = load(),
   T = new Map(tools.map((t) => [t.id, t])),
