@@ -9,7 +9,7 @@
  "price": "Free for individuals; some hosting uses needed a license",
  "tech": "Java applet; records .pch animations",
  "summary": "The extended sibling of PaintBBS, with an airbrush, textures, more layers, and pen pressure.",
- "strengths": "PaintBBS with much more paint: many tools, tones, masks, text, and layers.",
+ "strengths": "Many tools, with screentones, masks, text, and layers.",
  "traction": "unknown",
  "lastChecked": "2026-12-23",
  "sources": [
@@ -108,7 +108,7 @@
    "rel": "extends"
   }
  ],
- "story": "Shi-Painter is Shi-chan’s larger applet, first seen in summer 2003: more layers, tones and textures, watercolor and airbrush tools, and the same .pch recording as PaintBBS.[^1] By September 2003 it had pen pressure, through JTablet, a plug-in for Java.[^10] It reached version 1.114 by December 2005.[^1] The next spring Shi-chan’s diary promised scaling and rotation tools that never shipped.[^1] 2draw.net has offered it since August 2003 and rebuilt 1.114 for the browser in 2026.[^2,3]",
+ "story": "Shi-Painter is Shi-chan’s larger applet, first seen in summer 2003, with the same .pch recording as PaintBBS.[^1] By September 2003 it had pen pressure, through JTablet, a plug-in for Java.[^10] It reached version 1.114 by December 2005.[^1] The next spring Shi-chan’s diary promised scaling and rotation tools that never shipped.[^1] 2draw.net has offered it since August 2003 and rebuilt 1.114 for the browser in 2026.[^2,3]",
  "on2draw": {
   "from": "2003-08",
   "to": null,
@@ -250,7 +250,7 @@
   },
   "selection": {
    "v": "partial",
-   "note": "rectangle copy and transform tools"
+   "note": "Copies and transforms a rectangle"
   },
   "animation": {
    "v": "no"

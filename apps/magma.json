@@ -7,7 +7,7 @@
  "url": "https://magma.com/",
  "platforms": "Web browser",
  "price": "Free tier; Ember $2.99/month, Blaze $9.99/month",
- "tech": "Cloud-synced multiplayer raster engine in the browser",
+ "tech": "unknown",
  "summary": "A browser platform for drawing together on a shared canvas, for art jams, communities, and studios.",
  "strengths": "Many artists on one layered canvas with chat, comments, and calls.",
  "traction": "Over 5 million artists, by its own count",
@@ -196,10 +196,9 @@
   },
   "aifeatures": {
    "v": "no",
-   "note": "Says it has no generative AI tools; AI tools reported in 2023",
+   "note": "It tested AI tools but never released them",
    "src": [
-    6,
-    1
+    6
    ]
   },
   "noaccount": {
@@ -418,9 +417,6 @@
    5,
    6
   ],
-  "tech": [
-   1
-  ],
   "strengths": [
    1
   ],
@@ -492,7 +488,7 @@
   "file": "screens/magma.webp",
   "w": 1280,
   "h": 800,
-  "alt": "Magma's drawing board with a painted house, tree, and sun, tools on the left, and a color wheel.",
+  "alt": "Magma’s drawing board with a painted house, tree, and sun, tools on the left, and a color wheel.",
   "url": "https://magma.com/",
   "site": "magma.com",
   "how": "captured",
@@ -501,9 +497,7 @@
  },
  "tags": {
   "platforms": [
-   "Web",
-   "Mac",
-   "Windows"
+   "Web"
   ],
   "cost": "free with paid extras",
   "open": "no",

@@ -8,7 +8,7 @@
  "platforms": "Web browser; old version used Flash",
  "price": "Free",
  "tech": "Flash originally; QueekyPaint is a browser app",
- "summary": "A German drawing community with browser painting and speedpaint playback, closed in 2026 and continued as the QueekyPaint app.",
+ "summary": "A German app for painting in the browser, with speedpaint playback. Its drawing community closed in 2026.",
  "strengths": "Speedpaint replay, layers, and old .qky files still open.",
  "traction": "Unknown",
  "lastChecked": "2026-12-23",
@@ -48,7 +48,7 @@
   }
  ],
  "year": 2005,
- "ended": null,
+ "ended": 2026,
  "era": "social",
  "oekaki": false,
  "origin": "Germany",
@@ -348,6 +348,9 @@
   "summary": [
    1,
    2
+  ],
+  "ended": [
+   1
   ]
  },
  "icon": {
@@ -398,5 +401,13 @@
    "checked": "2026-12-23"
   }
  ],
- "size": "indie"
+ "size": "indie",
+ "endedNote": "the drawing community closed",
+ "lastRelease": {
+  "date": "2026",
+  "what": "QueekyPaint, the rebuilt painting app",
+  "src": [
+   1
+  ]
+ }
 }

@@ -1,7 +1,7 @@
 {
  "id": "inkscape",
  "name": "Inkscape",
- "maker": "Inkscape project; started by Bryce Harrington, MenTaLguY, Nathan Hurst, and Ted Gould",
+ "maker": "Inkscape project",
  "kind": "open-source project",
  "status": "released",
  "url": "https://inkscape.org/",
@@ -10,7 +10,7 @@
  "tech": "C++; SVG is its native file format",
  "summary": "Free vector editor for logos, cartoons, diagrams, and illustration. It runs on Windows, macOS, and Linux.",
  "strengths": "A full vector editor at no cost, on an open file format.",
- "traction": "About 14.4 million SourceForge downloads by March 2011; the project keeps no user count",
+ "traction": "About 14.4 million SourceForge downloads by March 2011",
  "sources": [
   {
    "url": "https://inkscape.org/learn/faq/",
@@ -350,7 +350,7 @@
  "origin": null,
  "parents": [
   {
-   "name": "Sodipodi",
+   "id": "sodipodi",
    "rel": "fork of"
   }
  ],
@@ -417,7 +417,7 @@
     "by": "Andy Fitzsimon, inkscape.org",
     "url": "https://web.archive.org/web/20050107012843/http://www.inkscape.org/screenshots/index.php",
     "site": "inkscape.org",
-    "how": "press",
+    "how": "developer",
     "version": "version 0.40 in development, 2004",
     "read": "2026-12-23"
    }
@@ -445,7 +445,7 @@
     "by": "Inkscape developers, inkscape.org",
     "url": "https://web.archive.org/web/20100922012404/http://inkscape.org/screenshots/index.php?lang=en&version=0.46",
     "site": "inkscape.org",
-    "how": "press",
+    "how": "developer",
     "version": "version 0.46, 2008",
     "read": "2026-12-23"
    }
@@ -465,7 +465,7 @@
     "by": "Gilles Pinard, inkscape.org",
     "url": "https://web.archive.org/web/20100806115917/http://inkscape.org/screenshots/index.php",
     "site": "inkscape.org",
-    "how": "press",
+    "how": "developer",
     "version": "version 0.47, 2009",
     "read": "2026-12-23"
    }
@@ -548,7 +548,7 @@
   "by": "Andy Fitzsimon, inkscape.org",
   "url": "https://web.archive.org/web/20050107012843/http://www.inkscape.org/screenshots/index.php",
   "site": "inkscape.org",
-  "how": "press",
+  "how": "developer",
   "version": "version 0.40 in development, 2004",
   "read": "2026-12-23"
  },
@@ -581,7 +581,7 @@
   "site": "commons.wikimedia.org",
   "how": "free-license",
   "license": "CC BY-SA 4.0",
-  "version": "1.4 (2025)",
+  "version": "version 1.4, 2024",
   "read": "2026-12-23"
  },
  "try": [

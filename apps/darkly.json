@@ -10,7 +10,7 @@
  "tech": "Rust and WebGPU (wgpu), compiled to WebAssembly, with a Svelte interface; Electron on the desktop",
  "summary": "A free paint program for artists who want an uncluttered place to play, in the browser or as a desktop app. It has a brush engine built from nodes, and shader layers that change how the canvas looks while you paint.",
  "strengths": "Brushes are graphs of nodes that a painter can rewire, and all painting runs on the GPU.",
- "traction": "431 GitHub stars; about 570 downloads a month on Flathub",
+ "traction": "431 GitHub stars and about 570 downloads a month on Flathub in December 2026",
  "sources": [
   {
    "url": "https://github.com/darkly-art/darkly",
@@ -434,7 +434,7 @@
   }
  },
  "year": 2026,
- "yearNote": "first commit February 21, 2026; version 0.1.0 on June 3",
+ "yearNote": "first code February 21, 2026; version 0.1.0 on June 3",
  "era": "browser",
  "oekaki": false,
  "parents": [
@@ -522,7 +522,7 @@
   "url": "https://flathub.org/en/apps/art.darkly.Darkly",
   "site": "Flathub",
   "version": "2026",
-  "how": "developer",
+  "how": "store",
   "read": "2026-12-24"
  },
  "tags": {

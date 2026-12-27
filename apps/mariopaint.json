@@ -64,8 +64,7 @@
    ]
   },
   "offline": {
-   "v": "yes",
-   "note": "No network needed"
+   "v": "yes"
   },
   "gpu": {
    "v": "no"
@@ -302,7 +301,7 @@
    "n": 2310000,
    "unit": "copies",
    "year": 2021,
-   "text": "2.31 million copies, from Japanese industry reports",
+   "text": "2.31 million copies in all, from a Japanese industry report",
    "src": [
     3
    ]
@@ -311,7 +310,7 @@
    "n": 1000000,
    "unit": "copies",
    "year": 1993,
-   "text": "more than 1 million with the mouse by March 1993, according to Nintendo",
+   "text": "more than 1 million with the mouse by March, according to Nintendo",
    "src": [
     2
    ]
@@ -334,7 +333,7 @@
   "file": "screens/mariopaint.webp",
   "w": 1280,
   "h": 960,
-  "alt": "Mario Paint's drawing board with a colored undersea picture, the color palette above, and drawing tools below.",
+  "alt": "Mario Paint’s drawing board with a colored undersea picture, the color palette above, and drawing tools below.",
   "by": "Nintendo (Nintendo Music thumbnail), via Super Mario Wiki",
   "url": "https://www.mariowiki.com/File:NM_MPaint_Drawing_Board_3.png",
   "site": "mariowiki.com",

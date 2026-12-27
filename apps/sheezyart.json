@@ -13,7 +13,7 @@
  "year": 2004,
  "yearNote": "early 2004, by the site's own January 2005 account; its address was registered on April 12, 2004. Its later copyright line starts at 2003, and a 2022 blog post says 2003",
  "ended": 2013,
- "endedNote": "closed to the public by June 3, 2013, for a redesign; the same notice was still up in 2019. A separate revival uses the name now",
+ "endedNote": "closed to the public by June 3, 2013",
  "summary": "A free gallery site for artists of all skill levels, with oekaki, digital art, traditional art, and writing sections.",
  "story": "SheezyArt opened in early 2004, run by a student developer known as Channel Cat.[^2,3] It had an oekaki gallery and tutorials for openCanvas and PaintBBS.[^2] In January 2005 it banned adult art, citing its web host's terms.[^3] It announced 100,000 users in November 2006.[^11] In 2013 it closed for a redesign, and the same notice was still up in 2019.[^6,12] A revival by another developer, Sheezy.Art, began in 2021, announced its closing in January 2022, and is open again in 2026.[^1,7,8,9]",
  "reach": [
@@ -369,9 +369,7 @@
    13
   ],
   "ended": [
-   1,
-   6,
-   12
+   6
   ],
   "maker": [
    2,
@@ -400,7 +398,7 @@
   "file": "screens/sheezyart.webp",
   "w": 1090,
   "h": 688,
-  "alt": "SheezyArt front page: rows of cartoon and fantasy drawings under What's Popular and What's New.",
+  "alt": "SheezyArt front page: rows of cartoon and fantasy drawings under What’s Popular and What’s New.",
   "by": "SheezyArt, via the Internet Archive",
   "url": "https://web.archive.org/web/20130402041950/http://sheezyart.com/",
   "site": "web.archive.org",

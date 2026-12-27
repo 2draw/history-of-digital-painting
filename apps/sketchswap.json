@@ -8,8 +8,8 @@
  "platforms": "Web browser (Flash 8 or later)",
  "price": "Free",
  "tech": "Flash and JavaScript",
- "summary": "A site that gives you a stranger's drawing in return for one of yours.",
- "strengths": "The drawing you get is redrawn step by step.",
+ "summary": "A site that gave you a stranger's drawing in return for one of yours.",
+ "strengths": "The drawing you got was redrawn step by step.",
  "traction": "More than 25,000 approved sketches by 2012",
  "lastChecked": "2026-12-23",
  "sources": [
@@ -306,11 +306,12 @@
   "file": "screens/sketchswap.webp",
   "w": 1000,
   "h": 454,
-  "alt": "SketchSwap's drawing page with its logo, the word Hello and a smiley drawn by hand, and a Submit drawing button.",
+  "alt": "SketchSwap’s drawing page with its logo, the word Hello and a smiley drawn by hand, and a Submit drawing button.",
   "by": "The Fun Times Guide",
   "url": "https://thefuntimesguide.com/sketch_swap/",
   "site": "thefuntimesguide.com",
   "how": "press",
+  "version": "March 2006",
   "read": "2026-12-23"
  },
  "tags": {

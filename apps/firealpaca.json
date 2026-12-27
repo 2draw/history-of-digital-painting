@@ -6,11 +6,10 @@
  "status": "released",
  "url": "https://firealpaca.com/",
  "platforms": "Windows, macOS, Linux",
- "price": "Free with ads; FireAlpaca SE $39.99 once",
+ "price": "Free with ads; FireAlpaca SE $39.99 once (2026)",
  "tech": "Qt; painting libraries from mdiapp",
  "summary": "Free, light painting program for computers, popular for illustration and comics.",
- "strengths": "Small and simple, with line stabilizing and snapping, at no cost.",
- "traction": "23,621,143 downloads on the counter of its site in December 2026",
+ "strengths": "Small and simple, with line stabilizing and snapping.",
  "year": 2011,
  "yearNote": "announced on November 21, 2011",
  "lastRelease": {
@@ -22,10 +21,10 @@
  },
  "reach": [
   {
-   "n": 23621143,
+   "n": 23600000,
    "unit": "downloads",
    "year": 2026,
-   "text": "23,621,143 downloads, by the counter on its own site",
+   "text": "over 23.6 million downloads, by the counter on its own site",
    "src": [
     2
    ]
@@ -402,7 +401,7 @@
    "v": "unknown"
   }
  },
- "story": "FireAlpaca is by the developer known as nattou.org, who had written the first openCanvas. It is built on code from an earlier manga program, mdiapp.[^4] It was announced on November 21, 2011, as a free painting app for both Mac and Windows,[^1] and shows an advertisement when it starts.[^4] A paid edition, FireAlpaca SE, came to Steam in May 2016.[^6] MediBang Paint began in 2014 as a version of FireAlpaca with online storage.[^4]",
+ "story": "FireAlpaca is by the developer known as nattou.org, who had written the first openCanvas. It is built on code from an earlier manga program, mdiapp.[^4] It was announced on November 21, 2011, as a free painting app for both Mac and Windows,[^1] and shows an advertisement when it starts.[^4] MediBang Paint began in 2014 as a version of FireAlpaca with online storage.[^4] A paid edition, FireAlpaca SE, came to Steam in May 2016.[^6]",
  "cites": {
   "year": [
    1
@@ -425,9 +424,6 @@
   "tech": [
    7,
    4
-  ],
-  "traction": [
-   2
   ],
   "summary": [
    2,
@@ -464,7 +460,7 @@
   "url": "https://store.steampowered.com/app/458750",
   "site": "store.steampowered.com",
   "how": "store",
-  "version": "FireAlpaca SE",
+  "version": "the paid SE edition",
   "read": "2026-12-23"
  },
  "tags": {

@@ -1,7 +1,7 @@
 {
  "id": "odosketch",
  "name": "Odosketch",
- "maker": "Odopod, a digital agency in San Francisco",
+ "maker": "Odopod",
  "kind": "community",
  "status": "abandoned",
  "url": "https://web.archive.org/web/20130827175738/http://sketch.odopod.com/",
@@ -9,7 +9,7 @@
  "price": "Unknown",
  "tech": "Adobe Flash",
  "summary": "A Flash sketching site where drawings could be browsed and replayed.",
- "strengths": "Sketch in the browser and watch other people’s sketches replay.",
+ "strengths": "unknown",
  "traction": "Over 600,000 sketches",
  "lastChecked": "2026-12-23",
  "era": "social",
@@ -243,14 +243,11 @@
   "summary": [
    2
   ],
-  "strengths": [
-   2
-  ],
   "traction": [
    2
   ]
  },
- "story": "Odosketch was a Flash drawing application by Odopod, a digital agency in San Francisco, where people could draw and watch others’ sketches replay.[^2] In April 2009 it was serving up random sketches from a growing database.[^1] In August 2013 Odopod said it was closing the site after eight years and over 600,000 sketches.[^2]",
+ "story": "In April 2009 Odosketch was serving up random sketches from a growing database.[^1] In August 2013 Odopod, a digital agency in San Francisco, said it was closing the site after eight years and over 600,000 sketches.[^2]",
  "reach": [
   {
    "n": 600000,
@@ -279,7 +276,7 @@
   "file": "screens/odosketch.webp",
   "w": 1280,
   "h": 631,
-  "alt": "An Odosketch pastel drawing of an orange car, with a small box for naming and saving the sketch.",
+  "alt": "An Odosketch pastel drawing of an orange car, with a small box for naming and saving the sketch. The red speech bubble was added by a Russian tutorial.",
   "by": "Badanov",
   "url": "https://sites.google.com/site/badanovweb2/home/odosketch",
   "site": "sites.google.com",

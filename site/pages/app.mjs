@@ -22,7 +22,7 @@ const lead = (t) => {
       /^(Desktop painting software|English-language software|Oekaki board software|Drawing, |Interface design|Vector drawing for|Illustration, manga|Illustration, comic)/.test(
         s,
       ),
-    plural = /^Adobe’s drawing apps|video game versions/.test(s);
+    plural = /^Adobe’s drawing apps/.test(s);
   const low = own ? s : /^[A-Z]{2}|^(?:Japanese|English)/.test(s) ? s : s[0].toLowerCase() + s.slice(1);
   const join =
     an || own
@@ -34,7 +34,7 @@ const lead = (t) => {
           : mass
             ? low
             : (/^[aeiou]/i.test(low) && !/^(?:uni|use)/i.test(low) ? "an " : "a ") + low;
-  return `<b>${esc(nm(t))}</b> ${plural ? (gone(t) ? "were" : "are") : w} ${text(join, t.id)}${cite(t.cites?.summary || [], t.id)}`;
+  return `<b>${esc(nm(t))}</b> ${plural || / and Artstudio Pro$/.test(nm(t)) ? (gone(t) ? "were" : "are") : w} ${text(join, t.id)}${cite(t.cites?.summary || [], t.id)}`;
 };
 const infobox = (t) => {
   const s = shotOf(t),

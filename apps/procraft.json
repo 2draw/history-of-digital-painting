@@ -5,11 +5,11 @@
  "kind": "open-source project",
  "status": "beta",
  "url": "https://github.com/bearcraft-studios/procraft",
- "platforms": "Android tablets and phones (Pocket), Windows, Linux, iPad (sideloaded .ipa)",
+ "platforms": "Android tablets and phones, Windows, and Linux; iPad, by installing a file yourself",
  "price": "Free",
- "tech": "Rust engine, wgpu renderer, Kotlin/Compose UI on Android, egui on desktop, SwiftUI on iPad",
- "summary": "Open-source app in the style of Procreate that paints on the graphics card. It imports brushes from Procreate and other apps. Animation and 3D painting are in progress.",
- "strengths": "Procreate-class feature set, free and cross-platform, with many brush-format importers.",
+ "tech": "Rust, with wgpu to paint on the graphics card",
+ "summary": "An open-source painting app that paints on the graphics card. It is in beta, and 3D painting is in progress.",
+ "strengths": "It imports brushes made for Photoshop, Krita, Clip Studio Paint, GIMP, and ibisPaint.",
  "traction": "1,639 GitHub stars in two months",
  "sources": [
   {
@@ -54,7 +54,7 @@
   },
   "ipad": {
    "v": "yes",
-   "note": "beta, sideloaded .ipa, Pencil hover/squeeze",
+   "note": "Beta that you install from a file; Pencil hover and squeeze",
    "src": [
     1
    ]
@@ -100,7 +100,7 @@
   },
   "opensource": {
    "v": "yes",
-   "note": "MIT OR Apache-2.0 (README); GitHub shows Apache-2.0",
+   "note": "MIT or Apache-2.0",
    "src": [
     1
    ]
@@ -166,7 +166,7 @@
   },
   "brushimport": {
    "v": "yes",
-   "note": ".abr, .kpp, .sut, .gbr, ibisPaint QR",
+   "note": ".abr, .kpp, .sut, .gbr, and ibisPaint codes",
    "src": [
     1
    ]
@@ -185,7 +185,7 @@
   },
   "layers": {
    "v": "yes",
-   "note": "blend modes, masks, groups, clipping",
+   "note": "Blend modes, masks, groups, and clipping",
    "src": [
     1
    ]
@@ -209,7 +209,7 @@
   },
   "selection": {
    "v": "yes",
-   "note": "selection, transform, warp",
+   "note": "Selection, transform, and warp",
    "src": [
     1
    ]
@@ -265,7 +265,7 @@
   },
   "timelapse": {
    "v": "yes",
-   "note": "time-lapse of every artwork, MP4",
+   "note": "A video of every artwork",
    "src": [
     1
    ]
@@ -332,7 +332,7 @@
   }
  },
  "year": 2026,
- "yearNote": "first commit October 23, 2026",
+ "yearNote": "first code October 23, 2026",
  "era": "mobile",
  "oekaki": false,
  "parents": [
@@ -414,9 +414,9 @@
   "alt": "ProCraft with a layered sunset landscape and its brush library open on the Painting set.",
   "by": "bearcraft-studios",
   "url": "https://github.com/bearcraft-studios/procraft",
-  "site": "github.com",
+  "site": "GitHub",
   "how": "free-license",
-  "license": "MIT OR Apache-2.0 (repository license)",
+  "license": "MIT or Apache-2.0 (repository license)",
   "version": "2026",
   "read": "2026-12-23"
  },
@@ -429,7 +429,7 @@
   ],
   "cost": "free",
   "open": "yes",
-  "license": "MIT OR Apache-2.0",
+  "license": "MIT or Apache-2.0",
   "draw": true,
   "ai": "unknown"
  },

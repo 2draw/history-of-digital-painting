@@ -5,8 +5,8 @@
  "kind": "app",
  "status": "released",
  "url": "https://boxy-svg.com",
- "platforms": "macOS, Windows, Linux, ChromeOS, web, iPhone, and iPad",
- "price": "$19.99 on the Mac App Store",
+ "platforms": "macOS, Windows, Linux, ChromeOS, web, iPhone, iPad, and Android",
+ "price": "$19.99 on the Mac App Store (2026)",
  "tech": "JavaScript, drawn by the Chromium browser engine on the desktop and by WebKit on the iPhone and iPad",
  "summary": "A small drawing program made only for SVG files.",
  "strengths": "Clean SVG files, and a panel for viewing and editing the SVG code of the drawing.",
@@ -308,7 +308,8 @@
   ],
   "platforms": [
    2,
-   3
+   3,
+   4
   ],
   "price": [
    1

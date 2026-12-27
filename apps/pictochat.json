@@ -10,7 +10,7 @@
  "tech": "Local wireless",
  "summary": "The drawing and text chat built into the Nintendo DS, for up to 16 people nearby.",
  "strengths": "Already on every DS, with no setup or internet.",
- "traction": "Shipped on Nintendo DS, DS Lite, and DSi consoles",
+ "traction": "unknown",
  "lastChecked": "2026-12-23",
  "sources": [
   {
@@ -30,7 +30,7 @@
  ],
  "year": 2004,
  "ended": 2012,
- "endedNote": "last updated March 22, 2012; the 3DS left it out",
+ "endedNote": "its last update, on March 22",
  "era": "console",
  "oekaki": false,
  "origin": null,
@@ -233,8 +233,7 @@
    1
   ],
   "ended": [
-   1,
-   2
+   1
   ],
   "maker": [
    1
@@ -246,9 +245,6 @@
    1
   ],
   "tech": [
-   1
-  ],
-  "traction": [
    1
   ],
   "summary": [
@@ -269,7 +265,7 @@
   "day": "2026-12-23",
   "wiki": 19953
  },
- "endKind": "withdrawn",
+ "endKind": "last release",
  "orgs": [
   "Nintendo"
  ],
@@ -279,11 +275,11 @@
   "w": 256,
   "h": 384,
   "alt": "PictoChat on both Nintendo DS screens, with handwritten messages above and a drawing area and keyboard below.",
-  "by": "Nintendo software; screenshot published on English Wikipedia",
+  "by": "Nintendo, via Wikipedia",
   "url": "https://en.wikipedia.org/wiki/File:Pictochat.png",
   "site": "en.wikipedia.org",
   "how": "encyclopedia",
-  "license": "Fair use",
+  "license": "Fair use (non-free)",
   "read": "2026-12-23"
  },
  "tags": {
@@ -298,7 +294,7 @@
  "try": [
   {
    "url": "https://paperchat.net/",
-   "label": "Paperchat, successor",
+   "label": "Paperchat, a remake",
    "kind": "remake",
    "platform": "Browser",
    "price": "free",

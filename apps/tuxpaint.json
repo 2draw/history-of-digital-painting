@@ -9,7 +9,7 @@
  "price": "Free",
  "tech": "C with the SDL library",
  "summary": "Free drawing program for children ages 3 to 12, with stamps, sounds, and a penguin that gives tips. Used in schools around the world.",
- "strengths": "So simple that a small child can run it, with over 90 magic effects.",
+ "strengths": "It has over 90 magic effects.",
  "traction": "27.6 million SourceForge downloads since 2002; about 73,000 monthly Android users in 2025",
  "sources": [
   {
@@ -114,7 +114,6 @@
   },
   "android": {
    "v": "yes",
-   "note": "Native app",
    "src": [
     2
    ]
@@ -358,7 +357,7 @@
  "oekaki": false,
  "origin": null,
  "parents": [],
- "story": "A friend from a Linux users group complained to Bill Kendrick that Linux had no drawing program for children. Kendrick began Tux Paint on June 12, 2002, and released it four days later.[^1] It has a fixed canvas, sound effects, and a cartoon penguin that gives hints, and it runs without a network.[^3,4] By 2008 it came with the ASUS Eee PC and had been translated into more than 80 languages.[^5] Many see it as a free alternative to Kid Pix, according to Wikipedia.[^8]",
+ "story": "A friend from a Linux users group complained to Bill Kendrick that Linux had no drawing program for children. Kendrick began Tux Paint on June 12, 2002, and released it four days later.[^1] It has a fixed canvas, sound effects, and a cartoon penguin that gives hints, and it runs without a network.[^3,4] By 2008 it came with the ASUS Eee PC and had been translated into more than 80 languages.[^5]",
  "cites": {
   "year": [
    1
@@ -383,8 +382,7 @@
    7
   ],
   "strengths": [
-   3,
-   2
+   3
   ],
   "summary": [
    2,

@@ -5,11 +5,11 @@
  "kind": "open-source project",
  "status": "prototype",
  "url": "https://github.com/aliceisjustplaying/claude-paint",
- "platforms": "Rust CLI/easel; desktop (macOS tooling)",
+ "platforms": "A computer, such as a Mac; you build it from its source code",
  "price": "Free",
- "tech": "Rust engine, Lua sessions, Python viewer",
+ "tech": "Rust, with scripts in Lua and a viewer in Python",
  "summary": "An oil paint simulator that AI agents paint with. Their paintings, logs, and timelapses are published.",
- "strengths": "Kubelka-Munk oil model with bristles, drying and cracks, controlled entirely by agents.",
+ "strengths": "Oil paint with bristles, drying, and cracks. AI agents do all the painting.",
  "traction": "168 stars, 20 forks on GitHub",
  "sources": [
   {
@@ -57,7 +57,7 @@
   },
   "desktop": {
    "v": "partial",
-   "note": "Built with Cargo; platforms not listed",
+   "note": "You build it from its source code",
    "src": [
     1
    ]
@@ -102,7 +102,7 @@
   },
   "pigment": {
    "v": "yes",
-   "note": "Kubelka-Munk, paint from named tubes",
+   "note": "Mixes like real pigment, from named tubes",
    "src": [
     1
    ]
@@ -238,7 +238,7 @@
   },
   "agentapi": {
    "v": "yes",
-   "note": "easel CLI, MCP adapter, HTTP",
+   "note": "AI agents paint through a command line, MCP, or HTTP",
    "src": [
     1
    ]
@@ -275,7 +275,7 @@
   }
  },
  "year": 2026,
- "yearNote": "first commit September 22, 2026",
+ "yearNote": "first code September 22, 2026",
  "era": "studio",
  "oekaki": false,
  "parents": [],
@@ -333,7 +333,7 @@
   "file": "screens/stillwet.webp",
   "w": 1280,
   "h": 800,
-  "alt": "The stillwet studio page with a simulated oil painting of a flooded quarry at dusk, the painter's notes, and a replay timeline.",
+  "alt": "Stillwet’s studio page with a simulated oil painting of a flooded quarry at dusk, the painter’s notes, and a replay timeline.",
   "url": "https://stillwet.art/studio/",
   "site": "stillwet.art",
   "how": "captured",
@@ -342,8 +342,7 @@
  },
  "tags": {
   "platforms": [
-   "Mac",
-   "Linux"
+   "Mac"
   ],
   "cost": "free",
   "open": "yes",

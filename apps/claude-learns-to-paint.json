@@ -15,8 +15,8 @@
  "price": "Free",
  "tech": "WebGL2, plain JS, Kubelka-Munk pigments; Node CLI and Claude Code skill",
  "summary": "A WebGL paint simulator (watercolor, sumi-e ink, pencil, gouache) plus a Claude Code skill that paints with it from reference images. Every finished painting replays exactly.",
- "strengths": "Agent-driven painting with a stroke-action CLI and deterministic replays.",
- "traction": "7 stars",
+ "strengths": "An AI agent paints by sending strokes as typed commands.",
+ "traction": "7 GitHub stars",
  "sources": [
   {
    "url": "https://github.com/ShinMegamiBoson/claude-learns-to-paint",
@@ -226,7 +226,7 @@
   },
   "deterministic": {
    "v": "yes",
-   "note": "replays are deterministic, warns on code change",
+   "note": "Warns if the code has changed since the painting was made",
    "src": [
     1
    ]
@@ -280,11 +280,11 @@
   }
  },
  "year": 2026,
- "yearNote": "first commit October 5, 2026",
+ "yearNote": "first code October 5, 2026",
  "era": "browser",
  "oekaki": false,
  "parents": [],
- "story": "A GitHub user published this project in October 2026. Claude, working in Claude Code, built a paint simulator and a skill, a set of written instructions, then used them to teach itself to paint.[^1,2,3] Every finished painting is recorded and replays exactly.[^1]",
+ "story": "A GitHub user published this project in October 2026. Claude, working in Claude Code, built a paint simulator and a skill, a set of written instructions, then used them to teach itself to paint.[^1,2,3]",
  "cites": {
   "year": [
    3,
@@ -345,7 +345,6 @@
   "url": "https://raw.githack.com/ShinMegamiBoson/claude-learns-to-paint/main/index.html",
   "site": "raw.githack.com",
   "how": "captured",
-  "license": "MIT (repository)",
   "version": "December 23, 2026",
   "read": "2026-12-23"
  },

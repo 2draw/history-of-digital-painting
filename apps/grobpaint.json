@@ -52,10 +52,10 @@
   }
  ],
  "year": 2026,
- "yearNote": "first commit early March 2026; shown on Hacker News March 14, 2026",
+ "yearNote": "first code early March 2026; shown on Hacker News March 14, 2026",
  "era": "browser",
  "parents": [],
- "story": "GrobPaint is a small paint program by groverburger, shown on Hacker News in March 2026.[^1,3] It was made because Paint.NET does not run on macOS, and GrobPaint aims for the most needed tools, not a full copy.[^1] It runs in a browser or in its own window, with layers, blend modes, and selection tools.[^1] Its README says it was built with significant help from Claude.[^1]",
+ "story": "groverburger showed GrobPaint on Hacker News in March 2026.[^3] It was made because Paint.NET does not run on macOS, and GrobPaint aims for the most needed tools, not a full copy.[^1] Its README says it was built with significant help from Claude.[^1]",
  "cites": {
   "year": [
    3,
@@ -377,7 +377,6 @@
   "w": 1280,
   "h": 800,
   "alt": "The GrobPaint window: wavy bands of flat color on a white canvas, with tools, colors, and layers around it.",
-  "by": "groverburger",
   "url": "https://groverburger.github.io/grobpaint/",
   "site": "groverburger.github.io",
   "how": "captured",

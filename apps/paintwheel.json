@@ -6,11 +6,11 @@
  "status": "prototype",
  "url": "https://github.com/miapritchina/paintwheel",
  "platforms": "Browser, incl. iPhone/iPad Safari",
- "price": "Free (no license file found)",
- "tech": "WebGL2 fragment-shader passes, RGBA32F/16F ping-pong textures",
+ "price": "Free",
+ "tech": "WebGL2",
  "summary": "A live simulation of wet watercolor with 12 real pigments, based on a 1997 research paper.",
- "strengths": "Physically-based watercolor with measured pigment K/S, granulation and backruns.",
- "traction": "1 star",
+ "strengths": "Watercolor simulated from measured pigments, with granulation and backruns.",
+ "traction": "1 GitHub star",
  "sources": [
   {
    "url": "https://github.com/miapritchina/paintwheel",
@@ -117,14 +117,14 @@
   },
   "drying": {
    "v": "yes",
-   "note": "evaporation, backruns",
+   "note": "Evaporation and backruns",
    "src": [
     1
    ]
   },
   "ground": {
    "v": "yes",
-   "note": "procedural paper height field",
+   "note": "Paper with a simulated surface",
    "src": [
     1
    ]
@@ -149,7 +149,7 @@
   },
   "bristles": {
    "v": "partial",
-   "note": "hairs run out to dry-brush",
+   "note": "Hairs run dry during a stroke",
    "src": [
     1
    ]
@@ -204,7 +204,7 @@
   },
   "undo": {
    "v": "partial",
-   "note": "two-finger tap undo",
+   "note": "Two-finger tap",
    "src": [
     1
    ]
@@ -259,7 +259,7 @@
   }
  },
  "year": 2026,
- "yearNote": "first commit July 30, 2026",
+ "yearNote": "first code July 30, 2026",
  "era": "browser",
  "oekaki": false,
  "parents": [

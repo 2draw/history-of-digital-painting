@@ -6,11 +6,10 @@
  "status": "released",
  "url": "https://www.mackiev.com/kidpix/index.html",
  "platforms": "macOS, Windows, and iPad; first the classic Macintosh and MS-DOS",
- "price": "$9.99 on the iPad; Broderbund’s 1.0 cost $59.95 in 1991",
+ "price": "$9.99 on the iPad (2026); Broderbund’s 1.0 cost $59.95 in 1991",
  "tech": "Bitmap painting with sounds",
  "summary": "A paint program for children, full of noise, stamps, and jokes.",
  "strengths": "Wacky brushes, talking letters, rubber stamps, and the Undo Guy.",
- "traction": "At one time the best-selling Macintosh application. No total was published: Craig Hickman’s own first color edition sold about 100 copies, and Broderbund gave no number",
  "sources": [
   {
    "url": "http://red-green-blue.com/kid-pix-the-early-years",
@@ -368,11 +367,6 @@
    1,
    5
   ],
-  "traction": [
-   2,
-   1,
-   6
-  ],
   "parents": [
    [
     1,
@@ -403,7 +397,7 @@
     "by": "Macintosh Repository, screenshot of Kid Pix 1.1 by Craig Hickman and Broderbund",
     "url": "https://www.macintoshrepository.org/1574-kid-pix-1-1",
     "site": "macintoshrepository.org",
-    "how": "archive",
+    "how": "other",
     "version": "version 1.1, 1991",
     "read": "2026-12-23"
    }
@@ -423,8 +417,8 @@
     "by": "My Abandonware, screenshot of Kid Pix Studio by Broderbund",
     "url": "https://www.myabandonware.com/game/kid-pix-studio-g51",
     "site": "myabandonware.com",
-    "how": "archive",
-    "version": "the Windows release, 1995",
+    "how": "other",
+    "version": "Studio for Windows, 1995",
     "read": "2026-12-23"
    }
   },
@@ -451,7 +445,7 @@
     "by": "My Abandonware, screenshot of Kid Pix Deluxe 3 by Broderbund",
     "url": "https://www.myabandonware.com/game/kid-pix-deluxe-3-g54",
     "site": "myabandonware.com",
-    "how": "archive",
+    "how": "other",
     "version": "version 3, 2000",
     "read": "2026-12-23"
    }
@@ -480,7 +474,7 @@
     "url": "https://www.iphoneaddict.fr/apps/mac/education/kid-pix-deluxe-3d.html",
     "site": "iphoneaddict.fr",
     "how": "press",
-    "version": "version 2.1.2 of Kid Pix Deluxe 3D, 2010",
+    "version": "Deluxe 3D version 2.1.2, 2010",
     "read": "2026-12-23"
    }
   },
@@ -559,7 +553,7 @@
  "try": [
   {
    "url": "https://archive.org/details/kid-pix-10",
-   "label": "Kid Pix 1.0",
+   "label": "Kid Pix, the free version",
    "kind": "emulation",
    "platform": "Browser (classic Mac)",
    "price": "free",

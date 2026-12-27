@@ -291,7 +291,7 @@
   }
  },
  "year": 2026,
- "yearNote": "first commit August 19, 2026",
+ "yearNote": "first code August 19, 2026",
  "era": "browser",
  "oekaki": false,
  "parents": [],
@@ -337,10 +337,10 @@
   "day": "2026-12-24"
  },
  "lastRelease": {
-  "date": "2026-12-14",
-  "what": "version 1.2 of the Mac app",
+  "date": "2026-12-23",
+  "what": "last change to its code",
   "src": [
-   4
+   6
   ]
  },
  "orgs": [

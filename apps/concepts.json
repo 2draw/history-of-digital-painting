@@ -6,10 +6,10 @@
  "status": "released",
  "url": "https://concepts.app",
  "platforms": "iPad, iPhone, Android, ChromeOS, and Windows",
- "price": "Free; $4.99 a month or $29.99 a year, or one-time packs from $1.99 to $39.99",
- "tech": "Vector strokes that look like pens, pencils, and markers",
+ "price": "Free; $4.99 a month or $29.99 a year, or one-time packs from $1.99 to $39.99 (2026)",
+ "tech": "Unknown",
  "summary": "An endless sketchbook for designers, where every stroke stays editable.",
- "strengths": "An infinite canvas and strokes that can be changed later.",
+ "strengths": "unknown",
  "traction": "More than 5 million downloads on Google Play; TopHatch says millions of people use it",
  "sources": [
   {
@@ -321,7 +321,7 @@
  "oekaki": false,
  "origin": null,
  "parents": [],
- "story": "TopHatch, a small team spread over several countries, released Concepts on Apple's App Store in October 2012.[^1,5] It gives an infinite canvas on which vector strokes imitate pens and markers.[^1,2] Versions for Windows, Android, and ChromeOS have been out since 2018.[^1]",
+ "story": "TopHatch, a small team spread over several countries, released Concepts on Apple's App Store in October 2012.[^1,5] Versions for Windows, Android, and ChromeOS have been out since 2018.[^1]",
  "cites": {
   "year": [
    5,
@@ -336,16 +336,9 @@
   "price": [
    2
   ],
-  "tech": [
-   1,
-   2
-  ],
   "summary": [
    1,
    2
-  ],
-  "strengths": [
-   1
   ],
   "traction": [
    4,

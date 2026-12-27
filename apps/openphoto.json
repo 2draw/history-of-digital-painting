@@ -5,16 +5,17 @@
  "kind": "app",
  "status": "beta",
  "demo": {
-  "why": "Its public work ran for one week, October 6 to 13, 2026.",
+  "why": "Its public work ran for one week.",
   "src": [
-   1
+   3,
+   7
   ]
  },
  "url": "https://openphoto.si/",
  "platforms": "macOS 11 or later",
  "price": "Free",
  "tech": "Rust, with an egui interface and a wgpu canvas",
- "summary": "A free, open-source photo editor for Mac that copies the layout, menus, shortcuts, and dialogs of Photoshop 2026. It is in early development.",
+ "summary": "A free, open-source photo editor for Mac that copies the layout, menus, shortcuts, and dialogs of Photoshop 2026.",
  "strengths": "Its filters and adjustments are tested against results saved from Photoshop.",
  "traction": "27 GitHub stars",
  "sources": [
@@ -63,10 +64,18 @@
    "site": "GitHub",
    "date": "2026-10-07",
    "read": "2026-12-24"
+  },
+  {
+   "url": "https://github.com/yuanzhixiang/openphoto/commit/d72a71c12a8d56cf3f49fc4c95372406b6de0222",
+   "title": "Record canvas implementations and unresolved native parity gates (commit)",
+   "by": "yuanzhixiang",
+   "site": "GitHub",
+   "date": "2026-10-13",
+   "read": "2026-12-27"
   }
  ],
  "year": 2026,
- "yearNote": "first commit October 6, 2026; version 0.1.0 released October 7, 2026",
+ "yearNote": "first code October 6, 2026; version 0.1.0 released October 7, 2026",
  "era": "studio",
  "parents": [
   {
@@ -74,7 +83,7 @@
    "rel": "remake of"
   }
  ],
- "story": "OpenPhoto is a free photo editor for Mac by yuanzhixiang, first released in October 2026.[^1,4] It recreates the interface of Photoshop 2026, and the project treats any difference from Photoshop as a bug.[^1] It has brushes, layers, and PSD files, while layer styles, adjustment layers, and editable type were still on its roadmap.[^1] Its code changes credit Claude as a co-author.[^3]",
+ "story": "yuanzhixiang released OpenPhoto in October 2026.[^4] It recreates the interface of Photoshop 2026, and the project treats any difference from Photoshop as a bug.[^1] It has brushes, layers, and PSD files, while layer styles, adjustment layers, and editable type were still on its roadmap.[^1] Its code changes credit Claude as a co-author.[^3]",
  "cites": {
   "year": [
    3,
@@ -110,10 +119,10 @@
   ]
  },
  "lastRelease": {
-  "date": "2026-10-07",
-  "what": "version 0.2.2",
+  "date": "2026-10-13",
+  "what": "last change to its code",
   "src": [
-   5
+   7
   ]
  },
  "orgs": [
@@ -126,7 +135,7 @@
   ],
   "cost": "free",
   "open": "yes",
-  "license": "MIT or Apache 2.0",
+  "license": "MIT or Apache-2.0",
   "draw": true,
   "ai": "yes",
   "aiSrc": [
@@ -205,7 +214,7 @@
   },
   "opensource": {
    "v": "yes",
-   "note": "MIT or Apache 2.0",
+   "note": "MIT or Apache-2.0",
    "src": [
     1
    ]

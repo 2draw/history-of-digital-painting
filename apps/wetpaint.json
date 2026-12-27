@@ -1,22 +1,23 @@
 {
  "id": "wetpaint",
  "name": "wetpaint",
- "maker": "bgyss (GitHub)",
+ "maker": "Brian Gyss (bgyss on GitHub)",
  "kind": "open-source project",
  "status": "prototype",
  "demo": {
-  "why": "All of its commits fall within two weeks, ending November 10, 2026.",
+  "why": "All of its public work, on two branches, falls between October 31 and November 10, 2026.",
   "src": [
-   2
+   1,
+   5
   ]
  },
  "url": "https://github.com/bgyss/wetpaint",
- "platforms": "Desktop (Rust) and browser via WebAssembly",
+ "platforms": "Desktop, macOS included, and browser",
  "price": "Free",
- "tech": "Rust, wgpu/WGSL, egui; CPU and optional GPU fluid sim",
+ "tech": "Rust, with wgpu to paint on the graphics card",
  "summary": "An open-source painting app that simulates watercolor, ink, oil, pastel, and more. AI agents can paint with it too.",
- "strengths": "Kubelka-Munk mixing plus a headless, deterministic, MCP-driven engine.",
- "traction": "1 star, 6 commits",
+ "strengths": "Colors mix like real pigment, and AI agents can run the whole app.",
+ "traction": "1 GitHub star",
  "sources": [
   {
    "url": "https://api.github.com/repos/bgyss/wetpaint/commits",
@@ -46,13 +47,20 @@
    "site": "GitHub",
    "date": "2026-11-02",
    "read": "2026-12-23"
+  },
+  {
+   "url": "https://github.com/bgyss/wetpaint/commit/368e8c8b42088f2b4c01d7c243b6753214b9d534",
+   "title": "gpui spike: GPU simulation in the browser (commit on a second branch)",
+   "by": "Brian Gyss",
+   "site": "GitHub",
+   "date": "2026-11-10",
+   "read": "2026-12-27"
   }
  ],
  "lastChecked": "2026-12-23",
  "features": {
   "browser": {
    "v": "yes",
-   "note": "WebAssembly build via eframe",
    "src": [
     2
    ]
@@ -77,7 +85,7 @@
   },
   "gpu": {
    "v": "yes",
-   "note": "wgpu (WebGPU/WebGL)",
+   "note": "WebGPU or WebGL",
    "src": [
     2
    ]
@@ -96,7 +104,7 @@
   },
   "opensource": {
    "v": "yes",
-   "note": "Apache-2.0 or MIT",
+   "note": "MIT or Apache-2.0",
    "src": [
     2
    ]
@@ -134,7 +142,7 @@
   },
   "drying": {
    "v": "yes",
-   "note": "Watercolor evaporates",
+   "note": "Water evaporates, and dry paint can be wet again",
    "src": [
     2
    ]
@@ -171,7 +179,7 @@
   },
   "brusheditor": {
    "v": "yes",
-   "note": ".wetbrush presets",
+   "note": "Saves brushes as files",
    "src": [
     2
    ]
@@ -191,7 +199,7 @@
   },
   "layers": {
    "v": "yes",
-   "note": "Groups, clipping, masks",
+   "note": "Groups, clipping, and masks",
    "src": [
     2
    ]
@@ -308,11 +316,11 @@
   }
  },
  "year": 2026,
- "yearNote": "first commit October 31, 2026",
+ "yearNote": "first code October 31, 2026",
  "era": "browser",
  "oekaki": false,
  "parents": [],
- "story": "A GitHub user, bgyss, made the first commit to wetpaint on October 31, 2026.[^1] It is a painting engine and app for desktop and browser. AI agents can control it through MCP, a standard for connecting them to programs.[^2]",
+ "story": "Brian Gyss published the first code of wetpaint on October 31, 2026.[^1] It is a painting engine and app for desktop and browser. AI agents can control it through MCP, a standard for connecting them to programs.[^2]",
  "cites": {
   "year": [
    1
@@ -352,7 +360,7 @@
   ]
  },
  "orgs": [
-  "bgyss"
+  "Brian Gyss"
  ],
  "byKind": "people",
  "tags": {
@@ -362,7 +370,7 @@
   ],
   "cost": "free",
   "open": "yes",
-  "license": "MIT OR Apache-2.0",
+  "license": "MIT or Apache-2.0",
   "draw": true,
   "ai": "yes",
   "aiSrc": [

@@ -10,7 +10,7 @@
  "tech": "Java applet; saves .chi layer files and PNG",
  "summary": "An open-source Java oekaki applet with layers, blend modes, textures, and pen pressure, made to be plugged into boards.",
  "strengths": "A real painting app inside an oekaki board, under GPL.",
- "traction": "small archival mirror on GitHub (7 stars)",
+ "traction": "unknown",
  "lastChecked": "2026-12-23",
  "sources": [
   {
@@ -358,9 +358,6 @@
   "tech": [
    1
   ],
-  "traction": [
-   1
-  ],
   "strengths": [
    1
   ],
@@ -403,12 +400,12 @@
   "file": "screens/chibipaint.webp",
   "w": 1277,
   "h": 752,
-  "alt": "ChibiPaint with a blank canvas and floating palettes for tools, colors, textures, brush settings, and layers.",
+  "alt": "ChibiPaint with a blank canvas and floating palettes for tools, colors, textures, brush settings, and layers; the wiki’s author drew the colored boxes.",
   "by": "Chicken Smoothie wiki; ChibiPaint by Marc Schefer",
   "url": "https://wiki.chickensmoothie.com/Oekaki_guide",
   "site": "wiki.chickensmoothie.com",
   "how": "other",
-  "version": "Chicken Smoothie’s edited build, about 2011; the wiki’s author drew the colored boxes",
+  "version": "Chicken Smoothie’s edited build, about 2011",
   "read": "2026-12-23"
  },
  "tags": {
@@ -424,7 +421,7 @@
  "try": [
   {
    "url": "https://2draw.net/draw/guest/?tool=chibipaint",
-   "label": "Chicken Paint, its successor",
+   "label": "ChickenPaint, its successor",
    "kind": "remake",
    "price": "free",
    "checked": "2026-12-23"

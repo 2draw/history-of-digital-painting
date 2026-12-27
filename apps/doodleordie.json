@@ -39,7 +39,7 @@
  "oekaki": false,
  "origin": null,
  "parents": [],
- "story": "Dylan Greene and Aaron Silverman built Doodle or Die in September 2011 for Node Knockout, a 48-hour coding contest.[^1,2] They could only spend 8 hours on it, and it still won a prize for fun.[^1] Garrett Miller and Wyn Bennett later joined the team.[^1] The game was still online in September 2026.[^3]",
+ "story": "Dylan Greene and Aaron Silverman built Doodle or Die in September 2011 for Node Knockout, a 48-hour coding contest.[^1,2] They had only 8 hours to spend on it, and it still won a prize for fun.[^1] Garrett Miller and Wyn Bennett later joined the team.[^1] The game was still online in September 2026.[^3]",
  "features": {
   "browser": {
    "v": "yes",

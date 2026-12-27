@@ -8,7 +8,7 @@
  "platforms": "iPad, iPhone, and Mac",
  "price": "Free plan; Pro is $8 a month, billed yearly",
  "tech": "Native app for Apple devices",
- "summary": "Vector drawing for the iPad, iPhone, and Mac, called Vectornator until 2023.",
+ "summary": "A vector drawing app for the iPad, iPhone, and Mac, called Vectornator until 2023.",
  "strengths": "Full vector tools on a tablet, with the Apple Pencil.",
  "traction": "Almost half a million designers a month in 2022",
  "sources": [
@@ -136,15 +136,15 @@
    "v": "unknown"
   },
   "aifeatures": {
-   "v": "partial",
-   "note": "Background removal",
+   "v": "yes",
+   "note": "Makes designs and vector art from a prompt",
    "src": [
     3
    ]
   },
   "noaccount": {
-   "v": "partial",
-   "note": "A later update made signing up required",
+   "v": "yes",
+   "note": "Guest mode; signing up was required for a time",
    "src": [
     3
    ]

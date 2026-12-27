@@ -117,7 +117,6 @@
   },
   "iphone": {
    "v": "yes",
-   "note": "Native app",
    "src": [
     1,
     4
@@ -125,7 +124,6 @@
   },
   "android": {
    "v": "yes",
-   "note": "Native app",
    "src": [
     1,
     4
@@ -331,7 +329,7 @@
   },
   "boardpost": {
    "v": "yes",
-   "note": "draws and posts in place",
+   "note": "Drawings are posted where they are drawn",
    "src": [
     1
    ]
@@ -360,7 +358,7 @@
    "text": "run by the same company"
   }
  ],
- "story": "pixiv released pixiv Sketch for the web and iOS on June 29, 2015 as a place to share doodles and unfinished drawings.[^1,2] It later added live streaming of drawing sessions[^4] and AI auto-coloring.[^3] It remains in service.[^3]",
+ "story": "pixiv released pixiv Sketch for the web and iOS on June 29, 2015 as a place to share doodles and unfinished drawings.[^1,2] It later added live streaming of drawing sessions[^4] and AI auto-coloring.[^3]",
  "cites": {
   "year": [
    1,
@@ -459,7 +457,7 @@
   "file": "screens/pixiv-sketch.webp",
   "w": 1280,
   "h": 800,
-  "alt": "Pixiv Sketch's drawing page with a crayon-like house, tree, and sun, and tools and colors down the left side.",
+  "alt": "pixiv Sketch’s drawing page with a crayon-like house, tree, and sun, and tools and colors down the left side.",
   "url": "https://sketch.pixiv.net/draw",
   "site": "sketch.pixiv.net",
   "how": "captured",

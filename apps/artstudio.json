@@ -5,9 +5,9 @@
  "status": "released",
  "url": "https://www.luckyclan.com/",
  "platforms": "iPad, iPhone, macOS",
- "price": "Free with limits; $14.99 once or $3.49 a year in the US, as listed during a half-price sale in December 2026; Mac version $19.99 on the maker’s site",
+ "price": "Free with limits; $14.99 once or $3.49 a year during a half-price sale in December 2026; $19.99 for the Mac",
  "tech": "The maker’s own ArtEngine, on Metal",
- "summary": "Painting and photo editing app that brings much of a desktop image editor to the iPad and iPhone.",
+ "summary": "A pair of painting and photo editing apps that bring much of a desktop image editor to the iPad and iPhone.",
  "strengths": "Desktop-style layers, masks, and adjustments, and a deep brush editor.",
  "traction": "unknown",
  "year": 2010,
@@ -378,7 +378,7 @@
   "url": "https://apps.apple.com/us/app/id364017607",
   "site": "apps.apple.com",
   "how": "store",
-  "version": "ArtStudio for iPad, 2019",
+  "version": "iPad version, 2019",
   "read": "2026-12-23"
  },
  "tags": {

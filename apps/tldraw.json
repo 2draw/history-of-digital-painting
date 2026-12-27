@@ -5,19 +5,20 @@
  "kind": "sdk",
  "status": "released",
  "url": "https://tldraw.dev",
- "platforms": "Web (React SDK)",
- "price": "Source available; commercial license for production use (pricing page)",
+ "platforms": "Web browser",
+ "price": "Free to develop with; using it in a product needs a license",
  "tech": "React, TypeScript, custom sync engine",
  "summary": "An endless canvas that programmers use to build whiteboard and diagram apps. It includes a simple freehand drawing tool.",
- "strengths": "A mature, extensible canvas with real-time multiplayer.",
+ "strengths": "Programmers can extend the canvas, and several people can draw on it at once.",
  "traction": "About 51.9K GitHub stars",
  "sources": [
   {
-   "url": "https://api.github.com/repos/tldraw/tldraw/commits",
-   "title": "tldraw/tldraw first commit",
-   "by": "GitHub",
-   "site": "GitHub API",
-   "read": "2026-12-23"
+   "url": "https://github.com/tldraw/tldraw/commit/b202d04bc7a6d3ff2f4841fc1e7c2504e195a027",
+   "title": "Initial commit",
+   "by": "Steve Ruiz",
+   "site": "GitHub",
+   "date": "2021-05-09",
+   "read": "2026-12-27"
   },
   {
    "url": "https://tldraw.dev",
@@ -322,11 +323,11 @@
   }
  },
  "year": 2021,
- "yearNote": "first commit May 9, 2021",
+ "yearNote": "first code May 9, 2021",
  "era": "browser",
  "oekaki": false,
  "parents": [],
- "story": "The tldraw repository opened in May 2021.[^1] The project is an endless canvas with freehand drawing, offered as a React kit for building whiteboards and diagram apps.[^2,3]",
+ "story": "The tldraw repository opened in May 2021.[^1]",
  "cites": {
   "year": [
    1
@@ -444,14 +445,11 @@
  },
  "tags": {
   "platforms": [
-   "Web",
-   "Mac",
-   "Windows",
-   "Linux"
+   "Web"
   ],
   "cost": "free with paid extras",
   "open": "no",
-  "license": "tldraw license (source available; production use of the SDK is limited)",
+  "license": "tldraw license (source available)",
   "draw": true,
   "ai": "no"
  },

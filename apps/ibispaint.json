@@ -5,9 +5,9 @@
  "status": "released",
  "url": "https://ibispaint.com/",
  "platforms": "iPad and iPhone, Android, Windows, macOS",
- "price": "Free with ads; Premium Membership $2.99 a month or $27.99 a year in the US; ad-free edition $15.99",
+ "price": "Free with ads; Premium Membership $2.99 a month or $27.99 a year in the US; ad-free edition $15.99 (2026)",
  "tech": "C++, painting on the GPU",
- "summary": "Illustration, manga, and animation app for phones and tablets. It records the drawing process as a video, and has its own gallery site.",
+ "summary": "An app for illustration, manga, and animation on phones, tablets, and computers. It records the drawing process as a video, and has its own gallery site.",
  "strengths": "Records and shares how each drawing was made, and gives phones manga tools such as screentones and frame dividers.",
  "traction": "Over 500 million downloads by September 2025, the maker says",
  "year": 2011,
@@ -469,7 +469,7 @@
    "v": "unknown"
   }
  },
- "story": "Eiji Kamiya, the founder of ibis inc., read about Japanese videos that showed people drawing, and planned ibisPaint to bring them to the iPad.[^2,3] It came out for iPad on June 21, 2011,[^1] and for iPhone that September.[^7] Versions followed for Android in 2014,[^10] Windows in 2022,[^11] and Mac in 2025.[^12] The maker says more than 90 percent of its users are outside Japan.[^4]",
+ "story": "Eiji Kamiya, the founder of ibis inc., read about Japanese videos that showed people drawing, and planned ibisPaint to bring them to the iPad.[^2,3] It came out for iPad on June 21, 2011,[^1] and for iPhone that September.[^7] The maker says more than 90 percent of its users are outside Japan.[^4]",
  "cites": {
   "year": [
    1
@@ -513,16 +513,17 @@
   {
    "year": 2014,
    "name": "Android",
-   "what": "version 3 for Android",
+   "what": "first Android version, announced on February 28",
    "src": [
-    14
+    10
    ]
   },
   {
    "year": 2022,
    "name": "Windows",
-   "what": "Windows version",
+   "what": "first Windows version",
    "src": [
+    11,
     15
    ]
   },
@@ -537,9 +538,9 @@
   {
    "year": 2025,
    "name": "Mac",
-   "what": "Mac version by August",
+   "what": "first Mac version, released on August 28",
    "src": [
-    14
+    12
    ]
   }
  ],

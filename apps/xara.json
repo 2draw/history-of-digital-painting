@@ -4,11 +4,11 @@
  "maker": "Xara, formerly Computer Concepts",
  "kind": "app",
  "status": "released",
- "url": "https://www.xaraxone.com/designerpro-plus/whats-new/",
- "platforms": "Windows",
- "price": "$203 a year for Designer Pro+; Designer Pro X was $299 once",
- "tech": "Its own drawing engine, rewritten from ArtWorks for the Acorn Archimedes",
- "summary": "A fast vector drawing program for Windows, sold over the years as Xara Studio, CorelXARA, Xara X, and Xara Xtreme.",
+ "url": "https://www.xara.com/",
+ "platforms": "Windows; an earlier version, Xara Xtreme, also ran on Linux",
+ "price": "$203 a year for Designer Pro+, or $299 once for Designer Pro X",
+ "tech": "Its own drawing engine, rewritten for Windows from ArtWorks",
+ "summary": "A vector drawing program for Windows, sold over the years as Xara Studio, CorelXARA, Xara X, and Xara Xtreme.",
  "strengths": "Illustration, photo editing, page layout, and web design in one program.",
  "traction": "Xara says more than 2 million people had used its products by 2019",
  "sources": [
@@ -352,7 +352,8 @@
    ]
   ],
   "platforms": [
-   6
+   6,
+   7
   ],
   "price": [
    4

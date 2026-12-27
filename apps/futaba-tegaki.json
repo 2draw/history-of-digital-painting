@@ -7,9 +7,9 @@
  "url": "https://ja.wikipedia.org/wiki/ふたば☆ちゃんねる",
  "platforms": "Web",
  "price": "Free",
- "tech": "Drawing field in the post form",
+ "tech": "unknown",
  "summary": "A way to hand-draw a reply in Futaba Channel's ordinary post form.",
- "strengths": "Put drawing inside the normal reply form, outside the dedicated oekaki boards.",
+ "strengths": "unknown",
  "traction": "unknown",
  "lastChecked": "2026-12-23",
  "sources": [
@@ -227,12 +227,6 @@
   "platforms": [
    1
   ],
-  "tech": [
-   1
-  ],
-  "strengths": [
-   1
-  ],
   "summary": [
    1
   ]
@@ -258,7 +252,7 @@
   "url": "https://may.2chan.net/b/res/1455038035.htm",
   "site": "may.2chan.net",
   "how": "captured",
-  "version": "December 23, 2026",
+  "version": "December 2026",
   "read": "2026-12-23"
  },
  "tags": {

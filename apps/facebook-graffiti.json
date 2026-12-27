@@ -8,7 +8,7 @@
  "platforms": "Web browser, inside Facebook",
  "price": "Free; carried sponsored contests",
  "tech": "unknown",
- "summary": "A Facebook app for drawing pictures on friends' profiles and walls.",
+ "summary": "An app for drawing pictures on friends' profiles and walls.",
  "strengths": "Put drawing where people already were.",
  "traction": "37 million drawings by December 2007, by the makers' count",
  "lastChecked": "2026-12-23",
@@ -48,7 +48,7 @@
  "year": 2007,
  "yearNote": "May 2007",
  "ended": 2014,
- "endedNote": "withdrawal: one report from May 2014 lists Wall Graffiti among the apps Facebook retired; no notice from the makers found",
+ "endedNote": "one report from May 2014 lists Wall Graffiti among the apps Facebook retired; no notice from the makers found",
  "era": "social",
  "oekaki": false,
  "origin": null,
@@ -277,7 +277,7 @@
    "n": 4000000,
    "unit": "users",
    "year": 2007,
-   "text": "almost 4 million users in June 2007",
+   "text": "almost 4 million users in June",
    "src": [
     2
    ]
@@ -286,7 +286,7 @@
    "n": 37000000,
    "unit": "works",
    "year": 2007,
-   "text": "more than 37 million drawings by December 2007, by the makers' count",
+   "text": "more than 37 million drawings by December, by the makers' count",
    "src": [
     1
    ]
@@ -295,7 +295,7 @@
    "n": 300000,
    "unit": "active",
    "year": 2007,
-   "text": "more than 300,000 people a day in December 2007, by the makers' count (daily, not monthly)",
+   "text": "more than 300,000 people a day in December, by the makers' count",
    "src": [
     1
    ]

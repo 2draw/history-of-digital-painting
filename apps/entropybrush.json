@@ -345,11 +345,11 @@
   }
  },
  "year": 2026,
- "yearNote": "first commit June 24, 2026; on the App Store since September 14, 2026",
+ "yearNote": "first code June 24, 2026; on the App Store since September 14, 2026",
  "era": "studio",
  "oekaki": false,
  "parents": [],
- "story": "entropybrush began on GitHub in June 2026 as a desktop oil painting simulator, and reached the App Store in September.[^1,2,5] The brush is a set of springy bristles, each with its own load of paint, and the paint levels, drips, and dries into relief.[^2,6] Its README says it was built with Claude Code, and its code changes credit Claude as a co-author.[^1,2] The maker's longer aim is to have a painting machine repeat a recorded session with real paint.[^2]",
+ "story": "entropybrush began on GitHub in June 2026 as a desktop oil painting simulator, and reached the App Store in September.[^1,2,5] The brush is a set of springy bristles, each with its own load of paint.[^2,6] Its README says it was built with Claude Code, and its code changes credit Claude as a co-author.[^1,2] The maker's longer aim is to have a painting machine repeat a recorded session with real paint.[^2]",
  "cites": {
   "year": [
    1
@@ -453,9 +453,9 @@
   "alt": "entropybrush on an iPad: a tilted canvas with thick, textured red, yellow, and blue paint, and a panel of bristle and flow settings.",
   "by": "Dan Newcome",
   "url": "https://apps.apple.com/us/app/entropy-brush/id6809919642",
-  "site": "App Store",
-  "how": "developer",
-  "version": "version 1.0.14",
+  "site": "apps.apple.com",
+  "how": "store",
+  "version": "version 1.0.14, 2026",
   "read": "2026-12-24"
  },
  "size": "indie",

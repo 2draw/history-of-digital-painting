@@ -6,11 +6,11 @@
  "status": "released",
  "url": "https://www.adobe.com/products/fresco.html",
  "platforms": "iPad, iPhone, Windows",
- "price": "Free for everyone since Oct 2024 (Premium subscription ended)",
- "tech": "Native; GPU-accelerated live brush engine",
+ "price": "Free since October 2024; before that, some features needed a paid plan",
+ "tech": "unknown",
  "summary": "Adobe's stylus-first painting app with live watercolor and oil brushes.",
  "strengths": "Live watercolor and oil brushes that blend like real paint, plus Creative Cloud integration.",
- "traction": "Unknown; popular with Adobe iPad users",
+ "traction": "unknown",
  "sources": [
   {
    "url": "https://blog.adobe.com/en/publish/2018/10/15/introducing-project-gemini",
@@ -167,12 +167,10 @@
    ]
   },
   "noaitraining": {
-   "v": "partial",
-   "note": "Adobe policy on customer content; Firefly features exist"
+   "v": "unknown"
   },
   "aifeatures": {
-   "v": "partial",
-   "note": "Some Firefly tie-ins"
+   "v": "unknown"
   },
   "noaccount": {
    "v": "no",
@@ -328,7 +326,9 @@
   },
   "timelapse": {
    "v": "yes",
-   "note": "Process replay export"
+   "src": [
+    8
+   ]
   },
   "replay": {
    "v": "no"
@@ -421,7 +421,7 @@
   "price": [
    5,
    6,
-   7
+   9
   ],
   "strengths": [
    4,
@@ -492,14 +492,6 @@
    "src": [
     9
    ]
-  },
-  {
-   "year": 2024,
-   "name": "Free",
-   "what": "free for everyone",
-   "src": [
-    6
-   ]
   }
  ],
  "orgs": [
@@ -511,11 +503,12 @@
   "w": 1280,
   "h": 720,
   "alt": "Adobe Fresco with the watercolor Live Brushes panel open beside a painting of a person by a train window, and layers at right.",
-  "by": "TechRadar (Future), review of Adobe Fresco",
+  "by": "TechRadar",
   "url": "https://www.techradar.com/reviews/adobe-fresco-review",
   "site": "techradar.com",
   "how": "press",
-  "read": "2026-12-23"
+  "read": "2026-12-23",
+  "version": "December 2022"
  },
  "tags": {
   "platforms": [

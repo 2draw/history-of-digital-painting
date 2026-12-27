@@ -30,29 +30,11 @@
  ],
  "versions": [
   {
-   "year": 2015,
-   "name": "IMVU",
-   "what": "IMVU's purchase, made in January, was announced on March 19 and set off a backlash among members.",
-   "src": [
-    9,
-    3
-   ]
-  },
-  {
    "year": 2021,
-   "name": "Independent again",
-   "what": "Dragoneer became sole owner through Frost Dragon Art, and the site began adding the Ruffle emulator to keep 15 years of Flash work playable.",
+   "name": "Flash emulator",
+   "what": "The site began adding Ruffle, a Flash emulator, to keep 15 years of Flash work playable.",
    "src": [
     4
-   ]
-  },
-  {
-   "year": 2022,
-   "name": "AI ban",
-   "what": "AI-generated submissions were added to the work the site does not accept.",
-   "src": [
-    5,
-    6
    ]
   },
   {
@@ -357,8 +339,9 @@
   "url": "https://www.furaffinity.net/",
   "site": "furaffinity.net",
   "how": "captured",
-  "version": "its front page in December 2026, banner by Himmis",
-  "read": "2026-12-23"
+  "version": "its front page in December 2026",
+  "read": "2026-12-23",
+  "by": "Fur Affinity, banner by Himmis"
  },
  "try": [
   {

@@ -6,10 +6,10 @@
  "status": "released",
  "url": "https://klad.studio",
  "platforms": "macOS and Windows (Linux from source)",
- "price": "Free to build from source for personal use and for companies under EUR 500,000 a year in revenue (larger ones need a yearly seat per user); EUR 29 once for signed installers",
+ "price": "EUR 29 once for the installers; free to build from source for personal use and small companies (2026)",
  "tech": "Rust; CLI for agents",
- "summary": "A 2D painting and animation app that a person and an AI agent share by typed commands. Every stroke stays editable.",
- "strengths": "Strokes, shapes and text are stored as editable data, so agents and people can work on one drawing.",
+ "summary": "A 2D painting and animation app. A person paints by hand, and an AI agent works on the same drawing by typed commands. Every stroke stays editable.",
+ "strengths": "Strokes, shapes, and text are stored as editable data.",
  "traction": "384 GitHub stars",
  "sources": [
   {
@@ -358,11 +358,11 @@
   }
  },
  "year": 2026,
- "yearNote": "version 0.1.0, first commit November 4, 2026",
+ "yearNote": "version 0.1.0, first code November 4, 2026",
  "era": "studio",
  "oekaki": false,
  "parents": [],
- "story": "Klad appeared on GitHub in November 2026.[^1,2] Its author, ambewas, introduced it on Hacker News.[^3] A person and an AI coding agent paint and animate in it together, and every stroke stays editable.[^4,5]",
+ "story": "Klad appeared on GitHub in November 2026.[^1,2] Its author, ambewas, introduced it on Hacker News.[^3]",
  "cites": {
   "year": [
    2,

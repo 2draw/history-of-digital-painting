@@ -7,7 +7,7 @@
  "url": "https://drawpile.net/",
  "platforms": "Windows, macOS, Linux, Android, web",
  "price": "Free",
- "tech": "C++/Qt with a Rust paint engine; web build",
+ "tech": "C and C++, with some Rust",
  "summary": "An open-source program for many people to draw, paint, and animate on one canvas over the network.",
  "strengths": "Free, self-hostable shared canvas with recording and timelapse.",
  "traction": "1,379 GitHub stars",
@@ -109,6 +109,12 @@
    "by": "Drawpile",
    "site": "Drawpile Help",
    "read": "2026-12-23"
+  },
+  {
+   "url": "https://api.github.com/repos/drawpile/Drawpile/languages",
+   "title": "drawpile/Drawpile languages (repository API)",
+   "site": "GitHub",
+   "read": "2026-12-27"
   }
  ],
  "year": 2006,
@@ -128,7 +134,7 @@
    "text": "parts of its painting code are based on GIMP’s"
   }
  ],
- "story": "Drawpile 0.1.0 was released on December 27, 2006,[^3] and let people draw together over a network from January 2007.[^3] After a hiatus, callaa announced version 1.0 in July 2015, with layers and multiuser undo.[^4] It is still developed and now runs on desktop, Android, and the web.[^1]",
+ "story": "Drawpile 0.1.0 was released on December 27, 2006,[^3] and let people draw together over a network from January 2007.[^3] After a hiatus, layers and multiuser undo were added, and callaa released version 1.0 in July 2015.[^4] In December 2026 it ran on computers, Android, and the web.[^1]",
  "features": {
   "browser": {
    "v": "yes",
@@ -414,6 +420,9 @@
    [
     11
    ]
+  ],
+  "tech": [
+   16
   ]
  },
  "icon": {
@@ -439,19 +448,10 @@
  },
  "reach": [
   {
-   "n": 84785,
-   "unit": "downloads",
-   "year": 2026,
-   "text": "84,785 downloads of one file, the Windows installer of version 2.2.1, by GitHub’s count",
-   "src": [
-    8
-   ]
-  },
-  {
    "n": 35655,
    "unit": "downloads",
    "year": 2026,
-   "text": "35,655 downloads from SourceForge since 2006, by its count",
+   "text": "over 35,000 downloads from SourceForge since 2006, by its count",
    "src": [
     9
    ]
@@ -460,7 +460,7 @@
    "n": 34854,
    "unit": "downloads",
    "year": 2026,
-   "text": "34,854 installs on Linux from Flathub, by Flathub’s count",
+   "text": "over 34,000 installs on Linux from Flathub, by its count",
    "src": [
     10
    ]
@@ -468,17 +468,9 @@
  ],
  "versions": [
   {
-   "year": 2008,
-   "name": "0.5",
-   "what": "network code rewritten, tile-based drawing",
-   "src": [
-    3
-   ]
-  },
-  {
    "year": 2013,
    "name": "0.7",
-   "what": "layers, new server and protocol",
+   "what": "layers",
    "src": [
     3
    ]
@@ -500,17 +492,9 @@
    ]
   },
   {
-   "year": 2017,
-   "name": "2.0",
-   "what": "stable release, incompatible with 1.x sessions",
-   "src": [
-    12
-   ]
-  },
-  {
    "year": 2019,
    "name": "2.1",
-   "what": "new brush protocol, redesigned chat",
+   "what": "redesigned chat",
    "src": [
     3
    ]
@@ -518,7 +502,7 @@
   {
    "year": 2025,
    "name": "2.3",
-   "what": "clipping layers, fast reconnects",
+   "what": "clipping layers",
    "src": [
     13
    ]

@@ -211,7 +211,7 @@
   },
   "layers": {
    "v": "yes",
-   "note": "Up to 16, shared; normal, multiply, and screen",
+   "note": "Up to 16, shared",
    "src": [
     4
    ]
@@ -416,7 +416,7 @@
   "file": "screens/multidraw.webp",
   "w": 1280,
   "h": 800,
-  "alt": "SoloDraw, MultiDraw's drawing screen for one person, with a house, tree, and sun, tools on the left, and layers on the right.",
+  "alt": "SoloDraw, MultiDraw’s drawing screen for one person, with a house, tree, and sun, tools on the left, and layers on the right.",
   "url": "https://world.multidraw.app/solodraw/?lang=en",
   "site": "world.multidraw.app",
   "how": "captured",

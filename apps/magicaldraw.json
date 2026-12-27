@@ -1,7 +1,7 @@
 {
  "id": "magicaldraw",
  "name": "MagicalDraw",
- "maker": "kuku (kukusama)",
+ "maker": "Kukusama",
  "kind": "community",
  "status": "released",
  "url": "https://draw.kuku.lu/",
@@ -300,7 +300,7 @@
  "oekaki": false,
  "origin": null,
  "parents": [],
- "story": "MagicalDraw is a room-based drawing chat from Kukusama, at draw.kuku.lu.[^1,2] Its copyright line starts in 2011, and in March 2013 it advertised rooms made in a second, with no sign-up and no Flash.[^6] It runs on both smartphones and computers.[^2] An iOS app was released in February 2014.[^3]",
+ "story": "MagicalDraw’s copyright line starts in 2011, and in March 2013 it advertised rooms made in a second, with no sign-up and no Flash.[^6] It runs on both smartphones and computers.[^2] An iOS app was released in February 2014.[^3]",
  "cites": {
   "maker": [
    1
@@ -366,14 +366,14 @@
    "n": 1641,
    "unit": "boards",
    "year": 2026,
-   "text": "1,641 drawing rooms active, with 3,177 people in them, when we looked in December 2026",
+   "text": "1,641 drawing rooms open, with 3,177 people in them, in December",
    "src": [
     2
    ]
   }
  ],
  "orgs": [
-  "kuku"
+  "Kukusama"
  ],
  "byKind": "people",
  "shot": {

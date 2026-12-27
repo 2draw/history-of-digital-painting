@@ -8,7 +8,7 @@
  "platforms": "iOS, Android, and Windows Phone",
  "price": "Free with ads, or a paid version without them",
  "tech": "unknown",
- "summary": "A two-player phone game: one person draws a word, and the other watches the drawing replay and guesses it.",
+ "summary": "A two-player phone game: one person drew a word, and the other watched the drawing replay and guessed it.",
  "strengths": "Turns could be taken at any time, with no time limit.",
  "traction": "100 million downloads and 11 billion drawings in its first year, by Zynga's count",
  "lastChecked": "2026-12-23",
@@ -76,7 +76,7 @@
  "year": 2012,
  "yearNote": "released February 6, 2012",
  "ended": 2022,
- "endedNote": "shutdown: Zynga closed the game and took it off the stores on December 15, 2022",
+ "endedNote": "Zynga closed the game and took it off the stores on December 15, 2022",
  "era": "game",
  "oekaki": false,
  "origin": null,
@@ -349,16 +349,7 @@
    "n": 14600000,
    "unit": "active",
    "year": 2012,
-   "text": "14.6 million people a day at its peak in spring 2012 (a daily count, not monthly)",
-   "src": [
-    3
-   ]
-  },
-  {
-   "n": 9100000,
-   "unit": "active",
-   "year": 2012,
-   "text": "down to 9.1 million people a day by May 2012 (a daily count, not monthly)",
+   "text": "14.6 million people a day at its spring peak",
    "src": [
     3
    ]
@@ -390,7 +381,7 @@
   "file": "screens/drawsomething.webp",
   "w": 720,
   "h": 1174,
-  "alt": "Draw Something on an Android phone: a player drawing the word 'sideburn', with paint colors, brush sizes, eraser, and Done button.",
+  "alt": "Draw Something on an Android phone: a face in profile with an arrow to a red block, under the paint colors and above the brush sizes, eraser, and Done button.",
   "by": "Pocket Gamer (game by OMGPOP)",
   "url": "https://www.pocketgamer.com/draw-something/review/",
   "site": "pocketgamer.com",

@@ -8,9 +8,9 @@
  "platforms": "Desktop (Scala/JVM)",
  "price": "Free",
  "tech": "Scala on the JVM; procedural brushes",
- "summary": "Open-source paint program focused on usability and procedural features.",
- "strengths": "Procedural brush features.",
- "traction": "1 star; last push 2012-06-06",
+ "summary": "Open-source paint program for desktop computers, written by one developer.",
+ "strengths": "Each brush can be tuned for color, texture, size, and softness, and brushes used lately are kept in a list.",
+ "traction": "1 GitHub star",
  "sources": [
   {
    "url": "https://github.com/zzorn/flowpaint",
@@ -39,6 +39,13 @@
    "by": "zzorn",
    "site": "GitHub",
    "read": "2026-12-23"
+  },
+  {
+   "url": "https://web.archive.org/web/20100210203702/http://www.flowpaint.org/",
+   "title": "Flowpaint",
+   "by": "zzorn",
+   "site": "flowpaint.org",
+   "read": "2026-12-27"
   }
  ],
  "lastChecked": "2026-12-23",
@@ -228,9 +235,9 @@
   }
  },
  "year": 2008,
- "yearNote": "first commit November 13, 2008; no tagged release date found",
+ "yearNote": "first code November 13, 2008; no tagged release date found",
  "ended": 2012,
- "endedNote": "last push June 6, 2012; abandoned",
+ "endedNote": "last change to its code, June 6, 2012",
  "era": "studio",
  "oekaki": false,
  "parents": [],
@@ -251,7 +258,7 @@
    1
   ],
   "strengths": [
-   1
+   5
   ],
   "traction": [
    1,
@@ -275,13 +282,6 @@
   "stars": 1,
   "day": "2026-12-23"
  },
- "lastRelease": {
-  "date": "2012-06-06",
-  "what": "last change to its code",
-  "src": [
-   4
-  ]
- },
  "orgs": [
   "Hans Häggström"
  ],
@@ -295,7 +295,7 @@
   "url": "https://web.archive.org/web/20100210203702/http://www.flowpaint.org/",
   "site": "web.archive.org",
   "how": "developer",
-  "version": "0.2 Beta",
+  "version": "version 0.2 beta",
   "read": "2026-12-23"
  },
  "tags": {

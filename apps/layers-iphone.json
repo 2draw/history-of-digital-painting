@@ -7,17 +7,16 @@
  "platforms": "iPhone and iPod touch; iPad since 2010",
  "price": "iPad version $6.99, with a Pro upgrade for $2.99, in 2010",
  "tech": "Native iOS app",
- "summary": "Early iPhone painting app with real layers, made for artists who wanted to finish their work in Photoshop.",
- "strengths": "Up to five layers on a phone, and Photoshop files with the layers intact.",
+ "summary": "Early iPhone painting app with layers, made for artists who wanted to finish their work in Photoshop.",
+ "strengths": "unknown",
  "traction": "unknown",
  "year": 2009,
  "yearNote": "version 1.0 announced on July 20, 2009",
  "lastRelease": {
   "date": "2010-04-08",
-  "what": "iPad version 2.1, the last release documented here; later updates are likely, and the app is no longer on the US App Store in December 2026",
+  "what": "iPad version 2.1, the last one we found",
   "src": [
-   4,
-   5
+   4
   ]
  },
  "sources": [
@@ -310,13 +309,8 @@
    1,
    2
   ],
-  "strengths": [
-   2,
-   3
-  ],
   "lastRelease": [
-   4,
-   5
+   4
   ]
  },
  "era": "mobile",
@@ -337,7 +331,7 @@
   "url": "https://www.iclarified.com/4588/gotownet-releases-layers-10",
   "site": "iclarified.com",
   "how": "press",
-  "version": "1.0 (2009)",
+  "version": "version 1.0, 2009",
   "read": "2026-12-23"
  },
  "tags": {

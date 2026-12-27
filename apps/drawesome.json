@@ -7,10 +7,10 @@
  "url": "https://draw.uy/",
  "platforms": "Web browser on computers, tablets, and phones",
  "price": "Free",
- "tech": "Runs in the browser; strokes are kept as editable paths",
- "summary": "A free site for drawing and chatting with friends in rooms, each with one endless canvas; it began with draw-and-guess games.",
+ "tech": "Unknown",
+ "summary": "A free site for drawing and chatting with friends in rooms, each with one endless canvas.",
  "strengths": "A full set of paint tools on a shared canvas, with no account.",
- "traction": "43 users of its Chrome extension",
+ "traction": "unknown",
  "lastChecked": "2026-12-23",
  "sources": [
   {
@@ -319,7 +319,7 @@
   },
   "game": {
    "v": "yes",
-   "note": "Built in at first; now played by hand",
+   "note": "Built in at first; players now run it themselves in the chat",
    "src": [
     1
    ]
@@ -348,17 +348,11 @@
   "price": [
    1
   ],
-  "tech": [
-   1
-  ],
   "summary": [
    1
   ],
   "strengths": [
    1
-  ],
-  "traction": [
-   2
   ]
  },
  "icon": {

@@ -6,7 +6,7 @@
  "status": "released",
  "url": "https://www.aseprite.org/",
  "platforms": "Windows, macOS, Linux",
- "price": "$19.99 on Steam; the trial cannot save",
+ "price": "$19.99 on Steam (2026); the trial cannot save",
  "tech": "C++ and Lua",
  "summary": "Pixel art and sprite animation editor for game makers. Frames, layers, and palettes are built around small images.",
  "strengths": "Pixel-perfect strokes, onion skin, and sprite sheets in one small program.",

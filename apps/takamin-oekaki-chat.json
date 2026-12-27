@@ -212,7 +212,7 @@
   },
   "selection": {
    "v": "yes",
-   "note": "move, copy, scale and rotate a rectangle",
+   "note": "Move, copy, scale, and rotate a rectangle",
    "src": [
     2
    ]
@@ -377,7 +377,7 @@
   "file": "screens/takamin-oekaki-chat.webp",
   "w": 1280,
   "h": 960,
-  "alt": "Takamin drawing chat's Classic layout with colored lines on a shared canvas, tools at left, and a chat box below.",
+  "alt": "Takamin drawing chat’s Classic layout with colored lines on a shared canvas, tools at left, and a chat box below.",
   "by": "Takamichi Suzuki, takamin.com user manual",
   "url": "https://www.takamin.com/help/",
   "site": "takamin.com",

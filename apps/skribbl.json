@@ -7,7 +7,6 @@
  "url": "https://skribbl.io/",
  "platforms": "Web browser, phones included",
  "price": "Free",
- "tech": "Runs in the browser",
  "summary": "A free drawing and guessing game: each round one player draws a word and the others type guesses.",
  "strengths": "Private rooms with custom words, in many languages.",
  "traction": "27,913 votes on CrazyGames, one of the sites that carry it",
@@ -49,7 +48,7 @@
  "oekaki": false,
  "origin": null,
  "parents": [],
- "story": "skribbl.io was online by February 2017 as a free drawing and guessing game with private rooms.[^1] It is made by ticedev.[^2,4] Private rooms grew to 12 players,[^2] and a redesign on November 9, 2022, added phone support, an undo button, and rooms for up to 20.[^3]",
+ "story": "skribbl.io was online by February 2017, with private rooms.[^1] It is made by ticedev.[^2,4] Private rooms grew to 12 players,[^2] and a redesign on November 9, 2022, added phone support, an undo button, and rooms for up to 20.[^3]",
  "lastRelease": {
   "date": "2022-11-09",
   "what": "redesign, the last news on its front page",

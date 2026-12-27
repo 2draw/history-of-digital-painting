@@ -291,7 +291,7 @@
  "oekaki": true,
  "origin": null,
  "parents": [],
- "story": "AXNOS Paint was made unofficially by artists who draw on Niconico Pedia, to add what the site’s own drawing app lacked, such as layers.[^4] It was already in use by March 2022.[^4] Its open-source version 2.0.0, a JavaScript library for oekaki board operators, was published in May 2024 under MPL-2.0.[^1,2] In August 2024 development moved fully to GitHub as the Niconico Community service ended.[^2] Board scripts such as POTI-board’s successor offer AXNOS Paint among their apps.[^3]",
+ "story": "AXNOS Paint was made unofficially by artists who draw on Niconico Pedia, to add what the site’s own drawing app lacked, such as layers.[^4] It was already in use by March 2022.[^4] Its open-source version 2.0.0, a JavaScript library for oekaki board operators, was published in May 2024 under MPL-2.0.[^1,2] In August 2024 development moved fully to GitHub as the Niconico Community service ended.[^2] Board scripts such as poti-kaini, the successor to POTI-board, offer AXNOS Paint among their apps.[^3]",
  "cites": {
   "year": [
    4,

@@ -7,7 +7,7 @@
  "url": "https://en.wikipedia.org/wiki/Art_Academy",
  "platforms": "Nintendo DS (DSiWare first), 3DS, Wii U",
  "price": "Sold as a game; the DSiWare parts cost 800 points each",
- "tech": "Console software drawn with a stylus",
+ "tech": "Unknown",
  "summary": "Drawing and painting course on Nintendo consoles, with step-by-step lessons and a free paint mode. For beginners.",
  "strengths": "It teaches real technique with pencils and paint that imitate the real thing.",
  "traction": "1.90 million copies by March 2011, according to Nintendo; 2.33 million in a later industry report",
@@ -282,7 +282,7 @@
  "year": 2009,
  "yearNote": "September 14, 2009, as DSiWare in North America",
  "ended": 2023,
- "endedNote": "withdrawal from sale: Nintendo ended 3DS and Wii U eShop purchases on March 27, 2023; the last game came out in May 2016",
+ "endedNote": "Nintendo ended 3DS and Wii U eShop purchases on March 27, 2023; the last game came out in May 2016",
  "era": "console",
  "oekaki": false,
  "origin": null,
@@ -306,9 +306,6 @@
   "price": [
    1
   ],
-  "tech": [
-   1
-  ],
   "traction": [
    3,
    4
@@ -325,7 +322,7 @@
    "n": 1900000,
    "unit": "copies",
    "year": 2011,
-   "text": "1.90 million copies of the DS game by March 2011, according to Nintendo",
+   "text": "1.90 million copies of the DS game by March, according to Nintendo",
    "src": [
     3
    ]
@@ -334,7 +331,7 @@
    "n": 2330000,
    "unit": "copies",
    "year": 2020,
-   "text": "2.33 million copies of the DS game, by a 2020 Japanese industry report",
+   "text": "2.33 million copies of the DS game, by a Japanese industry report",
    "src": [
     4
    ]
@@ -370,7 +367,7 @@
   "url": "https://worthplaying.com/article/2011/1/8/reviews/79201-nds-review-art-academy/",
   "site": "worthplaying.com",
   "how": "press",
-  "version": "Nintendo DS version, 2011",
+  "version": "Nintendo DS version, 2010",
   "read": "2026-12-23"
  },
  "tags": {

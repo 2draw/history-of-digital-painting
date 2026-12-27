@@ -48,13 +48,8 @@
  "era": "game",
  "oekaki": false,
  "origin": null,
- "parents": [
-  {
-   "id": "brokenpicturetelephone",
-   "rel": "inspired by"
-  }
- ],
- "story": "Jeremiah Freyholtz released Drawception as an early beta on March 26, 2012.[^2] Broken Picture Telephone was offline at the time, and a blog that April presented Drawception as the game that took its place.[^3] It is still run and funded by one independent developer, who hopes optional account upgrades will one day cover its costs.[^1]",
+ "parents": [],
+ "story": "Jeremiah Freyholtz released Drawception as an early beta on March 26, 2012.[^2] Broken Picture Telephone was offline at the time, and a blog that April presented Drawception as the game that took its place.[^3] In December 2026 it was run and funded by one independent developer, who hoped optional account upgrades would one day cover its costs.[^1]",
  "features": {
   "browser": {
    "v": "yes",
@@ -280,11 +275,7 @@
    1,
    3
   ],
-  "parents": [
-   [
-    3
-   ]
-  ]
+  "parents": []
  },
  "reach": [
   {

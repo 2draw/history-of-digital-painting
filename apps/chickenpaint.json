@@ -101,7 +101,7 @@
   }
  ],
  "year": 2016,
- "yearNote": "first repository commit, February 2016",
+ "yearNote": "first code, February 2016",
  "ended": null,
  "era": "browser",
  "oekaki": true,
@@ -315,14 +315,14 @@
   },
   "timelapse": {
    "v": "no",
-   "note": "not upstream; see the 2draw.net fork",
+   "note": "Only in 2draw.net’s version",
    "src": [
     5
    ]
   },
   "replay": {
    "v": "no",
-   "note": "not upstream; the 2draw.net fork records a timelapse",
+   "note": "Only in 2draw.net’s version",
    "src": [
     5,
     6
@@ -444,7 +444,7 @@
    "n": 5365,
    "unit": "works",
    "year": 2026,
-   "text": "5,365 drawings by 759 artists on 2draw.net alone, since 2009, those made in ChibiPaint before it included",
+   "text": "5,365 drawings by 759 artists on 2draw.net since 2009, counting those made in ChibiPaint",
    "src": [
     6
    ]
@@ -457,14 +457,6 @@
    "what": "new toolbar icons, unsaved-changes hint",
    "src": [
     10
-   ]
-  },
-  {
-   "year": 2026,
-   "name": "2.1",
-   "what": "new version number in About box",
-   "src": [
-    11
    ]
   }
  ],

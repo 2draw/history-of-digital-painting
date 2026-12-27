@@ -8,8 +8,8 @@
  "platforms": "Java applet",
  "price": "Free",
  "tech": "Java applet with CGI board script",
- "summary": "An oekaki board applet with layers, an airbrush, and curve tools. Posted pictures can be reopened.",
- "strengths": "The earliest known oekaki applet not written by poo, with layers within weeks of launch.",
+ "summary": "An oekaki board applet with layers, an airbrush, and curve tools. Posted pictures could be reopened.",
+ "strengths": "The earliest known oekaki applet by anyone other than poo, who made OekakiBBS. It had layers within weeks.",
  "traction": "unknown",
  "lastChecked": "2026-12-23",
  "sources": [
@@ -280,12 +280,12 @@
   "file": "screens/picturebbs.webp",
   "w": 304,
   "h": 311,
-  "alt": "The canvas window of PictureBBS's PicApp applet, with the word Canvas hand-drawn in blue over green strokes.",
+  "alt": "The canvas window of PictureBBS’s PicApp applet, with the word Canvas hand-drawn in blue over green strokes.",
   "by": "Yasuo Ohno, PicApp manual, via the Internet Archive",
   "url": "https://web.archive.org/web/20041205012137/http://wondercatstudio.com/html/PicApp_manual.htm",
   "site": "web.archive.org",
   "how": "archive",
-  "version": "PicApp 1.17 manual (2002)",
+  "version": "version 1.17, 2002",
   "read": "2026-12-23"
  },
  "tags": {

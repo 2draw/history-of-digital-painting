@@ -321,7 +321,7 @@
     },
     {
      "if": { "properties": { "era": { "const": "share" } } },
-     "else": { "required": ["platforms", "price", "tech", "strengths", "tags", "oekaki"] }
+     "else": { "required": ["platforms", "price", "tags", "oekaki"] }
     }
    ]
   },

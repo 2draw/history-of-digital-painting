@@ -82,16 +82,25 @@
    "read": "2026-12-23"
   },
   {
-   "title": "Windows 3.0 - Wikipedia",
-   "url": "https://en.wikipedia.org/wiki/Windows_3.0"
+   "title": "Windows 3.0",
+   "url": "https://en.wikipedia.org/wiki/Windows_3.0",
+   "by": "Wikipedia contributors",
+   "site": "Wikipedia",
+   "read": "2026-12-23"
   },
   {
-   "title": "Windows 95 - Wikipedia",
-   "url": "https://en.wikipedia.org/wiki/Windows_95"
+   "title": "Windows 95",
+   "url": "https://en.wikipedia.org/wiki/Windows_95",
+   "by": "Wikipedia contributors",
+   "site": "Wikipedia",
+   "read": "2026-12-23"
   },
   {
-   "title": "Windows 7 - Wikipedia",
-   "url": "https://en.wikipedia.org/wiki/Windows_7"
+   "title": "Windows 7",
+   "url": "https://en.wikipedia.org/wiki/Windows_7",
+   "by": "Wikipedia contributors",
+   "site": "Wikipedia",
+   "read": "2026-12-23"
   }
  ],
  "lastChecked": "2026-12-23",
@@ -192,7 +201,7 @@
   },
   "watercolor": {
    "v": "partial",
-   "note": "A watercolor brush look since Windows 7, not a simulation",
+   "note": "A watercolor brush look since Windows 7",
    "src": [
     1
    ]
@@ -416,10 +425,10 @@
   }
  ],
  "lastRelease": {
-  "date": "2026-11-06",
-  "what": "version 11.2609.401.0 for Windows Insiders",
+  "date": "2026-11-18",
+  "what": "version 11.2609.441",
   "src": [
-   9
+   1
   ]
  },
  "versions": [
@@ -466,7 +475,7 @@
   {
    "year": 1995,
    "name": "Win 95",
-   "what": "ships as Paint in Windows 95",
+   "what": "code rewritten by Microsoft, with a new interface",
    "src": [
     1
    ],
@@ -521,7 +530,7 @@
   },
   {
    "year": 2023,
-   "name": "Layers",
+   "name": "Win 11",
    "what": "layers, transparency, and AI image tools",
    "src": [
     1
@@ -535,7 +544,7 @@
     "url": "https://blogs.windows.com/windows-insider/2023/09/18/paint-app-update-adding-support-for-layers-and-transparency-begins-rolling-out-to-windows-insiders/",
     "site": "blogs.windows.com",
     "how": "developer",
-    "version": "Microsoft’s announcement picture, 2023",
+    "version": "Windows 11, 2023",
     "read": "2026-12-23"
    }
   }

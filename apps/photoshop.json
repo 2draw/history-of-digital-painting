@@ -8,7 +8,7 @@
  "platforms": "Windows, macOS, iPad, iPhone, Android, web; IRIX and Solaris from 1993 to 1996",
  "price": "Adobe subscription; free tiers on the web and phones",
  "tech": "Native desktop with GPU acceleration; iPad and web editions are smaller",
- "summary": "Image editor and painting app, the standard for professionals. The iPad and web versions have some of the desktop tools. Aimed at professionals and photographers.",
+ "summary": "Image editor and painting app for photographers and professionals. The iPad and web versions have some of the desktop tools.",
  "strengths": "Its PSD files open in many other programs.",
  "traction": "The standard editor for graphics professionals",
  "sources": [
@@ -155,8 +155,7 @@
    ]
   },
   "noaitraining": {
-   "v": "partial",
-   "note": "Adobe says it does not train Firefly on customer content"
+   "v": "unknown"
   },
   "aifeatures": {
    "v": "yes",
@@ -167,7 +166,7 @@
   },
   "noaccount": {
    "v": "partial",
-   "note": "Early boxed versions needed no account",
+   "note": "The web version works without an Adobe account",
    "src": [
     4
    ]
@@ -383,11 +382,6 @@
  "origin": "United States",
  "parents": [
   {
-   "id": "superpaint",
-   "rel": "inspired by",
-   "text": "Alvy Ray Smith’s history traces it to SuperPaint through Lucasfilm’s paint programs"
-  },
-  {
    "name": "Pixar Image Computer",
    "rel": "inspired by",
    "text": "John Knoll saw one at work and wanted similar tools on ordinary computers",
@@ -426,9 +420,6 @@
    2
   ],
   "parents": [
-   [
-    8
-   ],
    [
     9
    ]
@@ -501,8 +492,8 @@
     "by": "Screenshot from WinWorld; software by Adobe",
     "url": "https://winworldpc.com/product/ad-ps/30",
     "site": "winworldpc.com",
-    "how": "press",
-    "version": "version 3.0.4, 1994",
+    "how": "other",
+    "version": "version 3.0.4; 3.0 came out in 1994",
     "read": "2026-12-23"
    }
   },
@@ -529,8 +520,8 @@
     "by": "Screenshot via Version Museum, which credits onlineresize.club; software by Adobe",
     "url": "https://www.versionmuseum.com/history-of/adobe-photoshop",
     "site": "versionmuseum.com",
-    "how": "press",
-    "version": "Photoshop CS2, 2005",
+    "how": "other",
+    "version": "CS2, 2005",
     "read": "2026-12-23"
    }
   },
@@ -557,8 +548,8 @@
     "by": "Macworld, via Version Museum; software by Adobe",
     "url": "https://www.versionmuseum.com/history-of/adobe-photoshop",
     "site": "versionmuseum.com",
-    "how": "press",
-    "version": "Photoshop CC 2018 (released 2017)",
+    "how": "other",
+    "version": "CC 2018, released in 2017",
     "read": "2026-12-23"
    }
   },
@@ -577,8 +568,8 @@
     "by": "Adobe",
     "url": "https://blog.adobe.com/en/publish/2019/11/04/creativity-is-everywhere-now-photoshop-is-too-begin-the-journey-of-photoshop-reimagined-for-the-ipad",
     "site": "blog.adobe.com",
-    "how": "press",
-    "version": "Photoshop iPad, 2019",
+    "how": "developer",
+    "version": "iPad version, 2019",
     "read": "2026-12-23"
    }
   },

@@ -6,8 +6,8 @@
  "status": "released",
  "url": "https://www.jackboxgames.com/games/drawful",
  "platforms": "Computers, consoles, and TVs, with phones or tablets for drawing",
- "price": "Sold in The Jackbox Party Pack; Drawful 2 is $9.99",
- "tech": "Drawing happens in each player's phone or tablet",
+ "price": "Sold in The Jackbox Party Pack; Drawful 2 is $9.99 (2026)",
+ "tech": "Unknown",
  "summary": "A party game in which players draw absurd prompts on their phones and invent false titles for each other's pictures.",
  "strengths": "Bad drawings make the game better.",
  "traction": "No count for Drawful alone; the company expected 200 million players across its games in 2020",
@@ -314,9 +314,6 @@
   "price": [
    1,
    4
-  ],
-  "tech": [
-   1
   ],
   "traction": [
    6

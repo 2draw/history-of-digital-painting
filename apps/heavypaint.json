@@ -5,10 +5,10 @@
  "kind": "app",
  "status": "released",
  "url": "https://apps.apple.com/us/app/heavypaint/id6654887306",
- "platforms": "iPad, iPhone (iOS 16+), Mac (Apple Silicon), Apple Vision",
- "price": "Free; $9.99 full unlock; Gallery Sync $2.99/month or $19.99/year",
- "tech": "Native Apple app",
- "summary": "Digital painting app focused on thick, oil-like paint and unruly color. Aimed at painterly artists on iPad.",
+ "platforms": "iPad, iPhone (iOS 16 and later), Android, web browser, Mac with an Apple chip, and Apple Vision",
+ "price": "Free; $9.99 once for everything; Gallery Sync $2.99 a month or $19.99 a year (2026)",
+ "tech": "unknown",
+ "summary": "Digital painting app focused on thick, oil-like paint and unruly color. Made for quick studies and painting outdoors.",
  "strengths": "Impasto and dry-brush oil brushes with paint load that responds to pressure.",
  "traction": "73 App Store ratings, 4.1 average",
  "sources": [
@@ -46,12 +46,30 @@
    "by": "HEAVYPOLY",
    "site": "App Store",
    "read": "2026-12-23"
+  },
+  {
+   "url": "https://play.google.com/store/apps/details?id=com.HEAVYPOLY.HEAVYPAINT3",
+   "title": "HEAVYPAINT",
+   "by": "HEAVYPOLY, Inc.",
+   "site": "Google Play",
+   "read": "2026-12-27"
+  },
+  {
+   "url": "https://heavypaint.com/",
+   "title": "HEAVYPAINT: Digital Painting Software",
+   "by": "HEAVYPOLY",
+   "site": "heavypaint.com",
+   "read": "2026-12-27"
   }
  ],
  "lastChecked": "2026-12-23",
  "features": {
   "browser": {
-   "v": "no"
+   "v": "yes",
+   "note": "A web version of HEAVYPAINT 3",
+   "src": [
+    7
+   ]
   },
   "ipad": {
    "v": "yes",
@@ -68,14 +86,14 @@
   },
   "android": {
    "v": "yes",
-   "note": "Only the older app, HEAVYPAINT Classic",
+   "note": "Native app",
    "src": [
-    4
+    6
    ]
   },
   "desktop": {
    "v": "partial",
-   "note": "The iPad app also runs on Apple silicon Macs",
+   "note": "The iPad app also runs on Macs with Apple chips",
    "src": [
     2
    ]
@@ -317,7 +335,9 @@
    2
   ],
   "platforms": [
-   2
+   2,
+   6,
+   7
   ],
   "price": [
    2
@@ -377,14 +397,16 @@
   "url": "https://apps.apple.com/us/app/heavypaint/id6654887306",
   "site": "apps.apple.com",
   "how": "store",
-  "version": "3.0.20 (2024)",
+  "version": "version 3.0.20, 2024",
   "read": "2026-12-23"
  },
  "tags": {
   "platforms": [
+   "Web",
    "iPhone",
    "iPad",
-   "Android"
+   "Android",
+   "Mac"
   ],
   "cost": "free with paid extras",
   "open": "no",

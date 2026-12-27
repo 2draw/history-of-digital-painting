@@ -1,12 +1,12 @@
 {
  "id": "rapier-watercolor",
  "name": "Rapier Watercolor",
- "maker": "jackskip22, the GitHub account that publishes it",
+ "maker": "Jack Skipworth (jackskip22 on GitHub)",
  "kind": "open-source project",
  "status": "released",
  "url": "https://rapier.website/watercolor",
  "platforms": "Browser, Android, Windows, Linux, or single HTML file",
- "price": "Free; commercial license page exists",
+ "price": "Free; paid licenses for organizations",
  "tech": "WebGPU watercolor, falls back to plain brushes without WebGPU",
  "summary": "A free watercolor editor inside Rapier, a text editor and toolbox. Wet color spreads on textured paper and dries with darker edges and a grainy look.",
  "strengths": "Real watercolor flow in a browser with no account, offline after load.",
@@ -111,7 +111,7 @@
   },
   "free": {
    "v": "yes",
-   "note": "No account, ads or tracking",
+   "note": "No account, ads, or tracking",
    "src": [
     1
    ]
@@ -313,13 +313,14 @@
  "era": "browser",
  "oekaki": false,
  "parents": [],
- "story": "Rapier is a toolbox and Markdown text editor. Its watercolor editor paints on the graphics card.[^1,3] Rapier was online by October 5, 2026,[^6] and its GitHub repository followed at the end of the month.[^5] Watercolor paintings can be made in the browser, on several platforms, or from a single HTML file.[^2]",
+ "story": "Rapier was online by October 5, 2026,[^6] and its GitHub repository followed at the end of the month.[^5]",
  "cites": {
   "year": [
    6,
    5
   ],
   "maker": [
+   2,
    3
   ],
   "platforms": [
@@ -328,7 +329,7 @@
   ],
   "price": [
    1,
-   3
+   2
   ],
   "tech": [
    1
@@ -362,7 +363,7 @@
   ]
  },
  "orgs": [
-  "jackskip22"
+  "Jack Skipworth"
  ],
  "byKind": "people",
  "shot": {

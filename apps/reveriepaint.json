@@ -401,7 +401,7 @@
   },
   "replay": {
    "v": "partial",
-   "note": "The README describes recorded strokes; the manual, captured frames",
+   "note": "Plays back how a painting was made, as a timelapse",
    "src": [
     1,
     14
@@ -484,7 +484,7 @@
   }
  },
  "year": 2026,
- "yearNote": "first commit August 11, 2026; first preview release on August 20",
+ "yearNote": "first code August 11, 2026; first preview release on August 20",
  "era": "mobile",
  "oekaki": false,
  "parents": [

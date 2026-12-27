@@ -8,7 +8,7 @@
  "price": "Free; Pro version $7.99 or a subscription in the US",
  "tech": "Native mobile and Mac app",
  "summary": "Sketching app with about 20 tools made to look like pens, pastels, and wet or dry watercolor on paper.",
- "strengths": "Convincing pens and watercolor in an interface that hides while you draw.",
+ "strengths": "Pens and watercolor in an interface that hides while you draw.",
  "traction": "More than 10 million downloads on Google Play",
  "year": 2013,
  "yearNote": "App Store release on June 1, 2013",
@@ -102,7 +102,6 @@
   },
   "iphone": {
    "v": "yes",
-   "note": "Native app",
    "src": [
     2,
     3
@@ -110,7 +109,6 @@
   },
   "android": {
    "v": "yes",
-   "note": "Native app",
    "src": [
     2,
     3

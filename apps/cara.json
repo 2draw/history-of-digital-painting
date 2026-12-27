@@ -14,13 +14,13 @@
  "yearNote": "founded in late 2022, per TechCrunch, and opened for public testing on January 2, 2023, per Wikipedia",
  "ended": null,
  "summary": "A portfolio and social app for artists that filters out AI-generated images.",
- "story": "Photographer Jingna Zhang and a small team of volunteers built Cara after ArtStation declined to ban AI images in late 2022.[^2] It combines a portfolio with a social feed, filters out AI images,[^3] and tags work NoAI.[^2] In June 2024, artists upset that Meta was training AI on public Instagram posts took Cara from 40,000 to 650,000 users in a week. Hosting for that week cost it $96,280.[^1] In August 2026, outsiders copied millions of its images and links, and Cara began raising a legal fund.[^4]",
+ "story": "Photographer Jingna Zhang and a small team of volunteers built Cara after ArtStation declined to ban AI images in late 2022.[^2] It combines a portfolio with a social feed, filters out AI images,[^3] and tags work NoAI.[^2] In June 2024, artists upset that Meta was training AI on public Instagram posts took Cara from 40,000 to 650,000 users in a week. Its hosting bill for that week was $96,280.[^1] In August 2026, outsiders copied millions of its images and links, and Cara began raising a legal fund.[^4]",
  "reach": [
   {
    "n": 650000,
    "unit": "users",
    "year": 2024,
-   "text": "650,000 users in June 2024, up from 40,000 a week earlier",
+   "text": "650,000 users in June, up from 40,000 a week earlier",
    "src": [
     1
    ]
@@ -29,16 +29,7 @@
    "n": 1500000,
    "unit": "users",
    "year": 2026,
-   "text": "1.5 million users in August 2026, by Cara's count",
-   "src": [
-    4
-   ]
-  },
-  {
-   "n": 12000000,
-   "unit": "works",
-   "year": 2026,
-   "text": "12 million images copied in a single scrape in August 2026, by Cara's account",
+   "text": "1.5 million users in August, by Cara's count",
    "src": [
     4
    ]
@@ -346,7 +337,7 @@
   "by": "Cara Project, Inc.",
   "url": "https://apps.apple.com/us/app/cara-art-social/id6450934458",
   "site": "apps.apple.com",
-  "how": "developer",
+  "how": "store",
   "version": "its iPad app, about New Year 2025",
   "read": "2026-12-23"
  },

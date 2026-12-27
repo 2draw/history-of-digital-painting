@@ -306,11 +306,11 @@
   }
  },
  "year": 2026,
- "yearNote": "first commit and version 0.1.0, December 4, 2026",
+ "yearNote": "first code and version 0.1.0, December 4, 2026",
  "era": "studio",
  "oekaki": false,
  "parents": [],
- "story": "Pivxel's code went up on GitHub in December 2026, and version 1.0 followed the same month.[^2,3] It is a pixel art editor for the desktop that Claude can also draw in, on the canvas a person has open.[^1] Its first commit and many later ones credit Claude as a co-author.[^3,5]",
+ "story": "Pivxel's code went up on GitHub in December 2026, and version 1.0 followed the same month.[^2,3] It is a pixel art editor for the desktop that Claude can also draw in, on the canvas a person has open.[^1] Its first code and many later changes credit Claude as a co-author.[^3,5]",
  "cites": {
   "year": [
    3,

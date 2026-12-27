@@ -9,7 +9,7 @@
  "price": "Paid license; 31-day trial",
  "tech": "Native Windows",
  "summary": "A light Windows painting program known for smooth line work, widely used by illustrators.",
- "strengths": "Stabilized, clean lines and fast painting on modest PCs.",
+ "strengths": "A line stabilizer, vector linework layers, and light enough for modest PCs.",
  "traction": "Reported as the most used painting software on Pixiv in 2016",
  "lastChecked": "2026-12-23",
  "sources": [
@@ -53,8 +53,10 @@
    "read": "2026-12-23"
   },
   {
-   "title": "PaintTool SAI Ver.2 history - SYSTEMAX",
-   "url": "https://www.systemax.jp/en/sai/history_v2.txt"
+   "title": "PaintTool SAI Ver.2 history",
+   "url": "https://www.systemax.jp/en/sai/history_v2.txt",
+   "site": "SYSTEMAX",
+   "read": "2026-12-23"
   }
  ],
  "year": 2006,
@@ -395,14 +397,6 @@
    ]
   },
   {
-   "year": 2014,
-   "name": "1.2",
-   "what": "stable version of the 1.2 line",
-   "src": [
-    3
-   ]
-  },
-  {
    "year": 2026,
    "name": "SAI 2 renovated",
    "what": "preview of a major renovation, mesh transforms, rebuilt text tool",
@@ -421,11 +415,12 @@
   "w": 408,
   "h": 244,
   "alt": "PaintTool SAI with a blurred orange, green, and purple canvas, color wheel, brush settings, and layers.",
-  "by": "Q, via Wikipedia",
+  "by": "Wikipedia user Q",
   "url": "https://en.wikipedia.org/wiki/File:Paint_Tool_SAI_Interface.png",
   "site": "en.wikipedia.org",
   "how": "encyclopedia",
   "license": "Fair use (non-free)",
+  "version": "version 1.1.0, 2008",
   "read": "2026-12-23"
  },
  "tags": {

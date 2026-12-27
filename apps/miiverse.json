@@ -68,10 +68,10 @@
   {
    "id": "flipnote",
    "rel": "inspired by",
-   "text": "Hatena’s president says Flipnote Studio inspired the proposal"
+   "text": "Hatena’s president, who proposed the service to Nintendo, said so"
   }
  ],
- "story": "Nintendo and Hatena created Miiverse, which launched with the Wii U on November 18, 2012.[^1] Players could share handwritten messages and drawings in communities for particular games.[^1] An unofficial archive of most posts holds about 72 million drawings.[^1] The whole service closed in November 2017.[^2]",
+ "story": "Nintendo and Hatena created Miiverse, which launched with the Wii U on November 18, 2012.[^1] Players could share handwritten messages and drawings in communities for particular games.[^1] The whole service closed in November 2017.[^2]",
  "features": {
   "browser": {
    "v": "partial",

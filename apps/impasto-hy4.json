@@ -5,7 +5,7 @@
  "kind": "open-source project",
  "status": "prototype",
  "demo": {
-  "why": "It was published in a single commit on August 31, 2026.",
+  "why": "It was published all at once.",
   "src": [
    1
   ]
@@ -309,11 +309,11 @@
   }
  },
  "year": 2026,
- "yearNote": "first commit August 31, 2026",
+ "yearNote": "first code August 31, 2026",
  "era": "browser",
  "oekaki": false,
  "parents": [],
- "story": "IMPASTO was published on GitHub on August 31, 2026, in a single commit.[^1] Its README says that all of the code was written by an AI model, HY4, during one long conversation with a person on the CodeBuddy platform.[^2] Each stroke lays down paint from many simulated bristles, and wet colors mix as the brush drags them together.[^2] Scripts can paint in it too, and it opens with a demonstration that paints itself.[^2]",
+ "story": "IMPASTO was published on GitHub on August 31, 2026, all at once.[^1] Its README says that all of the code was written by an AI model, HY4, during one long conversation with a person on the CodeBuddy platform.[^2] Each stroke lays down paint from many simulated bristles.[^2] It opens with a demonstration that paints itself.[^2]",
  "cites": {
   "year": [
    1
@@ -353,7 +353,7 @@
  },
  "lastRelease": {
   "date": "2026-08-31",
-  "what": "its only commit",
+  "what": "its only release",
   "src": [
    1
   ]

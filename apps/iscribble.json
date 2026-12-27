@@ -1,7 +1,7 @@
 {
  "id": "iscribble",
  "name": "iScribble",
- "maker": "iScribble (first developer not named); run by Téa Blumer after it closed",
+ "maker": "Not named; bought by Téa Blumer, a member, when it closed in 2018",
  "kind": "web-app",
  "status": "abandoned",
  "url": "https://web.archive.org/web/20060408193558/http://iscribble.net/",
@@ -80,7 +80,7 @@
  "oekaki": true,
  "origin": null,
  "parents": [],
- "story": "iScribble was a Flash site for drawing and chatting together, online by April 2006 with a gallery that already held drawings from older versions.[^4] It ran for 12 years and counted over 630,000 registered users.[^1] A 2010 member blog described it as an oekaki collab board.[^2] Its ownership passed to a longtime user and it became read-only in August 2018,[^5] a closure blamed on its reliance on Flash.[^1,3] A successor called HelloPaint was later announced with malmal.[^1,3] In 2020 the new owner, Téa Blumer, planned to reopen it as a paid service.[^7]",
+ "story": "iScribble was a Flash site for drawing and chatting together, online by April 2006 with a gallery that already held drawings from older versions.[^4] It ran for 12 years and counted over 630,000 registered users.[^1] A 2010 member blog described it as an oekaki collab board.[^2] Its ownership passed to a longtime user and it became read-only in August 2018,[^5] a closure blamed on its reliance on Flash.[^1,3] In 2020 its new owner, Téa Blumer, planned to bring it back with a free version and a premium plan.[^7] HelloPaint, announced as its successor, was a partnership with malmal, a newer site for drawing together.[^1,3]",
  "features": {
   "browser": {
    "v": "partial",
@@ -381,7 +381,7 @@
  "try": [
   {
    "url": "https://malmal.app/",
-   "label": "malmal, its successor",
+   "label": "malmal, where its address now leads",
    "kind": "browser",
    "platform": "Browser",
    "price": "free",

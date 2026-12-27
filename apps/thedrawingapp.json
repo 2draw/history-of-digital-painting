@@ -2,8 +2,8 @@
  "id": "thedrawingapp",
  "features": {
   "browser": {
-   "note": "Listed for Mac, Windows and iPad only",
    "v": "no",
+   "note": "Listed for Mac, Windows, and iPad only",
    "src": [
     2
    ]
@@ -314,7 +314,7 @@
  "era": "studio",
  "oekaki": false,
  "parents": [],
- "story": "The Drawing App is an all-in-one sketchbook with reference boards, timed poses, painting, and animation.[^1] In December 2026 it was in a beta open to a small group of artists by request.[^2] The price is to be announced before release.[^3]",
+ "story": "In December 2026 The Drawing App was in a beta open to a small group of artists by request.[^2] The price is to be announced before release.[^3]",
  "cites": {
   "platforms": [
    2,
@@ -359,12 +359,12 @@
   "file": "screens/thedrawingapp.webp",
   "w": 1280,
   "h": 703,
-  "alt": "The Drawing App's window with a sketchbook spread of pencil portraits, tools on the left, and layers on the right.",
+  "alt": "The Drawing App’s window with a sketchbook spread of pencil portraits, tools on the left, and layers on the right.",
   "by": "The Drawing App",
   "url": "https://thedrawing.app/all-in-one",
   "site": "thedrawing.app",
   "how": "developer",
-  "version": "Beta, 2026",
+  "version": "beta, 2026",
   "read": "2026-12-23"
  },
  "tags": {

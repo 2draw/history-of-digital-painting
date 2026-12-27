@@ -9,7 +9,7 @@
  "price": "Free",
  "tech": "Java applet; records .pch animations",
  "summary": "A simple two-layer Java oekaki applet with halftones and animation playback, one of the standard apps of Japanese oekaki boards.",
- "strengths": "Light, simple, and fast, with strong halftones, masks, and a replay of every drawing.",
+ "strengths": "Halftones, color masks, and a replay of every drawing.",
  "traction": "unknown",
  "lastChecked": "2026-12-23",
  "sources": [
@@ -106,7 +106,7 @@
    "rel": "shares its engine with"
   }
  ],
- "story": "PaintBBS shares its drawing engine with PaintChat, a drawing chat its author, Shi-chan, already offered. PaintBBS 1.10 became the official release in November 2000.[^1] Version 2.00, in July 2001, added layers and the stroke recording behind .pch replays.[^1] Many people outside Japan took it for the original oekaki applet.[^1] The last release was a one-line keyboard fix in October 2004.[^1] By July 2007 Shi-chan’s site diary had been silent since December 2006.[^9] 2draw.net has offered it since March 2002 and rebuilt it for the browser in 2026, writing the same .pch files.[^2,3]",
+ "story": "PaintBBS shares its drawing engine with PaintChat, a drawing chat its author, Shi-chan, already offered. PaintBBS 1.10 became the official release in November 2000.[^1] Version 2.00, in July 2001, added layers and the stroke recording behind .pch replays.[^1] Many people outside Japan took it for the original oekaki applet.[^1] The last release was a one-line keyboard fix in October 2004.[^1] 2draw.net has offered it since 2002 and rebuilt it for the browser in 2026, writing the same .pch files.[^2,3]",
  "on2draw": {
   "from": "2002-03",
   "to": null,

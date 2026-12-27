@@ -7,7 +7,7 @@
  "url": "https://letsdraw.it/",
  "platforms": "Web browser; an Android app from 2017",
  "price": "Free; a premium account was offered in 2022",
- "tech": "Runs in the browser",
+ "tech": "unknown",
  "summary": "A set of drawing games for several players: guess the word, draw it best, or copy a picture best.",
  "strengths": "Several games on one site, and drawings that play back step by step as lessons.",
  "traction": "Unknown",
@@ -282,9 +282,6 @@
   "price": [
    1,
    5
-  ],
-  "tech": [
-   2
   ],
   "summary": [
    1

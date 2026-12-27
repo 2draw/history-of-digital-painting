@@ -1,7 +1,7 @@
 {
  "id": "flockmod",
  "name": "FlockMod (from FlockDraw)",
- "maker": "Flockmod team",
+ "maker": "FlockMod team",
  "kind": "web-app",
  "status": "released",
  "url": "https://flockmod.com/",
@@ -10,7 +10,6 @@
  "tech": "Flash at first, later HTML5",
  "summary": "A shared drawing room service with chat and moderation, begun as a modified version of FlockDraw.",
  "strengths": "Rooms with owner and moderator controls, layers, and no account needed.",
- "traction": "Site reports over 1 million gallery drawings and 170,000 sign-ups",
  "lastChecked": "2026-12-23",
  "sources": [
   {
@@ -95,13 +94,13 @@
   }
  ],
  "year": 2010,
- "yearNote": "in December 2020 FlockMod said it was born over a decade ago; FlockDraw, which it modified, dates from November 2009",
+ "yearNote": "in December 2020 FlockMod said it was born over a decade ago; FlockDraw, which it modified, was online by December 2009",
  "ended": null,
  "era": "canvas",
  "oekaki": false,
  "origin": null,
  "parents": [],
- "story": "FlockDraw, a shared canvas in Flash, was online by December 2009.[^1] FlockMod started as a modification of FlockDraw and later moved to its own servers, no longer depending on FlockDraw.[^2] It moved to its own domain, flockmod.com, in January 2014, and by March offered a desktop version that supported tablet pressure.[^6,8] A version rebuilt without Flash came out in December 2020.[^3] It is still running.[^4]",
+ "story": "FlockDraw, a shared canvas in Flash, was online by December 2009.[^1] FlockMod started as a modification of FlockDraw and later moved to its own servers, no longer depending on FlockDraw.[^2] It moved to its own domain, flockmod.com, in January 2014, and by March offered a desktop version that supported tablet pressure.[^6,8] A version rebuilt without Flash came out in December 2020.[^3] It was still running in December 2026.[^4]",
  "features": {
   "browser": {
    "v": "yes",
@@ -232,7 +231,6 @@
   },
   "layers": {
    "v": "yes",
-   "note": "With blend modes",
    "src": [
     4
    ]
@@ -375,9 +373,6 @@
    3,
    2
   ],
-  "traction": [
-   4
-  ],
   "strengths": [
    4,
    7
@@ -398,10 +393,10 @@
  },
  "reach": [
   {
-   "n": 1074697,
+   "n": 1000000,
    "unit": "works",
    "year": 2026,
-   "text": "1,074,697 drawings shared in its gallery, by the site's count",
+   "text": "over 1 million drawings shared in its gallery, by the site's count",
    "src": [
     4
    ]
@@ -424,7 +419,7 @@
   ]
  },
  "orgs": [
-  "Flockmod team"
+  "FlockMod team"
  ],
  "byKind": "community",
  "shot": {

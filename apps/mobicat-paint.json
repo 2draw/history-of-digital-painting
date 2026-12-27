@@ -166,7 +166,7 @@
   },
   "pigment": {
    "v": "yes",
-   "note": "Absorption and scattering in three bands, or nine in oil",
+   "note": "Mixes like real pigment",
    "src": [
     2,
     5
@@ -195,7 +195,7 @@
   },
   "drying": {
    "v": "yes",
-   "note": "By a dry step or rests in the script",
+   "note": "When told to",
    "src": [
     2
    ]
@@ -316,7 +316,7 @@
   },
   "deterministic": {
    "v": "partial",
-   "note": "Oil studies are repainted and compared by checksum",
+   "note": "Checked for oil only",
    "src": [
     5
    ]
@@ -371,11 +371,11 @@
   }
  },
  "year": 2026,
- "yearNote": "first commit December 14, 2026",
+ "yearNote": "first code December 14, 2026",
  "era": "studio",
  "oekaki": false,
  "parents": [],
- "story": "Mobicat Paint was released on GitHub in December 2026, at first under the name Atelier Paint.[^1,6] Its brushes are bundles of jointed fibers that bend against the canvas and carry their own paint.[^2] Its README says it was developed with help from ChatGPT and Codex.[^2] People paint in a studio that runs on their own computer, while scripts and AI agents send it strokes to paint.[^2,3]",
+ "story": "Mobicat Paint was released on GitHub in December 2026, at first under the name Atelier Paint.[^1,6] Its brushes are bundles of jointed fibers that bend against the canvas and carry their own paint.[^2] Its README says it was developed with help from ChatGPT and Codex.[^2]",
  "cites": {
   "year": [
    1

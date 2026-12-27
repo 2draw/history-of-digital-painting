@@ -6,9 +6,9 @@
  "status": "released",
  "url": "https://vectorgfx.net/products/canvas-x-draw/",
  "platforms": "macOS and Windows",
- "price": "$199 a year, or $399 once",
- "tech": "Vector objects and pixels in one document",
- "summary": "Drawing, painting, and technical illustration in one program, sold today as Canvas X Draw.",
+ "price": "$199 a year, or $399 once (2026)",
+ "tech": "Unknown",
+ "summary": "A drawing, painting, and technical illustration app, sold in 2026 as Canvas X Draw.",
  "strengths": "Vector drawing and photo editing in one document.",
  "traction": "No user count found",
  "sources": [
@@ -316,7 +316,7 @@
  "oekaki": false,
  "origin": "United States",
  "parents": [],
- "story": "Manny Menendez, Joaquin de Soto, and George Miranda ran Deneba in Miami, and shipped Canvas 1.0 for the Macintosh in August 1987.[^1] It put drawing and painting in one program.[^2] ACD Systems bought Deneba in 2003 and later dropped the Mac version, which came back in 2015.[^3,4] Vector GFX now develops it as Canvas X Draw.[^6]",
+ "story": "Manny Menendez, Joaquin de Soto, and George Miranda ran Deneba in Miami, and shipped Canvas 1.0 for the Macintosh in August 1987.[^1] ACD Systems bought Deneba in 2003 and later dropped the Mac version, which came back in 2015.[^3,4] In December 2026 Vector GFX sold it as Canvas X Draw.[^6]",
  "cites": {
   "year": [
    1,
@@ -332,9 +332,6 @@
    5
   ],
   "price": [
-   5
-  ],
-  "tech": [
    5
   ],
   "summary": [
@@ -379,7 +376,7 @@
   "url": "https://winworldpc.com/product/deneba-canvas/3x",
   "site": "winworldpc.com",
   "how": "other",
-  "version": "3.52 for Windows (1993)",
+  "version": "version 3.52 for Windows, 1994",
   "read": "2026-12-23"
  },
  "vector": true,

@@ -13,10 +13,10 @@
  "url": "https://github.com/wieslawsoltes/PigmentLab",
  "platforms": "Browser (WebGPU, CPU fallback), touch",
  "price": "Free",
- "tech": "JavaScript ESM packages, WebGPU WGSL compute, CPU fallback",
+ "tech": "JavaScript and WebGPU",
  "summary": "A painting app that simulates wet pigment, with watercolor, ink, oil, acrylic, a knife, 23 brush presets, and layers. It saves to its own lossless .pigment format.",
- "strengths": "Wide natural-media feature set in a dependency-free browser app.",
- "traction": "3 stars",
+ "strengths": "Watercolor, ink, oil, acrylic, and a knife in one web page.",
+ "traction": "3 GitHub stars",
  "sources": [
   {
    "url": "https://github.com/wieslawsoltes/PigmentLab",
@@ -84,7 +84,7 @@
   },
   "offline": {
    "v": "yes",
-   "note": "standalone HTML, IndexedDB autosave",
+   "note": "Can be saved as one file; keeps your work in the browser",
    "src": [
     1,
     2
@@ -92,7 +92,7 @@
   },
   "gpu": {
    "v": "yes",
-   "note": "WebGPU compute, CPU fallback",
+   "note": "WebGPU, or the processor without it",
    "src": [
     1,
     2
@@ -125,7 +125,7 @@
   },
   "pigment": {
    "v": "partial",
-   "note": "three-band K/S-inspired",
+   "note": "Mixes in three color bands",
    "src": [
     1,
     2
@@ -146,7 +146,7 @@
   },
   "impasto": {
    "v": "yes",
-   "note": "oil/acrylic and knife height field",
+   "note": "Oil, acrylic, and the knife build up height",
    "src": [
     1,
     2
@@ -161,7 +161,7 @@
   },
   "ground": {
    "v": "yes",
-   "note": "six procedural papers",
+   "note": "Six generated papers",
    "src": [
     1,
     2
@@ -196,7 +196,7 @@
   },
   "brusheditor": {
    "v": "partial",
-   "note": "custom preset JSON import/export",
+   "note": "Imports and exports your own presets",
    "src": [
     2
    ]
@@ -222,7 +222,7 @@
   },
   "layers": {
    "v": "yes",
-   "note": "up to 12, six blend modes",
+   "note": "Up to 12, with six blend modes",
    "src": [
     2
    ]
@@ -241,7 +241,7 @@
   },
   "selection": {
    "v": "partial",
-   "note": "rect/ellipse/polygon, transforms",
+   "note": "Rectangle, ellipse, and polygon, with transforms",
    "src": [
     2
    ]
@@ -289,11 +289,11 @@
   },
   "undo": {
    "v": "yes",
-   "note": "whole-document snapshots"
+   "note": "Keeps a copy of the whole document"
   },
   "timelapse": {
    "v": "partial",
-   "note": "real-time MediaRecorder video",
+   "note": "Records a video in real time as you paint",
    "src": [
     2
    ]
@@ -361,7 +361,7 @@
   }
  },
  "year": 2026,
- "yearNote": "first commit September 20, 2026",
+ "yearNote": "first code September 20, 2026",
  "era": "browser",
  "oekaki": false,
  "parents": [
@@ -395,8 +395,7 @@
   ],
   "summary": [
    1,
-   2,
-   3
+   2
   ],
   "parents": [
    [

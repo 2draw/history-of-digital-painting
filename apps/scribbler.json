@@ -51,7 +51,7 @@
  "oekaki": false,
  "origin": null,
  "parents": [],
- "story": "Ze Frank made Scribbler in 2003 as a Flash toy.[^1,2] It reworked a simple line drawing into a more complex one with a set of algorithms.[^3] It inspired the Scribbler Bot, a drawing machine shown in August 2005,[^3] and Mario Klingemann's 2010 remix, ScribblerToo.[^4] The page now runs without Flash.[^1]",
+ "story": "Ze Frank's page dates Scribbler, a Flash toy at first, to 2003.[^1,2] It reworked a simple line drawing into a more complex one with a set of algorithms.[^3] It inspired the Scribbler Bot, a drawing machine shown in August 2005,[^3] and Mario Klingemann's 2010 remix, ScribblerToo.[^4] The page now runs without Flash.[^1]",
  "features": {
   "browser": {
    "v": "yes",
@@ -276,7 +276,7 @@
   "file": "screens/scribbler.webp",
   "w": 1280,
   "h": 800,
-  "alt": "The Scribbler turning a simple house, tree, and sun into blue and green scribbles, with color and line settings at left.",
+  "alt": "Scribbler turning a simple house, tree, and sun into blue and green scribbles, with color and line settings at left.",
   "url": "https://zefrank.com/scribbler/",
   "site": "zefrank.com",
   "how": "captured",

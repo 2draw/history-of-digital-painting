@@ -9,7 +9,7 @@
  "price": "Free up to 1.1; paid from version 2 (4,700 yen at launch); now sold on Steam",
  "tech": "Native Windows",
  "summary": "A Windows paint program known for shared-canvas drawing over a network and for event files that play back how a picture was made.",
- "strengths": "Recorded event files let viewers watch a drawing being built, years before video sharing.",
+ "strengths": "unknown",
  "traction": "unknown",
  "lastChecked": "2026-12-23",
  "sources": [
@@ -93,8 +93,7 @@
    ]
   },
   "offline": {
-   "v": "partial",
-   "note": "solo painting is local"
+   "v": "yes"
   },
   "gpu": {
    "v": "unknown"
@@ -335,7 +334,7 @@
  "oekaki": false,
  "origin": "Japan",
  "parents": [],
- "story": "openCanvas 1.1 appeared in 2000 as free software paired with the portalgraphics posting site, with shared-canvas chat and replayable event files.[^1,2,3] Version 2 in 2001 became paid shareware.[^3] The original author of 1.1 left its publisher, System Product, in 2004 and went on to make FireAlpaca in 2011.[^2,3] The portalgraphics community closed in July 2016.[^3] Version 7, released in 2017, is the latest major version; its last update came in October 2019, and it is still sold on Steam.[^3,4]",
+ "story": "openCanvas 1.1 appeared in 2000 as free software paired with the portalgraphics posting site, with shared-canvas chat and replayable event files.[^1,2,3] Version 2 in 2001 became paid shareware.[^3] The original author of 1.1 left its publisher, System Product, in 2004 and went on to make FireAlpaca in 2011.[^2,3] The portalgraphics community closed in July 2016.[^3] Development in effect ended with version 7 of 2017. Its last update came in October 2019, and it is still sold on Steam.[^3,4]",
  "cites": {
   "year": [
    1,
@@ -357,10 +356,6 @@
   ],
   "tech": [
    4
-  ],
-  "strengths": [
-   1,
-   3
   ],
   "summary": [
    1,
@@ -435,7 +430,7 @@
     "by": "portalgraphics.net, via the Internet Archive",
     "url": "https://web.archive.org/web/20041102124621/http://www.portalgraphics.net/oc/ja/products.html",
     "site": "web.archive.org",
-    "how": "press",
+    "how": "developer",
     "version": "version 3, 2003",
     "read": "2026-12-23"
    }
@@ -455,7 +450,7 @@
     "by": "portalgraphics.net, via the Internet Archive",
     "url": "https://web.archive.org/web/20050408021433/http://www.portalgraphics.net/en/oc/oc4/products.html",
     "site": "web.archive.org",
-    "how": "press",
+    "how": "developer",
     "version": "version 4, 2004",
     "read": "2026-12-23"
    }
@@ -491,7 +486,7 @@
     "by": "PGN (portalgraphics.net), via Steam",
     "url": "https://store.steampowered.com/app/301610/",
     "site": "store.steampowered.com",
-    "how": "press",
+    "how": "store",
     "version": "version 6, 2014",
     "read": "2026-12-23"
    }
@@ -511,7 +506,7 @@
     "by": "PGN (portalgraphics.net), via Steam",
     "url": "https://store.steampowered.com/app/398810/",
     "site": "store.steampowered.com",
-    "how": "press",
+    "how": "store",
     "version": "version 7, 2017",
     "read": "2026-12-23"
    }

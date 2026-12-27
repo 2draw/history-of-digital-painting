@@ -101,7 +101,7 @@
   }
  ],
  "year": 2012,
- "yearNote": "first repository commit, August 2012",
+ "yearNote": "first code, August 2012",
  "ended": null,
  "era": "browser",
  "oekaki": false,
@@ -303,7 +303,7 @@
   },
   "agentapi": {
    "v": "partial",
-   "note": "export command line tool"
+   "note": "A command line tool for export"
   },
   "plugins": {
    "v": "no"
@@ -330,7 +330,7 @@
   },
   "boardpost": {
    "v": "no",
-   "note": "not upstream; the 2draw.net fork submits to the site",
+   "note": "Only in 2draw.net's own copy",
    "src": [
     7
    ]

@@ -6,10 +6,10 @@
  "status": "released",
  "url": "https://procreate.com/procreate",
  "platforms": "iPad (Pencil); Procreate Pocket on iPhone; Procreate Dreams (animation) is a separate iPad app",
- "price": "One-time purchase from the App Store (about $12.99 US; check store); no subscription",
+ "price": "$12.99 once on the US App Store; no subscription",
  "tech": "Native iPadOS app on its Valkyrie engine",
- "summary": "An iPad painting app with a large brush library and a fast engine. Aimed at illustrators and hobbyists. Procreate Dreams is a separate animation app; Procreate itself has animation assist.",
- "strengths": "Polished touch and Pencil workflow with brushes on its fast Valkyrie engine.",
+ "summary": "An iPad painting app with a large brush library. Aimed at illustrators and hobbyists.",
+ "strengths": "Touch and Pencil painting on its Valkyrie engine.",
  "traction": "Millions of users; widely cited as the top paid iPad art app",
  "sources": [
   {
@@ -133,7 +133,7 @@
   },
   "noaitraining": {
    "v": "partial",
-   "note": "Says it will not add generative AI",
+   "note": "Says it has no access to your art, by design",
    "src": [
     4
    ]
@@ -195,7 +195,7 @@
   },
   "brushimport": {
    "v": "yes",
-   "note": "Imports .brush, .brushset and Photoshop ABR",
+   "note": "Imports .brush, .brushset, and Photoshop ABR",
    "src": [
     2
    ]
@@ -354,7 +354,7 @@
  "oekaki": false,
  "origin": "Australia",
  "parents": [],
- "story": "Savage Interactive, a company from Tasmania, released Procreate for iPad in March 2011.[^2,3] It is known for its fast engine, its one-time price, and its Apple Pencil support.[^1,2] An iPhone edition, Procreate Pocket, followed in 2014,[^3] and in 2018 Procreate became the best-selling iPad app.[^3]",
+ "story": "Savage Interactive, a company from Tasmania, released Procreate for iPad in March 2011.[^2,3] An iPhone edition, Procreate Pocket, followed in 2014,[^3] and in 2018 Procreate became the best-selling iPad app.[^3]",
  "cites": {
   "year": [
    3,

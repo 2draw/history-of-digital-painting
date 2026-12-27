@@ -9,7 +9,7 @@
  "price": "Free",
  "tech": "C++20 and Qt 6, with MyPaint brushes",
  "summary": "A free photo editor and painting program for Linux and Windows that opens Photoshop and Clip Studio files with their layers.",
- "strengths": "It imports brushes from Photoshop, Procreate, and Clip Studio, and comes with 196 MyPaint brushes.",
+ "strengths": "unknown",
  "traction": "12 GitHub stars",
  "sources": [
   {
@@ -79,10 +79,6 @@
   ],
   "traction": [
    1
-  ],
-  "strengths": [
-   1,
-   2
   ],
   "summary": [
    1
@@ -162,7 +158,7 @@
   },
   "offline": {
    "v": "yes",
-   "note": "No cloud; models download once",
+   "note": "Nothing is uploaded; its select-subject models download once",
    "src": [
     1
    ]

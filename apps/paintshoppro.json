@@ -439,7 +439,7 @@
     "by": "Screenshot from WinWorld; software by Jasc",
     "url": "https://winworldpc.com/product/paint-shop-pro/4x",
     "site": "winworldpc.com",
-    "how": "press",
+    "how": "other",
     "version": "version 4.14, 1997",
     "read": "2026-12-23"
    }
@@ -459,7 +459,7 @@
     "by": "Screenshot from WinWorld; software by Jasc Software",
     "url": "https://winworldpc.com/product/paint-shop-pro/5x",
     "site": "winworldpc.com",
-    "how": "press",
+    "how": "other",
     "version": "version 5, 1998",
     "read": "2026-12-23"
    }
@@ -479,7 +479,7 @@
     "by": "Screenshot from WinWorld; software by Jasc Software",
     "url": "https://winworldpc.com/product/paint-shop-pro/6x",
     "site": "winworldpc.com",
-    "how": "press",
+    "how": "other",
     "version": "version 6, 1999",
     "read": "2026-12-23"
    }
@@ -531,12 +531,12 @@
     "file": "screens/paintshoppro-x4-2011.webp",
     "w": 844,
     "h": 675,
-    "alt": "Corel PaintShop Pro X4 with a photo of St Paul's Cathedral, the Manage, Adjust, and Edit tabs on top, and the Selective Focus window open.",
+    "alt": "Corel PaintShop Pro X4 with a photo of St Paul’s Cathedral, the Manage, Adjust, and Edit tabs on top, and the Selective Focus window open.",
     "by": "Expert Reviews; software by Corel",
     "url": "https://www.expertreviews.co.uk/technology/software-services/corel-paintshop-pro-x4-review",
     "site": "expertreviews.co.uk",
     "how": "press",
-    "version": "PaintShop Pro X4, 2011",
+    "version": "version X4, 2011",
     "read": "2026-12-23"
    }
   },
@@ -570,7 +570,7 @@
   "by": "Screenshot from WinWorld; software by Jasc",
   "url": "https://winworldpc.com/product/paint-shop-pro/4x",
   "site": "winworldpc.com",
-  "how": "press",
+  "how": "other",
   "version": "version 4.14, 1997",
   "read": "2026-12-23"
  },
@@ -595,7 +595,7 @@
    "kind": "emulation",
    "price": "free",
    "checked": "2026-12-23",
-   "year": 1994
+   "year": 1995
   },
   {
    "url": "https://www.paintshoppro.com/en/free-trials/",

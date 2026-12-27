@@ -9,8 +9,8 @@
  "price": "Free",
  "tech": "TypeScript, canvas, WebGL filters; PSD files",
  "summary": "A free browser painting app by bitbof. Other sites can embed its open-source release, Klecks.",
- "strengths": "Easy to start, with layers, filters, PSD, and a good touch interface.",
- "traction": "Klecks has 404 GitHub stars; Kleki traffic unknown",
+ "strengths": "unknown",
+ "traction": "Klecks has 404 GitHub stars",
  "lastChecked": "2026-12-23",
  "sources": [
   {
@@ -271,7 +271,6 @@
   },
   "selection": {
    "v": "yes",
-   "note": "selection and transform tools",
    "src": [
     2,
     5
@@ -417,10 +416,6 @@
   ],
   "traction": [
    5
-  ],
-  "strengths": [
-   5,
-   2
   ],
   "summary": [
    1,

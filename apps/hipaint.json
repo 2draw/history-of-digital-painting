@@ -179,7 +179,6 @@
   },
   "layers": {
    "v": "yes",
-   "note": "28 blend modes",
    "src": [
     2
    ]
@@ -219,7 +218,8 @@
    "v": "yes",
    "src": [
     2
-   ]
+   ],
+   "note": "28 modes"
   },
   "layermasks": {
    "v": "yes",

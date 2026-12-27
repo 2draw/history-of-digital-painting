@@ -22,7 +22,7 @@
    "n": 2000000,
    "unit": "users",
    "year": 2005,
-   "text": "two million registered users, per a November 2005 article",
+   "text": "two million registered users, per a November article",
    "src": [
     1
    ]
@@ -40,7 +40,7 @@
    "n": 14000000,
    "unit": "users",
    "year": 2011,
-   "text": "more than 14 million members, per a January 2011 article",
+   "text": "more than 14 million members, per a January article",
    "src": [
     2
    ]
@@ -67,7 +67,7 @@
    "n": 110000000,
    "unit": "users",
    "year": 2025,
-   "text": "nearly 110 million registered users in 2025, by its own count",
+   "text": "nearly 110 million registered users, by its own count",
    "src": [
     4
    ]
@@ -94,12 +94,12 @@
     "file": "screens/deviantart-muro-2010.webp",
     "w": 1087,
     "h": 531,
-    "alt": "deviantART muro: an orange letter g drawn with the Webink brush, with layers on the right and colors and a row of brushes below.",
+    "alt": "deviantART muro with a dripping orange letter g over a web of thin lines, with layers on the right and colors and a row of brushes below.",
     "by": "New Atlas (Gizmag)",
     "url": "https://newatlas.com/deviantart-launches-free-html5-drawing-app/16027",
     "site": "newatlas.com",
     "how": "press",
-    "version": "August 2010",
+    "version": "muro, August 2010",
     "read": "2026-12-23"
    }
   },
@@ -489,7 +489,7 @@
    "url": "https://web.archive.org/web/20050601233126/http://www.deviantart.com/",
    "site": "web.archive.org",
    "how": "archive",
-   "version": "its front page in June 2005",
+   "version": "front page in June 2005",
    "read": "2026-12-23"
   }
  ],

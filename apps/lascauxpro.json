@@ -5,12 +5,11 @@
  "kind": "app",
  "status": "beta",
  "url": "https://lascaux.studio/pro/",
- "platforms": "Browser with WebGPU (iPad, desktop, phone); native kept possible",
- "price": "Not released yet",
+ "platforms": "Browser with WebGPU, on tablets, phones, and computers",
+ "price": "unknown",
  "tech": "Rust, wgpu compiled to WebAssembly, DOM UI",
  "summary": "A full painting app in the works for the browser, with pixel and shape layers, simulated watercolor, masks, and text. It records every stroke for undo, timelapse, and autosave.",
  "strengths": "Saved history and timelapse, stylus feel, and no install.",
- "traction": "In beta; not released yet",
  "sources": [
   {
    "title": "Per the author of 2draw.net, Lascaux, and JTablet",
@@ -207,7 +206,7 @@
   },
   "layers": {
    "v": "yes",
-   "note": "groups, 17 blend modes, masks, clipping",
+   "note": "groups and clipping",
    "src": [
     6
    ]
@@ -241,18 +240,16 @@
   },
   "blendmodes": {
    "v": "yes",
-   "note": "17 modes, in the beta"
+   "note": "17 modes"
   },
   "layermasks": {
-   "v": "yes",
-   "note": "Masks and clipping, in the beta"
+   "v": "yes"
   },
   "symmetry": {
    "v": "unknown"
   },
   "text": {
-   "v": "yes",
-   "note": "Text layers, in the beta"
+   "v": "yes"
   },
   "photos": {
    "v": "unknown"
@@ -288,9 +285,10 @@
   },
   "editablestrokes": {
    "v": "partial",
-   "note": "keeps a log of strokes; the picture itself is pixels",
+   "note": "Strokes on shape layers stay editable paths; pixel layers keep a log of strokes",
    "src": [
-    2
+    2,
+    7
    ]
   },
   "psd": {
@@ -360,7 +358,7 @@
    "rel": "successor to"
   }
  ],
- "story": "Lascaux Pro is 2draw.net’s own painting app, begun in 2026 and written in Rust and WebGPU for the browser.[^1,2] Like Lascaux Pocket, it succeeds Lascaux Sketch 2. It has layers, masks, wet media, and a record of strokes for undo and replay.[^2,3] Its watercolor spreads, granulates, and dries on simulated paper, and its paint mixes blue and yellow into green.[^7] It is both raster and vector: a picture can mix layers of pixels with layers of shapes, and a brush stroke on a shape layer stays an editable path.[^7] It is in beta.[^4] A release is planned for 2027.[^5]",
+ "story": "Lascaux Pro is 2draw.net’s own painting app, begun in 2026 and written in Rust and WebGPU for the browser.[^1,2] Like Lascaux Pocket, it succeeds Lascaux Sketch 2. Its watercolor spreads, granulates, and dries on simulated paper, and its paint mixes blue and yellow into green.[^7] It is both raster and vector: a picture can mix layers of pixels with layers of shapes, and a brush stroke on a shape layer stays an editable path.[^7]",
  "cites": {
   "year": [
    2,
@@ -374,14 +372,8 @@
    1,
    2
   ],
-  "price": [
-   2
-  ],
   "tech": [
    1
-  ],
-  "traction": [
-   4
   ],
   "strengths": [
    2
@@ -418,7 +410,7 @@
   "url": "https://lascaux.studio/pro/",
   "site": "lascaux.studio",
   "how": "developer",
-  "version": "2026 (in development)",
+  "version": "in development, 2026",
   "read": "2026-12-23"
  },
  "tags": {

@@ -5,7 +5,7 @@
  "kind": "open-source project",
  "status": "released",
  "demo": {
-  "why": "All eight of its commits are from one day, November 14, 2026.",
+  "why": "All eight of its code changes are from one day, November 14, 2026.",
   "src": [
    2,
    6
@@ -118,7 +118,7 @@
   },
   "opensource": {
    "v": "yes",
-   "note": "MIT or Apache 2.0, per its Cargo.toml",
+   "note": "MIT or Apache-2.0, per its Cargo.toml",
    "src": [
     7
    ]
@@ -294,7 +294,7 @@
   }
  },
  "year": 2026,
- "yearNote": "first commit November 14, 2026",
+ "yearNote": "first code November 14, 2026",
  "era": "studio",
  "oekaki": false,
  "parents": [
@@ -303,7 +303,7 @@
    "rel": "remake of"
   }
  ],
- "story": "Paintpot was published on GitHub and introduced on Hacker News on November 14, 2026, as a kid-friendly clone of Microsoft Paint.[^2,3] Its author found that other programs had moved away from what made the original fun, and wanted fills that children could rely on.[^3] It is a very small project: eight commits, all from that day.[^1,2,6] It has no ready-made download, so people build it from source.[^1]",
+ "story": "Paintpot was published on GitHub and introduced on Hacker News on November 14, 2026, as a kid-friendly clone of Microsoft Paint.[^2,3] Its author found that other programs had moved away from what made the original fun, and wanted fills that children could rely on.[^3] It is a very small project: eight code changes, all from that day.[^1,2,6] It has no ready-made download, so people build it from source.[^1]",
  "cites": {
   "year": [
    2
@@ -371,7 +371,7 @@
   "url": "https://github.com/marktbaldridge/paintpot/blob/main/screenshots/paintpot.png",
   "site": "GitHub",
   "how": "developer",
-  "version": "0.1.2",
+  "version": "version 0.1.2, 2026",
   "read": "2026-12-24"
  },
  "tags": {
@@ -382,8 +382,11 @@
   "cost": "free",
   "open": "yes",
   "license": "MIT or Apache-2.0",
-  "ai": "unknown",
-  "draw": true
+  "ai": "yes",
+  "draw": true,
+  "aiSrc": [
+   6
+  ]
  },
  "try": [
   {

@@ -8,7 +8,7 @@
  "platforms": "Linux, Windows, and macOS; also BSD and Solaris, and first on Unix systems such as IRIX",
  "price": "Free",
  "tech": "C and GTK, a toolkit first written for it; scripts in Scheme and Python",
- "summary": "The free, open-source image editor, also used for painting.",
+ "summary": "A free, open-source image editor, also used for painting.",
  "strengths": "Free, scriptable, and full of selection and editing tools.",
  "traction": "Version 3.2.8 was downloaded at least 3.6 million times in its first seven weeks, by the project’s own count; the team says that millions of people use it",
  "sources": [
@@ -283,9 +283,9 @@
    ]
   },
   "guides": {
-   "v": "no",
+   "v": "yes",
    "src": [
-    11
+    4
    ]
   },
   "selection": {
@@ -513,7 +513,7 @@
     "by": "The GIMP Team, gimp.org",
     "url": "https://web.archive.org/web/20040402022925/http://gimp.org/screenshots/",
     "site": "gimp.org",
-    "how": "press",
+    "how": "developer",
     "version": "version 2.0, 2004",
     "read": "2026-12-23"
    }
@@ -610,7 +610,7 @@
   "by": "Zach Beane, gimp.org",
   "url": "https://web.archive.org/web/20030207151216/http://gimp.org/the_gimp_screenshots.html",
   "site": "gimp.org",
-  "how": "press",
+  "how": "developer",
   "version": "version 1.2.1, April 2001",
   "read": "2026-12-23"
  },
@@ -648,7 +648,7 @@
   "site": "commons.wikimedia.org",
   "how": "free-license",
   "license": "CC0",
-  "version": "2.10.34, January 2024",
+  "version": "version 2.10.34, in January 2024",
   "read": "2026-12-23"
  },
  "try": [

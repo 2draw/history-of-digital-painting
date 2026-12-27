@@ -69,8 +69,7 @@
  "parents": [
   {
    "id": "deviantart",
-   "rel": "same maker as",
-   "text": "made for its members"
+   "rel": "same maker as"
   }
  ],
  "story": "deviantART launched muro on August 7, 2010, its tenth birthday, as an HTML5 drawing app[^1] with layers and tablet pressure.[^2] A May 2012 update, Redraw, recorded drawings and replayed them.[^4] DeviantArt Draw replaced muro in July 2025.[^5]",
@@ -132,7 +131,7 @@
   },
   "noaccount": {
    "v": "yes",
-   "note": "An account was needed to post to deviantART",
+   "note": "To draw; posting needed an account",
    "src": [
     3
    ]
@@ -270,18 +269,10 @@
    ]
   },
   "chat": {
-   "v": "partial",
-   "note": "Site chat rooms, separate from muro",
-   "src": [
-    5
-   ]
+   "v": "unknown"
   },
   "contests": {
-   "v": "partial",
-   "note": "Companies ran contests on the site",
-   "src": [
-    5
-   ]
+   "v": "unknown"
   },
   "game": {
    "v": "unknown"
@@ -373,12 +364,12 @@
   "file": "screens/deviantart-muro.webp",
   "w": 1087,
   "h": 531,
-  "alt": "deviantART muro with an orange web-like drawing, layers panel, color picker, and a row of brushes.",
-  "by": "New Atlas (then Gizmag); app by deviantART",
+  "alt": "deviantART muro with a dripping orange letter g over a web of thin lines, with layers on the right and colors and a row of brushes below.",
+  "by": "New Atlas (Gizmag)",
   "url": "https://newatlas.com/deviantart-launches-free-html5-drawing-app/16027",
   "site": "newatlas.com",
   "how": "press",
-  "version": "2010",
+  "version": "August 2010",
   "read": "2026-12-23"
  },
  "tags": {

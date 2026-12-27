@@ -12,10 +12,10 @@
   ]
  },
  "url": "https://github.com/MatejZeman02/sara",
- "platforms": "Windows, Linux, and Android tablets (early test build)",
+ "platforms": "Windows and Linux; an early Android test build, not yet laid out for tablets",
  "price": "Free",
  "tech": "Godot; Vulkan compute shaders",
- "summary": "An alpha-stage painting program that paints on the graphics card and keeps colors brighter than white and darker than black.",
+ "summary": "An alpha-stage painting program that keeps very bright and very dark colors a screen can't show, instead of cutting them off at white and black.",
  "strengths": "Colors beyond white and black survive painting, layering, and export, and every tool and filter can be switched off.",
  "traction": "4 GitHub stars",
  "sources": [
@@ -123,7 +123,7 @@
   },
   "android": {
    "v": "partial",
-   "note": "Early test build for tablets",
+   "note": "Early test build, not yet laid out for tablets",
    "src": [
     1
    ]
@@ -368,7 +368,7 @@
   },
   "agentapi": {
    "v": "yes",
-   "note": "Local HTTP door; Python client",
+   "note": "Other programs can paint through a local server; Python client",
    "src": [
     12,
     1
@@ -410,7 +410,7 @@
   }
  },
  "year": 2026,
- "yearNote": "first public commit November 11, 2026; first alpha release November 12, 2026",
+ "yearNote": "first public code November 11, 2026; first alpha release November 12, 2026",
  "era": "studio",
  "oekaki": false,
  "parents": [
@@ -419,7 +419,7 @@
    "rel": "inspired by"
   }
  ],
- "story": "Matěj Zeman published Sara on GitHub in November 2026, with a first alpha for Windows, Linux, and Android tablets.[^2,3] It is made with Godot, paints on the graphics card, and gives paint a raised surface, lit live on the canvas.[^1] Its stamp brush follows the Krita pixel brush engine, and it imports Krita presets.[^1] Its README says it was written with the help of AI coding agents.[^1]",
+ "story": "Matěj Zeman published Sara on GitHub in November 2026, with a first alpha for Windows and Linux and a test build for Android.[^2,3] It is made with Godot, paints on the graphics card, and gives paint a raised surface, lit live on the canvas.[^1] Its stamp brush follows the Krita pixel brush engine, and it imports Krita presets.[^1] Its README says it was written with the help of AI coding agents.[^1]",
  "cites": {
   "year": [
    2
@@ -485,7 +485,7 @@
   "url": "https://github.com/MatejZeman02/sara/blob/main/pictures/hero.webp",
   "site": "GitHub",
   "how": "developer",
-  "version": "1.0.0-alpha.1",
+  "version": "version 1.0.0-alpha.1, 2026",
   "read": "2026-12-24"
  },
  "tags": {

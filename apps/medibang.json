@@ -7,7 +7,7 @@
  "platforms": "iPad, iPhone, Android, Windows, macOS",
  "price": "Free with ads; MediBang Premium from $2.99 in the US; paid desktop edition on Steam, $49.99",
  "tech": "Built on FireAlpaca",
- "summary": "Illustration and manga program for computers, tablets, and phones, with pages, tones, and fonts kept online so that work can move between devices and people.",
+ "summary": "Illustration and manga app for computers, tablets, and phones, with pages, tones, and fonts kept online so that work can move between devices and people.",
  "strengths": "Comic panels, screentones, and shared projects at no cost.",
  "traction": "More than 100 million downloads, the maker says",
  "year": 2014,
@@ -34,7 +34,7 @@
    "n": 60000000,
    "unit": "downloads",
    "year": 2021,
-   "text": "60 million downloads by July 10, 2021, the maker says",
+   "text": "60 million downloads by July 10, the maker says",
    "src": [
     5
    ]

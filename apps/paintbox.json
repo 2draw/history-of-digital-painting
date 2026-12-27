@@ -10,7 +10,7 @@
  "tech": "24-bit color, with painting done in custom hardware",
  "summary": "A dedicated television paint workstation with a pressure-sensitive pen.",
  "strengths": "Full-color, soft-edged painting in real time, with a pressure-sensitive pen.",
- "traction": "Hundreds sold around the world, mostly to television networks and studios; no exact count found",
+ "traction": "Hundreds sold, mostly to television networks and studios",
  "sources": [
   {
    "url": "https://quantelpaintbox.com/history.html",
@@ -115,8 +115,7 @@
    ]
   },
   "gpu": {
-   "v": "partial",
-   "note": "Custom graphics hardware, before GPUs",
+   "v": "no",
    "src": [
     4,
     6
@@ -316,8 +315,7 @@
    "v": "unknown"
   },
   "masks": {
-   "v": "partial",
-   "note": "Stencils cover an area, not a color",
+   "v": "no",
    "src": [
     8,
     3
@@ -332,7 +330,7 @@
  "oekaki": false,
  "origin": "United Kingdom",
  "parents": [],
- "story": "Quantel, in Newbury, England, showed the Paintbox at the NAB convention in Las Vegas in April 1981.[^1,2,3] Paul Kellar, Tony Searby, and George Catlow built it for Quantel’s Richard Taylor, after an 8-bit prototype had failed.[^2] Hundreds were sold, and by the middle of the 1980s most of the graphics on television worldwide were made on it.[^4] Quantel lost a patent case against Adobe in 1997, and cheaper systems took its market.[^5,3] The last new Paintbox models found came out in October 2004.[^9]",
+ "story": "Quantel, in Newbury, England, showed the Paintbox at the NAB convention in Las Vegas in April 1981.[^1,2,3] Paul Kellar, Tony Searby, and George Catlow built it for Quantel’s Richard Taylor, after an 8-bit prototype had failed.[^2] By the middle of the 1980s most of the graphics on television worldwide were made on it.[^4] Quantel lost a patent case against Adobe in 1997, and cheaper systems took its market.[^5,3] The last new Paintbox models found came out in October 2004.[^9]",
  "cites": {
   "origin": [
    1
@@ -418,7 +416,7 @@
  "try": [
   {
    "url": "https://quantelpaintbox.com/quantel_paintbox.html",
-   "label": "Paintbox remake",
+   "label": "Paintbox remake for Mac",
    "kind": "remake",
    "platform": "Mac",
    "price": "free",
@@ -426,7 +424,7 @@
   },
   {
    "url": "https://testflight.apple.com/join/bMuDsTZS",
-   "label": "Paintbox remake, TestFlight beta",
+   "label": "Paintbox remake for iPad, TestFlight beta",
    "kind": "remake",
    "platform": "iPad and iPhone",
    "price": "free",

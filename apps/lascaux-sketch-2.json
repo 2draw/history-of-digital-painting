@@ -8,7 +8,7 @@
  "platforms": "Browser with WebGL",
  "price": "Free",
  "tech": "TypeScript, React, WebGL; strokes kept as an event log in IndexedDB",
- "summary": "An experimental browser rewrite of Lascaux Sketch that uses the graphics card and records every stroke.",
+ "summary": "An experimental browser rewrite of Lascaux Sketch, with drawing on the graphics card and a record of every stroke.",
  "strengths": "Stroke-based history with replay from the start.",
  "traction": "23 GitHub stars",
  "lastChecked": "2026-12-23",

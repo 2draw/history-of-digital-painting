@@ -6,7 +6,7 @@
  "status": "released",
  "url": "https://altopaint.app/",
  "platforms": "iPhone, iPad (iOS 26+); listed for Mac and Vision",
- "price": "$5.99 once; no ads or subscription",
+ "price": "$5.99 once (2026); no ads or subscription",
  "tech": "Native Apple app",
  "summary": "Pocket-sized oil, watercolor, and gouache painting app with a tiny canvas and a pigment tin. Made for casual painters.",
  "strengths": "Spectral pigment mixing and wet paint on a deliberately small canvas.",
@@ -314,7 +314,7 @@
  "oekaki": false,
  "origin": "United States",
  "parents": [],
- "story": "High Line Labs released AltoPaint for iPhone and iPad on October 23, 2026.[^1,2] It is a small-canvas oil, watercolor, and gouache app, bought once with no subscription.[^3]",
+ "story": "High Line Labs released AltoPaint for iPhone and iPad on October 23, 2026.[^1,2]",
  "cites": {
   "year": [
    2,
@@ -380,7 +380,8 @@
   "url": "https://altopaint.app/press/",
   "site": "altopaint.app",
   "how": "developer",
-  "read": "2026-12-23"
+  "read": "2026-12-23",
+  "version": "2026"
  },
  "tags": {
   "platforms": [

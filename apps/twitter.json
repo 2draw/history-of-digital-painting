@@ -19,8 +19,8 @@
  "year": 2006,
  "yearNote": "July 15, 2006; renamed X in 2023",
  "ended": null,
- "summary": "A short-message network that became a common place for illustrators and comic artists to show work, meet fans, and find paid jobs.",
- "story": "Odeo released Twttr in 2006 as a way to text a group of friends.[^1] It later became a popular showcase for independent illustrators and comic artists, and a large following could bring paid work.[^2] After Elon Musk bought it in 2022, some artists left while others stayed for their audience.[^3] When 2024 terms allowed AI training on posts, some artists urged a move to Bluesky.[^4] After AI image editing arrived in 2025, several manga artists posted less art there.[^5] It is now called X.[^6]",
+ "summary": "A short-message network, renamed X in 2023, that became a common place for illustrators and comic artists to show work, meet fans, and find paid jobs.",
+ "story": "Odeo released Twttr in 2006 as a way to text a group of friends.[^1] It later became a popular showcase for independent illustrators and comic artists, and a large following could bring paid work.[^2] After Elon Musk bought it in 2022, some artists left while others stayed for their audience.[^3] When 2024 terms allowed AI training on posts, some artists urged a move to Bluesky.[^4] After AI image editing arrived in 2025, several manga artists posted less art there.[^5]",
  "reach": [
   {
    "n": 200000000,
@@ -353,7 +353,8 @@
    6
   ],
   "summary": [
-   2
+   2,
+   6
   ],
   "origin": [
    6
@@ -380,7 +381,7 @@
   "file": "screens/twitter-2009.webp",
   "w": 1100,
   "h": 480,
-  "alt": "deviantART's Twitter page in 2009: the bubbly blue Twitter logo, a green 'Join today!' button, and a post linking to a picture on TwitPic.",
+  "alt": "deviantART’s Twitter page in 2009: the bubbly blue Twitter logo, a green “Join today!” button, and a post linking to a picture on TwitPic.",
   "by": "Twitter, via the Internet Archive",
   "url": "https://web.archive.org/web/20091027172500/http://twitter.com/deviantart",
   "site": "web.archive.org",
@@ -418,7 +419,7 @@
    "file": "screens/twitter-2014.webp",
    "w": 1100,
    "h": 850,
-   "alt": "Wacom's Twitter page in 2014, with a pinned post on how to draw a cat and a large picture of a hand-drawn Garfield. The banner area is plain black.",
+   "alt": "Wacom’s Twitter page in 2014, with a pinned post on how to draw a cat and a large picture of a hand-drawn Garfield. The banner area is plain black.",
    "by": "Twitter, via the Internet Archive; post by Wacom, with Garfield by Jim Davis",
    "url": "https://web.archive.org/web/20140604133431/https://twitter.com/wacom",
    "site": "web.archive.org",
@@ -442,7 +443,7 @@
    "file": "screens/twitter-2023.webp",
    "w": 1100,
    "h": 850,
-   "alt": "Clip Studio Paint's Twitter page in July 2023, with the blue bird logo, a gold check mark, and a banner of three illustrations.",
+   "alt": "Clip Studio Paint’s Twitter page in July 2023, with the blue bird logo, a gold check mark, and a banner of three illustrations.",
    "by": "Twitter, via the Internet Archive; page by Clip Studio Paint",
    "url": "https://web.archive.org/web/20230705180046/https://twitter.com/clipstudiopaint",
    "site": "web.archive.org",

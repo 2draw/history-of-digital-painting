@@ -6,11 +6,10 @@
  "status": "released",
  "url": "https://www.adobe.com/products/illustrator.html",
  "platforms": "macOS, Windows, and iPad; NeXT, Ultrix, IRIX, and Solaris in the early 1990s",
- "price": "Subscription, $22.99 a month on a yearly plan",
- "tech": "Vector paths, first built on PostScript",
+ "price": "Subscription, $22.99 a month on a yearly plan (2026)",
+ "tech": "C++",
  "summary": "Adobe’s vector drawing program, for logos, lettering, icons, and packaging.",
  "strengths": "Precise curves that stay sharp at any size.",
- "traction": "Adobe calls it the industry standard, but publishes no user count for it",
  "sources": [
   {
    "url": "https://blog.adobe.com/en/publish/2015/03/23/adobe-explains-it-all-illustrator",
@@ -376,7 +375,7 @@
  "oekaki": false,
  "origin": null,
  "parents": [],
- "story": "John Warnock, a cofounder of Adobe, conceived Illustrator, and Adobe put it on sale for the Macintosh in March 1987.[^1,2] It drew with the curves of PostScript, Adobe’s printing language.[^3] The first Windows version flopped in 1989, and the next, in 1992, was judged no match for CorelDRAW.[^4,3] The Mac and Windows editions only matched from version 7 in 1997.[^4,3] It has been sold only by subscription since 2013, and there is now an iPad edition too.[^4,5]",
+ "story": "John Warnock, a cofounder of Adobe, conceived Illustrator, and Adobe put it on sale for the Macintosh in March 1987.[^1,2] It drew with the curves of PostScript, Adobe’s printing language.[^3] The first Windows version flopped in 1989, and the next, in 1992, was judged no match for CorelDRAW.[^4,3] The Mac and Windows editions only matched from version 7 in 1997.[^4,3] It has been sold only by subscription since 2013.[^4]",
  "cites": {
   "year": [
    1,
@@ -393,16 +392,12 @@
    6
   ],
   "tech": [
-   3,
    4
   ],
   "summary": [
    1
   ],
   "strengths": [
-   1
-  ],
-  "traction": [
    1
   ]
  },
@@ -445,7 +440,7 @@
     "by": "Screenshot from WinWorld; software by Adobe",
     "url": "https://winworldpc.com/product/adobe-illustrator/70",
     "site": "winworldpc.com",
-    "how": "press",
+    "how": "other",
     "version": "version 7, 1997",
     "read": "2026-12-23"
    }
@@ -482,7 +477,7 @@
     "url": "https://www.macworld.com/article/192592/illustratorcs4.html",
     "site": "macworld.com",
     "how": "press",
-    "version": "Adobe Illustrator CS4, 2008",
+    "version": "CS4, 2008",
     "read": "2026-12-23"
    }
   },
@@ -502,7 +497,7 @@
     "url": "https://www.macworld.com/article/204686/aics5news.html",
     "site": "macworld.com",
     "how": "press",
-    "version": "Adobe Illustrator CS5, 2010",
+    "version": "CS5, 2010",
     "read": "2026-12-23"
    }
   },
@@ -522,7 +517,7 @@
     "url": "https://www.alphr.com/blogs/2013/06/18/adobe-illustrator-cc-review-first-look/",
     "site": "alphr.com",
     "how": "press",
-    "version": "Adobe Illustrator CC, 2013",
+    "version": "CC, 2013",
     "read": "2026-12-23"
    }
   }
@@ -547,7 +542,7 @@
   "by": "Screenshot from WinWorld; software by Adobe",
   "url": "https://winworldpc.com/product/adobe-illustrator/3x",
   "site": "winworldpc.com",
-  "how": "press",
+  "how": "other",
   "version": "version 3, 1990",
   "read": "2026-12-23"
  },

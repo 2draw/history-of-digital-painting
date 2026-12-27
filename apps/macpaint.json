@@ -10,7 +10,7 @@
  "tech": "Black and white bitmap, 576 by 720 pixels",
  "summary": "The black and white paint program that came with the first Macintosh.",
  "strengths": "Lasso, Paint Bucket, Fat Bits, and pattern palettes, all driven by a mouse.",
- "traction": "Came with every Macintosh at first, about 500,000 of them by September 1985; nobody counted its users. It inspired paint programs on other computers",
+ "traction": "Came with every Macintosh at first, about 500,000 of them by September 1985",
  "sources": [
   {
    "url": "https://computerhistory.org/blog/macpaint-and-quickdraw-source-code/",
@@ -80,8 +80,7 @@
    ]
   },
   "offline": {
-   "v": "yes",
-   "note": "No network needed"
+   "v": "yes"
   },
   "gpu": {
    "v": "no"

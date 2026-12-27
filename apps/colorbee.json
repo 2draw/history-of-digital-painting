@@ -52,10 +52,10 @@
   }
  ],
  "year": 2026,
- "yearNote": "first commit September 30, 2026; oldest listed release, a beta, October 6, 2026",
+ "yearNote": "first code September 30, 2026; oldest listed release, a beta, October 6, 2026",
  "era": "studio",
  "parents": [],
- "story": "Colorbee is a paint program for Mac whose first listed release, a beta, came out on October 6, 2026.[^3] Its maker, ohrealleah-lab, wanted the quickness of classic MS Paint along with redaction, annotation, layers, and photo editing.[^1] The README says that the maker wrote the requirements, directed the design, and tested each stage by hand, and that Claude Code did the engineering.[^1]",
+ "story": "The first listed release, a beta, came out on October 6, 2026.[^3] Its maker, ohrealleah-lab, wanted the quickness of classic MS Paint.[^1] The README says that the maker wrote the requirements, directed the design, and tested each stage by hand, and that Claude Code did the engineering.[^1]",
  "cites": {
   "year": [
    2,

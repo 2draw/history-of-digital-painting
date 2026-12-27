@@ -7,8 +7,8 @@
  "url": "https://en.wikipedia.org/wiki/Creature_House_Expression",
  "platforms": "Windows and Mac; Windows only as Expression Design",
  "price": "$449 in 1997; free from Microsoft at the end",
- "tech": "Skeletal strokes: any picture bent along an editable vector path",
- "summary": "A vector drawing program whose lines look like charcoal, airbrush, or watercolor.",
+ "tech": "Unknown",
+ "summary": "A vector drawing program whose lines looked like charcoal, airbrush, or watercolor.",
  "strengths": "Painterly strokes that can still be edited as paths.",
  "traction": "No user count found",
  "sources": [
@@ -315,10 +315,6 @@
    2,
    7
   ],
-  "tech": [
-   3,
-   4
-  ],
   "summary": [
    2
   ],
@@ -353,7 +349,7 @@
   "site": "en.wikipedia.org",
   "how": "encyclopedia",
   "license": "Fair use (non-free)",
-  "version": "Expression 3",
+  "version": "version 3",
   "read": "2026-12-23"
  },
  "vector": true,

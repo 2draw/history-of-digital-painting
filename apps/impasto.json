@@ -12,8 +12,8 @@
  },
  "url": "https://bradyux.com/experiments/impasto/",
  "platforms": "iPad with Apple Pencil (live beta at impasto.bradyux.com)",
- "price": "Not stated (beta)",
- "tech": "Not specified; built with an AI engineering partner",
+ "price": "unknown",
+ "tech": "unknown",
  "summary": "An iPad and Apple Pencil oil painting experiment with ten pigments, real-time drying, medium, turps, sanding, and varnish. Made for painters who want paint that behaves like oil.",
  "strengths": "Paint dries on a real clock, from the top down, so thick passages stay workable for months.",
  "traction": "Unknown; live for testers, no counts given",
@@ -85,11 +85,7 @@
    "v": "unknown"
   },
   "aifeatures": {
-   "v": "partial",
-   "note": "Painting teacher hints; built with AI partner",
-   "src": [
-    1
-   ]
+   "v": "unknown"
   },
   "noaccount": {
    "v": "yes",
@@ -123,9 +119,10 @@
   },
   "drying": {
    "v": "yes",
-   "note": "Real-clock, top-down; no dry button",
+   "note": "On a real clock, from the top down; you can skip ahead a day",
    "src": [
-    1
+    1,
+    2
    ]
   },
   "ground": {
@@ -280,7 +277,7 @@
  "era": "browser",
  "oekaki": false,
  "parents": [],
- "story": "Brady Starr, a trained painter, built impasto in 2026 with an AI engineering partner to get back into painting.[^1] Its paint dries in real time, and testers had the app within two days of the first test of how it felt.[^1]",
+ "story": "Brady Starr, a trained painter, built impasto in 2026 with an AI engineering partner to get back into painting.[^1] Testers could use it two days after its first trial.[^1]",
  "cites": {
   "year": [
    1
@@ -322,7 +319,7 @@
   "file": "screens/impasto.webp",
   "w": 1280,
   "h": 800,
-  "alt": "Impasto with an oil-style sunset over a marsh, brushes at left, paint colors below, and a mixing palette at right.",
+  "alt": "impasto with an oil-style sunset over a marsh, brushes at left, paint colors below, and a mixing palette at right.",
   "url": "https://impasto.bradyux.com/",
   "site": "impasto.bradyux.com",
   "how": "captured",

@@ -7,10 +7,10 @@
  "url": "https://computerhistory.org/blog/electronic-arts-deluxepaint-early-source-code/",
  "platforms": "Amiga, MS-DOS, Atari ST, and Apple IIGS",
  "price": "$79.95 at launch, later $99.95",
- "tech": "Bitmap painting with an indexed color palette",
+ "tech": "Unknown",
  "summary": "The standard paint and animation program of the Amiga, and a favorite of game artists.",
  "strengths": "Brushes cut from the picture, color cycling, stencils, and animation.",
- "traction": "The standard graphics editor on the Amiga. One essay estimates that several million European owners had access to a copy by the early 1990s, piracy included; no sales figure found",
+ "traction": "One essay estimates that several million European owners had access to a copy by the early 1990s, piracy included; no sales figure found",
  "sources": [
   {
    "url": "https://computerhistory.org/blog/electronic-arts-deluxepaint-early-source-code/",
@@ -293,18 +293,19 @@
  "year": 1985,
  "yearNote": "November 1985",
  "ended": 1995,
- "endedNote": "last version, Deluxe Paint V",
+ "endedNote": "last version, Deluxe Paint V; the Computer History Museum says 1994, Wikipedia 1995",
  "era": "studio",
  "oekaki": false,
  "origin": null,
  "parents": [],
- "story": "Dan Silva wrote Prism at Electronic Arts as an in-house program for game art, and the company released it as Deluxe Paint for the Amiga in November 1985.[^1,2] It became the standard graphics program on the Amiga, and Deluxe Paint III added animation in 1989.[^1,3] Game artists used it for The Secret of Monkey Island and other games.[^3] The last version came out in the middle of the 1990s, and the Computer History Museum published the first version’s source code in 2015.[^1,3]",
+ "story": "Dan Silva wrote Prism at Electronic Arts as an in-house program for game art, and the company released it as Deluxe Paint for the Amiga in November 1985.[^1,2] Deluxe Paint III added animation in 1989.[^3] Game artists used it for The Secret of Monkey Island and other games.[^3] The last version, V, came out in 1994 or 1995, and the Computer History Museum published the first version’s source code in 2015.[^1,3]",
  "cites": {
   "year": [
    2,
    3
   ],
   "ended": [
+   1,
    3
   ],
   "maker": [
@@ -316,9 +317,6 @@
   ],
   "price": [
    1
-  ],
-  "tech": [
-   3
   ],
   "summary": [
    1,
@@ -399,12 +397,12 @@
   "file": "screens/deluxepaint.webp",
   "w": 640,
   "h": 400,
-  "alt": "DeluxePaint with the King Tut sample picture, a file panel at left, and tools and color palette at right.",
+  "alt": "Deluxe Paint with the King Tut sample picture, a file panel at left, and tools and color palette at right.",
   "by": "Screenshot from WinWorld; software by Electronic Arts",
   "url": "https://winworldpc.com/product/deluxepaint/1x",
   "site": "winworldpc.com",
   "how": "other",
-  "version": "DeluxePaint I v1.0 for MS-DOS (1988)",
+  "version": "version I for MS-DOS, 1988",
   "read": "2026-12-23"
  },
  "tags": {
@@ -440,7 +438,7 @@
   },
   {
    "url": "https://archive.org/details/wozaday_DeluxePaint_II_IIgs",
-   "label": "DeluxePaint II, Apple IIGS",
+   "label": "Deluxe Paint II, Apple IIGS",
    "kind": "emulation",
    "platform": "Browser (Apple IIGS)",
    "price": "free",
@@ -456,5 +454,8 @@
    "checked": "2026-12-23"
   }
  ],
- "size": "large"
+ "size": "large",
+ "approx": [
+  "ended"
+ ]
 }

@@ -7,15 +7,14 @@
  "url": "https://webpaint.ing/",
  "platforms": "Browser",
  "price": "Free, by its own title",
- "tech": "Needs a browser with WebGPU, by its own description",
  "summary": "A free drawing and painting app in the browser, described as a paint, comic, and animation studio.",
- "strengths": "By its own description, it has pressure brushes, watercolor, pixel art, layers, animation, and drawing together.",
+ "strengths": "By its own description, it has pressure brushes, watercolor, pixel art, layers, and drawing together.",
  "traction": "Unknown",
  "sources": [
   {
    "url": "https://webpaint.ing/",
    "title": "webpaint.ing: free drawing and painting app in the browser",
-   "site": "webpaint.ing (as a search engine lists and describes it; the page did not answer)",
+   "site": "webpaint.ing",
    "read": "2026-12-24"
   },
   {
@@ -49,11 +48,7 @@
    "v": "unknown"
   },
   "offline": {
-   "v": "yes",
-   "note": "Saves on the device",
-   "src": [
-    1
-   ]
+   "v": "unknown"
   },
   "gpu": {
    "v": "unknown"
@@ -242,7 +237,7 @@
  "era": "browser",
  "oekaki": false,
  "parents": [],
- "story": "A search engine describes webpaint.ing as a paint, comic, and animation studio that opens in the browser, for people signed in with a webpost.ing account.[^1] Its address was registered on February 27, 2025.[^2] The site did not answer when we checked in December 2026, so its maker is not known and we could not try it.",
+ "story": "The address of webpaint.ing was registered on February 27, 2025.[^2] A search engine says it is for people signed in with a webpost.ing account.[^1] The site did not answer when we checked in December 2026, so its maker is not known and we could not try it.",
  "cites": {
   "price": [
    1
@@ -254,9 +249,6 @@
    2
   ],
   "strengths": [
-   1
-  ],
-  "tech": [
    1
   ]
  },

@@ -164,13 +164,13 @@
  "oekaki": false,
  "origin": "Norway",
  "parents": [],
- "story": "Sketcher was a Java paint chat by Thor Harald Johansen (Thor), first released as open source on October 29, 2004.[^1] By January 14, 2005, it ran on Thor’s new art site, ArtGrounds.[^4] By December 2006 the site had 4,867 registered users and public rooms for 12 people each.[^5] By January 2007 Sketcher was also sold, with rooms for rent and licenses to run your own.[^6] Sketcher read pen pressure through the JTablet plug-in,[^2] and was testing JTablet 2 in May 2010.[^20] Jotun Technologies released a complete rewrite, Sketcher 2, on March 8, 2010, with a larger canvas, no limit on people per room, and PSD saving.[^9] In May 2013 the team called version 3.0 of the site 75% done.[^16] The last working copy of the front page, from May 2016, said the team wanted to reinvent both ArtGrounds and Sketcher.[^17]",
+ "story": "Sketcher was a Java paint chat by Thor Harald Johansen (Thor), first released as open source on October 29, 2004.[^1] By January 14, 2005, it ran on Thor’s new art site, ArtGrounds.[^4] By December 2006 the site had 4,867 registered users and public rooms for 12 people each.[^5] By January 2007 Sketcher was also sold, with rooms for rent and licenses to run your own.[^6] Jotun Technologies released a complete rewrite, Sketcher 2, on March 8, 2010, with a larger canvas, no limit on people per room, and PSD saving.[^9] Sketcher read pen pressure through the JTablet plug-in,[^2] and was testing JTablet 2 in May 2010.[^20] In May 2013 the team called version 3.0 of the site 75% done.[^16] The last working copy of the front page, from May 2016, said the team wanted to reinvent both ArtGrounds and Sketcher.[^17]",
  "reach": [
   {
    "n": 4867,
    "unit": "users",
    "year": 2006,
-   "text": "4,867 registered users of ArtGrounds in December 2006, by its own count",
+   "text": "4,867 registered users of ArtGrounds in December, by its own count",
    "src": [
     5
    ]

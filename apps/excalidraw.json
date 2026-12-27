@@ -1,7 +1,7 @@
 {
  "id": "excalidraw",
  "name": "Excalidraw",
- "maker": "Christopher Chedeau and contributors; now Excalidraw s.r.o.",
+ "maker": "Christopher Chedeau and contributors; Excalidraw s.r.o. since 2021",
  "kind": "open-source project",
  "status": "released",
  "url": "https://excalidraw.com/",
@@ -87,7 +87,7 @@
  "oekaki": false,
  "origin": null,
  "parents": [],
- "story": "Christopher Chedeau started Excalidraw on January 1, 2020, as a small app for diagrams that look drawn by hand.[^1] That March two contributors spent a long weekend adding shared drawing, with end-to-end encryption.[^4] A first version of freehand drawing came within the year.[^3] A company, Excalidraw s.r.o., now maintains it[^1] and sells a paid version, Excalidraw+.[^7]",
+ "story": "Christopher Chedeau started Excalidraw on January 1, 2020, as a small app for diagrams that look drawn by hand.[^1] That March two contributors spent a long weekend adding shared drawing, with end-to-end encryption.[^4] A first version of freehand drawing came within the year.[^3] In May 2021 the team formed a company, Excalidraw s.r.o.,[^1] which sells a paid version, Excalidraw+.[^7]",
  "reach": [
   {
    "n": 850000,

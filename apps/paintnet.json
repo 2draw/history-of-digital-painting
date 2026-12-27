@@ -9,7 +9,7 @@
  "price": "Free; the Microsoft Store edition is $14.99",
  "tech": ".NET, with Direct2D drawing on the graphics card",
  "summary": "Free Windows photo and image editor, first meant to replace Microsoft Paint. It has layers, effects, and a large plug-in community.",
- "strengths": "Fast, simple, and free, with layers, unlimited undo, and plug-ins.",
+ "strengths": "Layers, unlimited undo, and plug-ins, for free.",
  "traction": "2.9 million downloads of one installer in 2026; at least 2 million in all by May 2006",
  "sources": [
   {
@@ -63,8 +63,11 @@
    "read": "2026-12-23"
   },
   {
-   "title": "Paint.net - Wikipedia",
-   "url": "https://en.wikipedia.org/wiki/Paint.net"
+   "title": "Paint.net",
+   "url": "https://en.wikipedia.org/wiki/Paint.net",
+   "by": "Wikipedia contributors",
+   "site": "Wikipedia",
+   "read": "2026-12-23"
   },
   {
    "url": "https://github.com/0xC0000054/pdn-smudge",
@@ -173,7 +176,7 @@
   },
   "pressure": {
    "v": "yes",
-   "note": "Since version 5.0",
+   "note": "Returned with version 5.0",
    "src": [
     2
    ]
@@ -335,7 +338,7 @@
  "oekaki": false,
  "origin": "United States",
  "parents": [],
- "story": "Rick Brewster began Paint.NET in spring 2004 as a senior design project at Washington State University, mentored by Microsoft and meant as a free replacement for Microsoft Paint.[^4,1] Its code was open at first. After others passed copies off as their own, it was closed step by step, and became proprietary in 2009.[^4] Pen pressure came with version 5.0 in 2023.[^4,2] In 2026, after 22 years of trying, Brewster obtained the address paint.net.[^7,4]",
+ "story": "Rick Brewster began Paint.NET in spring 2004 as a senior design project at Washington State University, mentored by Microsoft and meant as a free replacement for Microsoft Paint.[^4,1] Its code was open at first. After others passed copies off as their own, it was closed step by step, and became proprietary in 2009.[^4] Pen pressure returned with version 5.0 in 2023.[^2,4] In 2026, after 22 years of trying, Brewster obtained the address paint.net.[^7,4]",
  "cites": {
   "year": [
    4
@@ -406,7 +409,7 @@
     "by": "dotPDN LLC and Rick Brewster, paint.net",
     "url": "https://paint.net/screenshots.html",
     "site": "paint.net",
-    "how": "press",
+    "how": "developer",
     "version": "version 3.0 Beta 1, 2006",
     "read": "2026-12-23"
    }
@@ -426,7 +429,7 @@
     "by": "dotPDN LLC and Rick Brewster, paint.net",
     "url": "https://paint.net/screenshots.html",
     "site": "paint.net",
-    "how": "press",
+    "how": "developer",
     "version": "version 3.5, 2009",
     "read": "2026-12-23"
    }
@@ -442,11 +445,11 @@
     "file": "screens/paintnet-4_0-2014.webp",
     "w": 1280,
     "h": 837,
-    "alt": "Paint.NET 4.0 on Windows 8 with the same Kirkland waterfront photo, now with flat white toolbars and new blue icons.",
+    "alt": "Paint.NET 4.0 on Windows 8 with a photo of the Kirkland waterfront, flat white toolbars, and blue icons.",
     "by": "dotPDN LLC and Rick Brewster, paint.net",
     "url": "https://blog.paint.net/2014/06/24/paint-net-4-0-is-now-available/",
     "site": "blog.paint.net",
-    "how": "press",
+    "how": "developer",
     "version": "version 4.0, 2014",
     "read": "2026-12-23"
    }
@@ -454,19 +457,20 @@
   {
    "year": 2023,
    "name": "5.0",
-   "what": "pen pressure, GPU effects, 64-bit only",
+   "what": "pen pressure returns; GPU effects, 64-bit only",
    "src": [
-    8
+    8,
+    2
    ],
    "shot": {
     "file": "screens/paintnet-5_0-2023.webp",
     "w": 1280,
     "h": 993,
-    "alt": "Paint.NET 5.0 in its dark theme with 'Welcome to paint.net 5.0!' written by hand on the canvas and the About window open below it.",
+    "alt": "Paint.NET 5.0 in its dark theme with “Welcome to paint.net 5.0!” written by hand on the canvas and the About window open below it.",
     "by": "dotPDN LLC and Rick Brewster, paint.net",
     "url": "https://blog.paint.net/2023/01/10/paint-net-5-0-is-now-available/",
     "site": "blog.paint.net",
-    "how": "press",
+    "how": "developer",
     "version": "version 5.0, 2023",
     "read": "2026-12-23"
    }
@@ -492,7 +496,7 @@
   "by": "dotPDN LLC and Rick Brewster, paint.net",
   "url": "https://paint.net/screenshots.html",
   "site": "paint.net",
-  "how": "press",
+  "how": "developer",
   "version": "version 3.0 Beta 1, 2006",
   "read": "2026-12-23"
  },
@@ -521,7 +525,7 @@
   "url": "https://paint.net/",
   "site": "paint.net",
   "how": "developer",
-  "version": "5.1.3",
+  "version": "version 5.1.3, 2025",
   "read": "2026-12-23"
  },
  "try": [

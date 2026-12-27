@@ -455,7 +455,7 @@
  ],
  "lastRelease": {
   "date": "2026-12-17",
-  "what": "updates to Figma Specs",
+  "what": "newest note in its release notes",
   "src": [
    11
   ]
@@ -516,7 +516,7 @@
   "url": "https://www.figma.com/draw/",
   "site": "figma.com",
   "how": "developer",
-  "version": "Figma Draw",
+  "version": "Draw, 2025",
   "read": "2026-12-23"
  },
  "vector": true,

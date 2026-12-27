@@ -9,7 +9,7 @@
  "price": "Free",
  "tech": "Windows Store app with a physics model of oil and watercolor",
  "summary": "Free Windows painting app where wet oil paint smears and mixes under a finger or pen. Made for all ages, and it turns photos into paint.",
- "strengths": "Oil paint that behaves like oil, for free, with nothing to learn.",
+ "strengths": "Oil paint that behaves like oil.",
  "traction": "Over 1 million downloads by February 2013, according to Microsoft; 10,428 ratings in the Microsoft Store",
  "sources": [
   {
@@ -132,7 +132,6 @@
   },
   "wetblend": {
    "v": "yes",
-   "note": "Photos can turn into wet paint too",
    "src": [
     2,
     5
@@ -160,8 +159,7 @@
    ]
   },
   "palette": {
-   "v": "partial",
-   "note": "Palette in the Windows Phone version",
+   "v": "yes",
    "src": [
     3
    ]
@@ -385,7 +383,7 @@
   "url": "https://blogs.windows.com/windowsexperience/2013/10/10/coming-october-18-the-new-fresh-paint/",
   "site": "blogs.windows.com",
   "how": "developer",
-  "version": "2013, Windows 8.1 version",
+  "version": "Windows 8.1 version, 2013",
   "read": "2026-12-23"
  },
  "tags": {

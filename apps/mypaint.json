@@ -8,7 +8,7 @@
  "platforms": "Linux, Windows, macOS",
  "price": "Free",
  "tech": "Python with the libmypaint C brush library",
- "summary": "A free painting program with an endless canvas and very adjustable brushes, for tablet users.",
+ "summary": "A free painting app with an endless canvas and very adjustable brushes, for tablet users.",
  "strengths": "Expressive brushes that other programs reuse through libmypaint.",
  "traction": "Unknown",
  "lastChecked": "2026-12-23",
@@ -56,20 +56,30 @@
    "read": "2026-12-23"
   },
   {
-   "title": "MyPaint alcanza la versión 1.0 - Genbeta",
-   "url": "https://www.genbeta.com/imagen-digital/mypaint-alcanza-la-version-10-con-una-interfaz-de-usuario-mejorada"
+   "title": "MyPaint alcanza la versión 1.0",
+   "url": "https://www.genbeta.com/imagen-digital/mypaint-alcanza-la-version-10-con-una-interfaz-de-usuario-mejorada",
+   "site": "Genbeta",
+   "date": "2011-11-27",
+   "read": "2026-12-23"
   },
   {
-   "title": "MyPaint 1.1.0 released - Libre Arts",
-   "url": "https://librearts.org/2013/01/mypaint-1-1-0-released/"
+   "title": "MyPaint 1.1.0 released",
+   "url": "https://librearts.org/2013/01/mypaint-1-1-0-released/",
+   "site": "Libre Arts",
+   "date": "2013-01-03",
+   "read": "2026-12-23"
   },
   {
    "title": "mypaint/mypaint release v1.2.0",
-   "url": "https://github.com/mypaint/mypaint/releases/tag/v1.2.0"
+   "url": "https://github.com/mypaint/mypaint/releases/tag/v1.2.0",
+   "site": "GitHub",
+   "read": "2026-12-23"
   },
   {
    "title": "mypaint/mypaint release v2.0.0",
-   "url": "https://github.com/mypaint/mypaint/releases/tag/v2.0.0"
+   "url": "https://github.com/mypaint/mypaint/releases/tag/v2.0.0",
+   "site": "GitHub",
+   "read": "2026-12-23"
   },
   {
    "url": "https://github.com/mypaint/mypaint/wiki/User-Manual-v0.9.0",
@@ -145,7 +155,11 @@
    "v": "yes"
   },
   "pigment": {
-   "v": "unknown"
+   "v": "yes",
+   "note": "Since version 2.0",
+   "src": [
+    10
+   ]
   },
   "wetblend": {
    "v": "unknown"
@@ -445,7 +459,7 @@
   "site": "commons.wikimedia.org",
   "how": "free-license",
   "license": "Public domain",
-  "version": "1.1.0 (2014)",
+  "version": "version 1.1.0, 2013",
   "read": "2026-12-23"
  },
  "tags": {

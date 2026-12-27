@@ -163,24 +163,42 @@
    "read": "2026-12-23"
   },
   {
-   "title": "30 years of ideas to creation with Painter - Corel",
-   "url": "https://learn.corel.com/30-years-of-ideas-to-creation-with-painter/"
+   "title": "30 years of ideas to creation with Painter",
+   "url": "https://learn.corel.com/30-years-of-ideas-to-creation-with-painter/",
+   "by": "Discovery Center Team",
+   "site": "Corel",
+   "read": "2026-12-23"
   },
   {
-   "title": "100 new brushes improve Fractal Painter's effects - Route Fifty",
-   "url": "https://www.route-fifty.com/digital-government/1997/09/100-new-brushes-improve-fractal-painters-effects/307989/"
+   "title": "100 new brushes improve Fractal Painter's effects",
+   "url": "https://www.route-fifty.com/digital-government/1997/09/100-new-brushes-improve-fractal-painters-effects/307989/",
+   "site": "Route Fifty",
+   "date": "1997-09-29",
+   "read": "2026-12-23"
   },
   {
-   "title": "Corel releases Painter 12 - CG Channel",
-   "url": "https://www.cgchannel.com/2011/05/corel-releases-painter-12/"
+   "title": "Corel releases Painter 12",
+   "url": "https://www.cgchannel.com/2011/05/corel-releases-painter-12/",
+   "by": "Jim Thacker",
+   "site": "CG Channel",
+   "date": "2011-05-12",
+   "read": "2026-12-23"
   },
   {
-   "title": "Corel Painter 2015 upgrade - The Next Web",
-   "url": "https://thenextweb.com/news/corel-painter-2015-app-upgrade-focuses-new-brushes-hood-mobile"
+   "title": "Corel Painter 2015 upgrade",
+   "url": "https://thenextweb.com/news/corel-painter-2015-app-upgrade-focuses-new-brushes-hood-mobile",
+   "by": "Jackie Dove",
+   "site": "The Next Web",
+   "date": "2014-08-12",
+   "read": "2026-12-23"
   },
   {
-   "title": "Corel ships Painter 2019 - CG Channel",
-   "url": "https://www.cgchannel.com/2018/06/corel-ships-painter-2019/"
+   "title": "Corel ships Painter 2019",
+   "url": "https://www.cgchannel.com/2018/06/corel-ships-painter-2019/",
+   "by": "Jim Thacker",
+   "site": "CG Channel",
+   "date": "2018-06-27",
+   "read": "2026-12-23"
   },
   {
    "url": "https://web.archive.org/web/20170223135708/https://play.google.com/store/apps/details?id=com.corel.painter",
@@ -644,7 +662,7 @@
     "by": "Screenshot from WinWorld; software by Fractal Design",
     "url": "https://winworldpc.com/product/fractal-design-painter/30",
     "site": "winworldpc.com",
-    "how": "press",
+    "how": "other",
     "version": "version 3, 1994",
     "read": "2026-12-23"
    }
@@ -652,7 +670,7 @@
   {
    "year": 1995,
    "name": "4",
-   "what": "mosaics, reference layers, GIF and JPEG export",
+   "what": "mosaics, reference layers, and GIF and JPEG export",
    "src": [
     21
    ]
@@ -718,7 +736,7 @@
     "url": "https://blogcritics.org/software-review-corel-painter-2015/",
     "site": "blogcritics.org",
     "how": "press",
-    "version": "Corel Painter 2015 (released 2014)",
+    "version": "version 2015, released in 2014",
     "read": "2026-12-23"
    }
   },
@@ -738,7 +756,7 @@
     "url": "https://www.macworld.com/article/231724/corel-painter-2019-review-corel-gets-back-to-basics-with-an-interface-and-performance-centric-upgra.html",
     "site": "macworld.com",
     "how": "press",
-    "version": "Corel Painter 2019 (released 2018)",
+    "version": "version 2019, released in 2018",
     "read": "2026-12-23"
    }
   }
@@ -772,8 +790,7 @@
  "tags": {
   "platforms": [
    "Mac",
-   "Windows",
-   "Android"
+   "Windows"
   ],
   "cost": "paid",
   "open": "no",

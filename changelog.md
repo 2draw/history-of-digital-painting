@@ -2,6 +2,20 @@
 
 What changed each day, newest first. Every edit is in the history on GitHub.
 
+## 2026-12-27
+
+Every page was read again and checked against its sources. Almost every app page changed.
+
+- Correction: Photoshop's makers named the Pixar Image Computer as its inspiration, not SuperPaint.
+- Correction: Heavy Paint also runs on Android and in the browser. Runs on was wrong for a few others too, among them Boxy SVG, tldraw, and Xara.
+- Correction: the prices of Affinity Designer and ArtRage were short sales, not the regular price.
+- Correction: Drawr held about 7.17 million drawings, Microsoft Paint was updated in November 2026, and ibisPaint came to the Mac on August 28, 2025.
+- Correction: Drawception and Gartic Phone no longer say they were inspired by Broken Picture Telephone. Other writers said so, but their makers did not.
+- Featureset answers follow one rule for every app, such as what counts as running in a browser.
+- Years are ranges: 1999–present, 2009–2010.
+- Game consoles have one category, and lists of makers run A to Z.
+- Pages leave out rows that said nothing, such as "Not stated".
+
 ## 2026-12-26
 
 The site is now an illustrated encyclopedia, with a page for every app and picture, longer articles, a full-screen timeline, and search. Old links still work.

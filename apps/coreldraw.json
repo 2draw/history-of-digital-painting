@@ -7,9 +7,9 @@
  "url": "https://www.coreldraw.com/",
  "platforms": "Windows, macOS, and web; earlier also OS/2 and CTOS",
  "price": "Subscription or one-time purchase",
- "tech": "Vector drawing, with Corel PHOTO-PAINT for pixels",
- "summary": "A vector drawing and page layout suite, first for Windows.",
- "strengths": "Vector drawing, layout, and photo editing in one box, still sold without a subscription.",
+ "tech": "Unknown",
+ "summary": "A vector drawing and page layout suite, sold first for Windows.",
+ "strengths": "Vector drawing, layout, and photo editing in one box, sold with or without a subscription.",
  "traction": "Ten million copies sold by 1999",
  "sources": [
   {
@@ -370,7 +370,7 @@
  "oekaki": false,
  "origin": "Canada",
  "parents": [],
- "story": "Corel engineers Michel Bouillan and Pat Beirne began a drawing program in 1987 to go with the company’s desktop publishing systems.[^1] CorelDRAW came out for Windows in 1989 and soon led the market for illustration software.[^2,1] In 1992 version 3 packed drawing, photo editing, and more into one of the first graphics suites.[^3,1] Sales reached ten million copies in 1999, and the 2026 version adds generative AI.[^4,1]",
+ "story": "Corel engineers Michel Bouillan and Pat Beirne began a drawing program in 1987 to go with the company’s desktop publishing systems.[^1] CorelDRAW came out for Windows in 1989 and soon led the market for illustration software.[^2,1] In 1992 version 3 packed drawing, photo editing, and more into one of the first graphics suites.[^3,1] Sales reached ten million copies in 1999.[^4] The 2026 version added generative AI.[^1]",
  "cites": {
   "origin": [
    2
@@ -390,10 +390,6 @@
   ],
   "price": [
    5
-  ],
-  "tech": [
-   5,
-   1
   ],
   "summary": [
    5,
@@ -428,7 +424,7 @@
  ],
  "lastRelease": {
   "date": "2026-12",
-  "what": "December 2026 update (version 27.3)",
+  "what": "version 27.3",
   "src": [
    6
   ]
@@ -449,7 +445,7 @@
     "by": "Screenshot from WinWorld; software by Corel",
     "url": "https://winworldpc.com/product/corel-draw/30",
     "site": "winworldpc.com",
-    "how": "press",
+    "how": "other",
     "version": "version 3, 1992",
     "read": "2026-12-23"
    }
@@ -469,7 +465,7 @@
     "by": "Screenshot from WinWorld; software by Corel",
     "url": "https://winworldpc.com/product/corel-draw/60",
     "site": "winworldpc.com",
-    "how": "press",
+    "how": "other",
     "version": "version 6, 1995",
     "read": "2026-12-23"
    }
@@ -526,7 +522,7 @@
     "url": "https://www.expertreviews.co.uk/technology/software-services/coreldraw-graphics-suite-x6-review",
     "site": "expertreviews.co.uk",
     "how": "press",
-    "version": "CorelDRAW X6, 2012",
+    "version": "version X6, 2012",
     "read": "2026-12-23"
    }
   },
@@ -546,7 +542,7 @@
     "url": "https://www.creativebloq.com/reviews/review-coreldraw-2017",
     "site": "creativebloq.com",
     "how": "press",
-    "version": "CorelDRAW 2017 (released 2017) beta",
+    "version": "version 2017, a beta",
     "read": "2026-12-23"
    }
   },
@@ -579,7 +575,7 @@
   "by": "Screenshot from WinWorld; software by Corel",
   "url": "https://winworldpc.com/product/corel-draw/30",
   "site": "winworldpc.com",
-  "how": "press",
+  "how": "other",
   "version": "version 3, 1992",
   "read": "2026-12-23"
  },

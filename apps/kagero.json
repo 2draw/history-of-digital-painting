@@ -338,11 +338,11 @@
   }
  },
  "year": 2026,
- "yearNote": "first commit and version 0.1.0 alpha, October 27, 2026",
+ "yearNote": "first code and version 0.1.0 alpha, October 27, 2026",
  "era": "studio",
  "oekaki": false,
  "parents": [],
- "story": "Kagi Studio put Kagero on GitHub in October 2026.[^3,4] It is a pixel art and sprite animation editor for Windows, and it is not connected to Aseprite.[^1] Its maker says AI assistants helped with the code and the releases, though not with all of the code.[^2] Commits up to version 0.3.7 name Claude as a co-author.[^2,4]",
+ "story": "Kagi Studio put Kagero on GitHub in October 2026.[^3,4] Its maker says AI assistants helped with the code and the releases, though not with all of it.[^2] Code changes up to version 0.3.7 name Claude as a co-author.[^2,4]",
  "cites": {
   "year": [
    3,

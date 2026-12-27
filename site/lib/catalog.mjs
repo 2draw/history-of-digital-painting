@@ -44,7 +44,7 @@ const kindOf = (t) =>
     ? "Demo"
     : t.era === "share" || SITE.has(t.id)
       ? "Site"
-      : t.era === "browser" || (t.era !== "studio" && t.tags?.platforms?.[0] === "Web")
+      : (t.era === "browser" && (!t.tags || t.tags.platforms.length)) || (t.era !== "studio" && t.tags?.platforms?.[0] === "Web")
         ? "Webapp"
         : "App";
 for (const id of SITE) if (!T.get(id)) bad.push("no record for the site " + id);

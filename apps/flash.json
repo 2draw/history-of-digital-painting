@@ -7,7 +7,7 @@
  "url": "https://www.adobe.com/products/animate.html",
  "platforms": "Windows and Mac",
  "price": "Subscription",
- "tech": "Vector drawing with a timeline",
+ "tech": "unknown",
  "summary": "A vector drawing and animation program whose files played in web browsers through Flash Player.",
  "strengths": "It let people send drawings and animation over the early web.",
  "traction": "More than 1 million developers in 2002, by Macromedia's count",
@@ -89,7 +89,7 @@
    "rel": "built on"
   }
  ],
- "story": "Jonathan Gay and Robert Tatsumi wrote SmartSketch at FutureWave for drawing on pen computers, early tablets written on with a pen. They lost that market in January 1994.[^2] They added animation and shipped it as FutureSplash Animator in May 1996.[^1] Macromedia bought FutureWave that December and renamed the program Flash.[^1] Adobe renamed it Animate in February 2016.[^3] In February 2026 Adobe announced its end, but after a backlash kept it in maintenance mode.[^4]",
+ "story": "Jonathan Gay and Robert Tatsumi wrote SmartSketch at FutureWave for drawing on pen computers, early tablets written on with a pen. They lost that market in January 1994.[^2] They added animation and shipped it as FutureSplash Animator in May 1996.[^1] Macromedia bought FutureWave that December and renamed the program Flash.[^1] Adobe renamed it Animate in February 2016.[^3] In February 2026 Adobe announced its end, but after a backlash kept it in maintenance mode.[^4] Version 27.0 followed in November 2026.[^3,5]",
  "features": {
   "browser": {
    "v": "no"
@@ -304,10 +304,6 @@
   "platforms": [
    3
   ],
-  "tech": [
-   7,
-   1
-  ],
   "traction": [
    6
   ],
@@ -369,7 +365,7 @@
     "url": "https://winworldpc.com/product/macromedia-flash/5x",
     "site": "winworldpc.com",
     "how": "other",
-    "version": "Macromedia Flash 5 (2000)",
+    "version": "version 5, 2000",
     "read": "2026-12-23"
    }
   },
@@ -405,7 +401,7 @@
     "url": "https://www.techradar.com/reviews/pc-mac/software/graphics-and-media-software/desktop-publishing-dtp-software/adobe-flash-cs4-professional-477311/review",
     "site": "techradar.com",
     "how": "press",
-    "version": "Adobe Flash (now Animate) CS4, 2008",
+    "version": "CS4, 2008",
     "read": "2026-12-23"
    }
   },
@@ -433,7 +429,7 @@
     "url": "https://digitalproduction.com/2016/07/25/animate-cc-15-2/",
     "site": "digitalproduction.com",
     "how": "press",
-    "version": "Adobe Flash (now Animate) Animate, 2016",
+    "version": "Animate CC, 2016",
     "read": "2026-12-23"
    }
   }
@@ -461,7 +457,7 @@
   "url": "https://winworldpc.com/product/macromedia-flash/5x",
   "site": "winworldpc.com",
   "how": "other",
-  "version": "Macromedia Flash 5 (2000)",
+  "version": "version 5, 2000",
   "read": "2026-12-23"
  },
  "vector": true,

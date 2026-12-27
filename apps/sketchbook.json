@@ -176,7 +176,6 @@
   },
   "iphone": {
    "v": "yes",
-   "note": "Native app",
    "src": [
     12,
     11
@@ -184,7 +183,6 @@
   },
   "android": {
    "v": "yes",
-   "note": "Native app",
    "src": [
     12,
     11
@@ -520,7 +518,7 @@
    "n": 7000000,
    "unit": "downloads",
    "year": 2011,
-   "text": "about 7 million downloads on phones and tablets, according to Autodesk's chief executive",
+   "text": "about 7 million paid downloads of SketchBook Mobile on the App Store",
    "src": [
     8
    ]
@@ -567,12 +565,12 @@
     "file": "screens/sketchbook-mobile-2009.webp",
     "w": 280,
     "h": 420,
-    "alt": "SketchBook Mobile on an iPhone with a painting of a red, long-haired face, and a ring of tool icons around a brush size dial.",
+    "alt": "Sketchbook Mobile on an iPhone with a painting of a red, long-haired face, and a ring of tool icons around a brush size dial.",
     "by": "Autodesk; image courtesy of CreatureBox, LLC",
     "url": "https://www.archiweb.cz/en/n/press/autodesk-prinasi-sketchbook-mobile-na-pulty-app-store",
     "site": "archiweb.cz",
     "how": "press",
-    "version": "Sketchbook Mobile, 2009",
+    "version": "the iPhone app, 2009",
     "read": "2026-12-23"
    }
   },
@@ -580,14 +578,6 @@
    "year": 2010,
    "name": "Android",
    "what": "SketchBook Mobile for Android",
-   "src": [
-    18
-   ]
-  },
-  {
-   "year": 2012,
-   "name": "Pro 6",
-   "what": "return to plain version numbers",
    "src": [
     18
    ]
@@ -669,12 +659,12 @@
   "file": "screens/sketchbook-1-2004.webp",
   "w": 800,
   "h": 600,
-  "alt": "The Japanese edition of Alias SketchBook Pro, before version 2, on Windows XP, with a sketched and a finished monkey, layers, a color wheel, the brush editor, and the blue corner tool menu.",
+  "alt": "Alias SketchBook Pro on Windows XP, before version 2, with a sketched and a finished monkey, layers, a color wheel, the brush editor, and the blue corner tool menu.",
   "by": "ITmedia PC USER, screenshot of Alias SketchBook Pro",
   "url": "https://www.itmedia.co.jp/pcupdate/articles/0401/30/news029.html",
   "site": "itmedia.co.jp",
   "how": "press",
-  "version": "the Japanese edition, before version 2, January 2004",
+  "version": "the Japanese edition, January 2004",
   "read": "2026-12-23"
  },
  "tags": {

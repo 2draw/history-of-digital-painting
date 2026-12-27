@@ -14,7 +14,7 @@
  "year": 1996,
  "yearNote": "opened May 1, 1996, as the Lothlorien project",
  "ended": 2017,
- "endedNote": "still showing new pictures on March 27, 2017, in the last archived copy we found of the working gallery; Wikipedia gives 2016",
+ "endedNote": "still open in March 2017; Wikipedia says 2016",
  "summary": "A volunteer-run Swedish gallery where amateur artists and writers posted fantasy and science fiction work.",
  "story": "Thomas Abrahamsson opened Elfwood in Sweden on May 1, 1996, with work by three amateur fantasy artists, Abrahamsson among them. Emailed pictures were put up by hand.[^1] From August 1997 members managed their own galleries, and by 2003 about 100 volunteers checked every picture before it appeared.[^1] It also offered art and writing tutorials.[^3] Hosting outgrew a hobby budget, so it became a small company in 2007.[^4] The gallery was still showing new pictures in March 2017,[^5] though Wikipedia dates its closing to 2016.[^6]",
  "reach": [
@@ -39,35 +39,11 @@
  ],
  "versions": [
   {
-   "year": 1997,
-   "name": "Extranet",
-   "what": "Artists could manage their own galleries instead of emailing pictures to the founder.",
-   "src": [
-    1
-   ]
-  },
-  {
    "year": 2000,
    "name": "Review board",
    "what": "The Elfwood Review Board was founded to keep and enforce the rules.",
    "src": [
     1
-   ]
-  },
-  {
-   "year": 2002,
-   "name": "Moderation",
-   "what": "Volunteer moderators began checking pictures before they were shown.",
-   "src": [
-    1
-   ]
-  },
-  {
-   "year": 2007,
-   "name": "Company",
-   "what": "The hobby site became a small company, as hosting and servers had grown too costly.",
-   "src": [
-    4
    ]
   }
  ],

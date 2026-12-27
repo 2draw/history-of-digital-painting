@@ -9,7 +9,7 @@
  "price": "1.x was a free download; 2.x was a hosted service",
  "tech": "Java applet with a server-side board script; records .oeb animations",
  "summary": "A Japanese Java paint applet with its own bulletin board: draw in the page, post the picture and its drawing animation.",
- "strengths": "Layers with blend modes, eleven brushes, color masks, and selections in a very early web applet.",
+ "strengths": "Layers with blend modes, eleven brushes, color masks, and selections, in version 2.802.",
  "traction": "unknown",
  "lastChecked": "2026-12-23",
  "sources": [
@@ -93,12 +93,12 @@
  "year": 1999,
  "yearNote": "version 1.00, December 2, 1999, from poo’s own release log",
  "ended": 2004,
- "endedNote": "version 2.802, the last known, first archived February 21, 2004; the site still served it in January 2015",
+ "endedNote": "2.802, the last version known, archived that February; the site still served it in January 2015",
  "era": "applet",
  "oekaki": true,
  "origin": "Japan",
  "parents": [],
- "story": "poo released OekakiBBS 1.00 on December 2, 1999: a small Java applet paired with a Perl message board, so a visitor could draw on the page and post the picture.[^1,2] It is the earliest oekaki board anyone has found, and seven releases came out in its first month.[^1] poo’s own timeline puts version 2 in June 2001, the name OekakiBBS.com in February 2002, and board rentals in June 2002.[^8] Free downloads had ended in 2001.[^1,3] 2draw.net offered 2.67 from April 2002 to 2008, but that file was later lost.[^4,5,6] In 2026 the site brought back the final version, 2.802.[^4,5,6]",
+ "story": "poo released OekakiBBS 1.00 on December 2, 1999: a small Java applet paired with a Perl message board, so a visitor could draw on the page and post the picture.[^1,2] It is the earliest oekaki board anyone has found, and seven releases came out in its first month.[^1] poo’s own timeline puts version 2 in June 2001, the name OekakiBBS.com in February 2002, and board rentals in June 2002.[^8] Free downloads had ended in 2001.[^1,3] 2draw.net offered 2.67 from April 2002 to 2008, but that file was later lost.[^4,5,6] In 2026, 2draw.net brought back 2.802, the last version known.[^4,5,6]",
  "on2draw": {
   "from": "2002-04",
   "to": null,
@@ -189,8 +189,7 @@
    "v": "no"
   },
   "pressure": {
-   "v": "no",
-   "note": "not found for the original"
+   "v": "no"
   },
   "tilt": {
    "v": "no"
@@ -232,7 +231,7 @@
   },
   "selection": {
    "v": "yes",
-   "note": "rectangle, lasso, magic wand, move, rotate and scale",
+   "note": "Rectangle, lasso, magic wand, move, rotate, and scale",
    "src": [
     4
    ]
@@ -327,7 +326,7 @@
   },
   "tones": {
    "v": "yes",
-   "note": "1/4, 1/2 and 3/4 tone brushes",
+   "note": "1/4, 1/2, and 3/4 tone brushes",
    "src": [
     1,
     4
@@ -425,7 +424,7 @@
   {
    "year": 2002,
    "name": "2.64",
-   "what": "layers, transparency, and animation playback",
+   "what": "earliest version 2 that survives: layers, transparency, and animation playback",
    "src": [
     1
    ]

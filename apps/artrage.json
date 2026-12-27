@@ -6,11 +6,11 @@
  "status": "released",
  "url": "https://www.artrage.com/",
  "platforms": "Windows, macOS, iPhone, iPad, Android",
- "price": "ArtRage Vitae for computers $80, on sale at $40; for phones and tablets $4.99",
+ "price": "$80 once for computers, $4.99 for phones and tablets (2026)",
  "tech": "Native apps for each platform",
  "summary": "Painting program built around thick oils, watercolor, and textured canvas. Made to need no digital know-how.",
- "strengths": "Paint with body on a lit canvas, simple enough for children.",
- "traction": "More than 30 million downloads of all its maker's products, by the maker's count of about 2015",
+ "strengths": "Thick paint that catches the light, simple enough for children.",
+ "traction": "unknown",
  "sources": [
   {
    "url": "https://www.artrage.com/press-section/ambient-design/",
@@ -449,9 +449,6 @@
    8,
    9
   ],
-  "traction": [
-   2
-  ],
   "strengths": [
    7,
    12,
@@ -467,7 +464,7 @@
    "n": 30000000,
    "unit": "downloads",
    "year": 2015,
-   "text": "over 30 million downloads of all its maker's products, according to the maker; undated, about 2015",
+   "text": "over 30 million downloads of all its maker's products, by the maker's undated count",
    "src": [
     2
    ]
@@ -517,33 +514,9 @@
    ]
   },
   {
-   "year": 2013,
-   "name": "4",
-   "what": "new major desktop version",
-   "src": [
-    11
-   ]
-  },
-  {
    "year": 2014,
    "name": "Android",
    "what": "Android version",
-   "src": [
-    11
-   ]
-  },
-  {
-   "year": 2017,
-   "name": "5",
-   "what": "new major desktop version",
-   "src": [
-    11
-   ]
-  },
-  {
-   "year": 2019,
-   "name": "6",
-   "what": "new major desktop version",
    "src": [
     11
    ]

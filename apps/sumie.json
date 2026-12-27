@@ -5,11 +5,10 @@
  "kind": "app",
  "status": "beta",
  "url": "https://microbians.com",
- "platforms": "Not stated; probably browser (WebGPU)",
+ "platforms": "unknown",
  "price": "unknown",
- "tech": "WebGPU, the maker’s own SKTCH engine (SDF renderer)",
+ "tech": "WebGPU",
  "summary": "A drawing app in beta, with brushes made of threads and trails and a mix of raster and vector. Its teasers show infinite zoom.",
- "strengths": "Organic GPU brushes with trail controls.",
  "traction": "unknown",
  "sources": [
   {
@@ -148,7 +147,10 @@
   },
   "vector": {
    "v": "partial",
-   "note": "raster-vector hybrid, teased"
+   "note": "A mix of pixels and vectors, shown in teasers",
+   "src": [
+    4
+   ]
   },
   "guides": {
    "v": "unknown",
@@ -243,10 +245,10 @@
   "year": [
    4
   ],
-  "strengths": [
+  "summary": [
    4
   ],
-  "summary": [
+  "tech": [
    4
   ]
  },

@@ -7,10 +7,10 @@
  "url": "https://www.pixivision.net/en/a/5217",
  "platforms": "Web",
  "price": "Free",
- "tech": "Browser drawing tool; drawing data stored as zlib-compressed AMF3",
+ "tech": "Unknown",
  "summary": "A pixiv-run social site where every post and reply was a drawing made in a very limited in-browser app.",
  "strengths": "Strict limits kept the focus on freehand drawing and drawn replies.",
- "traction": "Drawing IDs reached about 7.17 million and user IDs about 359,000 by shutdown",
+ "traction": "unknown",
  "lastChecked": "2026-12-23",
  "sources": [
   {
@@ -189,7 +189,7 @@
   },
   "editablestrokes": {
    "v": "partial",
-   "note": "drawing data files kept beside each PNG",
+   "note": "The drawing data was kept with each picture",
    "src": [
     2
    ]
@@ -246,8 +246,7 @@
  "parents": [
   {
    "id": "pixiv",
-   "rel": "same maker as",
-   "text": "run by the same company"
+   "rel": "same maker as"
   }
  ],
  "story": "pixiv opened drawr in October 2008 as a site for posting freehand drawings, with no text input and at first not even an eyedropper.[^1] It ran for 11 years and closed on December 2, 2019.[^1,2] Archive Team saved much of it, including the drawing data files.[^2]",
@@ -266,12 +265,6 @@
   "platforms": [
    2
   ],
-  "tech": [
-   2
-  ],
-  "traction": [
-   2
-  ],
   "strengths": [
    1
   ],
@@ -287,10 +280,10 @@
  "yearNote": "October 2008",
  "reach": [
   {
-   "n": 7040000,
+   "n": 7170000,
    "unit": "works",
    "year": 2019,
-   "text": "about 7.04 million drawing numbers scanned by Archive Team before it closed, with 160,000 left",
+   "text": "about 7.17 million drawings by the time it closed, going by their numbers",
    "src": [
     2
    ]

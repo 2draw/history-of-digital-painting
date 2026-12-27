@@ -114,7 +114,7 @@
   }
  ],
  "year": 2026,
- "yearNote": "first commit September 30, 2026; version 0.1.0 released October 2, 2026",
+ "yearNote": "first code September 30, 2026; version 0.1.0 released October 2, 2026",
  "era": "studio",
  "parents": [
   {
@@ -122,7 +122,7 @@
    "rel": "remake of"
   }
  ],
- "story": "PhotoCraft is an open-source remake of Adobe Photoshop in the Rust language. ArtCraft first released it in October 2026.[^1,9] Its maker, Brandon Thomas, said that AI was used to recreate Photoshop and six other Adobe programs, and named the model as Claude Opus 5.5. Al Jazeera wrote that there was little information about how much of the code the AI wrote.[^3,4,5] Gizmodo and Digital Trends found the layout familiar and simple edits workable, with bugs and unfinished tools.[^3,4] The project calls itself an early alpha and says it is not yet a replacement for Photoshop in daily professional work.[^1,7]",
+ "story": "ArtCraft first released PhotoCraft in October 2026.[^1,9] Its maker, Brandon Thomas, said that AI was used to recreate Photoshop and six other Adobe programs, and named the model as Claude Opus 5.5.[^3,4] Al Jazeera, citing the law blog Technollama, wrote that there was little information about how much of the code the AI wrote.[^5] Gizmodo and Digital Trends found the layout familiar and simple edits workable, with bugs and unfinished tools.[^3,4] The project says it is not yet a replacement for Photoshop in daily professional work.[^1]",
  "cites": {
   "year": [
    8,
@@ -177,7 +177,7 @@
   ],
   "cost": "free",
   "open": "yes",
-  "license": "MIT or Apache 2.0",
+  "license": "MIT or Apache-2.0",
   "draw": true,
   "ai": "yes",
   "aiSrc": [
@@ -265,7 +265,7 @@
   },
   "opensource": {
    "v": "yes",
-   "note": "MIT or Apache 2.0",
+   "note": "MIT or Apache-2.0",
    "src": [
     1
    ]
@@ -534,7 +534,7 @@
   "file": "screens/photocraft.webp",
   "w": 1280,
   "h": 800,
-  "alt": "The PhotoCraft window: Hokusai's The Great Wave with a caption card over it, tools at left, and a Curves graph and the Layers panel at right.",
+  "alt": "The PhotoCraft window: Hokusai’s The Great Wave with a caption card over it, tools at left, and a Curves graph and the Layers panel at right.",
   "by": "ArtCraft",
   "url": "https://github.com/storytold/photocraft",
   "site": "GitHub",

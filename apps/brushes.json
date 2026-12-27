@@ -28,7 +28,7 @@
    "n": 40000,
    "unit": "copies",
    "year": 2009,
-   "text": "around 40,000 copies sold by May 2009, the maker says",
+   "text": "around 40,000 copies sold by May, the maker says",
    "src": [
     1
    ]
@@ -116,6 +116,14 @@
    "site": "Gizmodo",
    "date": "2009-05-25",
    "read": "2026-12-23"
+  },
+  {
+   "url": "https://github.com/sprang/Brushes/commits",
+   "title": "First public commit.",
+   "site": "GitHub",
+   "read": "2026-12-27",
+   "date": "2013-11-02",
+   "by": "Steve Sprang"
   }
  ],
  "lastChecked": "2026-12-23",
@@ -365,7 +373,7 @@
    "v": "unknown"
   }
  },
- "story": "Steve Sprang left Apple in March 2008 to write iPhone software, and released Brushes in August of that year.[^1,2] Jorge Colombo drew the June 1, 2009, cover of The New Yorker in it,[^4] and David Hockney painted with it on an iPhone and then on an iPad.[^5,6] Sprang published the source of the app in 2013,[^8] and Brushes 3 left the App Store in 2015.[^3] Envoza took over the name and released Brushes 4 in 2018.[^3,10]",
+ "story": "Steve Sprang left Apple in March 2008 to write iPhone software, and released Brushes in August of that year.[^1,2] Jorge Colombo drew the June 1, 2009, cover of The New Yorker in it,[^4] and David Hockney painted with it on an iPhone and then on an iPad.[^5,6] Sprang published the source of Brushes 3 in 2013,[^8,12] and the app left the App Store in 2015.[^3] Christoffer Hoel’s Brushes Redux is a free remake.[^9] Envoza took over the name and released Brushes 4 in 2018.[^3,10]",
  "cites": {
   "year": [
    1,

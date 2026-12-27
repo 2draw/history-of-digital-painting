@@ -5,9 +5,9 @@
  "kind": "app",
  "status": "abandoned",
  "url": "https://en.wikipedia.org/wiki/Macromedia_FreeHand",
- "platforms": "macOS and Windows",
+ "platforms": "Mac OS and Windows",
  "price": "$495 in 1988; $399 for FreeHand MX in 2003",
- "tech": "Written mostly in Altsys’s own object-oriented dialect, which produced C code",
+ "tech": "unknown",
  "summary": "The long-time rival of Adobe Illustrator for print illustration and page layout.",
  "strengths": "Drawing and page layout for print in one program.",
  "traction": "200,000 customers when Macromedia took it over in 1994, and 400,000 users in 2001 by Macromedia’s own count",
@@ -307,9 +307,6 @@
   "price": [
    1
   ],
-  "tech": [
-   3
-  ],
   "summary": [
    1,
    2
@@ -434,7 +431,7 @@
   "url": "https://winworldpc.com/product/freehand/31",
   "site": "winworldpc.com",
   "how": "other",
-  "version": "Aldus FreeHand 3.1 for Windows",
+  "version": "version 3.1 for Windows",
   "read": "2026-12-23"
  },
  "vector": true,

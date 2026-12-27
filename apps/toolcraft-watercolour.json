@@ -17,7 +17,7 @@
  "tech": "TypeScript and WebGL2; panels from the Toolcraft library",
  "summary": "A watercolor simulator in the browser with eight pigments, clear water, three kinds of paper, and sliders for how the paint spreads and dries.",
  "strengths": "Water and pigment are absorbed by the paper separately, each with its own slider.",
- "traction": "1 GitHub stars",
+ "traction": "1 GitHub star",
  "sources": [
   {
    "url": "https://github.com/NSDesign/Watercolour/commit/3e67499066edb575d3441d485b479ae010edf83b",
@@ -315,7 +315,7 @@
   }
  },
  "year": 2026,
- "yearNote": "first commit July 4, 2026",
+ "yearNote": "first code July 4, 2026",
  "era": "browser",
  "oekaki": false,
  "parents": [],
@@ -399,7 +399,6 @@
   "w": 1280,
   "h": 800,
   "alt": "The Watercolour simulator: soft bands of watercolor on paper, with brush, pigment, and paper controls at the side.",
-  "by": "NSDesign",
   "url": "https://nsdesign.github.io/Watercolour/",
   "site": "nsdesign.github.io",
   "how": "captured",

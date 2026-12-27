@@ -9,7 +9,7 @@
  "price": "Free",
  "tech": "Browser drawing editor",
  "summary": "A blog service where posts and comments are drawn or handwritten, popular with fan artists.",
- "strengths": "Made handwriting the only way to talk, so every reply was a drawing.",
+ "strengths": "Handwriting is the only way to talk, so every reply is a drawing.",
  "traction": "Over 500,000 registered users in July 2010",
  "lastChecked": "2026-12-23",
  "sources": [
@@ -81,7 +81,6 @@
   },
   "iphone": {
    "v": "yes",
-   "note": "Native app",
    "src": [
     3
    ]
@@ -377,7 +376,7 @@
   "url": "https://apps.apple.com/us/app/tegaki-blog/id1313155019",
   "site": "apps.apple.com",
   "how": "store",
-  "version": "1.2 (January 2021)",
+  "version": "version 1.2, 2021",
   "read": "2026-12-23"
  },
  "tags": {

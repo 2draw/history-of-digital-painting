@@ -9,8 +9,7 @@
  "price": "Free core app; Sumo Pro is a subscription, listed at $9 a month in a 2026 review",
  "tech": "Originally ActionScript (Flash), later JavaScript",
  "summary": "A browser image editor and painting app with layers and filters, started as a free alternative to Photoshop.",
- "strengths": "A full layered editor in the browser.",
- "traction": "Company profile claims over 30 million users",
+ "traction": "Over 30 million users, by the maker's count",
  "lastChecked": "2026-12-23",
  "sources": [
   {
@@ -75,7 +74,7 @@
  "oekaki": false,
  "origin": "Finland",
  "parents": [],
- "story": "Sumo Paint appeared in 2008 as a free Flash image editor that ran in the browser.[^1,2] Its maker was a software house in Helsinki, Finland.[^3] It offers layers, blending options, and filters.[^1] It was later rewritten in JavaScript, and Sumo still offers it online.[^1,4]",
+ "story": "Sumo Paint appeared in 2008 as a free Flash image editor that ran in the browser.[^1,2] Its maker was a software house in Helsinki, Finland.[^3] It was later rewritten in JavaScript, and Sumo still offers it online.[^1,4]",
  "features": {
   "browser": {
    "v": "yes",
@@ -327,9 +326,6 @@
   "traction": [
    3
   ],
-  "strengths": [
-   1
-  ],
   "summary": [
    1
   ]
@@ -411,8 +407,7 @@
  },
  "tags": {
   "platforms": [
-   "Web",
-   "iPad"
+   "Web"
   ],
   "cost": "free with paid extras",
   "open": "no",

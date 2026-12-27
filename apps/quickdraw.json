@@ -74,7 +74,7 @@
  "oekaki": false,
  "origin": null,
  "parents": [],
- "story": "Google released Quick, Draw! on November 14, 2016, with a design team that included Jonas Jongejan and Henry Rowley.[^1] It was a way for anyone to play with machine learning.[^2] Players made one billion drawings by December 2017,[^2] and Google published 50 million of them as an open data set.[^4]",
+ "story": "Google released Quick, Draw! on November 14, 2016, with a design team that included Jonas Jongejan and Henry Rowley.[^1] Players made one billion drawings by December 2017,[^2] and Google published 50 million of them as an open data set.[^4]",
  "features": {
   "browser": {
    "v": "yes",

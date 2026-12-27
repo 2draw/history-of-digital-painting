@@ -5,9 +5,9 @@
  "kind": "app",
  "status": "released",
  "url": "https://cubebrush.co/moko",
- "platforms": "Windows and macOS (Android, Linux possible later)",
+ "platforms": "Windows and macOS",
  "price": "$39.99 once until January 15, 2027, then $59.99; 60-day free trial",
- "tech": "Not stated",
+ "tech": "unknown",
  "summary": "Desktop painting and image editing app with a natural paint engine, aimed at illustrators moving from Photoshop or Clip Studio. Imports brushes from both.",
  "strengths": "Imports ABR and SUT brushes, with bristle oils and pigment mixing.",
  "traction": "New in December 2026",
@@ -315,11 +315,11 @@
   }
  },
  "year": 2026,
- "yearNote": "1.0 in December 2026, after a beta reported in October",
+ "yearNote": "version 1.0, December 2026",
  "era": "studio",
  "oekaki": false,
  "parents": [],
- "story": "Cubebrush spent about a year building Moko, a desktop painting and image editing app with a mode that mixes colors like pigment.[^1] A beta was reported in October 2026,[^1] and version 1.0 launched that December.[^3]",
+ "story": "Cubebrush spent about a year building Moko.[^1] A beta was reported in October 2026,[^1] and version 1.0 came out that December.[^3]",
  "cites": {
   "year": [
    3,
@@ -370,12 +370,12 @@
   "file": "screens/moko.webp",
   "w": 1280,
   "h": 837,
-  "alt": "Moko's dark window with tools at left, color wheel, history, and layers at right, and the Moko logo in the canvas area.",
+  "alt": "Moko’s dark window with tools at left, color wheel, history, and layers at right, and the Moko logo in the canvas area.",
   "by": "Cubebrush, press release on PR Newswire",
   "url": "https://www.prnewswire.com/news-releases/moko-1-0--a-pay-once-painting-app-from-cubebrush-launches-for-windows-and-mac-302972798.html",
   "site": "prnewswire.com",
   "how": "developer",
-  "version": "1.0, December 2026",
+  "version": "version 1.0, 2026",
   "read": "2026-12-23"
  },
  "tags": {

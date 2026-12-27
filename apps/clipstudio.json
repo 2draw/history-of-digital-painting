@@ -8,8 +8,8 @@
  "platforms": "Windows, macOS, iPad, iPhone, Android, ChromeOS",
  "price": "Subscription from $0.99/month (first 3 months free); perpetual Ver. 5.0 license for Windows and macOS; Update Pass optional",
  "tech": "Native desktop and mobile apps",
- "summary": "Illustration, comic, and animation app for professional manga and comic artists, with a large asset store.",
- "strengths": "Best-in-class inking, comic, and 3D reference tools with a huge asset library.",
+ "summary": "An illustration, comic, and animation app, used by amateur and professional comic artists.",
+ "strengths": "Inking, comic, and 3D reference tools, with a large library of ready-made materials.",
  "traction": "Over 60 million copies by January 2026, free trials and mobile downloads included",
  "sources": [
   {
@@ -539,7 +539,7 @@
     "url": "https://www.gizmodo.jp/article/clip-studio-paint-ex-for-ipad-launch/",
     "site": "gizmodo.jp",
     "how": "press",
-    "version": "Clip Studio Paint iPad, 2017",
+    "version": "iPad version, 2017",
     "read": "2026-12-23"
    }
   },

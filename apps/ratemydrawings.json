@@ -99,14 +99,14 @@
   }
  ],
  "year": 2005,
- "yearNote": "launched December 2005 per a 2010 article; the company page says 2006, and a front page was up by January 2004",
+ "yearNote": "launched December 2005 per a 2010 article; the company page says 2006, and a page with its name was up by January 2004",
  "ended": 2020,
  "endedNote": "closed by December 2020",
  "era": "social",
  "oekaki": false,
  "origin": "United States",
  "parents": [],
- "story": "A front page for Rate My Drawings was up by January 2004.[^6] A 2010 article dates the drawing community’s launch to December 2005,[^1] while its company page says 2006.[^2] By August 2006 it held 9,068 drawings by 5,820 artists,[^7] and by November 2018 it counted 634,388.[^8] Its Java app, JavaDraw, had layers, and pen pressure through the JTablet plug-in.[^12] In December 2020 the site said it was “currently napping,”[^9] and it never came back.[^10,3]",
+ "story": "A page titled Rate My Drawings, with only a link to enter, was at the address by January 2004.[^6] A 2010 article dates the drawing community’s launch to December 2005,[^1] while its company page says 2006.[^2] Its Java app, JavaDraw, had layers, and pen pressure through the JTablet plug-in.[^12] In December 2020 the site said it was “currently napping,”[^9] and it never came back.[^10,3]",
  "features": {
   "browser": {
    "v": "partial",
@@ -417,7 +417,7 @@
   "alt": "RateMyDrawings in March 2010: its front page, with drawing competitions, recent hot drawings, and a shared drawing chat.",
   "by": "ratemydrawings.com, via the Internet Archive",
   "url": "https://web.archive.org/web/20100304171324/http://www.ratemydrawings.com/",
-  "site": "Internet Archive",
+  "site": "web.archive.org",
   "how": "archive",
   "version": "March 2010",
   "read": "2026-12-24"

@@ -8,7 +8,7 @@
  "platforms": "Atari ST, Amiga, and MS-DOS (1989), NES (1990), Wii (2010), PlayStation 3 and Xbox 360 (2011), and phones (2017 and 2019)",
  "price": "Varies; the 2017 phone game was free with ads and purchases",
  "tech": "unknown",
- "summary": "The official video game versions of the board game in which a team guesses a word from a drawing.",
+ "summary": "A board game in which a team guesses a word from a drawing. This page covers its official video games.",
  "strengths": "Put the board game on home computers in 1989, with drawing tools cut down from a paint program.",
  "traction": "Six million players of the 2017 phone game",
  "lastChecked": "2026-12-23",
@@ -87,7 +87,7 @@
    "rel": "built on"
   }
  ],
- "story": "Oxford Mobius made the first computer versions we found, which Domark and Broderbund published for the Atari ST and Amiga in 1989.[^1,2] Software Creations made a different game for the NES, which LJN released in July 1990.[^3] THQ published versions for its uDraw tablet in 2010 and 2011.[^4] Etermax and Mattel released a phone version with turn-based and live play in April 2017,[^5] and Mattel's Pictionary Air app was still being updated in 2026.[^7]",
+ "story": "Oxford Mobius made the first computer versions we found, which Domark and Broderbund published for the Atari ST and Amiga in 1989.[^1,2] Software Creations made a different game for the NES, which LJN released in July 1990.[^3] THQ published versions for its uDraw tablet in 2010 and 2011.[^4] Etermax and Mattel released a phone version with turn-based and live play in early 2017,[^5,6] and Mattel's Pictionary Air app was still being updated in 2026.[^7]",
  "features": {
   "browser": {
    "v": "no"
@@ -343,7 +343,7 @@
    "n": 6000000,
    "unit": "users",
    "year": 2017,
-   "text": "six million players of the 2017 phone game, as reported by Gameranx",
+   "text": "six million players of its phone game, as reported by Gameranx",
    "src": [
     6
    ]

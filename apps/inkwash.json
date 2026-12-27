@@ -330,7 +330,7 @@
   }
  },
  "year": 2026,
- "yearNote": "first commit June 11, 2026",
+ "yearNote": "first code June 11, 2026",
  "era": "browser",
  "oekaki": false,
  "parents": [],
@@ -430,7 +430,6 @@
   "w": 1280,
   "h": 800,
   "alt": "The Inkwash page: ink mountains drawn in pen, with gray washes where water has carried the ink across the paper.",
-  "by": "Jonathan Whitaker",
   "url": "https://johnowhitaker.github.io/inkwash/",
   "site": "johnowhitaker.github.io",
   "how": "captured",

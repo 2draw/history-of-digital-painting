@@ -13,9 +13,9 @@
  "year": 1995,
  "yearNote": "November 30, 1995, according to WikiFur",
  "ended": 2023,
- "endedNote": "new pictures were still arriving in June 2023; WikiFur found it unreachable by October 9, 2023. A copy of the front page is online again, but the gallery pages we tried in December 2026 were not found",
+ "endedNote": "unreachable by October 9, 2023, according to WikiFur",
  "summary": "A free, donation-funded archive of furry art and stories that hosted artists of every skill level.",
- "story": "VCL started as Brian W. Antoine's private art archive, the Velan Central Library, in 1995, according to WikiFur.[^1] It grew into a free, donation-funded home for furry art,[^2] open to beginners and experts, and hosted the pictures itself instead of linking to other sites.[^3] Viewers could hide artists they did not enjoy with a filter called the Sieve.[^2] New pictures were still arriving in June 2023,[^4] but it was unreachable by that October.[^1] A private mirror now keeps a converted copy of its pictures.[^5]",
+ "story": "VCL started as Brian W. Antoine's private art archive, the Velan Central Library, in 1995, according to WikiFur.[^1] It hosted the pictures itself instead of linking to other sites.[^3] Viewers could hide artists they did not enjoy with a filter called the Sieve.[^2] New pictures were still arriving in June 2023,[^4] but it was unreachable by that October.[^1] A private mirror now keeps a converted copy of its pictures.[^5]",
  "reach": [
   {
    "n": 70000,
@@ -47,8 +47,8 @@
   },
   {
    "year": 2005,
-   "name": "US servers",
-   "what": "The Swedish copy was taken down in January over objectionable content, and two more US sites followed a month later, per WikiFur.",
+   "name": "Swedish mirror closed",
+   "what": "The Swedish mirror was taken down in January over objectionable content, and two more US copies opened a month later, according to WikiFur.",
    "src": [
     1
    ]
@@ -281,9 +281,7 @@
    1
   ],
   "ended": [
-   1,
-   4,
-   5
+   1
   ],
   "maker": [
    1,

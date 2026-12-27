@@ -282,7 +282,7 @@
  "try": [
   {
    "url": "https://archive.org/details/artpad",
-   "label": "Artpad",
+   "label": "artPad",
    "kind": "emulation",
    "price": "free",
    "checked": "2026-12-23",
@@ -293,7 +293,7 @@
   "file": "screens/artpad.webp",
   "w": 560,
   "h": 384,
-  "alt": "ArtPad on art.com: a blank canvas, a small box of colors with size and opacity sliders, and buttons to paint, undo, replay, and save and send.",
+  "alt": "artPad on Art.com: a blank canvas, a small box of colors with size and opacity sliders, and buttons to paint, undo, replay, and save and send.",
   "by": "art.com, via the Internet Archive",
   "url": "https://archive.org/details/artpad",
   "site": "archive.org",

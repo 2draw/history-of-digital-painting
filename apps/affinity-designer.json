@@ -6,8 +6,8 @@
  "status": "abandoned",
  "url": "https://en.wikipedia.org/wiki/Affinity_Designer",
  "platforms": "macOS, Windows, and iPad",
- "price": "$39.99 once at launch, a 20 percent discount that ran through the following week",
- "tech": "Vector and pixel tools in one program",
+ "price": "$49.99 once; $39.99 for a short time at its launch in October 2014",
+ "tech": "Unknown",
  "summary": "A one-time-purchase alternative to Adobe Illustrator, with pixel brushes built in.",
  "strengths": "Switches between vector and pixel work in one file.",
  "traction": "More than 3 million users of the three Affinity apps together in 2024",
@@ -124,9 +124,10 @@
   },
   "once": {
    "v": "yes",
-   "note": "$39.99 at launch, with a 20 percent discount",
+   "note": "$49.99; $39.99 for a short time at launch",
    "src": [
-    2
+    2,
+    3
    ]
   },
   "subscription": {
@@ -142,11 +143,7 @@
    "v": "unknown"
   },
   "noaccount": {
-   "v": "partial",
-   "note": "Needs a free Canva account since October 2025",
-   "src": [
-    8
-   ]
+   "v": "unknown"
   },
   "pigment": {
    "v": "unknown"
@@ -344,7 +341,7 @@
  },
  "year": 2014,
  "ended": 2025,
- "endedNote": "taken off sale; Canva’s free Affinity app replaced it",
+ "endedNote": "taken off sale; Canva’s free Affinity app replaced it, and the iPad version became free",
  "era": "vector",
  "oekaki": false,
  "origin": "United Kingdom",
@@ -380,10 +377,8 @@
    9
   ],
   "price": [
-   2
-  ],
-  "tech": [
-   6
+   2,
+   3
   ],
   "summary": [
    3,

@@ -188,7 +188,11 @@
    "v": "unknown"
   },
   "layers": {
-   "v": "unknown"
+   "v": "no",
+   "note": "Not in the HTML5 version",
+   "src": [
+    4
+   ]
   },
   "infinite": {
    "v": "unknown"
@@ -207,7 +211,6 @@
   },
   "blendmodes": {
    "v": "no",
-   "note": "The HTML5 version has no layers",
    "src": [
     4
    ]
@@ -342,7 +345,7 @@
    "n": 242675,
    "unit": "works",
    "year": 2026,
-   "text": "242,675 drawings on its page counter in January 2026",
+   "text": "242,675 drawings on its page counter in January",
    "src": [
     6
    ]
@@ -351,7 +354,7 @@
    "n": 95411,
    "unit": "works",
    "year": 2011,
-   "text": "95,411 drawings on its page counter in January 2011",
+   "text": "95,411 drawings on its page counter in January",
    "src": [
     5
    ]

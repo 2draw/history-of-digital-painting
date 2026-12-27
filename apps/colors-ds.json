@@ -5,11 +5,11 @@
  "kind": "app",
  "status": "released",
  "url": "https://colorslive.com/",
- "platforms": "Nintendo DS homebrew, iPhone, 3DS, PlayStation Vita, Android, Switch",
+ "platforms": "Nintendo DS homebrew, iPhone, iPad, 3DS, PlayStation Vita, Android, Switch",
  "price": "Homebrew DS version free; later versions sold",
  "tech": "Native console and mobile code",
  "summary": "A painting app that began as unofficial software for the Nintendo DS and became Colors! 3D and Colors Live.",
- "strengths": "Pressure painting on handhelds with painting playback and an online gallery.",
+ "strengths": "Painting playback and an online gallery on handhelds.",
  "traction": "DS homebrew downloaded almost half a million times by August 2010; about 5 million gallery paintings",
  "lastChecked": "2026-12-23",
  "sources": [
@@ -320,7 +320,8 @@
    4
   ],
   "platforms": [
-   1
+   1,
+   6
   ],
   "price": [
    3
@@ -365,7 +366,7 @@
    "n": 500000,
    "unit": "downloads",
    "year": 2010,
-   "text": "almost half a million downloads by August 2010",
+   "text": "almost half a million downloads by August",
    "src": [
     1
    ]

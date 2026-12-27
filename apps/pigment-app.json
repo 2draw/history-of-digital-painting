@@ -5,9 +5,9 @@
  "kind": "web-app",
  "status": "released",
  "demo": {
-  "why": "Its public work ran for one week, November 13 to 20, 2026.",
+  "why": "Its public work runs from November 4 to 20, 2026.",
   "src": [
-   2,
+   3,
    6
   ]
  },
@@ -436,11 +436,11 @@
   }
  },
  "year": 2026,
- "yearNote": "first commit November 4, 2026; the painting app was added November 9, 2026",
+ "yearNote": "first code November 4, 2026; the painting app was added November 9, 2026",
  "era": "browser",
  "oekaki": false,
  "parents": [],
- "story": "Joeflynn put Pigment on GitHub in November 2026 as a painting app that runs in the browser.[^3,4] Its brushes were rewritten for the graphics card that month, with bristles, wet paint that bleeds, and pigment-style mixing.[^5,8] It is a small project of 19 commits, with no license and a README left over from its starter template.[^1,2] The commits that added the app and its WebGPU brushes credit Claude as a co-author.[^4,5]",
+ "story": "Joeflynn put Pigment on GitHub in November 2026 as a painting app that runs in the browser.[^3,4] Its brushes were rewritten for the graphics card that month, with bristles, wet paint that bleeds, and pigment-style mixing.[^5,8] It is a small project of 19 code changes, with no license and a README left over from its starter template.[^1,2] The changes that added the app and its WebGPU brushes credit Claude as a co-author.[^4,5]",
  "cites": {
   "year": [
    3,
@@ -477,7 +477,7 @@
  },
  "lastRelease": {
   "date": "2026-11-20",
-  "what": "latest commit",
+  "what": "latest code change",
   "src": [
    6
   ]
@@ -492,7 +492,7 @@
   ],
   "cost": "free",
   "open": "no",
-  "license": "none stated",
+  "license": "No license file",
   "ai": "yes",
   "aiSrc": [
    4,
@@ -523,7 +523,6 @@
   "w": 1280,
   "h": 800,
   "alt": "The Pigment window: strokes of blue oil, watercolor, and dry yellow paint on a cream canvas, with a list of brush previews, a color wheel, and layers at right.",
-  "by": "Joeflynn",
   "url": "https://joeflynn.github.io/DigitalPaintingApp/",
   "site": "joeflynn.github.io",
   "how": "captured",

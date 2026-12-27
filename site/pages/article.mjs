@@ -12,7 +12,7 @@ export const MARKS = {
   krita: "Dabs, with a spacing setting[^problem,krita]",
   photoshop: "Dabs[^problem]",
   aseprite: "Bresenham’s algorithm, for lines and shapes[^c-aseprite]",
-  harmony: "Thin lines, some to points drawn earlier[^c-harmony]",
+  harmony: "Thin lines, some joined to points drawn earlier[^c-harmony]",
   kleki: "Dabs along a smoothed path[^c-klecks]",
   procreate: "Dabs, with spacing and jitter settings[^procreate]",
   jspaint: "Bresenham’s algorithm, for lines without soft edges[^c-jspaint]",
@@ -21,13 +21,13 @@ export const MARKS = {
   "paintbbs-neo": "Bresenham’s algorithm, for lines[^c-neo]",
   excalidraw: "A filled outline, for strokes that vary in width[^c-excalidraw]",
   tldraw: "A filled outline[^c-tldraw]",
-  "lascaux-pocket": "Dabs drawn as triangles with WebGL[^c-pocket,lascaux-pocket:5]",
+  "lascaux-pocket": "Dabs, drawn by the graphics card[^c-pocket,lascaux-pocket:5]",
   lascauxpro:
-    "Stamps, ribbons, bristles, and particles, with WebGPU shaders[^c-pro,lascauxpro:1], as pixels or along editable paths[^lascauxpro:7]",
-  sara: "Dabs, with Vulkan shaders[^sara:1]",
-  inkwash: "Shaders that simulate ink and water, with WebGL[^inkwash:2]",
-  paintwheel: "Shaders that simulate watercolor, with WebGL[^paintwheel:1]",
-  pigmentlab: "Shaders that simulate wet pigment, with WebGPU[^pigmentlab:1]",
+    "Stamps, ribbons, bristles, and particles, drawn by the graphics card[^c-pro,lascauxpro:1] as pixels or along editable paths[^lascauxpro:7]",
+  sara: "Dabs, drawn by the graphics card[^sara:1]",
+  inkwash: "Ink and water, simulated on the graphics card[^inkwash:2]",
+  paintwheel: "Watercolor, simulated on the graphics card[^paintwheel:1]",
+  pigmentlab: "Wet pigment, simulated on the graphics card[^pigmentlab:1]",
 };
 // How each pen in the tablets article is found, one row a device.
 const PENS = [

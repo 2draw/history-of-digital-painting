@@ -8,7 +8,7 @@
  "platforms": "Web browser, iPhone, and iPad",
  "price": "Free; subscription $5.99 a month or $49.99 a year",
  "tech": "Paints on the GPU",
- "summary": "An endless shared canvas for drawing with friends or strangers, with chat and a gallery; HelloPaint was its sister site.",
+ "summary": "An endless shared canvas for drawing with friends or strangers, with chat and a gallery.",
  "strengths": "Real-time drawing on one endless canvas, on the web and in an app.",
  "traction": "19 App Store ratings",
  "lastChecked": "2026-12-23",
@@ -71,7 +71,7 @@
   }
  ],
  "year": 2018,
- "yearNote": "its maker's own date; the first capture read is from January 2019",
+ "yearNote": "its maker’s own date",
  "ended": null,
  "era": "canvas",
  "oekaki": false,
@@ -116,7 +116,7 @@
   },
   "gpu": {
    "v": "yes",
-   "note": "Compressed GPU textures; the API is not named",
+   "note": "Uses compressed GPU textures",
    "src": [
     1
    ]
@@ -354,8 +354,7 @@
    1
   ],
   "summary": [
-   2,
-   7
+   2
   ],
   "strengths": [
    2,
