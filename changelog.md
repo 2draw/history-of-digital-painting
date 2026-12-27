@@ -12,7 +12,7 @@ Every page was read again and checked against its sources. Almost every app page
 - Correction: Drawr held about 7.17 million drawings, Microsoft Paint was updated in November 2026, and ibisPaint came to the Mac on August 28, 2025.
 - Correction: Drawception and Gartic Phone no longer say they were inspired by Broken Picture Telephone. Other writers said so, but their makers did not.
 - Featureset answers follow one rule for every app, such as what counts as running in a browser.
-- Six apps have their first picture: ascii2draw, BBSPainter, Graffiti, Mobicat Paint, Niconico Oekakiko, and PaintChat.
+- Seven apps have their first picture: ascii2draw, BBSPainter, Graffiti, Mobicat Paint, Niconico Oekakiko, PaintChat, and Sumie.
 - webpaint.ing is gone from the list: its site never answered, and nothing else described it.
 - Years are ranges: 1999–present, 2009–2010.
 - Game consoles have one category, and lists of makers run A to Z.

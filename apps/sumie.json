@@ -261,6 +261,18 @@
   "read": "2026-12-23",
   "note": "The maker’s site icon, from microbians.com"
  },
+ "shot": {
+  "file": "screens/sumie.webp",
+  "w": 1200,
+  "h": 677,
+  "alt": "Sumie’s canvas with three thick black ink strokes, brush settings on the left, and a Brushes list on the right with Sumi-e Round picked.",
+  "by": "Gabriel Suchowolski",
+  "url": "https://x.com/microbians/status/2125361833737593160",
+  "site": "X",
+  "how": "developer",
+  "version": "brush test, November 24, 2026",
+  "read": "2026-12-27"
+ },
  "orgs": [
   "Gabriel Suchowolski"
  ],
