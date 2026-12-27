@@ -1,0 +1,3 @@
+**Layers** hold parts of a picture separately, so that each can be changed without touching the others. [[photoshop]] gained them with version 3.0 in 1994.[^e7:1] Creative Bloq says they are generally considered the most important addition to Photoshop, though a rival program, Live Picture, was being developed with them too.[^e7:2] [[gimp]] had them by version 1.0, in June 1998.[^gimp:3]
+
+On the web, the final version of [[oekakibbs]] and [[lascaux-sketch]] both offered unlimited layers in a Java applet.[^oekakibbs:4,lascaux-sketch:2] Microsoft [[mspaint|Paint]], first released in 1985, got them in 2023.[^mspaint:3]

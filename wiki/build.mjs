@@ -1,6 +1,6 @@
 // The history as an encyclopedia: an article for every tool, feature, and category, a few longer ones, and a front page.
 //   node wiki/build.mjs <site folder>      writes <site folder>/wiki/, and the front page, sitemap.xml, robots.txt, 404.html, and _headers beside it
-// Everything comes from data.json and wiki/articles.md. A footnote or link that points at nothing stops the build.
+// Everything comes from data.json and articles/. A footnote or link that points at nothing stops the build.
 // The public repo leaves out pictures that aren't ours to share. There, pictures.txt names every picture the live site has, serve.js gets the
 // missing ones from that site, and no cards are drawn.
 import { createRequire } from "node:module"; import fs from "node:fs"; import path from "node:path"; import { execFileSync } from "node:child_process"; import { pack } from "./pack.mjs";
@@ -26,8 +26,9 @@ const shotOf = (t) => t.shot || (SHOT[t.id] ? { file: `shots/${SHOT[t.id][0]}.we
 // ---- what pages there are ----
 const P = new Map(), url = (k) => "/wiki/" + (P.get(k)?.slug ?? bad.push("no page " + k)) + "";
 const add = (k, slug, title, desc, o = {}) => { for (const p of P.values()) if (p.slug === slug) bad.push("two pages at " + slug); P.set(k, { k, slug, title, desc, links: new Set(), ...o }); };
-const src = fs.readFileSync(root + "wiki/articles.md", "utf8").split(/^@@ /m).slice(1).map((x) => { const i = x.indexOf("\n"), [k, title, desc] = x.slice(0, i).split(" | "); return { k: k.trim(), title, desc, body: x.slice(i + 1).trim() }; });
-const LONG = src.filter((a) => !a.k.startsWith("f:")), TOPIC = Object.fromEntries(src.filter((a) => a.k.startsWith("f:")).map((a) => [a.k.slice(2), a.body]));
+const texts1 = (d) => fs.readdirSync(root + d).filter((f) => f.endsWith(".md")).map((f) => ({ k: f.slice(0, -3), body: fs.readFileSync(root + d + "/" + f, "utf8") }));
+const LONG = texts1("articles").map(({ k, body }) => { const m = /^---\ntitle: (".*")\ndescription: (".*")\norder: (\d+)\n---\n/.exec(body); if (!m) throw Error(`articles/${k}.md needs a title, a description, and an order at the top`); return { k, title: JSON.parse(m[1]), desc: JSON.parse(m[2]), order: +m[3], body: body.slice(m[0].length).trim() }; }).sort((a, b) => a.order - b.order);
+const TOPIC = Object.fromEntries(texts1("articles/featureset").map((a) => [a.k, a.body.trim()])); // More about one feature, for its page.
 for (const a of LONG) add(a.k, a.k, a.title, a.desc, { type: "Article", a });
 // The badge: a site is a place to post drawings, a webapp runs first of all in a browser, and the rest are apps.
 const SITE = new Set(["2draw", "10eastern", "drawr", "sketchfu", "sketchport", "ratemydrawings", "queeky", "odosketch", "pixiv-sketch", "slimber", "tegaki-blog", "sketchswap"]);
@@ -60,7 +61,7 @@ add("index", "all", "Apps and sites", `${tools.length} drawing and painting apps
 
 // ---- links and footnotes ----
 // Sources and pictures that belong to an article and to no tool: [^nist], and @photo plotter.
-const EXTRA = JSON.parse(fs.readFileSync(root + "wiki/extra.json", "utf8"));
+const EXTRA = JSON.parse(fs.readFileSync(root + "articles/sources.json", "utf8"));
 let page, refs, seen; // the page being written, its footnotes in order, and what it has linked to already
 const begin = (k) => { page = P.get(k); refs = new Map(); seen = new Set([k]); };
 const A = (key, text) => { const [k, at] = key.split("#"), p = P.get(k); if (!p) { bad.push(`${page.k}: link to nothing: ${k}`); return text; } page.links.add(k); return `<a href="${url(k)}${at ? "#" + at : ""}">${text ?? esc(p.title)}</a>`; };
@@ -223,9 +224,9 @@ for (const [k, p] of P) { if (["home", "index", "articles", "about", "how-this-s
 const linked = new Map([...P.keys()].map((k) => [k, [...P.values()].filter((x) => x.links.has(k) && x.type !== "Category" && !x.f).map((x) => x.k)]));
 // The day each page last changed: its record's last commit, today for one not committed yet, and for a list the newest of its tools.
 const siteDay = /<time id="upd" datetime="([\d-]+)"/.exec(fs.readFileSync(root + "index.html", "utf8"))[1], git = (...a) => { try { return execFileSync("git", ["-C", root, ...a], { encoding: "utf8", maxBuffer: 1 << 28, stdio: "pipe" }); } catch (e) { if (LIST) return ""; throw e; } }, mod = new Map(); let day = "";
-for (const l of git("log", "--relative", "--format=@%cs", "--name-only", "--", RECORDS, "wiki/articles.md").split("\n")) if (l[0] === "@") day = l.slice(1); else if (l && !mod.has(l)) mod.set(l, day);
-for (const l of git("status", "--porcelain", "-uall", "--", RECORDS, "wiki/articles.md").split("\n")) if (l) mod.set(l.slice(3).replace(/^docs\/tool-matrix\//, ""), siteDay);
-const dayOf = (p) => { const l = p.t ? [p.t] : p.c ? p.c.l : p.f ? tools.filter((t) => ["yes", "partial"].includes(t.features?.[p.f.id]?.v)) : [], d = l.length ? l.map((t) => (mod.get(`${RECORDS}/${t.id}.json`) || (LIST && siteDay))).sort().at(-1) : p.a ? mod.get("wiki/articles.md") || (LIST && siteDay) : siteDay; if (!d) bad.push("no date for " + p.title); return d; };
+for (const l of git("log", "--relative", "--format=@%cs", "--name-only", "--", RECORDS, "articles").split("\n")) if (l[0] === "@") day = l.slice(1); else if (l && !mod.has(l)) mod.set(l, day);
+for (const l of git("status", "--porcelain", "-uall", "--", RECORDS, "articles").split("\n")) if (l) mod.set(l.slice(3).replace(/^docs\/tool-matrix\//, ""), siteDay);
+const dayOf = (p) => { const l = p.t ? [p.t] : p.c ? p.c.l : p.f ? tools.filter((t) => ["yes", "partial"].includes(t.features?.[p.f.id]?.v)) : [], d = l.length ? l.map((t) => (mod.get(`${RECORDS}/${t.id}.json`) || (LIST && siteDay))).sort().at(-1) : p.a ? mod.get(`articles/${p.a.k}.md`) || (LIST && siteDay) : siteDay; if (!d) bad.push("no date for " + p.title); return d; };
 const updated = date(/<time id="upd" datetime="([\d-]+)"/.exec(fs.readFileSync(root + "index.html", "utf8"))[1]);
 fs.rmSync(W, { recursive: true, force: true }); fs.mkdirSync(W, { recursive: true });
 // Articles and tools open in two different ways: an article with a masthead (its cover, its title, and what it is about), a tool with its icon, its years, and its facts.

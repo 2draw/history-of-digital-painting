@@ -26,7 +26,7 @@ for animation or diagrams are left out, to keep this from getting too broad.
 1. Fork the repo and edit the right file:
    - `tools/<id>.json` for a tool or art website,
    - `events.json` for a milestone,
-   - `wiki/articles.md` for a longer article,
+   - `articles/<name>.md` for a longer article,
    - `wiki/` for how the site looks and works.
 
    Leave `data.json` and `PICTURES.md` alone. They are made by scripts.
@@ -37,6 +37,18 @@ for animation or diagrams are left out, to keep this from getting too broad.
 
 This repo is a copy of the site's data, articles, and code. We put accepted changes into the originals, and they appear here the next time the
 site is published, so your pull request may be closed rather than merged even though the change went in.
+
+## How an article is written
+
+An article is Markdown with a title, a description, and its place in the list at the top. It has a few marks of its own:
+
+- `[[krita]]` links to an app or article, and `[[krita|the app]]` gives the link other words.
+- `[^painter:4]` is the fourth source in `tools/painter.json`, `[^e13:1]` the first source of the 14th milestone in `events.json`, and
+  `[^nist]` a source in `articles/sources.json`.
+- `!superpaint` on its own line shows that app's picture, and `@photo plotter` a photo from `articles/sources.json`.
+- `@draw dabs | A caption` shows a diagram from `wiki/diagrams.mjs`, and `@table pens` a table from `wiki/build.mjs`.
+
+A new article also needs a cover, in `COVER` in `wiki/build.mjs`.
 
 ## Rules for facts
 

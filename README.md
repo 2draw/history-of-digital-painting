@@ -10,11 +10,13 @@ articles, its data, and the code that builds it.
 some of it too. There are surely mistakes, so corrections are very welcome: open an issue or a pull request
 ([how to contribute](CONTRIBUTING.md), and [AGENTS.md](AGENTS.md) for coding agents), email marcello@2draw.net, or tweet @marcello3d.
 
-## The data
+## The data and the articles
 
 - `data.json`: everything in one file, made by `node build.js`. Don't edit it by hand.
 - `tools/<id>.json`: one tool or art website each: dates, maker, lineage, story, reach, sources, and features rated yes,
   partial, no, or unknown.
+- `articles/`: one file per longer article, and `sources.json` with their sources and photos. The two in `articles/featureset/` open
+  the pages about pressure and layers.
 - `events.json`: the milestones.
 - `features.json`: the features and their groups.
 
@@ -33,7 +35,6 @@ node serve.js              # shows it at http://localhost:8080
 
 There is nothing to install. Pictures that aren't ours to share come from the live site.
 
-- `wiki/articles.md`: the longer articles. `wiki/extra.json` has their sources and photos.
 - `wiki/build.mjs`: makes every page. It stops on a dead link, a missing picture, or a footnote that points at nothing.
 - `wiki/wiki.css`, `wiki/wiki.js`, `wiki/map.js`: the look of the pages, the search box, and the timeline.
 - `wiki/search/`: the search, in Rust, with the built `engine.wasm`.
@@ -50,7 +51,7 @@ appear here.
 ## Licenses
 
 - **Code: [MIT](LICENSE).** The scripts, styles, and markup.
-- **Data and writing: [CC BY 4.0](LICENSE-DATA).** `data.json`, `tools/`, `events.json`, `features.json`, `wiki/articles.md`, and
+- **Data and writing: [CC BY 4.0](LICENSE-DATA).** `data.json`, `tools/`, `events.json`, `features.json`, `articles/`, and
   the rest of the text. Credit "A History of Digital Painting, 2draw.net" with a link to https://history-of-digital.2draw.net.
 - **Pictures: each has its own terms, in [PICTURES.md](PICTURES.md).** This repo has only screenshots we took ourselves and
   ones their makers license openly. The site shows others, with credit, to identify the tools; they belong to their makers

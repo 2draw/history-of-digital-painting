@@ -1,0 +1,3 @@
+**Pressure** means a pen that reports how hard it is pressed, so that a line can grow thicker or darker as the hand bears down. Quantel’s [[paintbox|Paintbox]] had a pressure-sensitive pen in 1981.[^e1:1] Wacom brought pressure to its cordless pen tablets with the SD Series in 1987.[^e4:1]
+
+Web pages took longer. In 2002 Marcello Bastéa-Forte built JTablet, an open-source plug-in that gave Java applets the readings of a drawing tablet.[^e45:1,e45:2] Pointer Events, a W3C standard from February 2015, covers pen pressure without a plug-in.[^e38:1] The Apple Pencil, introduced that September, senses pressure and tilt.[^e19:1]

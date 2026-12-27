@@ -12,7 +12,7 @@ has the rules for facts and the fields of a record, and they apply to you too. B
 | `tools/<id>.json` | one tool or art website | yes |
 | `events.json` | the milestones | yes |
 | `features.json` | the 58 features and their groups | only if the pull request is about them: every record needs a rating for each |
-| `wiki/articles.md`, `wiki/extra.json` | the longer articles, and their sources and photos | yes |
+| `articles/*.md`, `articles/sources.json` | the longer articles, one file each, and their sources and photos | yes |
 | `wiki/build.mjs` and the other files in `wiki/` | the encyclopedia: how its pages are made, look, and work | yes |
 | `wiki/search/engine.wasm` | the search, built by `wiki/search/build.sh` from `src/` | never by hand |
 | `index.html` | the site's first version, one long page. The encyclopedia uses its colors, its introduction, and its map: the parts between `//<map>` and `//</map>` | yes |
