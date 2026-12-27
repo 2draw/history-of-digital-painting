@@ -1,14 +1,15 @@
 // Counts how much each tool is used and talked about, the same way for every tool, and writes
-// `signals` into research/*.json. Run: node signals.mjs [id ...]   (well under a minute for all)
+// `signals` into apps/*.json. Run: node scripts/signals.mjs [id ...]   (well under a minute for all)
 //   wiki  : views of its English Wikipedia article over the last 12 full months (Wikimedia REST API)
 //   hn    : Hacker News stories with its name in the title (Algolia API); only for names that mean nothing else
 //   stars : GitHub stars (one GraphQL request through the `gh` command)
 //   ios   : App Store ratings, United States store (one iTunes lookup)
-// signals-map.json says where each tool lives on those sites. A count that fails keeps its old value.
+// data/signals-map.json says where each tool lives on those sites. A count that fails keeps its old value.
 import fs from "node:fs";
 import { execFileSync } from "node:child_process";
-const map = JSON.parse(fs.readFileSync("signals-map.json", "utf8")), only = process.argv.slice(2);
-const jobs = Object.entries(map).filter(([id]) => (!only.length || only.includes(id)) && fs.existsSync(`research/${id}.json`));
+process.chdir(import.meta.dirname + "/..");
+const map = JSON.parse(fs.readFileSync("data/signals-map.json", "utf8")), only = process.argv.slice(2);
+const jobs = Object.entries(map).filter(([id]) => (!only.length || only.includes(id)) && fs.existsSync(`apps/${id}.json`));
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms)), out = {}, failed = [];
 const set = (id, k, v) => { if (v != null) (out[id] ??= {})[k] = v; };
 const get = async (u) => {
@@ -34,7 +35,7 @@ await Promise.all([
 ]);
 const day = now.toISOString().slice(0, 10);
 for (const id in out) {
-  const f = `research/${id}.json`, t = JSON.parse(fs.readFileSync(f, "utf8"));
+  const f = `apps/${id}.json`, t = JSON.parse(fs.readFileSync(f, "utf8"));
   t.signals = { ...t.signals, ...out[id], day };
   if (!process.env.DRY) fs.writeFileSync(f, JSON.stringify(t, null, 1) + "\n");
   console.log(id.padEnd(24), JSON.stringify(out[id]));

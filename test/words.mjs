@@ -1,4 +1,4 @@
-// The words of the records, the milestones, and the articles, held to the lists under "Writing" in public/STYLE.md. Quotes, and what Marcello wrote by hand, are left alone.
+// The words of the records, the milestones, and the articles, held to the lists under "Writing" in STYLE.md. Quotes, and what Marcello wrote by hand, are left alone.
 import fs from "node:fs"; import path from "node:path";
 const root = path.resolve(import.meta.dirname, ".."), LONG = 40;
 const NO = {
@@ -14,9 +14,9 @@ const plain = (s) => s.replace(/\[\^[^\]]*\]/g, "").replace(/\[\[(?:[^\]|]*\|)?(
 export const faults = (where, s) => split(s).flatMap((x) => [...Object.entries(NO).filter(([k, r]) => r.test(x) && !(k === "nobody says it" && /\b(says|said|wrote|calls|called)\b/.test(x))).map(([k]) => [where, k, x.slice(0, 160)]), ...(x.split(/\s+/).length > LONG ? [[where, "over " + LONG + " words", x.slice(0, 160)]] : [])]);
 const BAD = { praise: "It is a powerful app.", filler: "It serves as a sketchbook.", "a long word for a short one": "It was made generally available in 2022.", "no date": "It was recently sold.", "nobody says it": "It is widely regarded as the first.", "takes sides": "Its maker claims it is fast.", ["over " + LONG + " words"]: "It" + " and it".repeat(21) + "." };
 export default [{ name: "words", quick: true, run({ ok, reads }) {
-  reads("research", "events.json", "articles"); const read = (f) => fs.readFileSync(path.join(root, f), "utf8"), bad = [];
-  for (const f of fs.readdirSync(path.join(root, "research")).filter((f) => f.endsWith(".json"))) { const t = JSON.parse(read("research/" + f)); for (const k of ["summary", "story", "inspiration"]) if (typeof t[k] === "string" && !t.manualEdits?.[k]) bad.push(...faults(f.slice(0, -5) + " " + k, t[k])); }
-  const e = JSON.parse(read("events.json")); (Array.isArray(e) ? e : e.events).forEach((x) => { if (!x.manualEdits?.text) bad.push(...faults("milestone " + x.title, x.text)); });
+  reads("apps", "data/milestones.json", "articles", "articles/featureset"); const read = (f) => fs.readFileSync(path.join(root, f), "utf8"), bad = [];
+  for (const f of fs.readdirSync(path.join(root, "apps")).filter((f) => f.endsWith(".json"))) { const t = JSON.parse(read("apps/" + f)); for (const k of ["summary", "story", "inspiration"]) if (typeof t[k] === "string" && !t.manualEdits?.[k]) bad.push(...faults(f.slice(0, -5) + " " + k, t[k])); }
+  const e = JSON.parse(read("data/milestones.json")); (Array.isArray(e) ? e : e.events).forEach((x) => { if (!x.manualEdits?.text) bad.push(...faults("milestone " + x.title, x.text)); });
   for (const f of fs.readdirSync(path.join(root, "articles"), { recursive: true }).filter((f) => f.endsWith(".md"))) for (const l of read("articles/" + f).replace(/^---\n[^]*?\n---\n/, "").split("\n")) if (l && !/^[#@!|]/.test(l)) bad.push(...faults("article " + f, l.replace(/^- /, "")));
   ok("the words follow STYLE.md", !bad.length, bad);
   for (const [k, x] of Object.entries(BAD)) ok("catches: " + k, faults("", x).some((f) => f[1] === k), faults("", x));

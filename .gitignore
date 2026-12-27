@@ -1,4 +1,5 @@
 dist/
+captures/
 .cache/
 node_modules/
 .wrangler/

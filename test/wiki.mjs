@@ -1,7 +1,7 @@
 // The encyclopedia in a browser: every page at a phone's width and a desktop's (nothing too wide, one h1, no script error), search, previews,
 // contents that follow the scroll, and a random article. A page that passed at a width is looked at again only when it, or a style or
 // script it uses, has changed.
-import fs from "node:fs"; import path from "node:path"; import { SITE } from "../build.mjs";
+import fs from "node:fs"; import path from "node:path"; import { SITE } from "./lib.mjs";
 const pages = (t) => [...new Set(["", "all", "articles", ...(fs.existsSync(path.join(SITE, "wiki/timeline.html")) ? ["timeline"] : []), ...t.json("site/wiki/index.json").map((x) => x[0]), ...fs.readdirSync(path.join(SITE, "wiki/image")).map((f) => "image/" + f.replace(/\.html$/, ""))])];
 /** The page, and the styles and scripts it names; the first page or the Timeline page draws the map too. */
 const uses = (u) => { const f = "site/wiki/" + (u || "index") + ".html", h = fs.readFileSync(path.join(SITE, f.slice(5)), "utf8"); return [f, ...new Set([...h.matchAll(/(?:href|src)="\/([^"?]+\.(?:css|js))"/g)].map((m) => "site/" + m[1]))]; };
@@ -81,7 +81,7 @@ export default [
   // STYLE.md: the footer holds only what the menu doesn't.
   { name: "wiki footer", quick: true, async run(t) { const p = await t.open(t.wiki + "krita", { viewport: { width: 1280, height: 800 } }), at = (s) => p.$$eval(s, (l) => l.map((a) => a.getAttribute("href"))), menu = await at(".nav a"), foot = await at(".foot p:last-child a"); t.ok("there are both", menu.length > 3 && foot.length > 2, { menu, foot }); t.ok("nothing twice", !foot.some((x) => menu.includes(x)), { menu, foot }); } },
   { name: "no commission links", quick: true, async run(t) {
-    const paid = /[?&](at|ct|pt|itsct|itscg|tag|ref|aff\w*|irclickid|clickid|partner|utm_\w+|ascsubtag|linkcode)=|\/\/(amzn\.to|geni\.us|prf\.hn|\w+\.(sjv|pxf)\.io|click\.linksynergy|www\.shareasale)/i, all = t.json("live/data.json").tools.flatMap((x) => [x.url, ...(x.try || []).map((y) => y.url), ...x.sources.map((y) => y.url)]).filter(Boolean);
+    const paid = /[?&](at|ct|pt|itsct|itscg|tag|ref|aff\w*|irclickid|clickid|partner|utm_\w+|ascsubtag|linkcode)=|\/\/(amzn\.to|geni\.us|prf\.hn|\w+\.(sjv|pxf)\.io|click\.linksynergy|www\.shareasale)/i, all = t.json("site/data.json").tools.flatMap((x) => [x.url, ...(x.try || []).map((y) => y.url), ...x.sources.map((y) => y.url)]).filter(Boolean);
     t.ok("there are links", all.length > 1000, all.length); t.ok("none pays us", !all.some((u) => paid.test(u)), all.filter((u) => paid.test(u))); } },
   ...[[320, true], [376, true], [1280, false]].map(([w, phone]) => ({ name: "wiki buttons at " + w, quick: true, async run(t) {
     const lists = t.json("site/wiki/index.json").map((x) => [x[0], (/<ul class="try">.*?<\/ul>/s.exec(fs.readFileSync(path.join(SITE, "wiki", x[0] + ".html"), "utf8")) || [""])[0]]).filter((x) => x[1]); t.ok("there are buttons", lists.length > 100, lists.length);

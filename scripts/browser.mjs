@@ -1,7 +1,7 @@
 // The hidden browsers the build and the tests share. Chrome is the one installed on this machine (CHROME=<path> for another); Safari's
-// engine is Playwright's WebKit. playwright-core is the one installed here, or in the folder that PW names, or the one 2draw.net's own code has. Nothing is ever installed.
+// engine is Playwright's WebKit. playwright-core is the one installed here, or in the folder that PW names, or the one a clone of 2draw.net beside this one has. Nothing is ever installed.
 import { createRequire } from "node:module"; import os from "node:os"; import path from "node:path"; import fs from "node:fs";
-const PW = process.env.PW || [path.join(import.meta.dirname, "node_modules/playwright-core"), path.join(os.homedir(), "github/2draw.net/worker/node_modules/playwright-core")].find((d) => fs.existsSync(d)), open = new Map(); let pw;
+const PW = process.env.PW || [path.join(import.meta.dirname, "../node_modules/playwright-core"), path.join(os.homedir(), "github/2draw.net/worker/node_modules/playwright-core")].find((d) => fs.existsSync(d)), open = new Map(); let pw;
 export const ready = !!PW;
 /** A running browser, started at its first use and kept until closeAll(): "chrome" or "safari". */
 export const browser = (which = "chrome") => { if (!PW) throw Error("playwright-core is not installed: npm install --no-save playwright-core"); pw ??= createRequire(path.join(PW, "x.js"))("playwright-core");

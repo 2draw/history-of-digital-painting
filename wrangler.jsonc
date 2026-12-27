@@ -1,7 +1,7 @@
 {
-  // A static site: dist/ is made by publish.sh in the 2draw.net repo's docs/tool-matrix.
+  // A static site: node site/build.mjs makes dist/, and scripts/publish.sh sends it.
   "name": "history-of-digital-painting",
-  "main": "site.js",
+  "main": "site/worker.js",
   "compatibility_date": "2026-07-01",
   "workers_dev": false,
   "preview_urls": false,

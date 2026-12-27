@@ -1,20 +1,20 @@
 // Saves a copy of every page the history cites, so a source that disappears can still be checked.
-//   node capture.mjs          captures what is not saved yet
-//   node capture.mjs --list   only counts, by site
+//   node scripts/capture.mjs          captures what is not saved yet
+//   node scripts/capture.mjs --list   only counts, by site
 // captures/<id>.gz holds the page as served; captures/index.json says when it was captured (UTC), the status, the size, and
-// the SHA-256 of the page. The copies belong to their publishers: keep them private and never put them on the site.
+// the SHA-256 of the page. The copies belong to their publishers: they stay out of git and off the site, and go to the
+// private bucket with `node scripts/pictures.mjs push`.
 // Archived pages (web.archive.org) already carry their capture time in the address, so they are listed but not copied.
 import fs from "fs"; import path from "path"; import { createHash } from "crypto"; import { gzipSync } from "zlib";
-const dir = path.dirname(new URL(import.meta.url).pathname), out = path.join(dir, "captures"), idx = path.join(out, "index.json");
+const dir = path.resolve(import.meta.dirname, ".."), out = path.join(dir, "captures"), idx = path.join(out, "index.json");
 const read = (f) => JSON.parse(fs.readFileSync(path.join(dir, f), "utf8"));
 fs.mkdirSync(out, { recursive: true });
 const index = fs.existsSync(idx) ? JSON.parse(fs.readFileSync(idx, "utf8")) : {};
-const urls = new Set(), folder = fs.existsSync(path.join(dir, "research")) ? "research" : "tools";
+const urls = new Set();
 const add = (s) => { const u = typeof s === "string" ? s : s?.url; if (/^https?:\/\//.test(u || "")) urls.add(u.split("#")[0]); };
-for (const f of fs.readdirSync(path.join(dir, folder))) { const t = read(folder + "/" + f); (t.sources || []).forEach(add); }
-if (fs.existsSync(path.join(dir, "articles/sources.json"))) Object.values(read("articles/sources.json").sources).forEach(add);
-for (const e of read("events.json")) (e.sources || [e.source]).forEach(add);
-JSON.parse(/^const PAGE=(\[.*\]);?$/m.exec(fs.readFileSync(path.join(dir, "index.html"), "utf8"))[1]).forEach(add);
+for (const f of fs.readdirSync(path.join(dir, "apps"))) { const t = read("apps/" + f); (t.sources || []).forEach(add); }
+Object.values(read("articles/sources.json").sources).forEach(add);
+for (const e of read("data/milestones.json")) (e.sources || [e.source]).forEach(add);
 // A single post is read through X's public embed service, which gives its text, author, and date, but no pictures.
 const tweet = (u) => /^https?:\/\/(www\.)?(x|twitter)\.com\/[^/]+\/status\/\d+/.test(u) && "https://publish.x.com/oembed?omit_script=1&url=" + encodeURIComponent(u);
 const hosts = new Map();

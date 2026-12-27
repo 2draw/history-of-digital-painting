@@ -1,9 +1,9 @@
 // Photographs one part of the map for the main page's Timeline tile: the oekaki family (PaintBBS, 2draw.net, Kleki, and Lascaux), from the narrow drawing, where it is densest.
-//   node wiki/mapshot.mjs <address of the encyclopedia, served locally> <folder that has playwright-core>
-// Run it again when that part of the map changes, and commit the four pictures in wiki/part/. Needs cwebp.
-import { createRequire } from "node:module"; import { execFileSync } from "node:child_process"; import fs from "node:fs"; import os from "node:os"; import path from "node:path";
-const [url, mods] = process.argv.slice(2), { chromium } = createRequire(path.resolve(mods) + "/")("playwright-core"), out = path.join(import.meta.dirname, "part"), tmp = fs.mkdtempSync(path.join(os.tmpdir(), "part-"));
-const b = await chromium.launch({ channel: "chrome", headless: true }); fs.mkdirSync(out, { recursive: true });
+//   node scripts/map-picture.mjs <address of the site, served locally>/wiki/
+// Run it again when that part of the map changes, and run node scripts/pictures.mjs list. Needs cwebp.
+import { browser } from "./browser.mjs"; import { execFileSync } from "node:child_process"; import fs from "node:fs"; import os from "node:os"; import path from "node:path";
+const [url] = process.argv.slice(2), out = path.join(import.meta.dirname, "../pictures/wiki/part"), tmp = fs.mkdtempSync(path.join(os.tmpdir(), "part-"));
+const b = await browser(); fs.mkdirSync(out, { recursive: true });
 for (const colorScheme of ["light", "dark"]) {
   const p = await (await b.newContext({ viewport: { width: 640, height: 900 }, deviceScaleFactor: 2, colorScheme })).newPage(); await p.goto(new URL("timeline", url).href); await p.waitForSelector("#mapw[data-ready=type]"); await p.selectOption("#gsel", "family"); await p.waitForSelector("#mapw[data-ready=family]");
   await p.waitForFunction(() => document.querySelectorAll("#mapv svg image").length > 50, null, { timeout: 8000 });

@@ -2,16 +2,16 @@
 // one Safari engine. A job gets its own t:
 //   t.ok(name, value, detail)        one check
 //   t.open(url, options)             a page in a context of its own; options are Playwright's, plus browser: "safari" and init: a function
-//   t.live, t.wiki, t.src            the addresses of the live site, the encyclopedia, and this folder (for preview.html)
-//   t.read(file)                     a file of this folder, or "live/…" or "site/…", as text
+//   t.site, t.wiki                   the addresses of the front page and of the encyclopedia's pages, built in dist/
+//   t.read(file)                     a file of this folder, or "site/…", as text
 //   t.shot(page, name, options)      a picture for a person to look at, only with SHOTS=<folder>
 //   page.settle()                    in place of a fixed wait: returns when the page has nothing left to do
 // Everything a job asks for is noted, so a job that passed is run again only when one of those files, or the job itself, has changed.
 import http from "node:http"; import fs from "node:fs"; import path from "node:path"; import { createHash } from "node:crypto";
-import { browser } from "../browser.mjs"; import { LIVE, SITE } from "../build.mjs";
-export const root = path.resolve(import.meta.dirname, "..");
+import { browser } from "../scripts/browser.mjs";
+export const root = path.resolve(import.meta.dirname, ".."), SITE = path.join(root, "dist");
 const TYPES = { html: "text/html; charset=utf-8", css: "text/css", js: "text/javascript", json: "application/json", webp: "image/webp", png: "image/png", jpg: "image/jpeg", woff2: "font/woff2", wasm: "application/wasm", txt: "text/plain; charset=utf-8" };
-const SITES = { live: LIVE, site: SITE, src: root }, PORTS = {};
+const SITES = { site: SITE, src: root }, PORTS = {};
 /** The file behind an address, found as the host finds it, or "" for a 404. */
 const find = (site, u) => { const f = path.join(SITES[site], decodeURIComponent(u.split(/[?#]/)[0])); if (!f.startsWith(SITES[site])) return ""; for (const x of [f, f + ".html", path.join(f, "index.html")]) if (fs.statSync(x, { throwIfNoEntry: false })?.isFile()) return x; return ""; };
 const servers = [];
@@ -43,13 +43,13 @@ export const job = (name, done = [], quick = false) => {
   const seen = new Set(done), asked = new Map(), note = (k) => { if (!asked.has(k)) asked.set(k, print(k)); }, bad = [], contexts = [], lent = []; let n = 0, last = performance.now(); const site = (url) => { const u = new URL(url); for (const s in PORTS) if (u.port === String(PORTS[s]) && u.hostname === "127.0.0.1") return s + ":" + u.pathname; return ""; };
   const base = (s) => `http://127.0.0.1:${PORTS[s]}/`;
   const t = {
-    name, quick, partial: false, bad, asked, note, root, live: base("live"), wiki: base("site") + "wiki/", site: base("site"), src: base("src"), count: () => n,
+    name, quick, partial: false, bad, asked, note, root, wiki: base("site") + "wiki/", site: base("site"), count: () => n,
     ok: (what, v, x = "") => { n++; if (process.env.TIMES) { const now = performance.now(); if (now - last > +process.env.TIMES) console.log(`${Math.round(now - last)} ms before ${name}: ${what}`); last = now; } if (!v) bad.push(`${name}: ${what} ${(typeof x === "string" ? x : JSON.stringify(x) ?? "").slice(0, 500)}`); return !!v; },
-    read: (f) => { const m = /^(live|site)\/(.*)/.exec(f), [s, p] = m ? [m[1], m[2]] : ["src", f]; note(`${s}:/${p}`); return fs.readFileSync(path.join(SITES[s], p), "utf8"); },
+    read: (f) => { const m = /^(site)\/(.*)/.exec(f), [s, p] = m ? [m[1], m[2]] : ["src", f]; note(`${s}:/${p}`); return fs.readFileSync(path.join(SITES[s], p), "utf8"); },
     // Files a job reads by itself, not through read(): a folder counts as the names in it and each file.
     reads: (...l) => { for (const f of l) if (fs.statSync(path.join(root, f)).isDirectory()) { note("list:" + f); for (const x of fs.readdirSync(path.join(root, f), { withFileTypes: true })) if (x.isFile()) note(`src:/${f}/${x.name}`); } else note("src:/" + f); },
     /** For a check that is the same for many things: those of `list` that have not passed yet with the files(x) they have now, and the files (or the styles, scripts, and fonts of folders) in `shared`. */
-    unseen: (list, files, shared = []) => { const spot = (f) => { const m = /^(live|site)\/(.*)/.exec(f); return m ? m[1] + ":/" + m[2] : "src:/" + f; }, all = shared.flatMap((f) => { const k = spot(f), d = path.join(SITES[k.split(":")[0]], k.slice(k.indexOf("/"))); return fs.statSync(d).isDirectory() ? fs.readdirSync(d, { withFileTypes: true }).filter((x) => /\.(css|js|woff2)$/.test(x.name)).map((x) => k + "/" + x.name) : [k]; }).sort();
+    unseen: (list, files, shared = []) => { const spot = (f) => { const m = /^(site)\/(.*)/.exec(f); return m ? m[1] + ":/" + m[2] : "src:/" + f; }, all = shared.flatMap((f) => { const k = spot(f), d = path.join(SITES[k.split(":")[0]], k.slice(k.indexOf("/"))); return fs.statSync(d).isDirectory() ? fs.readdirSync(d, { withFileTypes: true }).filter((x) => /\.(css|js|woff2)$/.test(x.name)).map((x) => k + "/" + x.name) : [k]; }).sort();
       const same = Object.values(prints(all)).join(); all.forEach(note); return list.filter((x) => { const own = files(x).map(spot); own.forEach(note); const h = createHash("sha1").update(x + own.map(print) + same).digest("base64").slice(0, 12); t.done.push(h); return !seen.has(h); }); },
     done: [],
     json: (f) => JSON.parse(t.read(f)),

@@ -1,11 +1,11 @@
 # Pictures
 
-`thumbs/` holds smaller copies of the pictures below, under the same terms. The site's other pictures and all app icons belong to
-their makers and are not in this repo; their credits are in each record's `shot`, `versions`, and `icon`.
+Paths are in `pictures/`. `pictures/thumbs/` holds smaller copies of the pictures below, under the same terms. The site's other pictures
+and all app icons belong to their makers and are not in this repo; their credits are in each record's `shot`, `versions`, and `icon`.
 
 ## Openly licensed by their makers
 
-| File | Tool | By | License | From |
+| File | App | By | License | From |
 |---|---|---|---|---|
 | `screens/clipstudio-1-2013.webp` | Clip Studio Paint | iannnnn, via Flickr and Wikimedia Commons | CC BY 2.0 | [commons.wikimedia.org](https://commons.wikimedia.org/wiki/File:Screen_Shot_2556-11-27_at_22.49.52.png) |
 | `screens/gimp-2_10-2018.webp` | GIMP | The GIMP Team, gimp.org | CC BY-SA 4.0 (site license) | [gimp.org](https://www.gimp.org/release-notes/gimp-2.10.html) |
@@ -32,7 +32,7 @@ their makers and are not in this repo; their credits are in each record's `shot`
 
 We took these and made the drawings in them. Our part is CC BY 4.0; the programs shown belong to their makers.
 
-| File | Tool |
+| File | App |
 |---|---|
 | `screens/allaprima.webp` | Alla Prima |
 | `screens/boxysvg.webp` | Boxy SVG |

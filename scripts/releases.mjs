@@ -1,10 +1,11 @@
 // Finds each tool's latest release where a script can: the App Store (iTunes lookup) and GitHub (latest release, else
-// last push). Writes `lastRelease: {date, what, src: [n]}` into tools/*.json when that is newer than what is there.
-// Run: node releases.mjs [id ...]. Tools on neither site are filled in by hand, with a source.
+// last push). Writes `lastRelease: {date, what, src: [n]}` into apps/*.json when that is newer than what is there.
+// Run: node scripts/releases.mjs [id ...]. Tools on neither site are filled in by hand, with a source.
 import fs from "node:fs";
 import { execFileSync } from "node:child_process";
-const map = JSON.parse(fs.readFileSync("signals-map.json", "utf8")), only = process.argv.slice(2), day = new Date().toISOString().slice(0, 10);
-const jobs = Object.entries(map).filter(([id]) => (!only.length || only.includes(id)) && fs.existsSync(`tools/${id}.json`)), found = {};
+process.chdir(import.meta.dirname + "/..");
+const map = JSON.parse(fs.readFileSync("data/signals-map.json", "utf8")), only = process.argv.slice(2), day = new Date().toISOString().slice(0, 10);
+const jobs = Object.entries(map).filter(([id]) => (!only.length || only.includes(id)) && fs.existsSync(`apps/${id}.json`)), found = {};
 const put = (id, r) => { if (r.date && (!found[id] || r.date > found[id].date)) found[id] = r; };
 const ios = jobs.filter(([, w]) => w.ios), gh = jobs.filter(([, w]) => w.gh);
 await Promise.all([
@@ -17,7 +18,7 @@ await Promise.all([
       if (c) put(id, { date: c.slice(0, 10), what: "last change to its code", source: { url: `https://github.com/${w.gh}/commits`, title: w.gh + " commits", ...base } }); }); })(),
 ]);
 for (const id in found) {
-  const f = `tools/${id}.json`, t = JSON.parse(fs.readFileSync(f, "utf8")), { source, ...r } = found[id];
+  const f = `apps/${id}.json`, t = JSON.parse(fs.readFileSync(f, "utf8")), { source, ...r } = found[id];
   if (t.lastRelease?.date > r.date) continue;
   let i = t.sources.findIndex((s) => s.url === source.url); if (i < 0) i = t.sources.push({ ...source, read: day }) - 1;
   t.lastRelease = { ...r, src: [i + 1] };

@@ -1,4 +1,4 @@
-// Writes each maker's size and active X accounts into research/*.json, from the lists below. Run: node size.mjs
+// Writes each maker's size and active X accounts into apps/*.json, from the lists below. Run: node scripts/size.mjs
 // size is who makes the tool now, or made it last. It is our own sorting, not a count of staff:
 //   indie      one person or a few, on their own or with a studio of their own
 //   small      an independent company whose business is its tools or its site
@@ -34,8 +34,9 @@ const X = {
 const x = {};
 for (const [k, v] of Object.entries(X)) for (const id of L(k)) x[id] = v.map((s) => { const [h, ...n] = s.split(" "); return { handle: h, ...(n.length ? { name: n.join(" ") } : {}), seen }; });
 const count = {};
-for (const f of fs.readdirSync("research")) {
-  const p = "research/" + f, raw = fs.readFileSync(p, "utf8"), t = JSON.parse(raw);
+process.chdir(import.meta.dirname + "/..");
+for (const f of fs.readdirSync("apps")) {
+  const p = "apps/" + f, raw = fs.readFileSync(p, "utf8"), t = JSON.parse(raw);
   t.size = large.includes(t.id) ? "large" : indie.includes(t.id) || t.byKind === "people" ? "indie" : t.byKind === "community" ? "community" : t.byKind === "company" ? "small" : "unknown";
   if (x[t.id]) t.x = x[t.id]; else delete t.x;
   (count[t.size] ??= []).push(t.id);

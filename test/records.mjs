@@ -1,6 +1,6 @@
 // The checks on the records, checked: every kind of mistake is made once in a copy in memory, and each must be reported.
-import { createRequire } from "node:module"; import path from "node:path";
-const root = path.resolve(import.meta.dirname, ".."), { load, check } = createRequire(import.meta.url)("../records.js");
+import path from "node:path"; import { load, check } from "../site/lib/records.mjs";
+const root = path.resolve(import.meta.dirname, "..");
 const at = (d, id) => d.tools.find((t) => t.id === id), krita = (f) => (d) => f(at(d, "krita"), d);
 // what is broken, how, and what the report must say
 const BREAKS = [
@@ -23,7 +23,7 @@ const BREAKS = [
   ["two features with one id", (d) => (d.features[1].id = d.features[0].id), "two features have one id"], ["feature without a label", (d) => delete d.features[0].label, "features[0] has no label"],
 ];
 export default [{ name: "records", run({ ok, reads }) {
-  reads("research", "events.json", "features.json", "schema.json", "schema.js", "records.js", "icons", "screens");
+  reads("apps", "data", "site/lib/records.mjs", "site/lib/schema.mjs");
   const good = load(root), clean = check(good, root).bad; ok("the records are right", !clean.length, clean.slice(0, 20));
   // Only the records a break can touch are copied and checked again, which keeps this quick.
   const keep = new Set(["krita", "gimp", good.tools.find((t) => t.versions?.length).id, good.tools.find((t) => t.reach?.length).id]), few = good.tools.filter((t) => keep.has(t.id)), ids = JSON.stringify({ tools: few, names: few.map((t) => t.id), events: good.events, features: good.features }), base = new Set(check(JSON.parse(ids), root).bad);
