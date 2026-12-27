@@ -30,8 +30,26 @@ export const jp = (n) => /[\u3040-\u30ff\u4e00-\u9fff]/.test(n),
   nm = (t) => (jp(t.name) || /\((Remotional|Facebook app)\)/.test(t.name) ? t.name : t.name.replace(/ \(.*/, ""));
 export const yr = (t) => (t.approx?.includes("year") ? "c. " : "") + t.year,
   gone = (t) => t.ended && !t.revived,
+  // An app that came back runs to today when it has been updated since; its page says when it stopped and returned.
+  back = (t) => t.revived && +(t.lastRelease?.date || "").slice(0, 4) >= t.revived,
+  last = (t) => +(t.lastRelease?.date || "").slice(0, 4),
+  /** "1987–present" while it is updated or still offered, "2010–2021" when it ended, "2009–2010" when it was left after its last update. */
   span = (t) =>
-    yr(t) + (gone(t) ? "–" + (t.approx?.includes("ended") ? "c. " : "") + t.ended : going(t) && t.year < NOW - 1 ? "–present" : "");
+    yr(t) +
+    (t.ended && !back(t)
+      ? "–" + (t.approx?.includes("ended") ? "c. " : "") + t.ended
+      : t.year >= NOW - 1
+        ? ""
+        : going(t) || back(t) || t.status === "released"
+          ? "–present"
+          : t.status === "abandoned" && last(t) > t.year
+            ? "–" + last(t)
+            : "");
+/** With a capital first letter, unless it starts with a name that has none, such as iPad or klad. */
+export const cap = (s) =>
+  !s || /^(\S*[a-z.]\S*[A-Z.]\S*|klad|wgpu|pixiv\S*|goo|drawr|perfect-freehand|portalgraphics)(?=[\s,;:]|$)/.test(s)
+    ? s
+    : s[0].toUpperCase() + s.slice(1);
 export const date = (d) => {
   const [y, m, x] = String(d).split("-"),
     M = "January February March April May June July August September October November December".split(" ");
@@ -53,7 +71,7 @@ const SHOT = {
     522,
     "Lascaux Sketch with a 2007 drawing on the canvas, its history and layers on the left, and its tools on the right",
   ],
-  chickenpaint: ["chibipaint-desk-editor", 1280, 800, "Chicken Paint with its tool, color, swatch, texture, and layer palettes"],
+  chickenpaint: ["chibipaint-desk-editor", 1280, 800, "ChickenPaint with its tool, color, swatch, texture, and layer palettes"],
   kleki: ["kleki-desk-editor", 1280, 800, "Kleki with its color picker and brush settings open"],
   "lascaux-sketch-2": ["lascaux2-desk-editor", 1280, 800, "Lascaux Sketch 2 with colors, brush settings, and layers on the left"],
   tegaki: ["tegaki-desk-editor", 1280, 800, "Tegaki with tools on the left and colors, size, and layers on the right"],
@@ -63,7 +81,14 @@ const SHOT = {
 export const shotOf = (t) =>
   t.shot ||
   (SHOT[t.id]
-    ? { file: `shots/${SHOT[t.id][0]}.webp`, w: SHOT[t.id][1], h: SHOT[t.id][2], alt: SHOT[t.id][3], by: "2draw.net", site: "2draw.net" }
+    ? {
+        file: `shots/${SHOT[t.id][0]}.webp`,
+        w: SHOT[t.id][1],
+        h: SHOT[t.id][2],
+        alt: SHOT[t.id][3] + ".",
+        version: "as it runs on 2draw.net, 2026",
+        site: "2draw.net",
+      }
     : t.pics?.[0]);
 export const and = (l) =>
     l.length < 3 ? l.join(l.some((x) => x.includes(" and ")) ? ", and " : " and ") : l.slice(0, -1).join(", ") + ", and " + l.at(-1),

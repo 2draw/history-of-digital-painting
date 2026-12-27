@@ -34,7 +34,7 @@ const TYPE = {
 };
 const TAGS = [
   ["Type", Object.values(TYPE)],
-  ["Runs on", ["Web", "Mac", "Windows", "Linux", "iPad", "iPhone", "Android", "Console"]],
+  ["Runs on", ["Web", "Mac", "Windows", "Linux", "iPad", "iPhone", "Android"]],
   ["Cost", ["Free", "Freemium", "Paid"]],
   ["More", ["Built with AI", "Open source", "Independent maker", "Demo", "Discontinued"]],
   ["Decade", [...new Set(tools.map((t) => Math.floor(t.year / 10) * 10 + "s"))].sort()],
@@ -44,7 +44,7 @@ const tagsOf = (p) => {
     s = t.tags || {},
     l = [
       ...kinds(t).map((k) => TYPE[k]),
-      ...(s.platforms || []).filter((x) => x !== "Other"),
+      ...(s.platforms || []).filter((x) => x !== "Other" && x !== "Console"),
       { free: "Free", "free with paid extras": "Freemium", paid: "Paid" }[s.cost],
       s.ai === "yes" && "Built with AI",
       s.open === "yes" && "Open source",

@@ -1,12 +1,15 @@
 // The history site's Worker: sends http addresses to https, tells browsers to remember that for a year (HSTS, the same length
 // as 2draw.net), leads the first version's addresses to the page that took their place, and otherwise serves the files in dist/.
 const HOST = "history-of-digital.2draw.net";
-// Categories whose names changed.
+// Categories whose names changed, or that another one took in.
 const CATEGORY = {
   "browser-drawing-tools": "browser-drawing-apps",
   "open-source-tools": "open-source-apps",
   "discontinued-tools": "discontinued-apps",
   "drawing-games-chats-and-communities": "drawing-communities",
+  "apps-for-console": "drawing-on-game-consoles",
+  "apps-by-claris": "apps-by-apple",
+  "apps-by-zynga": "apps-by-omgpop",
 };
 /** Where an old address leads now, or "". */
 export const moved = (p) => {

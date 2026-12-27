@@ -3,7 +3,7 @@ import path from "node:path";
 import { A, EXTRA, note1, page } from "./text.mjs";
 import { DRAW } from "./diagrams.mjs";
 import { P } from "./catalog.mjs";
-import { T, bad, esc, has, nm, shotOf, small, tools, yr } from "./base.mjs";
+import { T, bad, cap, esc, has, nm, shotOf, small, tools, yr } from "./base.mjs";
 export const HOW = {
   captured: "Captured for this history",
   press: "Published with an article or a review",
@@ -43,9 +43,16 @@ export const pcite = (s) => {
   return note1(s.url, { url: s.url, title: "Screenshot", by: s.by, site: s.site, read: s.read });
 };
 export const credit = (s) => {
-  const c = [s.version, s.by || s.site].filter(Boolean).join(". Picture: ");
-  return c && c[0].toUpperCase() + c.slice(1);
+  const by = s.by || s.site;
+  return [cap(s.version), by && !s.version?.includes(by) && "Picture: " + by].filter(Boolean).join(". ");
 };
+/** An app and its picture in one name, without saying the app twice: "Photoshop CS2, 2005", "Krita, version 4.0, 2018". */
+export const named = (name, version) =>
+  !version
+    ? name
+    : version.toLowerCase().includes(name.toLowerCase())
+      ? cap(version)
+      : name + ", " + version.replace(/^Version /, "version ");
 // "painter" is a tool's own picture; "painter 1.0" is the one of that version.
 export const fig = (want, cls = "") => {
   const [, k, ver] = /^(\S+)(?: (.+))?$/.exec(want),
@@ -55,7 +62,7 @@ export const fig = (want, cls = "") => {
     bad.push("no picture of " + want);
     return "";
   }
-  return `<figure class="${cls}"><a href="${shown(s)}"><img src="${small(s.file)}" width="${s.w}" height="${s.h}" alt="${esc(s.alt)}" loading="lazy"></a><figcaption>${ver && page.k === k ? "" : ver ? `${A(k)}. ` : `${A(k)}, ${esc(yr(t))}. `}<small>${esc(credit(s))}</small></figcaption></figure>`;
+  return `<figure class="${cls}"><a href="${shown(s)}"><img src="${small(s.file)}" width="${s.w}" height="${s.h}" alt="${esc(s.alt)}" loading="lazy"></a><figcaption>${ver && page.k === k ? `<small>${esc(credit(s))}</small>` : `${A(k, esc(s.version ? named(nm(t), s.version) : `${nm(t)}, ${yr(t)}`))}. <small>${esc(credit({ ...s, version: "" }))}</small>`}</figcaption></figure>`;
 };
 export const photo = (k) => {
   const s = EXTRA.pictures[k];

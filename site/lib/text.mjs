@@ -152,7 +152,7 @@ export const refList = () => {
         w = /web\.archive\.org\/web\/(\d{4})(\d\d)?(\d\d)?/.exec(s.url || "");
       const t = `“${esc(s.title.replace(/[“”]/g, "’"))}”`,
         en = s.titleEn ? ` (“${esc(s.titleEn.replace(/[“”]/g, "’"))}”)` : "";
-      return `<li id="n${n}">${back} ${s.by && s.by !== s.site ? esc(s.by.replace(/\.$/, "")) + ". " : ""}${s.url ? `<a class="ext" href="${esc(s.url)}">${t}</a>` : t}${en}.${s.site ? ` <i>${esc(s.site)}</i>` : ""}${s.date ? ", " + date(s.date) : ""}${s.site || s.date ? "." : ""}${w ? ` Archived ${date(w.slice(1).filter(Boolean).join("-"))}.` : ""}${s.read ? ` Read ${date(s.read)}.` : ""}</li>`;
+      return `<li id="n${n}">${back} ${s.by && s.by !== s.site ? esc(s.by.replace(/\.$/, "")) + ". " : ""}${s.url ? `<a class="ext" href="${esc(s.url)}">${t}</a>` : t}${en}.${s.site ? ` <i>${esc(s.site)}</i>${s.date ? ", " + date(s.date) : ""}.` : s.date ? ` ${date(s.date)}.` : ""}${w ? ` Archived ${date(w.slice(1).filter(Boolean).join("-"))}.` : ""}${s.read ? ` Read ${date(s.read)}.` : ""}</li>`;
     })
     .join("")}</ol>`;
 };

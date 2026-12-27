@@ -1,14 +1,14 @@
 // The pages of features and categories: lists of apps.
 import { A, cite, refList, text } from "../lib/text.mjs";
 import { FRESH, KIND, P, THIS, TOPIC, cats } from "../lib/catalog.mjs";
-import { bad, esc, features, slug, tools } from "../lib/base.mjs";
+import { bad, cap, esc, features, slug, tools } from "../lib/base.mjs";
 import { featIcon } from "../lib/buttons.mjs";
 import { long } from "./article.mjs";
 import { toolRows } from "../lib/lists.mjs";
 export const featurePage = (f) => {
   const l = (v) => tools.filter((t) => t.features?.[f.id]?.v === v),
     some = [...l("yes"), ...l("partial")].sort((a, b) => a.year - b.year),
-    rows = (v) => esc(v.note || (v.v === "partial" ? "" : "Yes"));
+    rows = (v) => esc(cap(v.note));
   let h = TOPIC[f.id] ? long(TOPIC[f.id]) : `<p><b>${esc(f.label)}</b>: ${text(f.desc)}</p>`;
   const same = features.filter((x) => x.group === f.group && x !== f);
   h +=
@@ -46,9 +46,8 @@ const NEAR = {
   "Apps for Mac": ["apps-for-windows", "apps-for-linux", "apps-for-ipad"],
   "Apps for Windows": ["apps-for-mac", "apps-for-linux"],
   "Apps for Linux": ["open-source-apps", "apps-for-mac", "apps-for-windows"],
-  "Apps for Console": ["drawing-on-game-consoles"],
 };
-const near = (c) => {
+const nearest = (c) => {
   const d = +(/^Apps of the (\d{4})s$/.exec(c.title) || [])[1],
     l = d
       ? [
@@ -57,12 +56,21 @@ const near = (c) => {
         ]
       : NEAR[c.title] || [];
   for (const x of l) if (x[0] === "@" ? !P.has(x.slice(1)) : !cats.has("c:" + x)) bad.push("no related page " + x);
-  return l.length ? `<p class="near">Related: ${l.map((x) => (x[0] === "@" ? A(x.slice(1)) : A("c:" + x))).join(" · ")}</p>` : "";
+  return l;
 };
-export const categoryPage = (c) =>
-  `<p>${c.l.length} ${c.title === KIND.share ? "sites" : "apps"}.${c.title === KIND.browser ? ` The early ones ran on Java or Flash.` : c.title === KIND.share ? ` People post art here, mostly made elsewhere. Sites with their own drawing apps, such as ${A("2draw")}, are in ${A("c:" + slug(KIND.social))}.` : ""}${c.title === "Demos and experiments" ? " An app is here when its maker or publisher calls it a demo, an experiment, or a test, or when all its public work took less than a month and then stopped. Being new, small, or unfinished isn’t enough. Each app’s page gives the reason and its source." : ""}</p>${near(c)}` +
-  toolRows(c.l) +
-  `<h2 id="see-also">Other categories</h2><ul class="cols">${[...cats]
-    .filter(([, x]) => x.g === c.g && x !== c)
-    .map(([k]) => `<li>${A(k)}</li>`)
-    .join("")}</ul>`;
+const near = (l) =>
+  l.length ? `<p class="near">Related: ${l.map((x) => (x[0] === "@" ? A(x.slice(1)) : A("c:" + x))).join(" · ")}</p>` : "";
+export const categoryPage = (c) => {
+  const l = nearest(c);
+  return (
+    `<p>${c.l.length} ${c.title === KIND.share ? "sites" : c.l.length === 1 ? "app" : "apps"}.${c.title === KIND.browser ? ` The early ones ran on Java or Flash.` : c.title === KIND.share ? ` People post art here, mostly made elsewhere. Sites with their own drawing apps, such as ${A("2draw")}, are in ${A("c:" + slug(KIND.social))}.` : ""}${c.title === "Demos and experiments" ? " An app is here when its maker or publisher calls it a demo, an experiment, or a test, or when all its public work took less than a month and then stopped. Being new, small, or unfinished isn’t enough. Each app’s page gives the reason and its source." : ""}</p>${near(l)}` +
+    toolRows(c.l, null, c.title === KIND.share ? "Site" : "App") +
+    `<h2 id="see-also">Other categories</h2><ul class="cols">${[...cats]
+      .filter(([k, x]) => x.g === c.g && x !== c && !l.includes(k.slice(2)))
+      .sort(([, a], [, b]) =>
+        c.g === "By maker" || c.g === "By decade" ? a.title.localeCompare(b.title, "en", { sensitivity: "base" }) : 0,
+      )
+      .map(([k]) => `<li>${A(k)}</li>`)
+      .join("")}</ul>`
+  );
+};

@@ -3,9 +3,9 @@ import { A, cite, refList, text } from "../lib/text.mjs";
 import { MARKS } from "./article.mjs";
 import { P, catsOf } from "../lib/catalog.mjs";
 import { TREE } from "../lib/family.mjs";
-import { button, featIcon, place, placeRow, tryIcon } from "../lib/buttons.mjs";
+import { button, featIcon, only, place, placeRow, shop } from "../lib/buttons.mjs";
 import { credit, fig, pcite, shown } from "../lib/pictures.mjs";
-import { date, esc, features, gone, nm, shotOf, small, yr } from "../lib/base.mjs";
+import { cap, date, esc, features, gone, nm, shotOf, small, yr } from "../lib/base.mjs";
 import { table } from "../lib/lists.mjs";
 const lead = (t) => {
   // the record's one-line summary, joined to the name, with its clipped sentences made whole
@@ -41,7 +41,7 @@ const infobox = (t) => {
     c = (k) => cite(t.cites?.[k] || [], t.id),
     row = (a, b) => (b ? `<tr><th scope="row">${a}</th><td>${b}</td></tr>` : ""),
     known = (x) => x && !/^unknown/i.test(x);
-  return `<aside class="box" aria-label="Facts about ${esc(nm(t))}">${s ? `<figure><a href="${shown(s)}"><img src="${small(s.file)}" width="${s.w}" height="${s.h}" alt="${esc(s.alt)}"></a><figcaption>${esc(credit(s))}${pcite(s)}</figcaption></figure>` : ""}<table>${row(/^(people|community)$/.test(t.byKind) ? "Made by" : "Maker", known(t.maker) && esc(t.maker) + c("maker"))}${row("Came out", esc(yr(t)) + (t.yearNote ? `<small>${esc(t.yearNote)}${c("year")}</small>` : c("year")))}${row("Ended", t.ended && esc((t.approx?.includes("ended") ? "c. " : "") + t.ended) + (t.endedNote ? `<small>${esc(t.endedNote)}${c("ended")}</small>` : c("ended")))}${row("Brought back", t.revived && esc(t.revived) + (t.revivedNote ? `<small>${esc(t.revivedNote)}${c("revived")}</small>` : c("revived")))}${row("Latest update", t.lastRelease?.date && esc(date(t.lastRelease.date)) + (t.lastRelease.what ? `<small>${esc(t.lastRelease.what)}${cite(t.lastRelease.src || [], t.id)}</small>` : cite(t.lastRelease.src || [], t.id)))}${row("Demo", t.demo && esc(t.demo.why) + cite(t.demo.src, t.id))}${row("Runs on", known(t.platforms) && esc(t.platforms) + c("platforms"))}${row("Price", known(t.price) && esc(t.price) + c("price"))}${row("License", known(t.tags?.license) && esc(t.tags.license) + cite(t.features?.opensource?.src || [], t.id))}${row(P.has("how-brushes-work") && MARKS[t.id] ? A("how-brushes-work", "Brushes") : "", MARKS[t.id] && text(MARKS[t.id], t.id, false))}${row("Built with AI", t.tags?.ai === "yes" && "Yes, by its maker’s own account or its commit history" + cite(t.tags.aiSrc || [], t.id))}${row("Built with", known(t.tech) && esc(t.tech) + c("tech"))}${row("From", known(t.origin) && esc(t.origin) + c("origin"))}${(t.url && row(placeRow(t.url), (t.try || []).length && !t.try.some((x) => x.url === t.url) && `<a class="ext fv" href="${esc(t.url)}">${tryIcon(t, { url: t.url })}${esc(place(t.url))}</a>`)) || ""}</table>${(t.try || []).length ? `<ul class="try">${t.try.map((x) => button(t, x)).join("")}</ul>` : t.url ? `<ul class="try"><li><a class="ext" href="${esc(t.url)}">${tryIcon(t, { url: t.url })}<span>${esc(place(t.url))}</span></a></li></ul>` : ""}</aside>`;
+  return `<aside class="box" aria-label="Facts about ${esc(nm(t))}">${s ? `<figure><a href="${shown(s)}"><img src="${small(s.file)}" width="${s.w}" height="${s.h}" alt="${esc(s.alt)}"></a><figcaption>${esc(credit(s))}${pcite(s)}</figcaption></figure>` : ""}<table>${row(/^(people|community)$/.test(t.byKind) ? "Made by" : "Maker", known(t.maker) && esc(t.maker) + c("maker"))}${row("Came out", esc(yr(t)) + (t.yearNote ? `<small>${esc(t.yearNote)}${c("year")}</small>` : c("year")))}${row("Ended", t.ended && esc((t.approx?.includes("ended") ? "c. " : "") + t.ended) + (t.endedNote ? `<small>${esc(t.endedNote)}${c("ended")}</small>` : c("ended")))}${row("Brought back", t.revived && esc(t.revived) + (t.revivedNote ? `<small>${esc(t.revivedNote)}${c("revived")}</small>` : c("revived")))}${row("Latest update", t.lastRelease?.date && esc(date(t.lastRelease.date)) + (t.lastRelease.what ? `<small>${esc(t.lastRelease.what)}${cite(t.lastRelease.src || [], t.id)}</small>` : cite(t.lastRelease.src || [], t.id)))}${row("Why a demo", t.demo && esc(t.demo.why) + cite(t.demo.src, t.id))}${row("Runs on", known(t.platforms) && esc(t.platforms) + c("platforms"))}${row("Price", known(t.price) && esc(t.price) + c("price"))}${row("License", known(t.tags?.license) && esc(t.tags.license) + cite(t.features?.opensource?.src || [], t.id))}${row(P.has("how-brushes-work") && MARKS[t.id] ? A("how-brushes-work", "Brushes") : "", MARKS[t.id] && text(MARKS[t.id], t.id, false))}${row("AI-built", t.tags?.ai === "yes" && "Yes" + cite(t.tags.aiSrc || [], t.id))}${row("Built with", known(t.tech) && esc(t.tech) + c("tech"))}${row("From", known(t.origin) && esc(t.origin) + c("origin"))}${(t.url && row(placeRow(t.url), (t.try || []).length && !t.try.some((x) => x.url === t.url) && !shop(t.url) && `<a class="ext" href="${esc(t.url)}">${esc(place(t.url))}</a>`)) || ""}</table>${(t.try || []).length ? `<ul class="try">${t.try.map((x) => button(t, x)).join("")}</ul>` : t.url ? `<ul class="try">${only(t)}</ul>` : ""}</aside>`;
 };
 const catBar = (l) => `<nav class="cats" aria-label="Categories"><b>Categories</b> ${l.map((k) => A(k)).join("")}</nav>`;
 // Which answers a page needs: the facts already say where it runs and what it costs.
@@ -54,22 +54,50 @@ const TOLD = new Set(["browser", "ipad", "iphone", "android", "desktop"]),
       ? /yes|partial/.test(c.v) && !said(f.id === "opensource" ? t.tags?.license : t.price)
       : TOLD.has(f.id)
         ? /yes|partial/.test(c.v) && !!c.note
-        : /yes|partial/.test(c.v) || (c.v === "no" && !!(c.note || c.src?.length)));
+        : /yes|partial/.test(c.v));
+// Every picture that the page doesn't show above, oldest first. One without a year stays after the one before it.
+const gallery = (t) => {
+  let y = 0;
+  return [
+    ...(t.versions || []).filter((v) => v.shot && v.name !== t.storyShot).map((v) => [v.year, v.shot]),
+    ...(t.pics || []).map((s) => [+(/\b(?:19|20)\d\d\b/.exec(s.version || "") || [])[0] || 0, s]),
+  ]
+    .filter(([, s]) => s.file !== shotOf(t)?.file)
+    .map(([v, s]) => [(y = +v || y), s])
+    .sort((a, b) => a[0] - b[0])
+    .map(([, s]) => s);
+};
+// Use, when it says more than that a few people starred it.
+const useOf = (t) => {
+  const x = t.traction || "",
+    stars = /^([\d,]+) GitHub stars?\.?$/.exec(x);
+  if (t.reach?.length || /^(unknown|none|no |see its|new in|in beta)/i.test(x) || (stars && +stars[1].replace(/,/g, "") < 50)) return "";
+  return cap(x.replace(/\b\d{4,}(?= GitHub stars)/, (n) => (+n).toLocaleString("en-US")).replace(/([^.!?])$/, "$1."));
+};
 export const appPage = (t) => {
   const first = lead(t),
     story = text(t.story, t.id),
     box = infobox(t); // in reading order, so the footnotes count up
   let h = `<div class="top">${box}<div class="lead"><p>${first}</p></div><div class="hist"><h2 id="history">History</h2>${t.storyShot ? fig(`${t.id} ${t.storyShot}`, "th lt") : ""}<p>${story}</p></div></div>`;
-  if (t.versions?.length)
+  if (t.versions?.length) {
+    // A website has changes, not versions, and the short names they have on the timeline would only repeat what changed.
+    const site = t.era === "share",
+      what = (v) => text(cap(v.what || (site ? v.name : "")), t.id) + cite(v.src || [], t.id);
     h +=
-      `<h3 id="versions">Versions</h3>` +
+      `<h3 id="versions">${site ? "Changes" : "Versions"}</h3>` +
       table(
-        ["Year", "Version", "What changed"],
-        t.versions.map((v) => [esc(v.year), esc(v.name), text(v.what || "", t.id) + cite(v.src || [], t.id)]),
+        site ? ["Year", "What changed"] : ["Year", "Version", "What changed"],
+        t.versions.map((v) => (site ? [esc(v.year), what(v)] : [esc(v.year), esc(v.name), what(v)])),
         "ver",
       );
-  if (t.pics?.length || t.versions?.some((v) => v.shot))
-    h += `<h3 id="pictures">Pictures</h3><div class="gal" tabindex="0" role="group" aria-label="Pictures of its versions">${[...(t.versions || []).filter((v) => v.shot && v.name !== t.storyShot).map((v) => v.shot), ...(t.pics || []).filter((x) => x !== shotOf(t))].map((s) => `<figure><a href="${shown(s)}"><img src="${small(s.file)}" width="${s.w}" height="${s.h}" alt="${esc(s.alt)}" loading="lazy"></a><figcaption>${esc(credit(s))}${pcite(s)}</figcaption></figure>`).join("")}</div>`;
+  }
+  if (gallery(t).length)
+    h += `<h3 id="pictures">Pictures</h3><div class="gal" tabindex="0" role="group" aria-label="Pictures of its versions">${gallery(t)
+      .map(
+        (s) =>
+          `<figure><a href="${shown(s)}"><img src="${small(s.file)}" width="${s.w}" height="${s.h}" alt="${esc(s.alt)}" loading="lazy"></a><figcaption>${esc(credit(s))}${pcite(s)}</figcaption></figure>`,
+      )
+      .join("")}</div>`;
   h += TREE(t);
   const on =
     t.era === "share"
@@ -85,7 +113,7 @@ export const appPage = (t) => {
           `<div><dt>${esc(n)}</dt><dd><ul>${l
             .map((f) => {
               const v = t.features[f.id];
-              return `<li${v.note ? ' class="nt"' : ""}>${featIcon(f.id)}${v.v === "no" && f.id === "noaccount" ? A("f:" + f.id, "Use without an account") : A("f:" + f.id)}${v.v === "partial" ? " <i>(in part)</i>" : v.v === "no" ? ": <i>no</i>" : ""}${v.note ? `<small>${esc(v.note)}${cite(v.src || [], t.id)}</small>` : cite(v.src || [], t.id)}</li>`;
+              return `<li${v.note ? ' class="nt"' : ""}>${featIcon(f.id)}${A("f:" + f.id)}${v.v === "partial" ? " <i>(in part)</i>" : ""}${v.note ? `<small>${esc(cap(v.note))}${cite(v.src || [], t.id)}</small>` : cite(v.src || [], t.id)}</li>`;
             })
             .join("")}</ul></dd></div>`,
       )
@@ -93,8 +121,15 @@ export const appPage = (t) => {
         "",
       )}</dl><p class="cap">Not listed: it doesn’t have it, it doesn’t apply, or we couldn’t tell. Each item’s own page has the apps that have it.</p>`;
   }
-  const use = t.traction && !t.reach?.length && !/^(unknown|none|no user count|see its|new in)/i.test(t.traction);
+  const use = useOf(t);
   if (use || t.reach?.length)
-    h += `<h2 id="use">Use</h2>${use ? `<p>${text(t.traction.replace(/([^.!?])$/, "$1."), t.id)}${cite(t.cites?.traction || [], t.id)}</p>` : ""}${t.reach?.length ? `<ul>${t.reach.map((r) => `<li><b>${esc(r.year)}</b>: ${text(r.text, t.id)}${cite(r.src || [], t.id)}</li>`).join("")}</ul>` : ""}`;
+    h += `<h2 id="use">Use</h2>${use ? `<p>${text(use, t.id)}${cite(t.cites?.traction || [], t.id)}</p>` : ""}${
+      t.reach?.length
+        ? `<ul>${[...t.reach]
+            .sort((a, b) => a.year - b.year)
+            .map((r) => `<li><b>${esc(r.year)}</b>: ${text(r.text, t.id)}${cite(r.src || [], t.id)}</li>`)
+            .join("")}</ul>`
+        : ""
+    }`;
   return h + refList() + catBar(catsOf.get(t.id));
 };

@@ -46,6 +46,14 @@ export const TREE = (() => {
     return (t.parents || []).filter((p) => p !== m && !(RK(p.rel) === "people" && up.has(p.id)));
   };
   // The article's own tool has its inspirations in the list below the tree, with the reasons.
+  let inTree = new Set(); // the apps in the tree being drawn: a second link between two of them is told once, at the younger one
+  const whole = (k, s = new Set()) => {
+    if (!s.has(k)) {
+      s.add(k);
+      for (const t of ch[k] || []) whole(t.id, s);
+    }
+    return s;
+  };
   const node = (k, rel, cur) => {
     const t = by(k),
       m = t && main(t),
@@ -58,7 +66,7 @@ export const TREE = (() => {
     for (const p of more.filter((p) => RK(p.rel) !== "idea")) also.push(esc(p.rel[0].toUpperCase() + p.rel.slice(1)) + " " + one(p));
     if (loose[k])
       for (const [l, re] of Object.entries(DOWN)) {
-        const x = loose[k].filter((y) => re.test(y[1].rel || ""));
+        const x = loose[k].filter((y) => !inTree.has(y[0].id) && re.test(y[1].rel || ""));
         if (x.length) also.push(l + " " + and(x.map(([y, , i]) => at(y.id) + src(y, i))));
       }
     const g = t && k !== cur,
@@ -86,9 +94,14 @@ export const TREE = (() => {
   };
   const H = '<h2 id="family-tree">Family tree</h2>';
   return (t) => {
+    inTree = new Set();
     if (!main(t) && !ch[t.id]) {
       const w = why(t),
-        l = loose[t.id] ? node(t.id, "", t.id).replace(/^[\s\S]*?<p class="also">/, "<p>") : "";
+        l = loose[t.id]
+          ? node(t.id, "", t.id)
+              .replace(/^[\s\S]*?<p class="also">/, "<p>")
+              .replace(/^<p>Inspired /, `<p>${esc(nm(t))} inspired `)
+          : "";
       return w || l ? H + l + w : "";
     }
     let k = t.id;
@@ -97,6 +110,7 @@ export const TREE = (() => {
       s.add(k);
       k = key(main(by(k)));
     }
+    inTree = whole(k);
     const l = sub(k, new Set([k]), t.id);
     return `${H}<!--tree--><div class="tree"><ul><li>${node(k, "", t.id)}${l ? `<ul>${l}</ul>` : ""}</li></ul></div><!--/tree-->${why(t)}`;
   };

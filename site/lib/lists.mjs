@@ -10,14 +10,14 @@ const orders = (l) => {
   const az = l.every((t, i) => !i || l[i - 1].year <= t.year) ? 0 : 1;
   return `<div class="seg ord" role="group" aria-label="Order">${["By year", "A to Z"].map((s, i) => `<button type="button" aria-pressed="${i === az}">${s}</button>`).join("")}</div>`;
 };
-export const toolRows = (l, note) =>
+export const toolRows = (l, note, what = "App") =>
   (l.length > 3 && new Set(l.map((t) => t.year)).size > 1 ? orders(l) : "") +
   table(
-    ["App", "Came out", note ? "How" : "What it is"],
+    [what, "Years", note ? "How" : "What it is"],
     l.map((t) => [
       `<span class="tn">${icon(t, 24)}<span>${A(t.id)}${demo(t)}</span></span>`,
       esc(span(t)),
-      note ? note(t) : text(t.summary.replace(/^(.*?[.!?])\s.*$/s, "$1"), t.id, false),
+      note ? note(t) : text(t.summary.replace(/^(.*?[.!?])\s+(?=[A-Z“]).*$/s, "$1").replace(/^(.*?\.)\s.*$/s, "$1"), t.id, false),
     ]),
     "tl",
   );

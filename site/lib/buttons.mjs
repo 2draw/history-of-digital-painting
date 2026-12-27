@@ -1,7 +1,7 @@
 // The buttons that open an app and what they say, and the icons of features and filters.
 // The icons of the systems an app runs on.
 import { FEATURE_ICONS, ICONS } from "./icons.mjs";
-import { T, bad, esc, has, tools } from "./base.mjs";
+import { T, bad, cap, esc, has, tools } from "./base.mjs";
 const OS = {
   Web: '<g fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"></circle><path d="M2 12h20M12 2c-6 6-6 14 0 20c6-6 6-14 0-20"></path></g>',
   Mac: '<path d="M12.152 6.896c-.948 0-2.415-1.078-3.96-1.04-2.04.027-3.91 1.183-4.961 3.014-2.117 3.675-.546 9.103 1.519 12.09 1.013 1.454 2.208 3.09 3.792 3.039 1.52-.065 2.09-.987 3.935-.987 1.831 0 2.35.987 3.96.948 1.637-.026 2.676-1.48 3.676-2.948 1.156-1.688 1.636-3.325 1.662-3.415-.039-.013-3.182-1.221-3.22-4.857-.026-3.04 2.48-4.494 2.597-4.559-1.429-2.09-3.623-2.324-4.39-2.376-2-.156-3.675 1.09-4.61 1.09zM15.53 3.83c.843-1.012 1.4-2.427 1.245-3.83-1.207.052-2.662.805-3.532 1.818-.78.896-1.454 2.338-1.273 3.714 1.338.104 2.715-.688 3.559-1.701"></path>',
@@ -111,18 +111,14 @@ const TWO = (x) => /^([^,(]+?)(?:, | \()([^)]+)\)?$/.exec(x.label) || [0, x.labe
   siteOf = (x) => SHOP[hostOf(x.url)] || hostOf(x.url).replace(/^.*\.(?=itch\.io$)/, ""),
   tryPrice = (x) =>
     [
-      TWO(x)[2] && TWO(x)[2][0].toUpperCase() + TWO(x)[2].slice(1),
+      cap(TWO(x)[2]),
       x.label.toLowerCase().includes(siteOf(x).toLowerCase()) ? "" : siteOf(x),
       { "free trial": "Free trial", paid: "Paid", subscription: "Subscription" }[x.price],
     ]
       .filter(Boolean)
       .join(" · "),
   emuIn = (x) =>
-    x.kind === "emulation"
-      ? TWO(x)[2]
-        ? `${TWO(x)[2][0].toUpperCase() + TWO(x)[2].slice(1)} · Emulated`
-        : `Emulated · ${VIA[hostOf(x.url)] || hostOf(x.url)}`
-      : "",
+    x.kind === "emulation" ? (TWO(x)[2] ? `Emulated · ${TWO(x)[2]}` : `Emulated · ${VIA[hostOf(x.url)] || hostOf(x.url)}`) : "",
   tryFind = (x) =>
     x.find
       ? `${hostOf(x.url) === "archive.org" ? "At the Internet Archive" : `In ${VIA[hostOf(x.url)] || hostOf(x.url)}`}, ${x.find}.`
@@ -147,6 +143,13 @@ export const button = (t, x) => {
     find = tryFind(x);
   return `<li><a class="ext${x.kind === "emulation" ? " em" : ""}" href="${esc(x.url)}">${tryIcon(t, x)}<span>${esc(tryName(x))}${sub ? `<small>${sub}</small>` : ""}</span></a>${find ? `<p>${esc(find)}</p>` : ""}</li>`;
 };
+/** The one button of an app that has no other: its site, or a page about it. */
+export const only = (t) => {
+  const about = /^About it/.test(siteName(t.url));
+  return `<li><a class="ext" href="${esc(t.url)}">${tryIcon(t, { url: t.url })}<span>${about ? `Read about it<small>${esc(place(t.url))}</small>` : esc(place(t.url))}</span></a></li>`;
+};
+/** True for a shop or GitHub, which already have a button. */
+export const shop = (u) => !!SHOP[hostOf(u)] || hostOf(u) === "github.com";
 // The address that is not the app's own: an encyclopedia's page, or a copy of a site that is gone.
 export const place = (u) => siteName(u).replace(/^[A-Z][\w ]*: /, ""),
   placeRow = (u) =>

@@ -44,7 +44,7 @@ const kindOf = (t) =>
     ? "Demo"
     : t.era === "share" || SITE.has(t.id)
       ? "Site"
-      : (t.tags?.platforms?.[0] || (t.era === "browser" ? "Web" : "")) === "Web"
+      : t.era === "browser" || (t.era !== "studio" && t.tags?.platforms?.[0] === "Web")
         ? "Webapp"
         : "App";
 for (const id of SITE) if (!T.get(id)) bad.push("no record for the site " + id);
@@ -106,7 +106,7 @@ export const catsOf = new Map(
       ...kinds(t).map((k) => cat("By kind", KIND[k] || bad.push("kind of " + t.id), t)),
       cat("By decade", `Apps of the ${Math.floor(t.year / 10) * 10}s`, t),
       ...(t.tags?.platforms || [])
-        .filter((p) => p !== "Other")
+        .filter((p) => p !== "Other" && p !== "Console")
         .map((p) => cat("By platform", p === "Web" ? "Apps on the web" : `Apps for ${p}`, t)),
       ...(t.tags?.open === "yes" ? [cat("By license", "Open-source apps", t)] : []),
       ...(t.tags?.ai === "yes" ? [cat("By how they were made", "Apps built with AI", t)] : []),
@@ -117,6 +117,19 @@ export const catsOf = new Map(
     ],
   ]),
 );
+// Two makers with the same apps, such as Apple and Claris, share one list: the first one's.
+for (const [k, c] of [...cats])
+  if (
+    c.g === "By maker" &&
+    [...cats].find(([, x]) => x.g === c.g && x.l.join() === c.l.join() && x.l.every((t, i) => t === c.l[i]))[0] !== k
+  ) {
+    cats.delete(k);
+    for (const [id, l] of catsOf)
+      catsOf.set(
+        id,
+        l.filter((x) => x !== k),
+      );
+  }
 // The newest year has its own list, opened from the main page. It adds nothing to an app’s page, which already has its decade.
 export const THIS = NOW - 1,
   FRESH = `New in ${THIS}`;
