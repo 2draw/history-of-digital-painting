@@ -1,45 +1,48 @@
 # Notes for coding agents
 
-This repo is the encyclopedia at https://history-of-digital.2draw.net: one JSON file per app, the longer articles, and the Node
-scripts that turn them into pages. There are no dependencies, no bundler, and nothing to install. Read [CONTRIBUTING.md](CONTRIBUTING.md) first: it
-has the rules for facts and the fields of a record, and they apply to you too. Before you change any words or styles, read
-[STYLE.md](STYLE.md).
+This repo is the site at https://history-of-digital.2draw.net: one JSON file per app, the longer articles, and the Node scripts that
+turn them into pages. There are no dependencies, no bundler, and nothing to install.
+
+- Read [CONTRIBUTING.md](CONTRIBUTING.md) first: its rules for facts and the fields of a record apply to you too.
+- Before you change any words or styles, read [STYLE.md](STYLE.md). When Marcello corrects wording or a design, fix it everywhere it
+  happens, and add the rule there if it's missing.
+- Before you add or change a record, read [RESEARCH-BRIEF.md](RESEARCH-BRIEF.md).
 
 ## Files
 
-| Path | What it is | Edit it? |
-|---|---|---|
-| `tools/<id>.json` | one tool or art website | yes |
-| `events.json` | the milestones | yes |
-| `features.json` | the 58 features and their groups | only if the pull request is about them: every record needs a rating for each |
-| `articles/*.md`, `articles/sources.json` | the longer articles, one file each, and their sources and photos | yes |
-| `wiki/build.mjs` and the other files in `wiki/` | the encyclopedia: how its pages are made, look, and work | yes |
-| `wiki/search/engine.wasm` | the search, built by `wiki/search/build.sh` from `src/` | never by hand |
-| `index.html` | the site's first version, one long page. The encyclopedia uses its colors, its introduction, and its map: the parts between `//<map>` and `//</map>` | yes |
-| `build.js`, `check.js`, `serve.js`, `pages.js` | the scripts | yes |
-| `extra.js`, `changelog.md` | the feedback and changelog pages | yes |
-| `menu.js`, `menu.css` | the menu of sections that stays in view | yes |
-| `data.json` | every record in one file, written by `build.js` | never by hand |
-| `PICTURES.md`, `pictures.txt`, `thumbs/`, `fonts/` | made by scripts that aren't in this repo | no |
-| `signals.mjs`, `releases.mjs` | refresh popularity counts and last releases | don't run them: they expect a folder this repo doesn't have |
+| Path | What it is |
+|---|---|
+| `apps/<id>.json` | one app or art website |
+| `articles/*.md`, `articles/sources.json` | the longer articles, and their sources and photos |
+| `data/milestones.json` | the milestones |
+| `data/features.json` | the features and their groups. Every record needs a rating for each, so change it only on purpose |
+| `data/words.json`, `data/manual-edits.json` | Marcello's own words, and a list of what was written by hand |
+| `data/schema.json` | what a record may hold |
+| `data/pictures.json`, `PICTURES.md` | every picture, and the ones in git. Written by `node scripts/pictures.mjs list` |
+| `site/build.mjs` | makes the site: read this first, then `site/lib/` (shared parts) and `site/pages/` (one file for each kind of page) |
+| `site/styles/`, `site/scripts/` | the look of the pages, and what runs in them |
+| `site/timeline/` | the timeline: `draw.js` lays it out, `view.js` moves and filters it |
+| `site/search/` | the search, in Rust. `build.sh` makes `engine.wasm` |
+| `site/worker.js` | leads old addresses to new ones, on Cloudflare |
+| `test/` | the tests: one file for each part, run by `run.mjs` |
+| `changelog.md` | what a visitor would notice, day by day |
 
 ## Build and check
 
 ```bash
-node build.js              # checks the records, writes data.json and preview.html
-node wiki/build.mjs dist   # builds the encyclopedia, fails on a dead link, a missing picture, or a bad footnote
-node check.js              # opens the first version in a hidden Chrome, fails on any error
-node serve.js              # the encyclopedia at http://localhost:8080; `node serve.js first` shows the first version
+npm run dev               # http://localhost:8080, built again on every save
+npm run build             # dist/; stops on a wrong record, a dead link, a missing picture, or a bad footnote
+npm test                  # builds, then runs the tests that your change can reach
+node test/run.mjs --all   # every test
 ```
 
-- Run `node build.js` after every change to the data or `index.html`: the other two read its output.
-- `build.js` prints problems but still exits 0. Read what it prints. A good run ends with only the counts.
-- `check.js` looks for Chrome where a Mac keeps it. Elsewhere, set `CHROME` to its path.
-- Some counts, years, and names are typed into `index.html` in `data-live` elements so they show before the data loads. When
-  `check.js` says one is out of date, run `node check.js --write`, then build and check again. Don't edit them by hand.
-- Missing pictures are normal. This repo leaves out the ones that aren't ours to share, and `serve.js` gets them from the live
-  site.
-- `pages.js` needs every picture, so it doesn't run here.
+- The tests need Chrome, and `playwright-core` with its WebKit for Safari's engine. If your computer has neither, say so in the pull
+  request.
+- Missing pictures are normal. Git leaves out the ones that aren't ours to share, and the build works without them.
+  `node scripts/pictures.mjs pull` gets them from the live site. Don't add them with `git add -f`.
+- `scripts/signals.mjs`, `releases.mjs`, and `size.mjs` refresh popularity counts, last releases, and makers. Run them only when the
+  task is about those.
+- Only Marcello can publish: `bash scripts/publish.sh "What changed"`, on `main`.
 
 ## Working on the data
 
@@ -68,16 +71,14 @@ gh repo fork 2draw/history-of-digital-painting --clone
 cd history-of-digital-painting
 git switch -c fix-paintbbs-date
 # make the change
-node build.js && node wiki/build.mjs dist && node check.js
+npm test
 git add -A && git commit -m "PaintBBS: correct the release year"
 git push -u origin HEAD
 gh pr create --repo 2draw/history-of-digital-painting
 ```
 
-- One subject per pull request. Commit the `data.json` that `build.js` wrote along with your change.
+- One subject per pull request.
 - In the description, say what changed and why, link the page behind each new fact, and note anything you couldn't check. For a
   change to the page, add a screenshot.
 - Say that an agent helped. That's welcome here, since this project was vibe-coded too.
 - Get your user's go-ahead before you open a pull request, an issue, or a comment in their name.
-- This repo is a copy of the site's data, articles, and code. Accepted changes go into the originals and show up here at the next publish, so a
-  pull request may be closed rather than merged even though its change went in.

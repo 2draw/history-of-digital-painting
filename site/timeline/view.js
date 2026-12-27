@@ -1,4 +1,4 @@
-// The timeline page: a map that fills the window, laid out here for the grouping and the filters picked (drawMap, from index.html, comes first in this file). Drag to move, pinch or the buttons to zoom, point at an app to see what it is linked to.
+// The timeline page: a map that fills the window, laid out here for the grouping and the filters picked (drawMap, from draw.js, comes first in this file). Drag to move, pinch or the buttons to zoom, point at an app to see what it is linked to.
 (() => {
   const $ = (s) => document.querySelector(s), sec = $("#mapw"), box = $("#mapv"), touch = matchMedia("(pointer:coarse)"), calm = matchMedia("(prefers-reduced-motion:reduce)"), MAX = 1.5;
   let svg, rule, room, W, H, s = 1, group = "type", edges = []; const RULE = 26, NS = "http://www.w3.org/2000/svg", phone = () => box.clientWidth < 700;

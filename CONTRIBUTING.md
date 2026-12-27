@@ -1,54 +1,50 @@
 # Contributing
 
-Corrections, missing tools, and better sources are all welcome. You don't need to code: an issue with a link is enough.
+Corrections, missing apps, and better sources are all welcome. You don't need to code: an issue with a link is enough.
 
 Using a coding agent? [AGENTS.md](AGENTS.md) tells it how this repo works.
 
-## Tell us about a mistake or a missing tool
+## Tell us about a mistake or a missing app
 
 [Open an issue](https://github.com/2draw/history-of-digital-painting/issues/new) with:
 
-- the tool or milestone it's about,
+- the app or milestone it's about,
 - what's wrong or missing,
 - a link to a public page that says so, if you have one. A
   [Wayback Machine](https://web.archive.org/) copy is great for sites that are gone.
 
-Were you there? If you made one of these tools or ran one of these sites, we'd love to hear from you, even without a link.
+Were you there? If you made one of these apps or ran one of these sites, we'd love to hear from you, even without a link.
 Email marcello@2draw.net if you'd rather not post in public.
 
 ## What belongs here
 
-Programs, applets, apps, and websites for drawing and painting, and the art websites where people post that work. Tools mainly
+Programs, applets, apps, and websites for drawing and painting, and the art websites where people post that work. Apps mainly
 for animation or diagrams are left out, to keep this from getting too broad.
 
 ## Send a change
 
 1. Fork the repo and edit the right file:
-   - `tools/<id>.json` for a tool or art website,
-   - `events.json` for a milestone,
+   - `apps/<id>.json` for an app or art website,
+   - `data/milestones.json` for a milestone,
    - `articles/<name>.md` for a longer article,
-   - `wiki/` for how the site looks and works.
+   - `site/` for how the site looks and works.
+2. Run `npm run dev` and look at your change at http://localhost:8080. It says so when a field is missing, a link is dead, or a
+   footnote points at nothing. The Edit button on each page works too.
+3. Open a pull request that says what changed and which page backs it up.
 
-   Leave `data.json` and `PICTURES.md` alone. They are made by scripts.
-2. Run `node build.js`. It names any record with a missing field or a footnote that points nowhere.
-3. Run `node wiki/build.mjs dist`. It stops on a dead link, a missing picture, or a footnote that points at nothing.
-4. Run `node serve.js` and look at your change at http://localhost:8080.
-5. Open a pull request that says what changed and which page backs it up.
-
-This repo is a copy of the site's data, articles, and code. We put accepted changes into the originals, and they appear here the next time the
-site is published, so your pull request may be closed rather than merged even though the change went in.
+A merged change appears on the site the next time it is published.
 
 ## How an article is written
 
 An article is Markdown with a title, a description, and its place in the list at the top. It has a few marks of its own:
 
 - `[[krita]]` links to an app or article, and `[[krita|the app]]` gives the link other words.
-- `[^painter:4]` is the fourth source in `tools/painter.json`, `[^e13:1]` the first source of the 14th milestone in `events.json`, and
+- `[^painter:4]` is the fourth source in `apps/painter.json`, `[^e13:1]` the first source of the 14th milestone in `data/milestones.json`, and
   `[^nist]` a source in `articles/sources.json`.
 - `!superpaint` on its own line shows that app's picture, and `@photo plotter` a photo from `articles/sources.json`.
-- `@draw dabs | A caption` shows a diagram from `wiki/diagrams.mjs`, and `@table pens` a table from `wiki/build.mjs`.
+- `@draw dabs | A caption` shows a diagram from `site/lib/diagrams.mjs`, and `@table pens` a table from `site/pages/article.mjs`.
 
-A new article also needs a cover, in `COVER` in `wiki/build.mjs`.
+A new article also needs a cover, in `COVER` in `site/lib/covers.mjs`.
 
 ## Rules for facts
 
@@ -57,32 +53,29 @@ A new article also needs a cover, in `COVER` in `wiki/build.mjs`.
 - **Open the page before you cite it**, and cite it only for what it says. If it's gone, link the Wayback Machine copy you read.
 - **Say when you're not sure.** Explain it in `yearNote`. A first Wayback Machine copy shows a site was up by then, not
   that it opened then.
-- **A line between two tools needs a public page that states the influence.** Looking alike isn't enough.
+- **A line between two apps needs a public page that states the influence.** Looking alike isn't enough.
 - **Features are `yes`, `partial`, `no`, or `unknown`.** Add `src` when a page states it. Use `unknown` rather than guessing.
 - **Use your own words.** Please don't paste text from the source.
 - **Name people as they name themselves in public**, and leave out private details.
 - **Using AI is fine**, since this whole project was vibe-coded. Just open every source yourself and check that it says what the
   record says.
 
-## Add a tool
+## Add an app
 
-Copy a record for a similar tool in `tools/`, rename it to a short lowercase id, and replace everything in it. It needs at least:
+Copy a record for a similar app in `apps/`, rename it to a short lowercase id, and replace everything in it. It needs at least:
 
 | Field | What it is |
 |---|---|
-| `id`, `name`, `maker`, `url` | the file's name, the tool's name, who made it, and its main page |
+| `id`, `name`, `maker`, `url` | the file's name, the app's name, who made it, and its main page |
 | `year`, `ended` | first public release, and the year it ended, or `null` if it is still around |
 | `era` | its group: `applet`, `browser`, `canvas`, `game`, `social`, `studio`, `mobile`, `console`, `vector`, or `share` for an art website |
 | `summary`, `story` | one or two plain sentences, then two to four with dates and footnotes |
 | `parents` | what it grew from, such as `[{"id": "paintbbs", "rel": "inspired by"}]`, or `[]` |
-| `features` | a rating for every id in `features.json`, such as `{"layers": {"v": "yes", "src": [2]}}` |
+| `features` | a rating for every id in `data/features.json`, such as `{"layers": {"v": "yes", "src": [2]}}` |
 | `sources` | the pages you read: `url`, `title`, `by`, `site`, `date`, and `read`, the day you read it |
 | `cites` | which sources back up each field, such as `{"year": [1], "maker": [2]}` |
 | `demo` | only for an app that is more of a demo than a supported app: `{"why": "One sentence.", "src": [1]}`. Its maker or publisher calls it a demo, an experiment, or a test, or all its public work took less than a month and then stopped |
 | `lastChecked` | today's date, such as `2026-12-24` |
-
-A new tool changes the counts on the page, so finish with `node build.js && node check.js --write && node build.js && node check.js`. That needs Chrome. Not on a Mac?
-Put its path in `CHROME`, as in `CHROME=/usr/bin/google-chrome node check.js`.
 
 Delete `icon`, `shot`, `signals`, and `reach` from your copy. We add icons and popularity counts ourselves.
 

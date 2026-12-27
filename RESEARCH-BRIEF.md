@@ -1,7 +1,7 @@
 # Research brief: drawing-tool feature matrix
 
-Goal: one JSON file per tool in `docs/tool-matrix/research/<id>.json`, mapping the tool
-against every feature in `docs/tool-matrix/features.json` (58 features).
+Goal: one JSON file per tool in `apps/<id>.json`, mapping the tool
+against every feature in `data/features.json` (58 features).
 
 Format (exactly):
 {
@@ -63,7 +63,7 @@ date, a quote, or a cause. Name people only as they name themselves in public (h
 never give them pronouns. Paraphrase; no quotations. A tool whose existence you cannot confirm gets no
 record: list it in your report instead.
 
-Write the `summary` and `story` by the rules under "Writing" in [public/STYLE.md](public/STYLE.md).
+Write the `summary` and `story` by the rules under "Writing" in [STYLE.md](STYLE.md).
 
 ## Footnotes (added 2026-12-23)
 
@@ -71,7 +71,7 @@ Every claim points at the source that states it, by position in the record's own
 
 - `story`: `[^2]` or `[^1,3]` right after the sentence or clause it supports.
 - `cites`: `{"year": [1], "ended": [2], "maker": [1], "parents": [[1], [3]], ...}` for the other text fields
-  (`parents` has one list per parent). A `year` or `ended` with no footnote is an error in `preview.js`.
+  (`parents` has one list per parent). A `year` or `ended` with no footnote stops the build.
 - `features.<id>.src`: `[4]`, only when that page states the rating. No `src` means it is our own reading.
 
 Cite a page only after reading it, and only for what it says; keep a short exact quote for each claim while
@@ -130,13 +130,13 @@ tool first came out.
 Add a parent only when a public page states the relation: the maker, the code or its license, or a published interview or
 article. Similar looks or features, private repositories, and guesses don't count. "Inspired by" needs the source to say
 the older tool influenced the newer one; a rival, a replacement, or a shared idea is not enough. Cite that page in
-`cites.parents`; `preview.js` reports a line whose source has no public address.
+`cites.parents`; the build reports a line whose source has no public address.
 
 ## Company
 
 `orgs`: every company, team, or person the tool belonged to, oldest first, spelled the same way in every record (`Adobe`, not `Adobe Inc.`); empty when nobody is named. `byKind`: `company`, `people`, `community`, or `unknown`. The timeline groups by them.
 
-`size`: who makes the tool now, or made it last: `indie` (one person or a few), `small` (an independent company whose business is its tools or site), `large` (a big or publicly traded company, or part of one), `community`, or `unknown`. `x`: accounts on X, `[{"handle", "name", "seen"}]`, only when the profile names the tool or its maker and it posted in the year before `seen`. Both are written by `node size.mjs`; edit the lists there.
+`size`: who makes the tool now, or made it last: `indie` (one person or a few), `small` (an independent company whose business is its tools or site), `large` (a big or publicly traded company, or part of one), `community`, or `unknown`. `x`: accounts on X, `[{"handle", "name", "seen"}]`, only when the profile names the tool or its maker and it posted in the year before `seen`. Both are written by `node scripts/size.mjs`; edit the lists there.
 
 ## Demos
 

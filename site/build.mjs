@@ -15,10 +15,29 @@ import { writeFiles } from "./lib/files.mjs";
 import { writeImages } from "./pages/images.mjs";
 import { writeTimeline } from "./pages/timeline.mjs";
 import { writeWritten } from "./pages/written.mjs";
-const wrong = check(load()); if (wrong.bad.length) { console.log("PROBLEMS\n" + wrong.bad.join("\n")); process.exit(1); }
-fs.rmSync(W, { recursive: true, force: true }); fs.mkdirSync(W, { recursive: true });
-writeWritten(); writeAbout(); writeTimeline(); writeAll(); writeFront(); writeImages();
-const size = writeFiles(), cards = await C.make(out); bad.push(...cards.wrong); if (cards.drawn) console.log(`${cards.drawn} of ${cards.all} cards drawn`); await closeAll();
-if (bad.length) { console.log("PROBLEMS\n" + [...new Set(bad)].join("\n")); process.exit(1); }
+const wrong = check(load());
+if (wrong.bad.length) {
+  console.log("PROBLEMS\n" + wrong.bad.join("\n"));
+  process.exit(1);
+}
+fs.rmSync(W, { recursive: true, force: true });
+fs.mkdirSync(W, { recursive: true });
+writeWritten();
+writeAbout();
+writeTimeline();
+writeAll();
+writeFront();
+writeImages();
+const size = writeFiles(),
+  cards = await C.make(out);
+bad.push(...cards.wrong);
+if (cards.drawn) console.log(`${cards.drawn} of ${cards.all} cards drawn`);
+await closeAll();
+if (bad.length) {
+  console.log("PROBLEMS\n" + [...new Set(bad)].join("\n"));
+  process.exit(1);
+}
 console.log(wrong.said);
-console.log(`${I.size} pictures with pages; ${P.size} pages: ${tools.length} tools, ${features.length} features, ${cats.size} categories, ${LONG.length} longer articles; ${cited} sources; ${[...P.values()].reduce((n, p) => n + p.links.size, 0)} links between articles; ${Math.round(size.text / 1024)} KB of text to search`);
+console.log(
+  `${I.size} pictures with pages; ${P.size} pages: ${tools.length} tools, ${features.length} features, ${cats.size} categories, ${LONG.length} longer articles; ${cited} sources; ${[...P.values()].reduce((n, p) => n + p.links.size, 0)} links between articles; ${Math.round(size.text / 1024)} KB of text to search`,
+);

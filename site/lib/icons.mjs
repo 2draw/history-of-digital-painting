@@ -1,4 +1,4 @@
-// An icon for every filter on the Apps page, 24 by 24. The systems' icons (Mac, Windows, and so on) are the main site's own.
+// An icon for every filter on the Apps page, 24 by 24. The systems' icons (Mac, Windows, and so on) are in buttons.mjs.
 const line = (s) => `<g fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round">${s}</g>`;
 export const ICONS = {
   Desktop: line('<path d="M2 3h20v13H2zM8 21h8M12 16v5"/>'),
@@ -8,13 +8,18 @@ export const ICONS = {
   Oekaki: line('<path d="M2 3h20v14h-9l-5 5v-5H2z"/><path d="M7 13l1-3 6-5 2 2-6 5z"/>'),
   Browser: line('<path d="M2 3h20v18H2zM2 8.500h20M5 5.800h1M8.500 5.800h1"/>'),
   "Shared canvas": line('<path d="M2 2h16v14H2zM5 12c2-6 4 2 7-4"/><path d="M13 12l9 4-4 1.500L16 22z" fill="currentColor"/>'),
-  "Drawing game": line('<path d="M3 3h18v18H3z"/>') + '<path d="M6.500 6.500h3.200v3.200H6.500zM14.300 6.500h3.200v3.200h-3.200zM10.400 10.400h3.200v3.200h-3.200zM6.500 14.300h3.200v3.200H6.500zM14.300 14.300h3.200v3.200h-3.200z"/>',
+  "Drawing game":
+    line('<path d="M3 3h18v18H3z"/>') +
+    '<path d="M6.500 6.500h3.200v3.200H6.500zM14.300 6.500h3.200v3.200h-3.200zM10.400 10.400h3.200v3.200h-3.200zM6.500 14.300h3.200v3.200H6.500zM14.300 14.300h3.200v3.200h-3.200z"/>',
   Community: line('<path d="M2 3h15v10H9l-4 4v-4H2zM20 8h2v10h-3v4l-4-4h-4"/>'),
   "Art website": line('<path d="M2 3h20v18H2zM5 18l5-7 4 5 2-2 3 4zM15.500 8h1"/>'),
   Free: line('<path d="M3 11h18v11H3zM2 7h20v4H2zM12 7v15M12 7C6 7 6 2 9 2s3 5 3 5 0-5 3-5 3 5-3 5"/>'),
   Freemium: line('<circle cx="9" cy="14" r="7"/><path d="M9 11v6M19 2v8M15 6h8"/>'),
-  Paid: line('<circle cx="12" cy="12" r="10"/><path d="M15.500 8.500c-1-1.500-7-2-7 .8 0 3 7 2 7 5.200 0 2.800-6 2.500-7.200.700M12 5v14"/>'),
-  "Built with AI": '<path d="M10 3l2.300 6.700L19 12l-6.700 2.300L10 21l-2.300-6.700L1 12l6.700-2.300zM19 1l1 3 3 1-3 1-1 3-1-3-3-1 3-1z"/>',
+  Paid: line(
+    '<circle cx="12" cy="12" r="10"/><path d="M15.500 8.500c-1-1.500-7-2-7 .8 0 3 7 2 7 5.200 0 2.800-6 2.500-7.200.700M12 5v14"/>',
+  ),
+  "Built with AI":
+    '<path d="M10 3l2.300 6.700L19 12l-6.700 2.300L10 21l-2.300-6.700L1 12l6.700-2.300zM19 1l1 3 3 1-3 1-1 3-1-3-3-1 3-1z"/>',
   "Open source": line('<path d="M7 6l-5 6 5 6M17 6l5 6-5 6M14 3l-4 18"/>'),
   "Independent maker": line('<circle cx="12" cy="7" r="5"/><path d="M2 22c0-6 4-8 10-8s10 2 10 8z"/>'),
   Demo: line('<path d="M9 2v7L3 21h18L15 9V2M7 2h10M6.500 15h11"/>'),
@@ -28,22 +33,41 @@ export const ICONS = {
   "2020s": line('<path d="M17 9v13H2V3h11M8 16l1-4L19 2l3 3-10 10z"/>'),
 };
 
-// An icon for every feature. Where a filter above, or a system of the main site, means the same thing, its icon is used: a string names it.
-const dot = (...l) => `<g fill="currentColor">${l.map(([x, y, r]) => `<circle cx="${x}" cy="${y}" r="${r}"/>`).join("")}</g>`, solid = (d) => `<path fill="currentColor" d="${d}"/>`, p = (d) => line(`<path d="${d}"/>`);
+// An icon for every feature. Where a filter above, or a system, means the same thing, its icon is used: a string names it.
+const dot = (...l) => `<g fill="currentColor">${l.map(([x, y, r]) => `<circle cx="${x}" cy="${y}" r="${r}"/>`).join("")}</g>`,
+  solid = (d) => `<path fill="currentColor" d="${d}"/>`,
+  p = (d) => line(`<path d="${d}"/>`);
 export const FEATURE_ICONS = {
-  browser: "Browser", ipad: "iPad", iphone: "iPhone", android: "Android", desktop: "Desktop", free: "Free", once: "Paid", opensource: "Open source", aifeatures: "Built with AI", vector: "Vector", multiplayer: "Shared canvas", game: "Drawing game", chat: "Community",
+  browser: "Browser",
+  ipad: "iPad",
+  iphone: "iPhone",
+  android: "Android",
+  desktop: "Desktop",
+  free: "Free",
+  once: "Paid",
+  opensource: "Open source",
+  aifeatures: "Built with AI",
+  vector: "Vector",
+  multiplayer: "Shared canvas",
+  game: "Drawing game",
+  chat: "Community",
   offline: p("M2 9.500c6-6 14-6 20 0M6 14c4-3.500 8-3.500 12 0M4 3l16 18") + dot([12, 18.5, 1.8]),
   gpu: p("M6 6h12v12H6zM9 2v4M15 2v4M9 18v4M15 18v4M2 9h4M2 15h4M18 9h4M18 15h4"),
   subscription: p("M3 5h18v16H3zM3 10h18M8 2v5M16 2v5"),
   noaitraining: p("M12 3l2.200 6.800L21 12l-6.800 2.200L12 21l-2.200-6.800L3 12l6.800-2.200zM3 3l18 18"),
   noaccount: p("M12 3a4 4 0 1 0 0 8 4 4 0 0 0 0-8M4 21c0-5 3-7 8-7s8 2 8 7M3 3l18 18"),
-  pigment: line('<circle cx="9" cy="12" r="7"/><circle cx="15" cy="12" r="7"/>') + solid("M12 5.700a7 7 0 0 1 0 12.600a7 7 0 0 1 0-12.600z"),
+  pigment:
+    line('<circle cx="9" cy="12" r="7"/><circle cx="15" cy="12" r="7"/>') + solid("M12 5.700a7 7 0 0 1 0 12.600a7 7 0 0 1 0-12.600z"),
   wetblend: p("M2 8c4-5 6 5 10 0s6 5 10 0M2 16c4-5 6 5 10 0s6 5 10 0"),
   watercolor: p("M12 2c4 6 7 9 7 13a7 7 0 0 1-14 0c0-4 3-7 7-13zM9 15a3 3 0 0 0 3 3"),
   impasto: p("M1 20h22M3 20c0-6 3-7 5-4 1-9 5-10 6-3 2-4 6-2 7 7"),
-  drying: p("M12 8a4 4 0 1 0 0 8 4 4 0 0 0 0-8M12 1v3M12 20v3M1 12h3M20 12h3M4.200 4.200l2 2M17.800 17.800l2 2M4.200 19.800l2-2M17.800 6.200l2-2"),
+  drying: p(
+    "M12 8a4 4 0 1 0 0 8 4 4 0 0 0 0-8M12 1v3M12 20v3M1 12h3M20 12h3M4.200 4.200l2 2M17.800 17.800l2 2M4.200 19.800l2-2M17.800 6.200l2-2",
+  ),
   ground: p("M3 3h18v18H3zM3 9h18M3 15h18M9 3v18M15 3v18"),
-  palette: p("M12 3C6.500 3 2 7 2 12s4 9 9 9c2.500 0 3-1.500 2.300-3.200S14 15 16 15h3c2 0 3-1.500 3-3 0-5-4.500-9-10-9z") + dot([7.5, 9.5, 1.5], [12.5, 7.5, 1.5], [17, 10, 1.5], [7, 14.5, 1.5]),
+  palette:
+    p("M12 3C6.500 3 2 7 2 12s4 9 9 9c2.500 0 3-1.500 2.300-3.200S14 15 16 15h3c2 0 3-1.500 3-3 0-5-4.500-9-10-9z") +
+    dot([7.5, 9.5, 1.5], [12.5, 7.5, 1.5], [17, 10, 1.5], [7, 14.5, 1.5]),
   knife: p("M3 21C3 14 7 9 12 6.500l4.500 4.500C14 16 9 20 3 21zM14.500 8.500L21 2"),
   pressure: solid("M1 17C9 16 15 12 23 5v11c-7 4-14 4-22 1z"),
   tilt: p("M8 20L18 3M2 20h20M15 20a7 7 0 0 0-3.500-6"),

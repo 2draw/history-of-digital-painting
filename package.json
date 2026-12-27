@@ -3,12 +3,11 @@
   "private": true,
   "type": "module",
   "scripts": {
-    "build": "node scripts/build.mjs",
     "dev": "node scripts/dev.mjs",
-    "test": "node test/run.mjs",
-    "edit": "node scripts/edit.mjs"
+    "build": "node site/build.mjs",
+    "test": "node test/run.mjs"
   },
   "engines": {
-    "node": ">=22"
+    "node": ">=24.2"
   }
 }
