@@ -83,13 +83,13 @@ const ALSO = {
     "slimber",
     "sumopaint",
   ],
-  canvas: ["paintchat", "drawpile",  "opencanvas", "webpaint", "tldraw", "reveriepaint", "figma"],
+  canvas: ["paintchat", "drawpile", "opencanvas", "webpaint", "tldraw", "reveriepaint", "figma"],
   game: ["quickdraw", "drawesome"],
   console: ["drawful", "pictionary"],
   social: ["2draw", "flipnote", "colors-ds", "miiverse", "penup", "sketchclub"],
   vector: ["boxysvg", "svg-edit", "figma", "concepts", "linearity", "adobe-ideas", "lascauxpro"],
   mobile: ["drawsomething"],
-  applet: tools.filter((t) => t.oekaki).map((t) => t.id),
+  applet: ["takamin-oekaki-chat", ...tools.filter((t) => t.oekaki).map((t) => t.id)],
 };
 for (const id of Object.values(ALSO).flat()) if (!T.get(id)) bad.push("no record for " + id);
 export const kinds = (t) => [t.era, ...Object.keys(ALSO).filter((k) => k !== t.era && ALSO[k].includes(t.id))];
@@ -145,7 +145,7 @@ for (const [k, c] of cats) {
     c.title,
     c.title === "Demos and experiments"
       ? `${c.l.length} apps that their makers or publishers call a demo, an experiment, or a test, or whose public work took less than a month and then stopped.`
-      : `${c.l.length} ${c.title === KIND.share ? "sites" : c.l.length === 1 ? "app" : "apps"}, ${c.l.length > 3 ? "including " : ""}${and(top3(c.l).map(nm))}.`,
+      : `${c.l.length} ${c.title === KIND.share ? "sites" : c.l.length === 1 ? "app" : "apps"}${c.l.length > 3 ? ", including " : ": "}${and(top3(c.l).map(nm))}.`,
     { type: "Category", c },
   );
 }

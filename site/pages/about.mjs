@@ -40,11 +40,10 @@ const changes = () => {
 };
 // How the site is made, in the third person: only Marcello writes as Marcello.
 const howMade = `<h2 id="made">Made with AI</h2>
-<p>This site is a back-and-forth between a person and an AI. Opus 5.6, a model from Anthropic, researches, writes, and builds. Marcello looks at the result and says what’s wrong, what’s missing, and what to cut, and Opus tries again. The first week took hundreds of rounds, and the main page had more than nine designs.</p>
+<p>This site is a back-and-forth between a person and an AI. Opus 5.6, a model from Anthropic, researches, writes, and builds. Marcello looks at the result and says what’s wrong, what’s missing, and what to cut, and Opus tries again. The first week took hundreds of rounds and about ten designs of the main page.</p>
 <p><a href="/wiki/how-this-site-works">How this site works</a> covers the pages, the search, and the timeline.</p>`;
 const ENGINE = Math.ceil(fs.statSync(root + "site/search/engine.wasm").size / 1024),
-  how = `<h2 id="pages">Pages</h2>
-<p>Every app is a file of facts and their sources. A script turns those files and the articles into finished pages, more than ${Math.floor(P.size / 100) * 100} of them, plus one for each picture. It stops if a link goes nowhere, a picture is missing, or a footnote has no source.</p>
+  how = `<p>Every app is a file of facts and their sources. A script turns those files and the articles into finished pages, more than ${Math.floor(P.size / 100) * 100} of them, plus one for each picture. It stops if a link goes nowhere, a picture is missing, or a footnote has no source.</p>
 <h2 id="serving">Serving</h2>
 <p>The finished pages sit on Cloudflare’s network, which sends them as they are. There is no database, and nothing is put together when you visit. One small script sends old addresses to their new pages.</p>
 <h2 id="search">Search</h2>
@@ -59,7 +58,7 @@ export const writeAbout = () => {
     "about",
     shell(
       P.get("about"),
-      `<div class="page"><main id="main"><h1>About this site</h1>${WORDS.introduction.map((x) => `<p>${x}</p>`).join("\n")}<div class="me"><a href="https://2draw.net/users/marcello/"><img src="/wiki/marcello.webp" width="120" height="120" alt="Marcello's picture on 2draw.net: a green hand with a sad face drawn on it"></a><div><p class="by">${WORDS.byline.replace(/\s*<a href="\/wiki\/about"[\s\S]*?<\/a>/, "")}</p><p class="acts"><a href="https://marcello.cellosoft.com/">marcello.cellosoft.com</a><a href="https://x.com/marcello3d">@marcello3d on X</a><a href="mailto:marcello@2draw.net">marcello@2draw.net</a></p></div></div>${howMade}<p class="upd">The under construction sign is signed Paul Horn and dated February 12, 1996. It was saved from <a class="ext" href="http://www.textfiles.com/underconstruction/">a GeoCities page by Archive Team</a>. Its timing is slowed for today’s browsers.</p></main></div>`,
+      `<div class="page"><main id="main"><h1>About this site</h1>${WORDS.introduction.map((x) => `<p>${x}</p>`).join("\n")}<div class="me"><a href="https://2draw.net/users/marcello/"><img src="/wiki/marcello.webp" width="120" height="120" alt="Marcello's picture on 2draw.net: a green hand with a sad face drawn on it"></a><div><p class="by">${WORDS.byline.replace(/\s*<a href="\/wiki\/about"[\s\S]*?<\/a>/, "")}</p><p class="acts"><a href="https://marcello.cellosoft.com/">marcello.cellosoft.com</a><a href="https://x.com/marcello3d">@marcello3d on X</a><a href="mailto:marcello@2draw.net">marcello@2draw.net</a></p></div></div>${howMade}<p class="upd">The under construction sign on the main page is signed Paul Horn and dated February 12, 1996. It was saved from <a class="ext" href="http://www.textfiles.com/underconstruction/">a GeoCities page by Archive Team</a>. Its timing is slowed for today’s browsers.</p></main></div>`,
     ),
   );
   const wide = (h) => h.replace(/<a href="https/g, '<a class="ext" href="https');

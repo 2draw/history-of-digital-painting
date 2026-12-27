@@ -6,7 +6,7 @@ import { made } from "./written.mjs";
 export const pic = (id) => `<span class="pc"><img src="${small(shotOf(T.get(id)).file)}" alt=""></span>`;
 const COVER = {
   history: () =>
-    `<span class="steps">${["superpaint", "macpaint", "mariopaint", "opencanvas", "procreate", "lascauxpro"].map((id) => `<span><img src="/thumbs/cut-${id}.webp" width="420" height="324" alt="${esc(nm(T.get(id)))}"><b>${esc(yr(T.get(id)))}</b></span>`).join("")}</span>`,
+    `<span class="steps">${["superpaint", "macpaint", "mariopaint", "opencanvas", "procreate", "lascauxpro"].map((id) => `<span><img src="/thumbs/cut-${id}.webp" width="420" height="324" alt="${esc(nm(T.get(id)))}"><b>${esc(id === "procreate" ? "2015" : yr(T.get(id)))}</b></span>`).join("")}</span>`,
   oekaki: () =>
     `<span class="pc tri">${["oekakibbs", "paintbbs", "shipainter"].map((id) => `<img src="${small(shotOf(T.get(id)).file)}" alt="">`).join("")}</span>`,
   "ai-built": () => pic("paint-irl"),

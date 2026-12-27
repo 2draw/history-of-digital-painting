@@ -15,7 +15,6 @@ Paint programs that work in hard-edged pixels still use it. It is in the code of
 
 Circles had a trick of their own. Bill Atkinson, who wrote [[macpaint]], drew them for the Lisa and the Macintosh with nothing but adding and subtracting. He used the fact that odd numbers add up to squares: 1 + 3 = 4, and 1 + 3 + 5 = 9.[^folk]
 ## Dabs
-!krita
 Most brushes are a small picture stamped again and again along the path. Each print is called a **dab** or a stamp. Close together, the prints look like one stroke. More than 90 percent of the brushes in popular paint programs work this way, according to Shen Ciao, who studies how strokes are drawn. That includes brushes in [[photoshop]] and [[krita]].[^problem,stamp]
 @draw dabs | One stroke with its dabs far apart, closer, and close enough to merge. Pressure sets their size.
 The idea goes back to the 1970s. In Alvy Ray Smith’s Paint, any picture could be the brush. Over the winter of 1976 to 1977 he wrote Paint3, in which each pixel of the brush could have its own opacity. That gave him an airbrush for free: a brush that is solid in the middle and fades toward its edge.[^smith]
@@ -35,7 +34,7 @@ From the start, [[illustrator]] drew with the curves of PostScript, Adobe’s pr
 An outline doesn’t have to be plain. In 1994 Siu Chi Hsu and Irene Lee showed **skeletal strokes**, which bend any drawing along a path.[^expression:3] [[expression]] was built on them.[^expression:3,expression:6] [[lascauxpro]] has layers of pixels and layers of vectors, and lays any of its brushes along a path that can still be edited.[^lascauxpro:7]
 @draw bend | One drawing, straight and then bent along a curve.
 ## Triangles
-Graphics cards draw triangles, so a stroke for one has to be cut into them. In a **triangle strip**, every new point makes a triangle with the two before it, and a long ribbon needs few points. Tilt Brush, Google’s painting program for virtual reality, builds some of its brushes as flat ribbons of joined rectangles, two triangles each.[^c-tilt]
+Graphics cards draw triangles, so a stroke has to be cut into them. In a **triangle strip**, every new point makes a triangle with the two before it, and a long ribbon needs few points. Tilt Brush, Google’s painting program for virtual reality, builds some of its brushes as flat ribbons of joined rectangles, two triangles each.[^c-tilt]
 @draw strip | A stroke as a strip of triangles. Each one shares an edge with the next.
 Flat strokes often use a shorter recipe. The program lays a rectangle over each piece of the path, and the graphics card throws away the corners so that the ends come out round.[^vanilla] Dabs can be sent the same way: [[lascaux-pocket]] draws each of its dabs as a strip of two triangles.[^c-pocket]
 ## Shaders
@@ -45,7 +44,7 @@ In 2024 Ciao and colleagues published ways to draw plain, stamped, and airbrushe
 
 Shaders also do work that is hard to do one dab at a time, such as moving wet paint. [[inkwash]], [[paintwheel]], and [[pigmentlab]] simulate water and pigment on the graphics card.[^inkwash:2,paintwheel:1,pigmentlab:1] [[sara]] uses the card to stamp dabs and to light the thickness of the paint.[^sara:1] More on those is in [[natural-media]].
 ## Bristles
-In 1986 Steve Strassmann modeled a brush as a set of bristles that change as the stroke goes on. He was after the look of sumi, Japanese ink painting.[^hairy] [[lascauxpro]] has a bristle brush too, next to stamps, ribbons, and scattered particles.[^c-pro]
+In 1986 Steve Strassmann modeled a brush as a set of bristles that change as the stroke goes on. He was after the look of sumi-e, Japanese ink painting.[^hairy] [[lascauxpro]] has a bristle brush too, next to stamps, ribbons, and scattered particles.[^c-pro]
 ## Filling an area
 The paint bucket starts at one pixel and spreads to every neighbor of the same color. That works when the edges are hard. Around a soft edge, it leaves a pale fringe, because the edge pixels are neither one color nor the other. Alvy Ray Smith’s “Tint Fill” of 1979 changed the tint of those pixels and kept their shading.[^tint]
 @table brushes

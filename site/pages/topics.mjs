@@ -1,18 +1,18 @@
 // The pages of features and categories: lists of apps.
 import { A, cite, refList, text } from "../lib/text.mjs";
 import { FRESH, KIND, P, THIS, TOPIC, cats } from "../lib/catalog.mjs";
-import { bad, cap, esc, features, slug, tools } from "../lib/base.mjs";
+import { bad, cap, esc, features, nm, slug, tools } from "../lib/base.mjs";
 import { featIcon } from "../lib/buttons.mjs";
 import { long } from "./article.mjs";
 import { toolRows } from "../lib/lists.mjs";
 export const featurePage = (f) => {
   const l = (v) => tools.filter((t) => t.features?.[f.id]?.v === v),
-    some = [...l("yes"), ...l("partial")].sort((a, b) => a.year - b.year),
+    some = [...l("yes"), ...l("partial")].sort((a, b) => a.year - b.year || nm(a).localeCompare(nm(b))),
     rows = (v) => esc(cap(v.note));
   let h = TOPIC[f.id] ? long(TOPIC[f.id]) : `<p><b>${esc(f.label)}</b>: ${text(f.desc)}</p>`;
   const same = features.filter((x) => x.group === f.group && x !== f);
   h +=
-    `<h2 id="tools">Apps with it</h2><p>${some.length} of the ${tools.length} apps and websites here have it, at least in part. For the others, either they don’t or we found no source that says. The year is when each came out, which can be long before it gained this. An answer without a footnote still needs a source.</p>` +
+    `<h2 id="tools">Apps with it</h2><p>${some.length} of the ${tools.length} apps and websites here have it, at least in part. The years are the app’s own, not when it gained this. An answer without a footnote still needs a source.</p>` +
     toolRows(some, (t) => {
       const v = t.features[f.id];
       return (v.v === "partial" ? "<i>In part.</i> " : "") + rows(v) + cite(v.src || [], t.id);
@@ -63,7 +63,7 @@ const near = (l) =>
 export const categoryPage = (c) => {
   const l = nearest(c);
   return (
-    `<p>${c.l.length} ${c.title === KIND.share ? "sites" : c.l.length === 1 ? "app" : "apps"}.${c.title === KIND.browser ? ` The early ones ran on Java or Flash.` : c.title === KIND.share ? ` People post art here, mostly made elsewhere. Sites with their own drawing apps, such as ${A("2draw")}, are in ${A("c:" + slug(KIND.social))}.` : ""}${c.title === "Demos and experiments" ? " An app is here when its maker or publisher calls it a demo, an experiment, or a test, or when all its public work took less than a month and then stopped. Being new, small, or unfinished isn’t enough. Each app’s page gives the reason and its source." : ""}</p>${near(l)}` +
+    `<p>${c.l.length} ${c.title === KIND.share ? "sites" : c.l.length === 1 ? "app" : c.l.some((t) => t.era === "share") ? "apps and sites" : "apps"}.${c.title === KIND.browser ? ` The early ones ran on Java or Flash.` : c.title === KIND.share ? ` People post art here, mostly made elsewhere. Sites with their own drawing apps, such as ${A("2draw")}, are in ${A("c:" + slug(KIND.social))}.` : ""}${c.title === "Demos and experiments" ? " An app is here when its maker or publisher calls it a demo, an experiment, or a test, or when all its public work took less than a month and then stopped. Being new, small, or unfinished isn’t enough. Each app’s page gives the reason and its source." : ""}</p>${near(l)}` +
     toolRows(c.l, null, c.title === KIND.share ? "Site" : "App") +
     `<h2 id="see-also">Other categories</h2><ul class="cols">${[...cats]
       .filter(([k, x]) => x.g === c.g && x !== c && !l.includes(k.slice(2)))

@@ -7,7 +7,7 @@ order: 5
 **A drawing tablet** tells the computer where the pen is, over and over, while the hand moves. Better ones also sense pressure and tilt.
 ## Light pens, 1950s
 @photo lightpen
-A **light pen**, first made at MIT in the 1950s, has a light sensor in its tip and is held against a picture tube. A beam sweeps across the glass to draw the picture. When it passes under the pen, the sensor sees the glow, and the computer works out the place from where the beam was at that moment.[^wplight] Ivan Sutherland’s Sketchpad, from 1963, was drawn with one at MIT.[^wpsketch]
+A **light pen**, first made at MIT in the 1950s, has a light sensor in its tip and is held against a picture tube. A beam sweeps across the glass to draw the picture. When it passes under the pen, the sensor sees the glow, and the computer works out the place from where the beam was at that moment.[^wplight] At MIT in 1963, people drew with one in Ivan Sutherland’s program Sketchpad.[^wpsketch]
 @draw beam | The beam draws the screen row by row until it passes the pen.
 ## A grid of wires, 1963
 The RAND Corporation’s **RAND Tablet**, in use from 1963, moved the pen from the screen to the desk.[^randmemo] Under its 10-inch square surface lay a grid of wires, each with a signal of its own, and the pen picked up the ones beneath it.[^wprand,chmrand] Its makers called the line it drew “ink.”[^randmemo]
@@ -67,7 +67,7 @@ iFixit took one apart and found two senders in the tip. By comparing them, the i
 The Apple Pencil Pro of 2024 added a gyroscope, so turning the pen turns a flat or shaped brush.[^pencilpro]
 ## From the pen to the program, 2015 to today
 !procreate 3
-All of this reaches a paint program as numbers. On Windows, a program can ask the tablet’s driver for them through Wintab.[^wintab] Web pages have had Pointer Events since 2015, with pressure as a number from 0 to 1.[^e38:1] [[procreate]] added the Apple Pencil in version 3.[^e19:2]
+All of this reaches a paint program as numbers. On Windows, a program can ask the tablet’s driver for them through Wintab.[^wintab] The web’s standard for pens, Pointer Events, dates from 2015 and gives pressure as a number from 0 to 1.[^e38:1] [[procreate]] added the Apple Pencil in version 3.[^e19:2]
 
 Pressure might set the width of a line or how dark it is. [[how-brushes-work]] explains more, and [[f:pressure]] lists the programs that use it.
 @table pens

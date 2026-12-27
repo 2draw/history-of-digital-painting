@@ -1,7 +1,8 @@
 // The body of a longer article: its Markdown, and the tables it can ask for.
 // How each program makes its marks, where its code, its manual, or its maker says so.
 import { A, cite, page, text } from "../lib/text.mjs";
-import { T, bad, esc, nm, slug, tools } from "../lib/base.mjs";
+import { T, bad, cap, esc, nm, slug, tools } from "../lib/base.mjs";
+import { kinds } from "../lib/catalog.mjs";
 import { draw, fig, photo } from "../lib/pictures.mjs";
 import { table, toolRows } from "../lib/lists.mjs";
 export const MARKS = {
@@ -36,7 +37,7 @@ const PENS = [
   ["1987", "Wacom SD Series", "Magnetic, no battery. Senses pressure[^e4:1,emr]"],
   ["2011", "Samsung Galaxy Note", "Magnetic, from Wacom. Senses pressure[^feel,note]"],
   ["2014", "Surface Pro 3", "Heard by the touch screen[^sp3,ntrig,duosense]"],
-  ["2015", "Apple Pencil", "Heard by the touch screen, with a battery in the pen. Senses pressure and tilt[^e19:1,applepat,ifixit]"],
+  ["2015", "Apple Pencil", "Heard by the touch screen. Senses pressure and tilt[^e19:1,applepat,ifixit]"],
 ];
 const TABLES = {
   pens: () =>
@@ -55,35 +56,20 @@ const TABLES = {
     ),
   oekaki: () =>
     `<h2 id="list">Oekaki apps and boards</h2>` +
-    toolRows(
-      tools
-        .filter(
-          (t) =>
-            t.era === "applet" ||
-            [
-              "takamin-oekaki-chat",
-              "futaba-tegaki",
-              "tegaki",
-              "paintbbs-neo",
-              "chickenpaint",
-              "2draw",
-              "nico-oekakiko",
-              "tegaki-blog",
-            ].includes(t.id),
-        )
-        .sort((a, b) => a.year - b.year),
-    ),
+    toolRows(tools.filter((t) => kinds(t).includes("applet")).sort((a, b) => a.year - b.year)),
   ai: () =>
-    `<h2 id="list">List of programs</h2><p>Each one’s maker says so, or its published code credits an AI. The footnote is where. A ${A("c:demos-and-experiments", "demo")} is one that its maker or publisher calls a demo, an experiment, or a test, or whose public work took less than a month and then stopped.</p>` +
+    `<h2 id="list">List of programs</h2><p>The footnote in each row shows where its maker, or its code, says so. A ${A("c:demos-and-experiments", "demo")} is one that its maker or publisher calls a demo, an experiment, or a test, or whose public work took less than a month and then stopped.</p>` +
     toolRows(
       tools.filter((t) => t.tags?.ai === "yes").sort((a, b) => nm(a).localeCompare(nm(b), "en", { sensitivity: "base" })),
       (t) => text(t.summary.replace(/^(.*?[.!?])\s.*$/s, "$1"), t.id, false) + cite(t.tags.aiSrc || [], t.id),
+      "App",
+      "What it is",
     ),
   pigment: () =>
     `<h2 id="list">Programs that simulate watercolor</h2>` +
     toolRows(
       tools.filter((t) => t.features?.watercolor?.v === "yes").sort((a, b) => a.year - b.year),
-      (t) => esc(t.features.watercolor.note || "Yes") + cite(t.features.watercolor.src || [], t.id),
+      (t) => esc(cap(t.features.watercolor.note)) + cite(t.features.watercolor.src || [], t.id),
     ),
 };
 // A heading that ends in a year also answers to its address without one. Dated sections run in date order.

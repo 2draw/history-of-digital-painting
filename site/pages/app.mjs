@@ -47,7 +47,7 @@ const catBar = (l) => `<nav class="cats" aria-label="Categories"><b>Categories</
 // Which answers a page needs: the facts already say where it runs and what it costs.
 const TOLD = new Set(["browser", "ipad", "iphone", "android", "desktop"]),
   PRICE = new Set(["free", "once", "subscription", "opensource"]),
-  said = (x) => x && !/^(unknown|not stated|not known|not checked)\b/i.test(x),
+  said = (x) => x && !/^(unknown|not (stated|known|checked|specified)|none stated|no license stated)\b/i.test(x),
   worth = (f, c, t) =>
     !!c &&
     (PRICE.has(f.id)

@@ -74,13 +74,19 @@ export const writeAll = () => {
     "all",
     shell(
       P.get("index"),
-      `<div class="page wide"><main id="main"><h1>Apps and sites</h1><p id="found" role="status">All ${az.length}, A to Z, then their <a href="#featureset">featureset</a> and <a href="#categories">categories</a>. The ${LONG.length} longer <a href="/wiki/articles">articles</a> have their own page.</p>${tagBox}<div id="list"><nav class="az" aria-label="Letters">${order.map((l) => `<a href="#l-${l === "0–9" ? "0" : l === "あ" ? "ja" : l}">${l}</a>`).join("")}</nav>${order.map((l) => `<section class="ls"><h2 id="l-${l === "0–9" ? "0" : l === "あ" ? "ja" : l}">${l}</h2><ul>${groups[l].map((p) => `<li data-t="${tagged.get(p.k).map(slug).join(" ")}">${p.t ? icon(p.t, 24) : '<i class="ic"></i>'}<span>${A(p.k)}${p.t ? ` <small>${esc(yr(p.t))}</small>` : ""}${tagRow(p)}</span></li>`).join("")}</ul></section>`).join("")}</div><h2 id="featureset">Featureset: what apps can do</h2><p>Each of these ${features.length} items has a page with the apps that have it.</p><dl class="ft by2">${byFeature()}</dl><h2 id="categories">Categories</h2><div class="cg">${Object.entries(
+      `<div class="page wide"><main id="main"><h1>Apps and sites</h1><p id="found" role="status">All ${az.length}, A to Z, then their <a href="#featureset">featureset</a> and <a href="#categories">categories</a>. The ${LONG.length} longer <a href="/wiki/articles">articles</a> have their own page.</p>${tagBox}<div id="list"><nav class="az" aria-label="Letters">${order.map((l) => `<a href="#l-${l === "0–9" ? "0" : l === "あ" ? "ja" : l}">${l}</a>`).join("")}</nav>${order.map((l) => `<section class="ls"><h2 id="l-${l === "0–9" ? "0" : l === "あ" ? "ja" : l}">${l}</h2><ul>${groups[l].map((p) => `<li data-t="${tagged.get(p.k).map(slug).join(" ")}">${p.t ? icon(p.t, 24) : '<i class="ic"></i>'}<span>${A(p.k)}${p.t ? ` <small>${esc(yr(p.t))}</small>` : ""}${tagRow(p)}</span></li>`).join("")}</ul></section>`).join("")}</div><h2 id="featureset">Featureset</h2><p>Each of these ${features.length} items has a page with the apps that have it.</p><dl class="ft by2">${byFeature()}</dl><h2 id="categories">Categories</h2><div class="cg">${Object.entries(
         Object.groupBy([...cats], ([, c]) => c.g),
       )
         .map(
           ([g, l]) =>
             `<div><h3>${g}</h3><ul>${l
-              .sort((a, b) => (g === "By decade" ? (a[1].title < b[1].title ? -1 : 1) : b[1].l.length - a[1].l.length))
+              .sort((a, b) =>
+                g === "By decade"
+                  ? a[1].title < b[1].title
+                    ? -1
+                    : 1
+                  : b[1].l.length - a[1].l.length || a[1].title.localeCompare(b[1].title),
+              )
               .map(([k, c]) => `<li>${A(k)} <small>${c.l.length}</small></li>`)
               .join("")}</ul></div>`,
         )

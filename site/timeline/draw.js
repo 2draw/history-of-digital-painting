@@ -2,13 +2,13 @@
 const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[c]);
 
 const CATS = {
-  web: ["Web apps", "you draw in the browser"],
-  canvas: ["Shared canvases", "that people draw on together"],
-  game: ["Drawing games", "to play with others"],
-  desktop: ["Desktop apps", "that began on a computer"],
-  mobile: ["Phone and tablet apps", "that began on one"],
-  console: ["Game consoles", "with a way to draw"],
-  art: ["Art websites", "to post pictures on, not to draw with"],
+  web: ["Web apps", "To draw in the browser"],
+  canvas: ["Shared canvases", "Drawn on by several people"],
+  game: ["Drawing games", "To play with others"],
+  desktop: ["Desktop apps", "That began on a computer"],
+  mobile: ["Phone and tablet apps", "That began on one"],
+  console: ["Game consoles", "With a way to draw"],
+  art: ["Art websites", "To post pictures on"],
 };
 const ERAS = {
   applet: "Java applets and their boards",
@@ -83,7 +83,7 @@ const orgN = (l = tools) => {
 
 function sections(main, node, kin, home) {
   if (group === "type") return [Object.entries(ERAS), home];
-  if (group === "") return [[["all", "All tools"]], () => "all"];
+  if (group === "") return [[["all", "All apps"]], () => "all"];
   if (group === "decade") {
     const d = (t) => (t.year < 1990 ? "1970s and 1980s" : Math.floor(t.year / 10) * 10 + "s");
     return [[...new Set([...main].sort((a, b) => a.year - b.year).map(d))].map((k) => [k, k]), d];
@@ -106,7 +106,7 @@ function sections(main, node, kin, home) {
           .filter((x) => x[0] !== "~")
           .sort((a, b) => c[b] - c[a] || a.localeCompare(b))
           .map((x) => [x, x]),
-        ["~c", "Companies with one tool here"],
+        ["~c", "Companies with one app here"],
         ["~p", "People and small teams"],
         ["~m", "Open communities"],
         ["~u", "Maker not known"],
@@ -244,7 +244,7 @@ function map() {
     nm = (t) => (lw(t.name, t) > 165 ? fit(t.name, 164, fs(t) * 0.56) : t.name);
   const all = picked();
   if (!all.length) {
-    s.innerHTML = '<text class="ax" x="16" y="40">No tools match these filters.</text>';
+    s.innerHTML = '<text class="ax" x="16" y="40">No apps match these filters.</text>';
     s.setAttribute("viewBox", `0 0 ${W} 70`);
     s.setAttribute("width", W);
     s.setAttribute("height", 70);
@@ -442,7 +442,7 @@ function map() {
         n = main.filter((t) => !t.ghost && CAT[sec(t)] === c).length,
         tw = wide(CATS[c][0], 11.6);
       y += y > TOP + 60 ? 14 : 4;
-      out += `<rect x="0" y="${y}" width="${W}" height="34" fill="var(--lav)"></rect><text class="ch" x="${tx}" y="${y + 25}">${CATS[c][0]}</text><text class="cs" x="${tx + tw + 12}" y="${y + 23}">${n} ${CATS[c][1]}</text>`;
+      out += `<rect x="0" y="${y}" width="${W}" height="34" fill="var(--lav)"></rect><text class="ch" x="${tx}" y="${y + 25}">${CATS[c][0]}</text><text class="cs" x="${tx + tw + 12}" y="${y + 23}">${CATS[c][1]}</text>`;
       y += 42;
     }
     if (group !== "type" || title !== CATS[CAT[era]]?.[0]) out += `<text class="eh hl" x="${tx}" y="${y + 22}">${esc(title)}</text>`;
@@ -613,5 +613,5 @@ function map() {
           `<span><svg width="38" height="12"><line x1="1" x2="37" y1="6" y2="6" stroke="${v[0]}" stroke-width="3" stroke-dasharray="${v[1]}"></line></svg>${v[2]}</span>`,
       )
       .join("") +
-    `<span class="mo2">Point at a tool for its picture and its links to other sections</span>`;
+    `<span class="mo2">Point at an app for its picture and its links to other sections</span>`;
 }

@@ -20,7 +20,7 @@ The site is now an illustrated encyclopedia, with a page for every app and pictu
 - 2draw.net's 2002 front page is shown with all of its pictures.
 - The main page has 24 odd facts, six at a time, and a list of everything new in 2026.
 - A link to any page shows a card of its own on social sites and in messages.
-- About 200 sentences are clearer, by a new [writing guide](https://github.com/2draw/history-of-digital-painting/blob/main/STYLE.md).
+- About 200 sentences were rewritten to a new [writing guide](https://github.com/2draw/history-of-digital-painting/blob/main/STYLE.md).
 - The under construction sign is signed Paul Horn and dated February 12, 1996. Archive Team saved it from a GeoCities page.
 - The [About page](https://history-of-digital.2draw.net/wiki/about) says how the site is made with AI.
 - In dark mode the lines are black.

@@ -389,7 +389,7 @@ export default P.flatMap(([e, w, h]) => [
           "picture heights " + JSON.stringify(im),
         );
         await p.evaluate(() => {
-          document.querySelector("#touch-and-the-pencil-2008-to-2019").scrollIntoView();
+          document.querySelector("#touch-and-the-pencil-2008-to-2015").scrollIntoView();
         });
         await p.settle();
         await t.shot(p, `pic-${w}`);

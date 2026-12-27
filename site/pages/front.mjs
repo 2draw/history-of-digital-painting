@@ -26,7 +26,7 @@ const FACTS = [
     "flash",
     "[[flash|Flash]] grew out of a drawing program for [[how-drawing-tablets-work|pen computers]], the tablets of the early 1990s.",
   ],
-  ["sketchbook", "A [[how-drawing-tablets-work|magnetic pen]] needs no battery. The tablet’s own field powers it."],
+  ["artrage", "[[artrage]] won Microsoft’s contest for [[how-drawing-tablets-work|Tablet PC]] programs in December 2004."],
   ["mariopaint", "[[mariopaint]] came in a box with a mouse, and could save one picture at a time."],
   ["drawsomething", "Zynga paid $180 million for the maker of [[drawsomething]] the month after the game came out."],
   ["superpaint", "[[superpaint]] drew graphics for NASA’s Pioneer missions to Venus and Saturn."],
@@ -57,7 +57,7 @@ export const writeFront = () => {
       `<main class="front"><div class="words" id="main"><h1>${NAME}</h1><div class="hello"><p class="intro">An <a href="${REPO}">open source</a> illustrated encyclopedia of drawing and painting apps, 1973 to today.</p><p class="by">${WORDS.byline}</p>${signed}</div></div>
 <div class="pal"><ul role="list"><li class="big story"><a class="go" href="${url("history")}">${tag}${cover("history")}<span class="lb"><b>${esc(P.get("history").title)}</b><small>From SuperPaint to apps built with AI</small></span></a></li>
 <li class="big mapt"><a class="go" href="/wiki/timeline"><picture class="pc"><source media="(max-width:540px) and (prefers-color-scheme:dark)" srcset="/wiki/part/slim-dark.webp"><source media="(max-width:540px)" srcset="/wiki/part/slim-light.webp"><source media="(prefers-color-scheme:dark)" srcset="/wiki/part/wide-dark.webp"><img src="/wiki/part/wide-light.webp" alt="Part of the map: PaintBBS, Shi-Painter, Kleki, Lascaux Sketch, 2draw.net, and OekakiPoteto, joined by lines." fetchpriority="high"></picture><span class="lb"><b>Timeline</b><small>What came when, and how it connects</small></span></a></li>
-<li class="mid wide">${tile("oekaki", cover("oekaki"), "Drawing on the web, from Japan in 1999")}</li>
+<li class="mid wide">${tile("oekaki", cover("oekaki"), "Draw on a page and post it, from Japan in 1999")}</li>
 <li class="mid">${tile("natural-media", cover("natural-media"), "Oils, watercolor, and ink")}</li>
 <li class="mid">${tile("ai-built", cover("ai-built"), `${tools.filter((t) => t.tags?.ai === "yes").length} apps from 2026, ${tools.filter((t) => t.tags?.ai === "yes" && t.demo).length} of them demos`, "Built with AI")}</li>
 <li class="mid">${tile("index", `<span class="pc ics">${["macpaint", "kidpix", "photoshop", "oekakibbs", "clipstudio", "krita", "procreate", "aseprite"].map((id) => icon(T.get(id), 32)).join("")}</span>`, `${tools.length}, by kind, decade, or featureset`, "All apps")}</li>
