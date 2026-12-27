@@ -12,16 +12,16 @@ and all app icons belong to their makers and are not in this repo; their credits
 | `screens/gimp-2_6-2008.webp` | GIMP | The GIMP Team, gimp.org | CC BY-SA 4.0 (site license) | [gimp.org](https://www.gimp.org/release-notes/gimp-2.6.html) |
 | `screens/gimp-3_0-2025.webp` | GIMP | Illustration by Aryeom (ZeMarmot), gimp.org | CC BY-SA 4.0 | [gimp.org](https://www.gimp.org/screenshots/Screenshot-gimp-3.0-painting.jpg) |
 | `screens/ibispaint.webp` | ibisPaint | 씰Seal, Wikimedia Commons | CC BY 3.0 | [commons.wikimedia.org](https://commons.wikimedia.org/wiki/File:IbisPaint_X_on_iPad.jpg) |
-| `screens/illustbook-paint.webp` | イラブペイント (Illustbook paint) | abars, illustbook project | MIT (illustbook repository) | [github.com](https://github.com/abars/illustbook_ipad) |
+| `screens/illustbook-paint.webp` | イラブペイント (Illustbook paint) | abars, illustbook project | MIT (illustbook repository) | [GitHub](https://github.com/abars/illustbook_ipad) |
 | `screens/inkscape-1_0-2020.webp` | Inkscape | Rizky Djati Munggaran / Inkscape developers | CC BY-SA 3.0 | [inkscape.org](https://inkscape.org/~bryce/%E2%98%85screenshot-freedom-machine-inkscape-10) |
 | `screens/mypaint.webp` | MyPaint | LunaVorax, Wikimedia Commons | Public domain | [commons.wikimedia.org](https://commons.wikimedia.org/wiki/File:MyPaint_v1.1.0_screenshot.png) |
-| `screens/procraft.webp` | ProCraft | bearcraft-studios | MIT OR Apache-2.0 (repository license) | [github.com](https://github.com/bearcraft-studios/procraft) |
+| `screens/procraft.webp` | ProCraft | bearcraft-studios | MIT or Apache-2.0 (repository license) | [GitHub](https://github.com/bearcraft-studios/procraft) |
 | `screens/sodipodi.webp` | Sodipodi | Sodipodi Community (software), Michael Krahe (drawing), via Wikimedia Commons | GPL | [commons.wikimedia.org](https://commons.wikimedia.org/wiki/File:Sodipodi.png) |
 | `screens/tuxpaint.webp` | Tux Paint | Bill Kendrick, via Wikimedia Commons | Public domain | [commons.wikimedia.org](https://commons.wikimedia.org/wiki/File:Tuxpaint-drawing.png) |
 | `wiki/applepencil.webp` | Apple Pencil | FASTILY | CC BY-SA 4.0 | [commons.wikimedia.org](https://commons.wikimedia.org/wiki/File:Apple_Pencil_1_2019-01-27_(cropped).jpg) |
 | `wiki/cintiq.webp` | Wacom Cintiq 13HD | David Revoy | CC BY 4.0 | [commons.wikimedia.org](https://commons.wikimedia.org/wiki/File:Penciling_on_Wacom_Cintiq_13HD_by_David_Revoy.jpg) |
 | `wiki/galaxynote.webp` | Samsung Galaxy Note II | Beamish4 | CC BY 4.0 | [commons.wikimedia.org](https://commons.wikimedia.org/wiki/File:Samsung_Galaxy_Note_II_(with_S-Pen)_-_Front.jpg) |
-| `wiki/intuos.webp` | Wacom Intuos4 | Joe Ravi | CC BY-SA 3.0 | [commons.wikimedia.org](https://commons.wikimedia.org/wiki/File:Wacom_Intuos4_Pen_Tablet.jpg) |
+| `wiki/intuos.webp` | A later Wacom tablet, the Intuos4 | Joe Ravi | CC BY-SA 3.0 | [commons.wikimedia.org](https://commons.wikimedia.org/wiki/File:Wacom_Intuos4_Pen_Tablet.jpg) |
 | `wiki/koalapad.webp` | KoalaPad | Alex Lozupone | CC BY-SA 4.0 | [commons.wikimedia.org](https://commons.wikimedia.org/wiki/File:Koalapad_loz_CIMG1891.jpg) |
 | `wiki/lightpen.webp` | Light pen | Gregory Lloyd | CC BY 2.0 | [commons.wikimedia.org](https://commons.wikimedia.org/wiki/File:HypertextEditingSystemConsoleBrownUniv1969.jpg) |
 | `wiki/pencomputer.webp` | GRiD Convertible 2260 | ressedue | CC BY 2.0 | [commons.wikimedia.org](https://commons.wikimedia.org/wiki/File:GRiD_2260_134241_Padenrich_Ave.jpg) |

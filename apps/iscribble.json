@@ -381,7 +381,7 @@
  "try": [
   {
    "url": "https://malmal.app/",
-   "label": "malmal, where its address now leads",
+   "label": "malmal, its new address",
    "kind": "browser",
    "platform": "Browser",
    "price": "free",
