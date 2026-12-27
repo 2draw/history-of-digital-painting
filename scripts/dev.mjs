@@ -251,7 +251,7 @@ export async function start(port = PORT) {
       }
     }
     // A picture that git leaves out comes from the live site.
-    if (!file(u.pathname) && u.pathname.slice(1) in json("data/pictures.json")) {
+    if (!file(u.pathname) && (/^\/icon-\d+\.png$/.test(u.pathname) || u.pathname.slice(1) in json("data/pictures.json"))) {
       a.writeHead(302, { location: "https://history-of-digital.2draw.net" + u.pathname });
       return a.end();
     }
