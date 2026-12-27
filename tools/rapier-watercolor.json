@@ -313,7 +313,7 @@
  "era": "browser",
  "oekaki": false,
  "parents": [],
- "story": "Rapier is a toolbox and Markdown text editor. Its watercolor editor paints on the graphics card.[^1,3] It was online by October 5, 2026,[^6] and its GitHub repository followed at the end of the month.[^5] Watercolor paintings can be made in the browser, on several platforms, or from a single HTML file.[^2]",
+ "story": "Rapier is a toolbox and Markdown text editor. Its watercolor editor paints on the graphics card.[^1,3] Rapier was online by October 5, 2026,[^6] and its GitHub repository followed at the end of the month.[^5] Watercolor paintings can be made in the browser, on several platforms, or from a single HTML file.[^2]",
  "cites": {
   "year": [
    6,

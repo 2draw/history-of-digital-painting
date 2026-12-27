@@ -293,7 +293,7 @@
  "oekaki": false,
  "origin": "Hong Kong",
  "parents": [],
- "story": "Siu Chi Hsu and Irene H.H. Lee published skeletal strokes at SIGGRAPH in 1994, and their Hong Kong company Creature House built Expression on them.[^3,6] Fractal Design, the maker of Painter, sold it from 1996.[^1] Microsoft bought Creature House in 2003 and released a rewritten program, Expression Design, in 2007.[^5,6,7] In December 2012 Microsoft made it free and stopped work on it.[^7]",
+ "story": "Siu Chi Hsu and Irene H.H. Lee presented skeletal strokes, which bend any drawing along a path, at the SIGGRAPH conference in 1994. Their Hong Kong company, Creature House, built Expression on them.[^3,6] Fractal Design, the maker of Painter, sold it from 1996.[^1] Microsoft bought Creature House in 2003 and released a rewritten program, Expression Design, in 2007.[^5,6,7] In December 2012 Microsoft made it free and stopped work on it.[^7]",
  "cites": {
   "year": [
    1

@@ -101,7 +101,7 @@
  "oekaki": false,
  "origin": null,
  "parents": [],
- "story": "FlockDraw, a shared canvas in Flash, was online by December 2009.[^1] FlockMod started as a modification of FlockDraw and later moved to its own servers, no longer depending on FlockDraw.[^2] It moved to its own domain, flockmod.com, in January 2014, and by March offered a desktop version that supported tablet pressure.[^6,8] It once ran under Flash and was later rebuilt on newer web standards.[^3] It is still running.[^4]",
+ "story": "FlockDraw, a shared canvas in Flash, was online by December 2009.[^1] FlockMod started as a modification of FlockDraw and later moved to its own servers, no longer depending on FlockDraw.[^2] It moved to its own domain, flockmod.com, in January 2014, and by March offered a desktop version that supported tablet pressure.[^6,8] A version rebuilt without Flash came out in December 2020.[^3] It is still running.[^4]",
  "features": {
   "browser": {
    "v": "yes",
