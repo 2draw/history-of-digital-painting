@@ -40,6 +40,7 @@ const look = async ([list, w, h]) => {
       W,
       over: d.documentElement.scrollWidth - W,
       h1: d.querySelectorAll("h1").length,
+      cut: [...d.querySelectorAll(".gal figure")].filter((f) => f.offsetWidth > f.parentElement.clientWidth + 1).length,
       wide: [...d.querySelectorAll("main *")]
         .filter((e) => !e.closest(".tw") && !e.closest("sup") && e.getBoundingClientRect().right > W + 1)
         .slice(0, 2)
@@ -72,6 +73,7 @@ const PARTS = 4,
             t.ok("is there " + r.u, r.status === 200 && r.W === w, r);
             t.ok("fits " + r.u, r.over <= 0, r);
             t.ok("one h1 " + r.u, r.h1 === 1, r.h1);
+            t.ok("extra pictures fit " + r.u, !r.cut, r.cut);
           }
           t.ok("no script error in " + some.join(", "), !p.errs.length, p.errs);
         }

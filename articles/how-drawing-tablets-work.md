@@ -51,6 +51,7 @@ These programs used it:
 - [[chibipaint]].[^chibipaint:10]
 - [[ratemydrawings]], in its JavaDraw app.[^ratemydrawings:12]
 - [[paintchat]], in version 3.66.[^paintchat:8]
+- [[fatpaint]], a Flash app, from November 2010.[^fatpaint:3,fatpaint:4]
 
 JTablet was made for Windows. JTablet 2, an alpha tested in 2010, added the Mac.[^artgrounds:20,jtsite]
 ## The Galaxy Note, 2011

@@ -2,6 +2,10 @@
 
 What changed each day, newest first. Every edit is in the history on GitHub.
 
+## 2026-12-29
+
+[Fatpaint](https://history-of-digital.2draw.net/wiki/fatpaint), a Flash app that read pen pressure through JTablet, has a page.
+
 ## 2026-12-27
 
 Every page was read again and checked against its sources. Almost every app page changed.

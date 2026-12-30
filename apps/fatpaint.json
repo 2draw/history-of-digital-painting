@@ -1,0 +1,401 @@
+{
+ "id": "fatpaint",
+ "name": "Fatpaint",
+ "maker": "Mario Gomes Cavalcanti (Mersica)",
+ "kind": "web-app",
+ "status": "abandoned",
+ "url": "https://web.archive.org/web/20101204001019/http://www.fatpaint.com/",
+ "platforms": "Web browser (Flash)",
+ "price": "Free, with a $9 Pro subscription",
+ "tech": "Flash, with Java for pen tablets",
+ "summary": "A browser app for painting, vector drawing, and page layout. Its drawings could be printed on T-shirts and mugs.",
+ "traction": "unknown",
+ "lastChecked": "2026-12-29",
+ "sources": [
+  {
+   "url": "https://web.archive.org/web/20110511035231/http://www.doeswhat.com/2011/04/07/interview-with-mario-gomes-cavalcanti-fatpaint/",
+   "title": "Interview with Mario Cavalcanti (Fatpaint)",
+   "site": "DoesWhat",
+   "date": "2011-04-07",
+   "read": "2026-12-29"
+  },
+  {
+   "url": "https://web.archive.org/web/20170912112729/https://www.pcmag.com/article2/0,2817,2387335,00.asp",
+   "title": "Fatpaint Review & Rating",
+   "by": "Jill Duffy",
+   "site": "PC Magazine",
+   "date": "2011-06-21",
+   "read": "2026-12-29"
+  },
+  {
+   "url": "https://web.archive.org/web/20101210081414/http://www.fatpaint.com/wp/",
+   "title": "Fatpaint blog, October and November 2010",
+   "by": "Mario Gomes Cavalcanti",
+   "site": "fatpaint.com",
+   "date": "2010-11-04",
+   "read": "2026-12-29"
+  },
+  {
+   "url": "https://jtablet.cellosoft.com/develop.html",
+   "title": "JTablet for developers",
+   "by": "Marcello Bastéa-Forte",
+   "site": "jtablet.cellosoft.com",
+   "read": "2026-12-29"
+  },
+  {
+   "url": "https://web.archive.org/web/20101019122845/http://www.fatpaint.com/aboutcompany",
+   "title": "About Fatpaint",
+   "by": "Mersica",
+   "site": "fatpaint.com",
+   "read": "2026-12-29"
+  },
+  {
+   "url": "https://web.archive.org/web/20120512032841/http://www.fatpaint.com/en/brush_painting_tutorial/free-web-based-online-paint-software-how-to-paint-picture",
+   "title": "Paint Online, Free Picture Coloring, How To Paint",
+   "by": "Mersica",
+   "site": "fatpaint.com",
+   "read": "2026-12-29"
+  },
+  {
+   "url": "https://web.archive.org/web/20101019184522/http://www.fatpaint.com/features",
+   "title": "Features",
+   "by": "Mersica",
+   "site": "fatpaint.com",
+   "read": "2026-12-29"
+  },
+  {
+   "url": "https://web.archive.org/web/20110206112829/http://www.makeuseof.com/dir/fatpaint-advanced-image-editing/",
+   "title": "Fatpaint: Advanced Image Editing, Vector & Paint Application",
+   "by": "MOin",
+   "site": "MakeUseOf",
+   "date": "2010-12-03",
+   "read": "2026-12-29"
+  },
+  {
+   "url": "https://web.archive.org/web/20170603015949/http://www.fatpaint.com/",
+   "title": "Fatpaint front page, June 2017",
+   "by": "Mersica",
+   "site": "fatpaint.com",
+   "read": "2026-12-29"
+  },
+  {
+   "url": "https://web.archive.org/web/20250710005254/http://www.fatpaint.com/",
+   "title": "Fatpaint’s address, leading to MakeWebVideo, July 2025",
+   "by": "Mersica",
+   "site": "fatpaint.com",
+   "read": "2026-12-29"
+  }
+ ],
+ "year": 2010,
+ "yearNote": "beta in April 2010; open to everyone in April 2011, by PC Magazine’s account",
+ "ended": 2025,
+ "endedNote": "its address led to MakeWebVideo by July 2025",
+ "era": "browser",
+ "oekaki": false,
+ "origin": null,
+ "parents": [],
+ "story": "Mario Gomes Cavalcanti had the idea for Fatpaint in 2002 and began writing it in 2005, when Flash 8 came out.[^1] The beta opened in April 2010.[^2] That October the site took the name Fatpaint, and on November 4 it added pen pressure,[^3] read through Java with the JTablet plug-in.[^3,4] Zazzle did the printing.[^7] Cavalcanti’s company, Mersica, later made MakeWebVideo, a video maker.[^9] Fatpaint’s address led there by July 2025.[^10]",
+ "features": {
+  "browser": {
+   "v": "partial",
+   "note": "Needed Flash",
+   "src": [
+    5
+   ]
+  },
+  "ipad": {
+   "v": "unknown"
+  },
+  "iphone": {
+   "v": "no",
+   "note": "Needed Flash, which iPhones never ran"
+  },
+  "android": {
+   "v": "unknown"
+  },
+  "desktop": {
+   "v": "unknown"
+  },
+  "offline": {
+   "v": "unknown"
+  },
+  "gpu": {
+   "v": "unknown"
+  },
+  "free": {
+   "v": "yes",
+   "src": [
+    8,
+    9
+   ]
+  },
+  "once": {
+   "v": "unknown"
+  },
+  "subscription": {
+   "v": "partial",
+   "note": "Pro, $9",
+   "src": [
+    9
+   ]
+  },
+  "opensource": {
+   "v": "unknown"
+  },
+  "noaitraining": {
+   "v": "unknown"
+  },
+  "aifeatures": {
+   "v": "no"
+  },
+  "noaccount": {
+   "v": "yes",
+   "src": [
+    2
+   ]
+  },
+  "pigment": {
+   "v": "unknown"
+  },
+  "wetblend": {
+   "v": "unknown"
+  },
+  "watercolor": {
+   "v": "unknown"
+  },
+  "impasto": {
+   "v": "unknown"
+  },
+  "drying": {
+   "v": "unknown"
+  },
+  "ground": {
+   "v": "unknown"
+  },
+  "palette": {
+   "v": "unknown"
+  },
+  "knife": {
+   "v": "unknown"
+  },
+  "pressure": {
+   "v": "yes",
+   "note": "Through the JTablet plug-in",
+   "src": [
+    3,
+    4
+   ]
+  },
+  "tilt": {
+   "v": "unknown"
+  },
+  "bristles": {
+   "v": "unknown"
+  },
+  "brusheditor": {
+   "v": "yes",
+   "note": "Make your own brushes and sets",
+   "src": [
+    6
+   ]
+  },
+  "brushimport": {
+   "v": "unknown"
+  },
+  "smudge": {
+   "v": "yes",
+   "src": [
+    6
+   ]
+  },
+  "smoothing": {
+   "v": "unknown"
+  },
+  "layers": {
+   "v": "yes",
+   "src": [
+    6
+   ]
+  },
+  "infinite": {
+   "v": "unknown"
+  },
+  "vector": {
+   "v": "yes",
+   "src": [
+    7
+   ]
+  },
+  "guides": {
+   "v": "yes",
+   "note": "Rulers and a grid"
+  },
+  "selection": {
+   "v": "yes",
+   "note": "Also turns, bends, and skews in 3D",
+   "src": [
+    6
+   ]
+  },
+  "animation": {
+   "v": "unknown"
+  },
+  "blendmodes": {
+   "v": "yes",
+   "src": [
+    6
+   ]
+  },
+  "layermasks": {
+   "v": "unknown"
+  },
+  "symmetry": {
+   "v": "unknown"
+  },
+  "text": {
+   "v": "yes",
+   "note": "981 fonts",
+   "src": [
+    7
+   ]
+  },
+  "photos": {
+   "v": "yes",
+   "note": "Also from Flickr, Picasa, and image searches",
+   "src": [
+    2
+   ]
+  },
+  "filters": {
+   "v": "yes",
+   "note": "Blur, glow, bevel, and color changes",
+   "src": [
+    7
+   ]
+  },
+  "undo": {
+   "v": "unknown"
+  },
+  "timelapse": {
+   "v": "unknown"
+  },
+  "replay": {
+   "v": "unknown"
+  },
+  "deterministic": {
+   "v": "unknown"
+  },
+  "editablestrokes": {
+   "v": "unknown"
+  },
+  "psd": {
+   "v": "unknown"
+  },
+  "agentapi": {
+   "v": "unknown"
+  },
+  "plugins": {
+   "v": "unknown"
+  },
+  "cloudsync": {
+   "v": "unknown"
+  },
+  "multiplayer": {
+   "v": "unknown"
+  },
+  "gallery": {
+   "v": "yes"
+  },
+  "chat": {
+   "v": "unknown"
+  },
+  "contests": {
+   "v": "unknown"
+  },
+  "game": {
+   "v": "unknown"
+  },
+  "boardpost": {
+   "v": "unknown"
+  },
+  "tones": {
+   "v": "unknown"
+  },
+  "masks": {
+   "v": "unknown"
+  }
+ },
+ "cites": {
+  "year": [
+   2
+  ],
+  "ended": [
+   10
+  ],
+  "maker": [
+   5
+  ],
+  "platforms": [
+   5
+  ],
+  "price": [
+   9
+  ],
+  "tech": [
+   5,
+   3
+  ],
+  "summary": [
+   7
+  ]
+ },
+ "icon": {
+  "file": "icons/fatpaint.webp",
+  "url": "https://web.archive.org/web/2012/http://www.fatpaint.com/images/draw-paint-design-graphics-on-dtp-photo-editor-100x100.png",
+  "title": "Fatpaint’s handprint logo",
+  "by": "Mersica",
+  "site": "fatpaint.com",
+  "read": "2026-12-29",
+  "note": "From its site, through the Internet Archive"
+ },
+ "orgs": [
+  "Mersica"
+ ],
+ "byKind": "company",
+ "shot": {
+  "file": "screens/fatpaint.webp",
+  "w": 580,
+  "h": 327,
+  "alt": "Fatpaint’s editor: Step 1: Use a tablet, with a photo of a Wacom Bamboo and an Install tablet software button, next to the project settings.",
+  "by": "MakeUseOf",
+  "url": "https://web.archive.org/web/20110206112829/http://www.makeuseof.com/dir/fatpaint-advanced-image-editing/",
+  "site": "makeuseof.com",
+  "how": "press",
+  "version": "December 2010",
+  "read": "2026-12-29"
+ },
+ "pics": [
+  {
+   "file": "screens/fatpaint-brushes.webp",
+   "w": 580,
+   "h": 400,
+   "alt": "Fatpaint’s brush window: a long list of brush sets on the left, and eleven grungy brushes from one of them.",
+   "by": "MakeUseOf",
+   "url": "https://web.archive.org/web/20110206112829/http://www.makeuseof.com/dir/fatpaint-advanced-image-editing/",
+   "site": "makeuseof.com",
+   "how": "press",
+   "version": "brush sets, December 2010",
+   "read": "2026-12-29"
+  }
+ ],
+ "tags": {
+  "platforms": [
+   "Web"
+  ],
+  "cost": "free with paid extras",
+  "open": "unknown",
+  "draw": true,
+  "ai": "no"
+ },
+ "size": "indie"
+}
