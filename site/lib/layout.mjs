@@ -81,9 +81,10 @@ ${home ? '<div class="hm">' : ""}<header class="bar"><a class="logo" href="/"><i
   ["articles", "Articles", p.a || p.k === "articles"],
   ["all", "Apps", p.t || p.f || p.c || p.k === "index"],
   ["timeline", "Timeline", p.k === "timeline"],
+  ["feedback", "Feedback", p.k === "feedback", "fb"],
 ]
-  .map(([u, l, on]) => `<a href="/wiki/${u}"${on ? ' aria-current="true"' : ""}>${l}</a>`)
-  .join("")}<a href="/wiki/feedback" class="fb">Feedback</a><a href="/wiki/all" id="rnd">Random</a></nav></header>
+  .map(([u, l, on, c]) => `<a href="/wiki/${u}"${c ? ` class="${c}"` : ""}${on ? ' aria-current="true"' : ""}>${l}</a>`)
+  .join("")}<a href="/wiki/all" id="rnd">Random</a></nav></header>
 ${body}${home ? "</div>" : ""}
 ${p.k === "timeline" ? "" : `<footer class="foot">${p.k === "home" ? "" : note}<p><a href="/wiki/about">About</a> · <a href="/wiki/changes">Changelog</a> · <a href="${REPO}">Open source on GitHub</a>: MIT code, CC BY 4.0 text and data</p></footer>`}
 ${p.k === "timeline" ? `<script src="/wiki/map.js" defer></script>` : ""}<script src="/wiki/wiki.js" defer></script></body></html>`;

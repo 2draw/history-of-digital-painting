@@ -157,6 +157,16 @@ export default [
         const r = await at();
         t.ok("not an article: " + u, !r.head && r.label === l && r.menu === "Apps", r);
       }
+      for (const [u, l] of [
+        ["articles", "Articles"],
+        ["all", "Apps"],
+        ["timeline", "Timeline"],
+        ["feedback", "Feedback"],
+      ]) {
+        await p.goto(t.wiki + u);
+        const on = await p.$$eval(".nav [aria-current]", (x) => x.map((a) => a.textContent));
+        t.ok("the menu marks its own page: " + u, on.join() === l, on);
+      }
       await p.goto(t.wiki + "all");
       t.ok(
         "no article among the tools",
