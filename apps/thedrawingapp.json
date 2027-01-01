@@ -266,29 +266,29 @@
   }
  },
  "kind": "app",
- "lastChecked": "2026-12-23",
- "maker": "Not stated on the site",
+ "lastChecked": "2027-01-01",
+ "maker": "Jens Claessens",
  "name": "The Drawing App",
- "platforms": "macOS, Windows, iPad (invite beta)",
+ "platforms": "macOS, Windows, iPad (beta)",
  "price": "To be announced; site says zero subscription",
  "sources": [
   {
    "url": "https://thedrawing.app/all-in-one",
    "title": "All in one",
    "site": "The Drawing App",
-   "read": "2026-12-23"
+   "read": "2027-01-01"
   },
   {
    "url": "https://thedrawing.app/",
    "title": "The Drawing App",
    "site": "The Drawing App",
-   "read": "2026-12-23"
+   "read": "2027-01-01"
   },
   {
    "url": "https://thedrawing.app/pricing",
    "title": "Pricing",
    "site": "The Drawing App",
-   "read": "2026-12-23"
+   "read": "2027-01-01"
   },
   {
    "url": "https://thedrawing.app/3d-reference-tool",
@@ -301,24 +301,44 @@
    "title": "Make it your own",
    "site": "The Drawing App",
    "read": "2026-12-23"
+  },
+  {
+   "url": "https://thedrawing.app/contact",
+   "title": "Contact",
+   "site": "The Drawing App",
+   "read": "2027-01-01"
+  },
+  {
+   "read": "2027-01-01",
+   "title": "The Drawing App’s Gumroad grant and open beta",
+   "by": "@JensClaessens",
+   "site": "X",
+   "date": "2027-01-01",
+   "url": "https://x.com/JensClaessens/status/2139135040743190559"
+  },
+  {
+   "url": "https://thedrawing.app/download",
+   "title": "Download the beta",
+   "site": "The Drawing App",
+   "read": "2027-01-01"
   }
  ],
  "status": "beta",
  "strengths": "Built-in 3D reference tool with 3,058 motion clips, plus Photoshop brush import the maker says matches within 99%.",
- "summary": "A drawing app with a reference board, timed poses, painting, perspective grids, flipbook animation, recording, and a posable 3D figure.",
+ "summary": "A drawing app that its maker describes as Photoshop made for artists, with a reference board, timed poses, perspective grids, and a posable 3D figure.",
  "tech": "GPU brush engine; sculpt mode based on SculptGL; text based on Pretext; MetaHuman face rig",
- "traction": "Unknown; beta open to a small group of artists by request",
+ "traction": "Unknown",
  "url": "https://thedrawing.app/all-in-one",
  "year": 2026,
- "yearNote": "in closed beta in December 2026",
+ "yearNote": "in beta since 2026",
  "era": "studio",
  "oekaki": false,
  "parents": [],
- "story": "In December 2026 The Drawing App was in a beta open to a small group of artists by request.[^2] The price is to be announced before release.[^3]",
+ "story": "Jens Claessens announced an open beta on January 1, 2027, along with a grant of $2,000 a month from Gumroad.[^7] Anyone can install it on an iPad; on Mac or Windows, artists ask for a key.[^8,2] The price is to be announced before release.[^3]",
  "cites": {
   "platforms": [
    2,
-   3
+   8
   ],
   "price": [
    3,
@@ -328,20 +348,21 @@
    1,
    4
   ],
-  "traction": [
-   2
-  ],
   "strengths": [
    4,
    1
   ],
   "summary": [
+   7,
    1,
-   4,
-   2
+   4
   ],
   "year": [
    2
+  ],
+  "maker": [
+   6,
+   7
   ]
  },
  "icon": {
@@ -353,8 +374,10 @@
   "read": "2026-12-23",
   "note": "From thedrawing.app"
  },
- "orgs": [],
- "byKind": "unknown",
+ "orgs": [
+  "Jens Claessens"
+ ],
+ "byKind": "people",
  "shot": {
   "file": "screens/thedrawingapp.webp",
   "w": 1280,
@@ -380,12 +403,20 @@
  },
  "try": [
   {
+   "url": "https://testflight.apple.com/join/AJVwZbRw",
+   "label": "TestFlight",
+   "kind": "download",
+   "platform": "iPad",
+   "price": "free",
+   "checked": "2027-01-01"
+  },
+  {
    "url": "https://thedrawing.app/",
    "label": "Request the beta",
    "kind": "download",
-   "platform": "Mac, Windows, and iPad",
+   "platform": "Mac and Windows",
    "price": "unknown",
-   "checked": "2026-12-23"
+   "checked": "2027-01-01"
   }
  ],
  "approx": [

@@ -8,6 +8,8 @@ What changed each day, newest first. Every edit is in the history on GitHub.
 
 Makers with two or more apps here have a page, such as [satopian](https://history-of-digital.2draw.net/wiki/maker/satopian), [Adobe](https://history-of-digital.2draw.net/wiki/maker/adobe), and [bitbof](https://history-of-digital.2draw.net/wiki/maker/bitbof). “Made by” on an app’s page links to it. For a well-known company, the page sums up its part in this history and links to Wikipedia for the rest. The page of [Marcello Bastéa-Forte](https://history-of-digital.2draw.net/wiki/maker/marcello-bastea-forte) also says how 2draw.net’s versions of other apps differ.
 
+[The Drawing App](https://history-of-digital.2draw.net/wiki/thedrawingapp) now names its maker, Jens Claessens, and covers its open beta and Gumroad grant.
+
 [Lascaux Pro](https://history-of-digital.2draw.net/wiki/lascauxpro) has new screenshots, and apps from 2026 that are still being worked on now say “2026–present”.
 
 An app’s page names its maker under the title, so apps now go by their short names: Illustrator, Flash, Fresco, Painter, and Photoshop Sketch. An app that was renamed goes by the name most people know, as Illustrator Draw does, or adds the new one, as in “Twitter (now X)”.
