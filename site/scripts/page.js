@@ -33,7 +33,7 @@
   addEventListener("click", (e) => { if (!e.target.closest(".find")) close(); });
   // On a phone the search box opens under the header.
   const fb = $("#fb"), bar = $(".bar"); if ($("#srl")) bar.classList.add("open"); fb.addEventListener("click", (e) => { e.preventDefault(); const on = bar.classList.toggle("open"); fb.setAttribute("aria-expanded", on); if (on) q.focus(); });
-  $("#rnd").addEventListener("click", async (e) => { e.preventDefault(); const l = (await load()).filter((x) => !/^(category|feature)\//.test(x[0])); location.href = "/wiki/" + l[Math.floor(Math.random() * l.length)][0]; });
+  $("#rnd").addEventListener("click", async (e) => { e.preventDefault(); const l = (await load()).filter((x) => !/^(category|feature|maker)\//.test(x[0])); location.href = "/wiki/" + l[Math.floor(Math.random() * l.length)][0]; });
   document.querySelectorAll("[data-url]").forEach((x) => (x.textContent = location.origin + location.pathname));
   // Previews, only where there is a real pointer. A link that has its own picture gets none, and a preview does not repeat the link's own words.
   if (matchMedia("(hover:hover) and (pointer:fine)").matches) { let t, out, at, pv; const hide = () => { clearTimeout(t); clearTimeout(out); pv?.remove(); pv = at = null; };

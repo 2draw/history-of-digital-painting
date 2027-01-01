@@ -13,7 +13,7 @@ export default [
       .json("site/wiki/index.json")
       .filter(
         (x) =>
-          !/^(category|feature)\//.test(x[0]) &&
+          !/^(category|feature|maker)\//.test(x[0]) &&
           x[6] !== "Article" &&
           !["about", "how-this-site-works", "feedback", "changes"].includes(x[0]),
       ).length;

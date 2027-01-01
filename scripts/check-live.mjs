@@ -24,6 +24,7 @@ const q = [
   [L + "/wiki/", 301, L + "/"],
   ["http://history-of-digital.2draw.net/tools/krita/", 301, L + "/wiki/krita"],
   [L + "/wiki/category/browser-drawing-tools", 301, L + "/wiki/category/browser-drawing-apps"],
+  [L + "/wiki/category/apps-by-adobe", 301, L + "/wiki/maker/adobe"],
   [L + "/data.json", 200],
   [L + "/robots.txt", 200],
   [L + "/social/card.jpg", 200],
