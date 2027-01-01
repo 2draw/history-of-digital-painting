@@ -1,6 +1,6 @@
 {
  "id": "cgtalk",
- "name": "CGTalk / CGSociety",
+ "name": "CGTalk",
  "kind": "art site",
  "era": "share",
  "maker": "CGNetworks, later Ballistic Media, then The Art Society",
@@ -15,7 +15,7 @@
  "year": 2001,
  "ended": 2024,
  "endedNote": "closed January 8, 2024",
- "summary": "A forum for computer graphics artists, mostly 3D, with critique boards for 2D art and help with Photoshop and other tools.",
+ "summary": "A forum for computer graphics artists, mostly 3D, and later part of CGSociety, with critique boards for 2D art and help with Photoshop and other tools.",
  "story": "CGTalk began in 2001 as a forum for 3D artists.[^1] By January 2002 it also had a 2D critique board, art challenges, job listings, and a Photoshop forum.[^2] In 2005 CGNetworks launched CGSociety, a paid membership for digital artists that proved controversial on the forum.[^3,4] Ballistic Media, an art book publisher, managed CGSociety.[^5] By May 2015 The Art Society owned it.[^7] The forum closed on January 8, 2024, after asking members to save their work.[^8,9]",
  "reach": [
   {
@@ -321,7 +321,8 @@
   ],
   "summary": [
    1,
-   2
+   2,
+   3
   ],
   "parents": []
  },

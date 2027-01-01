@@ -8,7 +8,7 @@
  "platforms": "Windows and Mac",
  "price": "Subscription",
  "tech": "unknown",
- "summary": "A vector drawing and animation program whose files played in web browsers through Flash Player.",
+ "summary": "A vector drawing and animation program whose files played in web browsers through Flash Player. It is now called Animate.",
  "strengths": "It let people send drawings and animation over the early web.",
  "traction": "More than 1 million developers in 2002, by Macromedia's count",
  "lastChecked": "2026-12-23",
@@ -309,7 +309,8 @@
   ],
   "summary": [
    7,
-   1
+   1,
+   3
   ],
   "strengths": [
    1

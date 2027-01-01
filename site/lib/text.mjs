@@ -52,7 +52,7 @@ const PLAIN = new Set(
     ),
   ),
   alias = new Map();
-for (const t of tools) for (const n of [nm(t), ...nm(t).split(" / ")]) if (n.length > 3 && !PLAIN.has(n)) alias.set(n, t.id);
+for (const t of tools) for (const n of [nm(t)]) if (n.length > 3 && !PLAIN.has(n)) alias.set(n, t.id);
 for (const [n, k] of Object.entries({
   Paintbox: "paintbox",
   Painter: "painter",
@@ -74,6 +74,8 @@ for (const [n, k] of Object.entries({
   "Micro Illustrator": null,
   "Illustrator Draw": "adobe-ideas",
   "Adobe Ideas": "adobe-ideas",
+  Klecks: "kleki",
+  CGSociety: "cgtalk",
   "Photoshop Sketch": "adobe-sketch",
   Wacintaki: "wacintaki",
   muro: "deviantart-muro",
