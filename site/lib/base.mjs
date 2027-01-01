@@ -28,7 +28,9 @@ export const slug = (s) =>
     .replace(/[^a-z0-9]+/g, "-")
     .replace(/^-|-$/g, "");
 export const jp = (n) => /[\u3040-\u30ff\u4e00-\u9fff]/.test(n),
-  nm = (t) => (jp(t.name) || /\((Remotional|Facebook app)\)/.test(t.name) ? t.name : t.name.replace(/ \(.*/, ""));
+  nm = (t) => (jp(t.name) || /\((Remotional|Facebook app)\)/.test(t.name) ? t.name : t.name.replace(/ \(.*/, "")),
+  /** Its name as a title, with the one it goes by now: "Twitter (now X)". Sentences use the short one. */
+  titled = (t) => nm(t) + (/ \(now [^)]+\)/.exec(t.name)?.[0] || "");
 export const yr = (t) => (t.approx?.includes("year") ? "c. " : "") + t.year,
   gone = (t) => t.ended && !t.revived,
   // An app that came back runs to today when it has been updated since; its page says when it stopped and returned.

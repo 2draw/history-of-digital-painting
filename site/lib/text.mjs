@@ -130,7 +130,7 @@ export const text = (s, own, link = true) =>
       if ((m = /^\[\^([^\]]+)\]$/.exec(x))) return cite(m[1].split(","), own);
       if ((m = /^\[\[([^\]|]+)(?:\|(.+))?\]\]$/.exec(x))) {
         seen.add(m[1]);
-        return A(m[1], m[2]);
+        return A(m[1], m[2] ?? (T.has(m[1]) ? esc(nm(T.get(m[1]))) : undefined));
       }
       if ((m = /^\[([^\]]+)\]\((https:.+)\)$/.exec(x))) return `<a class="ext" href="${m[2]}">${m[1]}</a>`;
       if ((m = /^\*\*(.+)\*\*$/.exec(x))) return `<b>${m[1]}</b>`;

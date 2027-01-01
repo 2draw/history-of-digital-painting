@@ -10,7 +10,7 @@ Makers with two or more apps here have a page, such as [satopian](https://histor
 
 [Lascaux Pro](https://history-of-digital.2draw.net/wiki/lascauxpro) has new screenshots, and apps from 2026 that are still being worked on now say “2026–present”.
 
-An app’s page names its maker under the title, so apps now go by their short names: Illustrator, Flash, Fresco, Painter, and Photoshop Sketch. An app that was renamed goes by the name most people know, with the other in its first lines: Illustrator Draw was Adobe Ideas.
+An app’s page names its maker under the title, so apps now go by their short names: Illustrator, Flash, Fresco, Painter, and Photoshop Sketch. An app that was renamed goes by the name most people know, as Illustrator Draw does, or adds the new one, as in “Twitter (now X)”.
 
 ## 2026-12-29
 

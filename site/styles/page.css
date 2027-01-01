@@ -148,3 +148,4 @@ body:not(.tl-page){padding-inline:env(safe-area-inset-left,0px) env(safe-area-in
 @media(min-width:541px) and (max-width:700px){.words h1{font-size:calc((100vw - 16px)/14.7);grid-column:1/-1}.words .intro{grid-area:2/1!important}.words .by{grid-area:3/1!important}.words .note{grid-area:2/2/4/3!important}}
 /* A maker's page: the words beside one picture, with their apps under both. */
 .who{display:grid;gap:0 24px}.who>div>:last-child{margin-bottom:0}.who figure{float:none;width:auto;max-width:none;margin:14px 0 0}@media(min-width:620px){.who{grid-template-columns:minmax(0,1fr) 280px;align-items:start}.who figure{margin:4px 0 0}}
+.wi .now{display:inline-block;font-size:.66em;white-space:nowrap}

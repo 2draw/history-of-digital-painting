@@ -2,7 +2,7 @@
 // f:<feature>, or c:<category>.
 import fs from "node:fs";
 import { NOW } from "../timeline/rules.mjs";
-import { T, and, bad, features, gone, nm, root, slug, tools, top3 } from "./base.mjs";
+import { T, and, bad, features, gone, nm, root, slug, titled, tools, top3 } from "./base.mjs";
 export const P = new Map(),
   url = (k) => "/wiki/" + (P.get(k)?.slug ?? bad.push("no page " + k)) + "";
 const add = (k, slug, title, desc, o = {}) => {
@@ -48,7 +48,7 @@ const kindOf = (t) =>
         ? "Webapp"
         : "App";
 for (const id of SITE) if (!T.get(id)) bad.push("no record for the site " + id);
-for (const t of tools) add(t.id, t.id, nm(t), t.summary, { type: kindOf(t), t });
+for (const t of tools) add(t.id, t.id, titled(t), t.summary, { type: kindOf(t), t });
 // Notes to whoever fills in the records, such as "(note price)", stay out of the pages.
 for (const f of features) f.desc = f.desc.replace(/ \(note [^)]*\)/, "").replace(/ Left blank for .*$/, "");
 for (const f of features) add("f:" + f.id, "feature/" + slug(f.label), f.label, f.desc, { type: "Featureset", f });
