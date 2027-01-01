@@ -45,6 +45,14 @@ const look = async ([list, w, h]) => {
         .filter((e) => !e.closest(".tw") && !e.closest("sup") && e.getBoundingClientRect().right > W + 1)
         .slice(0, 2)
         .map((e) => e.tagName + "." + e.className),
+      // A row of pictures that scrolls settles on a picture, wherever it is left.
+      loose: [...d.querySelectorAll(".gal,.trio")].filter((g) => {
+        const end = g.scrollWidth - g.clientWidth;
+        if (end < 2) return false;
+        g.scrollLeft = g.children[0].offsetWidth * 0.7;
+        const left = g.getBoundingClientRect().left;
+        return g.scrollLeft < end - 1 && ![...g.children].some((c) => Math.abs(c.getBoundingClientRect().left - left) < 1.5);
+      }).length,
     });
   }
   f.remove();
@@ -73,6 +81,7 @@ const PARTS = 4,
             t.ok("is there " + r.u, r.status === 200 && r.W === w, r);
             t.ok("fits " + r.u, r.over <= 0, r);
             t.ok("one h1 " + r.u, r.h1 === 1, r.h1);
+            t.ok("picture rows settle on a picture " + r.u, r.loose === 0, r.loose);
             t.ok("extra pictures fit " + r.u, !r.cut, r.cut);
           }
           t.ok("no script error in " + some.join(", "), !p.errs.length, p.errs);

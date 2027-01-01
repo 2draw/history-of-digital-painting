@@ -127,7 +127,7 @@ words from these lists and sentences over 40 words, but they can't hear a bad se
 - The top menu holds the main ways in. The footer holds only what the menu doesn't: About, Changelog, and GitHub with the licenses.
 - Long pages keep a bar of sections in view.
 - Two columns on a folding phone and wider, and for small cards on any phone.
-- Nothing scrolls sideways except a wide table or the map.
+- Nothing scrolls sideways except a wide table, the map, and a row of pictures on a phone, which settles on a picture.
 - Text on a picture sits on the picture, over a fade. It never opens a second copy of the picture.
 - Nothing moves while someone is reading.
 
