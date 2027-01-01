@@ -10,6 +10,8 @@ Makers with two or more apps here have a page, such as [satopian](https://histor
 
 [Lascaux Pro](https://history-of-digital.2draw.net/wiki/lascauxpro) has new screenshots, and apps from 2026 that are still being worked on now say “2026–present”.
 
+Every app’s page names its maker under the title, so apps now go by their short names: Illustrator, Flash, Fresco, Painter, and Photoshop Sketch.
+
 ## 2026-12-29
 
 [Fatpaint](https://history-of-digital.2draw.net/wiki/fatpaint), a Flash app that read pen pressure through JTablet, has a page.

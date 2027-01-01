@@ -67,7 +67,10 @@ await Promise.all(
     await p.waitForURL(L + "/wiki/paintbbs", { timeout: 6000 }).catch(() => {});
     ok(p.url() === L + "/wiki/paintbbs", id + p.url());
     await p.goto(L + "/wiki/sara");
-    ok(/^Demo\s+2026$/.test((await p.innerText(".kind")).trim()) && /^Updated /.test(await p.innerText(".upd")), id + "demo");
+    ok(
+      /^Demo\s+2026–present$/.test((await p.innerText(".kind")).trim()) && /^By Matěj Zeman · Updated /.test(await p.innerText(".upd")),
+      id + "demo",
+    );
     await p.goto(L + "/wiki/timeline");
     await p.waitForSelector("#mapv svg", { timeout: 8000 }).catch(() => {});
     ok(await p.locator("#mapv svg").count(), id + "timeline");

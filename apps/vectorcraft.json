@@ -8,7 +8,7 @@
  "platforms": "macOS, Windows, Linux, and FreeBSD; a web build to host yourself",
  "price": "Free",
  "tech": "Rust, with an egui interface",
- "summary": "An open-source vector drawing program written in Rust, laid out like Adobe Illustrator. It is still an alpha.",
+ "summary": "An open-source vector drawing program written in Rust, laid out like Illustrator. It is still an alpha.",
  "strengths": "Blends, repeats, perspective art, and effects stay editable after they are made.",
  "traction": "12,738 GitHub stars",
  "sources": [

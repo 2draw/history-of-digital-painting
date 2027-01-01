@@ -68,6 +68,15 @@ export default [
           ["Wacintaki Poteto", "Lascaux Pro"].every((n) => inTree("oekakipoteto").includes(n)),
         [inTree("lascauxpro"), inTree("oekakipoteto")],
       );
+      const under = (id) =>
+        /<p class="upd">(.*?)Updated/.exec(fs.readFileSync(path.join(SITE, "wiki", id + ".html"), "utf8"))[1].replace(/<[^>]+>/g, "");
+      const lines = ["photoshop", "painter", "freehand", "sketchbook", "twitter", "figma", "cosketch"].map(under);
+      t.ok(
+        "an app's maker is under its title",
+        lines.join("|") ===
+          "By Adobe · |By Fractal Design, MetaCreations, and Corel · |By Altsys and 3 others · |By Alias, Autodesk, and Sketchbook, Inc. · |By Jack Dorsey, Noah Glass, Biz Stone, and Evan Williams · ||",
+        lines,
+      );
       const by = (id) => /(?:Made by|Maker)<\/th><td>(.*?)<\/td>/.exec(fs.readFileSync(path.join(SITE, "wiki", id + ".html"), "utf8"))[1];
       t.ok(
         "an app names its makers and links to those with a page",

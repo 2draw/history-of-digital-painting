@@ -56,6 +56,8 @@ words from these lists and sentences over 40 words, but they can't hear a bad se
 - Each day in the changelog opens with an overview of a sentence or two. The details are under it, closed. List what a visitor would notice and every correction of a fact, and describe how the site is now, not the steps there.
 - The site's name shows once on a screen: in the bar, or as the main page's title.
 - An article's title doesn't repeat the site's name. The history article is "A journey through time".
+- An app goes by its short name, without its company: Photoshop, Illustrator, Flash, Painter. The line under the title and the Maker row name the company. Keep the company only when the rest is too plain to stand alone: Microsoft Paint, Adobe Ideas, Quantel Paintbox.
+
 **Use the same word every time.**
 
 | Say | For | Not |

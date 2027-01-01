@@ -8,7 +8,7 @@
  "platforms": "macOS, Windows, Linux, and FreeBSD; a web build to host yourself",
  "price": "Free",
  "tech": "Rust; canvas drawn on the GPU with wgpu",
- "summary": "An open-source photo editor and paint program that recreates Adobe Photoshop. It is an early alpha.",
+ "summary": "An open-source photo editor and paint program that recreates Photoshop. It is an early alpha.",
  "strengths": "It opens and saves layered Photoshop files, with menus, tools, and shortcuts laid out as in Photoshop.",
  "traction": "85,822 GitHub stars",
  "sources": [

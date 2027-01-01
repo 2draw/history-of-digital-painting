@@ -350,7 +350,7 @@ export default P.flatMap(([e, w, h]) => [
       if (mob && !(await p.isVisible("#q"))) await p.click("#fb");
       await p.fill("#q", "sold in a paint can");
       await p.waitForFunction(() => document.querySelector("#hits mark"), null, { timeout: 15000 });
-      ok(/^Corel Painter/.test(await p.textContent("#hits li")), "finds Painter: " + (await p.textContent("#hits li")).slice(0, 80));
+      ok(/^Painter/.test(await p.textContent("#hits li")), "finds Painter: " + (await p.textContent("#hits li")).slice(0, 80));
       await t.shot(p, `sr-${e}-${w}`);
       await p.reload();
       if (mob && !(await p.isVisible("#q"))) await p.click("#fb");

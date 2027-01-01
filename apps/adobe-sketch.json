@@ -1,6 +1,6 @@
 {
  "id": "adobe-sketch",
- "name": "Adobe Photoshop Sketch",
+ "name": "Photoshop Sketch",
  "maker": "Adobe",
  "status": "abandoned",
  "url": "https://blog.adobe.com/en/publish/2018/10/15/introducing-project-gemini",
@@ -372,7 +372,7 @@
  "try": [
   {
    "url": "https://apps.apple.com/us/app/adobe-fresco-draw-paint-app/id1458660369",
-   "label": "Adobe Fresco, its successor",
+   "label": "Fresco, its successor",
    "kind": "store",
    "platform": "iPad and iPhone",
    "price": "free",
