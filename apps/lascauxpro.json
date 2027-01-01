@@ -1,7 +1,7 @@
 {
  "id": "lascauxpro",
  "name": "Lascaux Pro",
- "maker": "Marcello Bastéa-Forte (2draw.net)",
+ "maker": "Marcello Bastéa-Forte (Lascaux Studio)",
  "kind": "app",
  "status": "beta",
  "url": "https://lascaux.studio/pro/",
@@ -398,20 +398,21 @@
   "note": "From the author of Lascaux Pro"
  },
  "orgs": [
-  "Marcello Bastéa-Forte"
+  "Marcello Bastéa-Forte",
+  "Lascaux Studio"
  ],
  "byKind": "company",
  "shot": {
-  "file": "screens/lascauxpro.webp",
-  "w": 1280,
-  "h": 818,
-  "alt": "Lascaux Pro with six wavy strokes in different brushes and the brush picker open above the bottom toolbar.",
+  "file": "screens/lascauxpro-0_1_146.webp",
+  "w": 1600,
+  "h": 1025,
+  "alt": "Lascaux Pro on a computer, with the word PRO in black calligraphy over watercolor washes and orange spray paint that drips. Layers, colors, and brushes are open down the left side.",
   "by": "Lascaux Studio",
   "url": "https://lascaux.studio/pro/",
   "site": "lascaux.studio",
   "how": "developer",
-  "version": "in development, 2026",
-  "read": "2026-12-23"
+  "version": "version 0.1.146, January 2027",
+  "read": "2027-01-01"
  },
  "tags": {
   "platforms": [
@@ -441,6 +442,32 @@
    "handle": "marcello3d",
    "name": "Marcello Bastéa-Forte",
    "seen": "2026-12-24"
+  }
+ ],
+ "pics": [
+  {
+   "file": "screens/lascauxpro-phone-0_1_146.webp",
+   "w": 780,
+   "h": 1260,
+   "alt": "Lascaux Pro on a phone, with the same drawing and a menu of fifteen brushes open above the toolbar, from pen and pencil to foliage and neon.",
+   "by": "Lascaux Studio",
+   "url": "https://lascaux.studio/pro/",
+   "site": "lascaux.studio",
+   "how": "developer",
+   "version": "on a phone, version 0.1.146, January 2027",
+   "read": "2027-01-01"
+  },
+  {
+   "file": "screens/lascauxpro-watercolor-0_1_146.webp",
+   "w": 1600,
+   "h": 1025,
+   "alt": "Overlapping watercolor washes in Lascaux Pro, still wet, with the watercolor brushes open: round wash, flat wash, fountain pen, bleeding pen, clear water, blender, and water spray.",
+   "by": "Lascaux Studio",
+   "url": "https://lascaux.studio/pro/",
+   "site": "lascaux.studio",
+   "how": "developer",
+   "version": "watercolor brushes, version 0.1.146, January 2027",
+   "read": "2027-01-01"
   }
  ]
 }

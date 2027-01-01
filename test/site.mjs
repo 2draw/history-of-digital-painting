@@ -72,7 +72,9 @@ export default [
       t.ok(
         "an app names its makers and links to those with a page",
         by("photoshop").includes('<a href="/wiki/maker/adobe">Adobe</a>') &&
-          by("lascauxpro").includes('<a href="/wiki/maker/marcello-bastea-forte">Marcello Bastéa-Forte</a> (2draw.net)') &&
+          by("lascauxpro").includes(
+            '<a href="/wiki/maker/marcello-bastea-forte">Marcello Bastéa-Forte</a> (<a href="/wiki/maker/lascaux-studio">Lascaux Studio</a>)',
+          ) &&
           by("paintbbs-neo").includes('funige and <a href="/wiki/maker/satopian">satopian</a>') &&
           !by("krita").includes("/wiki/maker/"),
         [by("photoshop"), by("lascauxpro"), by("paintbbs-neo")],

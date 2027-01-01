@@ -111,7 +111,8 @@ For a tool that has not `ended`, record its newest release, so the map can show 
 `"lastRelease": {"date": "2026-11-03", "what": "version 5.2.9", "src": [4]}`. `date` may be `"2019"` or `"2019-06"`
 when that is all the source says. A web tool with no versions: the newest dated change its maker posted. Use
 `ended` only for a shutdown, a withdrawal from sale, or a maker saying that work has stopped; a tool that still
-runs but has had no release for years keeps `lastRelease` and no `ended`. `releases.mjs` fills this in for tools
+runs but has had no release for years keeps `lastRelease` and no `ended`. An app that its maker has
+finished and still offers gets `"done": 2027`, with a footnote in `cites.done`. `releases.mjs` fills this in for tools
 with an App Store or GitHub address in `signals-map.json`.
 
 ## Being a good guest

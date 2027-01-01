@@ -72,7 +72,7 @@ export const TREE = (() => {
       }
     const g = t && k !== cur,
       ic = t ? icon(t, 32) : `<span class="ic none" style="width:32px;height:32px" aria-hidden="true">${esc([...name][0])}</span>`;
-    return `<div class="nd"><${g ? `a class="node" href="${url(k)}"` : `span class="node${k === cur ? " cur" : ""}"${k === cur ? ' aria-current="true"' : ""}`}>${ic}<span><b>${esc(name)}</b><small>${esc([rel, t && span(t)].filter(Boolean).join(" · "))}</small></span></${g ? "a" : "span"}>${m && (k !== cur || !m.text) ? src(t, t.parents.indexOf(m)) : ""}</div>${also.length ? `<p class="also">${also.map((s) => s + ".").join(" ")}</p>` : ""}`;
+    return `<div class="nd"><${g ? `a class="node" href="${url(k)}"` : `span class="node${k === cur ? " cur" : ""}"${k === cur ? ' aria-current="true"' : ""}`}>${ic}<span><b>${esc(name)}</b><small>${esc([rel, t && span(t).replace("–", "\u2060–\u2060")].filter(Boolean).join(" · "))}</small></span></${g ? "a" : "span"}>${m && (k !== cur || !m.text) ? src(t, t.parents.indexOf(m)) : ""}</div>${also.length ? `<p class="also">${also.map((s) => s + ".").join(" ")}</p>` : ""}`;
   };
   const sub = (k, trail, cur) =>
     (ch[k] || [])

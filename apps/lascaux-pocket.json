@@ -1,7 +1,7 @@
 {
  "id": "lascaux-pocket",
  "name": "Lascaux Pocket",
- "maker": "Marcello Bastéa-Forte (2draw.net)",
+ "maker": "Marcello Bastéa-Forte (Lascaux Studio)",
  "kind": "web-app",
  "status": "released",
  "url": "https://2draw.net/",
@@ -364,6 +364,9 @@
    [
     5
    ]
+  ],
+  "done": [
+   6
   ]
  },
  "icon": {
@@ -376,7 +379,8 @@
   "note": "2draw.net’s own"
  },
  "orgs": [
-  "Marcello Bastéa-Forte"
+  "Marcello Bastéa-Forte",
+  "Lascaux Studio"
  ],
  "byKind": "company",
  "tags": {
@@ -407,5 +411,6 @@
    "name": "Marcello Bastéa-Forte",
    "seen": "2026-12-24"
   }
- ]
+ ],
+ "done": 2027
 }

@@ -1,7 +1,7 @@
 {
  "id": "lascaux-sketch-2",
  "name": "Lascaux Sketch 2",
- "maker": "Marcello Bastéa-Forte",
+ "maker": "Marcello Bastéa-Forte (Lascaux Studio)",
  "kind": "web-app",
  "status": "abandoned",
  "url": "https://lascaux.studio/",
@@ -382,7 +382,8 @@
   ]
  },
  "orgs": [
-  "Marcello Bastéa-Forte"
+  "Marcello Bastéa-Forte",
+  "Lascaux Studio"
  ],
  "byKind": "company",
  "tags": {

@@ -48,7 +48,7 @@ const fit = (name, w, c) => {
 
 const ca = (t, k) => (t.approx?.includes(k) ? "c.\u00a0" : "") + t[k],
   yr = (t) => ca(t, "year");
-const span = (t) => (t.year ? yr(t) + (t.ended ? "–" + ca(t, "ended") : going(t) && t.year < NOW - 1 ? "–present" : "") : "year unknown");
+const span = (t) => (t.year ? yr(t) + (t.ended ? "–" + ca(t, "ended") : t.done ? "–" + t.done : going(t) ? "–present" : "") : "year unknown");
 
 const RKL = {
   code: ["var(--l0)", "", "Built from it: a port, fork, rewrite, or shared engine"],

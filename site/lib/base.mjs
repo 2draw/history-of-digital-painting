@@ -34,13 +34,13 @@ export const yr = (t) => (t.approx?.includes("year") ? "c. " : "") + t.year,
   // An app that came back runs to today when it has been updated since; its page says when it stopped and returned.
   back = (t) => t.revived && +(t.lastRelease?.date || "").slice(0, 4) >= t.revived,
   last = (t) => +(t.lastRelease?.date || "").slice(0, 4),
-  /** "1987–present" while it is updated or still offered, "2010–2021" when it ended, "2009–2010" when it was left after its last update. */
+  /** "1987–present" while it is updated or still offered, "2010–2021" when it ended, "2009–2010" when it was left after its last update, or was finished and is still offered. */
   span = (t) =>
     yr(t) +
     (t.ended && !back(t)
       ? "–" + (t.approx?.includes("ended") ? "c. " : "") + t.ended
-      : t.year >= NOW - 1
-        ? ""
+      : t.done
+        ? "–" + t.done
         : going(t) || back(t) || t.status === "released"
           ? "–present"
           : t.status === "abandoned" && last(t) > t.year
