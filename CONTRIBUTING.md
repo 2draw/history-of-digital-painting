@@ -27,7 +27,7 @@ for animation or diagrams are left out, to keep this from getting too broad.
    - `apps/<id>.json` for an app or art website,
    - `data/milestones.json` for a milestone,
    - `articles/<name>.md` for a longer article,
-   - `articles/makers/<name>.md` for a maker with two or more apps here,
+   - `articles/makers/<name>.md` for a maker with two or more apps here. For a company that Wikipedia covers, that is only a link to it: we write about the makers it leaves out,
    - `site/` for how the site looks and works.
 2. Run `npm run dev` and look at your change at http://localhost:8080. It says so when a field is missing, a link is dead, or a
    footnote points at nothing. The Edit button on each page works too.

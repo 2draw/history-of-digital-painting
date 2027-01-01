@@ -1,6 +1,4 @@
 ---
 name: "Microsoft"
 ---
-Microsoft, the maker of Windows, was founded by Bill Gates and Paul Allen in 1975.[^wp-microsoft]
-
-!mspaint
+Read about [Microsoft on Wikipedia](https://en.wikipedia.org/wiki/Microsoft).

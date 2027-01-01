@@ -79,7 +79,7 @@ export const makerPage = ({ c, m }) => {
     [first, more] = at < 0 ? [m.body, ""] : [m.body.slice(0, at), m.body.slice(at)],
     pic = /^!(\S+)$/m.exec(first);
   return (
-    `<div class="who"><div>${long(first.replace(pic[0], ""))}</div>${fig(pic[1], "th")}</div>` +
+    (pic ? `<div class="who"><div>${long(first.replace(pic[0], ""))}</div>${fig(pic[1], "th")}</div>` : long(first)) +
     `<h2 id="apps">Apps</h2>` +
     toolRows(c.l, null, "App") +
     (more && long(more)) +

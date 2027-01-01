@@ -2,6 +2,4 @@
 name: "OMGPOP"
 also: "Zynga"
 ---
-OMGPOP was a game studio in New York City.[^wp-omgpop] Zynga, the publisher of FarmVille,[^wp-zynga] bought it for $180 million in March 2012.[^drawsomething:2]
-
-!drawsomething
+Read about [OMGPOP on Wikipedia](https://en.wikipedia.org/wiki/OMGPOP) and [Zynga on Wikipedia](https://en.wikipedia.org/wiki/Zynga).

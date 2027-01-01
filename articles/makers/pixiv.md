@@ -1,6 +1,4 @@
 ---
 name: "pixiv"
 ---
-pixiv is a company in Tokyo that runs the art community of the same name, opened in 2007.[^wp-pixiv]
-
-!pixiv
+Read about [pixiv on Wikipedia](https://en.wikipedia.org/wiki/Pixiv).

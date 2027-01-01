@@ -47,14 +47,10 @@ const madeBy = (t) => {
 };
 const makers = (t) => catsOf.get(t.id).filter((k) => MAKER[k]),
   linkedMaker = (t, k) => MAKER[k]?.names.some((n) => t.maker?.includes(n));
-/** "By Adobe", for under the title: everyone it has belonged to, oldest first, or the first of many. An app named after its own company names the people instead. */
+/** "By Adobe", for under the title: everyone it has belonged to, oldest first, or the first of many. An app named after its own company has no such line. */
 export const byline = (t) => {
-  const l = [...(t.orgs || [])],
-    own = (s) => slug(s).startsWith(slug(nm(t)));
-  if (l.some((o) => slug(o) === slug(nm(t)))) {
-    const m = t.maker.split(";")[0];
-    return own(m) || /^(Not |Un)named/.test(m) ? "" : esc(m);
-  }
+  const l = [...(t.orgs || [])];
+  if (l.some((o) => slug(o) === slug(nm(t)))) return "";
   for (const m of Object.values(MAKER)) if (t.maker?.includes(m.names[0]) && !l.some((o) => m.names.includes(o))) l.push(m.names[0]);
   const h = l.map((o) => {
     const k = Object.keys(MAKER).find((x) => MAKER[x].names.includes(o));

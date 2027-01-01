@@ -74,7 +74,7 @@ export default [
       t.ok(
         "an app's maker is under its title",
         lines.join("|") ===
-          "By Adobe · |By Fractal Design, MetaCreations, and Corel · |By Altsys and 3 others · |By Alias, Autodesk, and Sketchbook, Inc. · |By Jack Dorsey, Noah Glass, Biz Stone, and Evan Williams · ||",
+          "By Adobe · |By Fractal Design, MetaCreations, and Corel · |By Altsys and 3 others · |By Alias, Autodesk, and Sketchbook, Inc. · |||",
         lines,
       );
       const by = (id) => /(?:Made by|Maker)<\/th><td>(.*?)<\/td>/.exec(fs.readFileSync(path.join(SITE, "wiki", id + ".html"), "utf8"))[1];
