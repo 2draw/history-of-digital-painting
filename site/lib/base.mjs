@@ -24,6 +24,7 @@ export const slug = (s) =>
   s
     .toLowerCase()
     .normalize("NFKD")
+    .replace(/\p{M}/gu, "") // é is e
     .replace(/[^a-z0-9]+/g, "-")
     .replace(/^-|-$/g, "");
 export const jp = (n) => /[\u3040-\u30ff\u4e00-\u9fff]/.test(n),

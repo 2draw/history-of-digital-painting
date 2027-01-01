@@ -1,7 +1,7 @@
 {
  "id": "2draw",
  "name": "2draw.net",
- "maker": "2draw.net",
+ "maker": "Marcello Bastéa-Forte",
  "kind": "community",
  "status": "released",
  "url": "https://2draw.net/",
@@ -378,7 +378,7 @@
   ]
  },
  "orgs": [
-  "2draw.net"
+  "Marcello Bastéa-Forte"
  ],
  "byKind": "people",
  "versions": [

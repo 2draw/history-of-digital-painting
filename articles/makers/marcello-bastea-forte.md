@@ -1,8 +1,7 @@
 ---
-name: "2draw.net"
-also: "Marcello Bastéa-Forte"
+name: "Marcello Bastéa-Forte"
 ---
-Marcello Bastéa-Forte, who also made this site, opened the drawing community [[2draw]] in 2002 and has made drawing apps for it since.[^2draw:2,lascaux-sketch:2] An earlier app, SpriteDesigner, was a Java program for drawing icons and game sprites.[^spritedesigner]
+Marcello Bastéa-Forte, who also made this site, opened the drawing community [[2draw]] in 2002 and has made drawing apps for it since.[^2draw:2,lascaux-sketch:2] An earlier app, SpriteDesigner, was a Java program for drawing icons and game sprites.[^spritedesigner] Marcello also worked on [[oekakipoteto]] with Theo Gravity.[^oekakipoteto:2]
 
 !lascaux-sketch
 

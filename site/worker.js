@@ -2,7 +2,8 @@
 // as 2draw.net), leads the first version's addresses to the page that took their place, and otherwise serves the files in dist/.
 const HOST = "history-of-digital.2draw.net";
 // Categories whose names changed, or that another one took in.
-const MAKER = { claris: "apple", zynga: "omgpop" }; // makers with the same apps share a page
+// Makers with the same apps share a page, and a renamed one keeps its old address.
+const MAKER = { claris: "apple", zynga: "omgpop", "2draw-net": "marcello-bastea-forte" };
 const CATEGORY = {
   "browser-drawing-tools": "browser-drawing-apps",
   "open-source-tools": "open-source-apps",

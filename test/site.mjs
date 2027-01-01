@@ -50,7 +50,7 @@ export default [
       );
       t.ok(
         "the lists by maker lead to the makers",
-        makers.join() === "/wiki/maker/adobe,/wiki/maker/2draw-net,/wiki/maker/apple,/wiki/maker/omgpop" &&
+        makers.join() === "/wiki/maker/adobe,/wiki/maker/marcello-bastea-forte,/wiki/maker/apple,/wiki/maker/omgpop" &&
           makers.every(there) &&
           !moved("/wiki/category/apps-by-independent-makers"),
         makers,
@@ -59,7 +59,7 @@ export default [
       t.ok(
         "an app names its makers and links to those with a page",
         by("photoshop").includes('<a href="/wiki/maker/adobe">Adobe</a>') &&
-          by("lascauxpro").includes('Marcello Bastéa-Forte (<a href="/wiki/maker/2draw-net">2draw.net</a>)') &&
+          by("lascauxpro").includes('<a href="/wiki/maker/marcello-bastea-forte">Marcello Bastéa-Forte</a> (2draw.net)') &&
           by("paintbbs-neo").includes('funige and <a href="/wiki/maker/satopian">satopian</a>') &&
           !by("krita").includes("/wiki/maker/"),
         [by("photoshop"), by("lascauxpro"), by("paintbbs-neo")],
