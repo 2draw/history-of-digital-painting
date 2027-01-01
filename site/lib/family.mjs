@@ -1,4 +1,5 @@
-// The family tree on an app's page: what it came from above it, what came from it below.
+// The family tree on an app's page: what it came from above it, what came from it below, and the apps that share its parent.
+// Other branches of its ancestors are on the ancestors' own pages.
 import { A, cite, text } from "./text.mjs";
 import { P, url } from "./catalog.mjs";
 import { RK } from "../timeline/rules.mjs";
@@ -75,7 +76,7 @@ export const TREE = (() => {
   };
   const sub = (k, trail, cur) =>
     (ch[k] || [])
-      .filter((t) => !trail.has(t.id))
+      .filter((t) => !trail.has(t.id) && inTree.has(t.id))
       .sort((a, b) => (RK(main(a).rel) === "idea") - (RK(main(b).rel) === "idea") || (a.year || 0) - (b.year || 0))
       .map((t) => {
         const inner = sub(t.id, new Set([...trail, t.id]), cur);
@@ -110,7 +111,7 @@ export const TREE = (() => {
       s.add(k);
       k = key(main(by(k)));
     }
-    inTree = whole(k);
+    inTree = new Set([...s, k, ...whole(t.id), ...(main(t) ? ch[key(main(t))].map((x) => x.id) : [])]);
     const l = sub(k, new Set([k]), t.id);
     return `${H}<!--tree--><div class="tree"><ul><li>${node(k, "", t.id)}${l ? `<ul>${l}</ul>` : ""}</li></ul></div><!--/tree-->${why(t)}`;
   };

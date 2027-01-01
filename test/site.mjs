@@ -55,6 +55,19 @@ export default [
           !moved("/wiki/category/apps-by-independent-makers"),
         makers,
       );
+      const inTree = (id) =>
+        [
+          .../<!--tree-->(.*?)<!--\/tree-->/s
+            .exec(fs.readFileSync(path.join(SITE, "wiki", id + ".html"), "utf8"))[1]
+            .matchAll(/class="node(?: cur)?".*?<b>(.*?)<\/b>/g),
+        ].map((m) => m[1]);
+      t.ok(
+        "a family tree keeps to the app's own line, and its parent's other apps",
+        !inTree("lascauxpro").includes("Wacintaki Poteto") &&
+          ["OekakiPoteto", "Lascaux Sketch", "Lascaux Pocket"].every((n) => inTree("lascauxpro").includes(n)) &&
+          ["Wacintaki Poteto", "Lascaux Pro"].every((n) => inTree("oekakipoteto").includes(n)),
+        [inTree("lascauxpro"), inTree("oekakipoteto")],
+      );
       const by = (id) => /(?:Made by|Maker)<\/th><td>(.*?)<\/td>/.exec(fs.readFileSync(path.join(SITE, "wiki", id + ".html"), "utf8"))[1];
       t.ok(
         "an app names its makers and links to those with a page",
