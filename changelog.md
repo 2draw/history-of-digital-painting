@@ -2,6 +2,10 @@
 
 What changed each day, newest first. Every edit is in the history on GitHub.
 
+## 2027-01-01
+
+[PaintBBS NEO](https://history-of-digital.2draw.net/wiki/paintbbs-neo) now credits satopian, who has done most of the work on it since 2024, along with funige, who started it.
+
 ## 2026-12-29
 
 [Fatpaint](https://history-of-digital.2draw.net/wiki/fatpaint), a Flash app that read pen pressure through JTablet, has a page.

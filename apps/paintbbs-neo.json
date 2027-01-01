@@ -1,7 +1,7 @@
 {
  "id": "paintbbs-neo",
  "name": "PaintBBS NEO",
- "maker": "funige",
+ "maker": "funige and satopian (さとぴあ)",
  "kind": "open-source project",
  "status": "released",
  "url": "https://github.com/funige/neo",
@@ -57,6 +57,12 @@
    "by": "funige",
    "site": "GitHub",
    "read": "2026-12-23"
+  },
+  {
+   "url": "https://github.com/funige/neo/graphs/contributors",
+   "title": "Contributors to funige/neo",
+   "site": "GitHub",
+   "read": "2027-01-01"
   }
  ],
  "year": 2016,
@@ -71,7 +77,7 @@
    "rel": "remake of"
   }
  ],
- "story": "As browsers dropped Java, funige rebuilt Shi-chan’s PaintBBS in JavaScript and published it as PaintBBS NEO in 2016.[^1,2] funige had been unable to reach the original author.[^1,2] Futaba’s drawing board adopted it in 2017, and version 1.5 added drawing replays.[^1]",
+ "story": "As browsers dropped Java, funige rebuilt Shi-chan’s PaintBBS in JavaScript and published it as PaintBBS NEO in 2016.[^1,2] funige had been unable to reach the original author.[^1,2] Futaba’s drawing board adopted it in 2017, and version 1.5 added drawing replays.[^1] satopian, who writes the board scripts Petit Note and POTI-board EVO, has made nearly all the changes to its code since 2024.[^1,7]",
  "features": {
   "browser": {
    "v": "yes",
@@ -285,7 +291,8 @@
    3
   ],
   "maker": [
-   2
+   2,
+   7
   ],
   "platforms": [
    1
@@ -324,7 +331,8 @@
   ]
  },
  "orgs": [
-  "funige"
+  "funige",
+  "satopian"
  ],
  "byKind": "people",
  "shot": {

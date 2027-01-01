@@ -24,7 +24,7 @@ Marcello Bastéa-Forte opened [[2draw]] in early April 2002.[^e46:1] OekakiPotet
 ## After Java
 !paintbbs-neo
 Browsers dropped the plug-in system that ran these applets. Google set September 2015 as the date for Chrome,[^e39:1] and Java itself began phasing out applets in 2017.[^e41:1] Drawing on boards went on in three ways:
-- **Rebuilt by others.** Nicholas Sherlock carried ChibiPaint into the browser as [[chickenpaint]],[^chickenpaint:1,chickenpaint:2] and funige rebuilt PaintBBS as [[paintbbs-neo]], which Futaba began using in January 2017.[^e40:1]
+- **Rebuilt by others.** Nicholas Sherlock carried ChibiPaint into the browser as [[chickenpaint]],[^chickenpaint:1,chickenpaint:2] and funige rebuilt PaintBBS as [[paintbbs-neo]], which Futaba began using in January 2017.[^e40:1] satopian has done most of the work on it since 2024.[^paintbbs-neo:7]
 - **Run through a converter.** CheerpJ turns Java programs into JavaScript.[^e47:1] 2draw.net used it for its applets from May 2020.[^e47:2]
 - **New apps.** Maxime Youdine started [[tegaki|Tegaki]] in 2015 as a drawing box a page can open, in the style of the imageboards.[^tegaki:1,tegaki:3,tegaki:4]
 
