@@ -44,7 +44,7 @@ export default [
     name: "words",
     quick: true,
     run({ ok, reads }) {
-      reads("apps", "data/milestones.json", "articles", "articles/featureset");
+      reads("apps", "data/milestones.json", "articles", "articles/featureset", "articles/makers");
       const read = (f) => fs.readFileSync(path.join(root, f), "utf8"),
         bad = [];
       for (const f of fs.readdirSync(path.join(root, "apps")).filter((f) => f.endsWith(".json"))) {

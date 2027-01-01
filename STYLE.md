@@ -58,7 +58,7 @@ words from these lists and sentences over 40 words, but they can't hear a bad se
 - An article's title doesn't repeat the site's name. The history article is "A journey through time".
 - An app goes by its short name, without its company: Photoshop, Illustrator, Flash, Painter. The line under the title and the Maker row name the company. An app that shares its company's name, such as Twitter or Figma, has no such line. Keep the company only when the rest is too plain to stand alone: Microsoft Paint, Adobe Ideas, Quantel Paintbox.
 
-- Don't retell Wikipedia. A company's page links to its article and lists the apps, with a line on the companies and apps it bought if they are here; our own words are for what we found out ourselves.
+- Don't retell Wikipedia. A company's page has one short paragraph on its part in this history, from our own sources, then the link to Wikipedia and the apps. No founding dates, headquarters, or other facts anyone can look up there.
 
 **Use the same word every time.**
 
