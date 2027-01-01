@@ -1,16 +1,5 @@
 // In Safari's engine: list items drawn in two pieces, on pages with every kind of list, at five widths.
-const KEYS = [
-  "krita",
-  "macpaint",
-  "photoshop",
-  "history",
-  "oekaki",
-  "ai-built",
-  "feature/pressure",
-  "category/apps-by-adobe",
-  "all",
-  "procreate",
-];
+const KEYS = ["krita", "macpaint", "photoshop", "history", "oekaki", "ai-built", "feature/pressure", "maker/adobe", "all", "procreate"];
 const split = () =>
   [...document.querySelectorAll(".ft li,.refs li,.ls li,.cols li,.cg div,.see li")]
     .filter((e) => {

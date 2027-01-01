@@ -45,6 +45,25 @@ export default [
         cats.every((u) => there(moved(u))),
         cats.map((u) => moved(u)),
       );
+      const makers = ["category/apps-by-adobe", "category/apps-by-2draw-net", "category/apps-by-claris", "maker/zynga"].map((u) =>
+        moved("/wiki/" + u),
+      );
+      t.ok(
+        "the lists by maker lead to the makers",
+        makers.join() === "/wiki/maker/adobe,/wiki/maker/2draw-net,/wiki/maker/apple,/wiki/maker/omgpop" &&
+          makers.every(there) &&
+          !moved("/wiki/category/apps-by-independent-makers"),
+        makers,
+      );
+      const by = (id) => /(?:Made by|Maker)<\/th><td>(.*?)<\/td>/.exec(fs.readFileSync(path.join(SITE, "wiki", id + ".html"), "utf8"))[1];
+      t.ok(
+        "an app names its makers and links to those with a page",
+        by("photoshop").includes('<a href="/wiki/maker/adobe">Adobe</a>') &&
+          by("lascauxpro").includes('Marcello Bastéa-Forte (<a href="/wiki/maker/2draw-net">2draw.net</a>)') &&
+          by("paintbbs-neo").includes('funige and <a href="/wiki/maker/satopian">satopian</a>') &&
+          !by("krita").includes("/wiki/maker/"),
+        [by("photoshop"), by("lascauxpro"), by("paintbbs-neo")],
+      );
       t.ok(
         "no page moves away from itself",
         !walk(path.join(SITE, "wiki"))

@@ -6,6 +6,8 @@ What changed each day, newest first. Every edit is in the history on GitHub.
 
 [PaintBBS NEO](https://history-of-digital.2draw.net/wiki/paintbbs-neo) now credits satopian, who has done most of the work on it since 2024, along with funige, who started it.
 
+Makers with two or more apps here have a page, such as [satopian](https://history-of-digital.2draw.net/wiki/maker/satopian), [Adobe](https://history-of-digital.2draw.net/wiki/maker/adobe), and [bitbof](https://history-of-digital.2draw.net/wiki/maker/bitbof). “Made by” on an app’s page links to it. The page of [2draw.net](https://history-of-digital.2draw.net/wiki/maker/2draw-net) also says how its versions of other apps differ.
+
 ## 2026-12-29
 
 [Fatpaint](https://history-of-digital.2draw.net/wiki/fatpaint), a Flash app that read pen pressure through JTablet, has a page.

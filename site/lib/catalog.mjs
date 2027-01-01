@@ -94,8 +94,7 @@ const ALSO = {
 for (const id of Object.values(ALSO).flat()) if (!T.get(id)) bad.push("no record for " + id);
 export const kinds = (t) => [t.era, ...Object.keys(ALSO).filter((k) => k !== t.era && ALSO[k].includes(t.id))];
 export const cats = new Map(),
-  cat = (g, title, t) => {
-    const k = "c:" + slug(title);
+  cat = (g, title, t, k = "c:" + slug(title)) => {
     if (!cats.has(k)) cats.set(k, { g, title, l: [] });
     const c = cats.get(k);
     if (!c.l.includes(t)) c.l.push(t);
@@ -115,7 +114,9 @@ export const catsOf = new Map(
       ...(t.size === "indie" ? [cat("By how they were made", "Apps by independent makers", t)] : []),
       ...(t.demo ? [cat("By status", "Demos and experiments", t)] : []),
       ...(gone(t) ? [cat("By status", "Discontinued apps", t)] : []),
-      ...(t.orgs || []).filter((o) => tools.filter((x) => x.orgs?.includes(o)).length > 1).map((o) => cat("By maker", `Apps by ${o}`, t)),
+      ...(t.orgs || [])
+        .filter((o) => tools.filter((x) => x.orgs?.includes(o)).length > 1)
+        .map((o) => cat("By maker", o, t, "m:" + slug(o))),
     ],
   ]),
 );
@@ -132,6 +133,17 @@ for (const [k, c] of [...cats])
         l.filter((x) => x !== k),
       );
   }
+// A few words about each maker, for its page. `also` is another name that its apps are credited to.
+export const MAKER = Object.fromEntries(
+  texts1("articles/makers").map(({ k, body }) => {
+    const m = /^---\nname: (".*")\n(?:also: (".*")\n)?---\n/.exec(body);
+    if (!m) throw Error(`articles/makers/${k}.md needs a name at the top`);
+    const name = JSON.parse(m[1]);
+    if (slug(name) !== k || cats.get("m:" + k)?.title !== name) bad.push(`articles/makers/${k}.md is about nobody with two apps here`);
+    return ["m:" + k, { k, names: [name, ...(m[2] ? [JSON.parse(m[2])] : [])], body: body.slice(m[0].length).trim() }];
+  }),
+);
+for (const k of cats.keys()) if (k.startsWith("m:") && !MAKER[k]) bad.push(`articles/makers/${k.slice(2)}.md is missing`);
 // The newest year has its own list, opened from the main page. It adds nothing to an app’s page, which already has its decade.
 export const THIS = NOW - 1,
   FRESH = `New in ${THIS}`;
@@ -139,6 +151,16 @@ for (const t of tools) if (t.year === THIS) cat("By decade", FRESH, t);
 // The three with the most sources stand for the list, in order of year.
 for (const [k, c] of cats) {
   c.l.sort((a, b) => a.year - b.year || nm(a).localeCompare(nm(b)));
+  if (MAKER[k]) {
+    add(
+      k,
+      "maker/" + k.slice(2),
+      c.title,
+      `${c.l.length} apps${c.l.some((t) => t.era === "share") ? " and sites" : ""} by ${c.title}${c.l.length > 3 ? ", including " : ": "}${and(top3(c.l).map(nm))}.`,
+      { type: "Maker", c, m: MAKER[k] },
+    );
+    continue;
+  }
   add(
     k,
     "category/" + slug(c.title),

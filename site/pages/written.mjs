@@ -12,7 +12,7 @@ export const writeWritten = () => {
     const p = P.get(k);
     begin(k);
     const back = linked.get(k),
-      file = p.t ? `apps/${p.t.id}.json` : null;
+      file = p.t ? `apps/${p.t.id}.json` : p.m ? `articles/makers/${p.m.k}.md` : null;
     save(
       p.slug,
       shell(

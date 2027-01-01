@@ -2,6 +2,7 @@
 import { A, cite, refList, text } from "../lib/text.mjs";
 import { FRESH, KIND, P, THIS, TOPIC, cats } from "../lib/catalog.mjs";
 import { bad, cap, esc, features, nm, slug, tools } from "../lib/base.mjs";
+import { fig } from "../lib/pictures.mjs";
 import { featIcon } from "../lib/buttons.mjs";
 import { long } from "./article.mjs";
 import { toolRows } from "../lib/lists.mjs";
@@ -67,10 +68,26 @@ export const categoryPage = (c) => {
     toolRows(c.l, null, c.title === KIND.share ? "Site" : "App") +
     `<h2 id="see-also">Other categories</h2><ul class="cols">${[...cats]
       .filter(([k, x]) => x.g === c.g && x !== c && !l.includes(k.slice(2)))
-      .sort(([, a], [, b]) =>
-        c.g === "By maker" || c.g === "By decade" ? a.title.localeCompare(b.title, "en", { sensitivity: "base" }) : 0,
-      )
+      .sort(([, a], [, b]) => (c.g === "By decade" ? a.title.localeCompare(b.title, "en", { sensitivity: "base" }) : 0))
       .map(([k]) => `<li>${A(k)}</li>`)
       .join("")}</ul>`
+  );
+};
+// A maker's page: a few words about them, their apps, and anything more that its text has under a heading.
+export const makerPage = ({ c, m }) => {
+  const at = m.body.search(/^## /m),
+    [first, more] = at < 0 ? [m.body, ""] : [m.body.slice(0, at), m.body.slice(at)],
+    pic = /^!(\S+)$/m.exec(first);
+  return (
+    `<div class="who"><div>${long(first.replace(pic[0], ""))}</div>${fig(pic[1], "th")}</div>` +
+    `<h2 id="apps">Apps</h2>` +
+    toolRows(c.l, null, "App") +
+    (more && long(more)) +
+    `<h2 id="other-makers">Other makers</h2><ul class="cols">${[...cats]
+      .filter(([, x]) => x.g === c.g && x !== c)
+      .sort(([, a], [, b]) => a.title.localeCompare(b.title, "en", { sensitivity: "base" }))
+      .map(([k]) => `<li>${A(k)}</li>`)
+      .join("")}</ul>` +
+    refList()
   );
 };

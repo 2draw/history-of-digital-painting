@@ -45,9 +45,11 @@ export function wordsOf(url) {
   const from = (file, paths, o = json(file)) => paths.map((at) => ({ file, at, was: get(o, at) }));
   if (/^[\w.-]+$/.test(slug) && fs.existsSync(path.join(root, `apps/${slug}.json`)))
     return from(`apps/${slug}.json`, pathsOf(json(`apps/${slug}.json`)));
-  const md = [`articles/${slug}.md`, `articles/featureset/${slug.replace(/^feature\//, "")}.md`].find(
-    (f) => /^[\w/.-]+$/.test(f) && !f.includes("..") && fs.existsSync(path.join(root, f)),
-  );
+  const md = [
+    `articles/${slug}.md`,
+    `articles/featureset/${slug.replace(/^feature\//, "")}.md`,
+    `articles/makers/${slug.replace(/^maker\//, "")}.md`,
+  ].find((f) => /^[\w/.-]+$/.test(f) && !f.includes("..") && fs.existsSync(path.join(root, f)));
   if (md) return [{ file: md, at: "", was: read(md) }];
   if (slug === "changes") return [{ file: "changelog.md", at: "", was: read("changelog.md") }];
   if (slug === "about") return from("data/words.json", ["introduction.0", "introduction.1", "introduction.2", "introduction.3"]);

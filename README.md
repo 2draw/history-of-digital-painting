@@ -15,7 +15,7 @@ some of it too. There are surely mistakes, so corrections are very welcome: open
 | Folder | What it holds |
 |---|---|
 | `apps/` | one file for each app or art website: dates, maker, lineage, story, reach, sources, and features |
-| `articles/` | one file for each longer article, and `sources.json` with their sources and photos |
+| `articles/` | one file for each longer article, `makers/` for the people and companies with two or more apps, and `sources.json` with their sources and photos |
 | `data/` | the milestones, the list of features, and other lists |
 | `pictures/` | the pictures that are ours or openly licensed |
 | `site/` | the code that turns all of that into pages, their look, the timeline, and the search |

@@ -1,7 +1,7 @@
 // The page of an app or an art website.
 import { A, cite, refList, text } from "../lib/text.mjs";
 import { MARKS } from "./article.mjs";
-import { P, catsOf } from "../lib/catalog.mjs";
+import { MAKER, P, catsOf } from "../lib/catalog.mjs";
 import { TREE } from "../lib/family.mjs";
 import { button, featIcon, only, place, placeRow, shop } from "../lib/buttons.mjs";
 import { credit, fig, pcite, shown } from "../lib/pictures.mjs";
@@ -36,12 +36,23 @@ const lead = (t) => {
             : (/^[aeiou]/i.test(low) && !/^(?:uni|use)/i.test(low) ? "an " : "a ") + low;
   return `<b>${esc(nm(t))}</b> ${plural || / and Artstudio Pro$/.test(nm(t)) ? (gone(t) ? "were" : "are") : w} ${text(join, t.id)}${cite(t.cites?.summary || [], t.id)}`;
 };
+// Who made it, with each maker who has a page linked to it.
+const madeBy = (t) => {
+  let h = esc(t.maker);
+  for (const k of makers(t)) {
+    const n = MAKER[k].names.map(esc).find((x) => h.includes(x));
+    if (n) h = h.replace(n, A(k, n));
+  }
+  return h;
+};
+const makers = (t) => catsOf.get(t.id).filter((k) => MAKER[k]),
+  linkedMaker = (t, k) => MAKER[k]?.names.some((n) => t.maker?.includes(n));
 const infobox = (t) => {
   const s = shotOf(t),
     c = (k) => cite(t.cites?.[k] || [], t.id),
     row = (a, b) => (b ? `<tr><th scope="row">${a}</th><td>${b}</td></tr>` : ""),
     known = (x) => x && !/^unknown/i.test(x);
-  return `<aside class="box" aria-label="Facts about ${esc(nm(t))}">${s ? `<figure><a href="${shown(s)}"><img src="${small(s.file)}" width="${s.w}" height="${s.h}" alt="${esc(s.alt)}"></a><figcaption>${esc(credit(s))}${pcite(s)}</figcaption></figure>` : ""}<table>${row(/^(people|community)$/.test(t.byKind) ? "Made by" : "Maker", known(t.maker) && esc(t.maker) + c("maker"))}${row("Came out", esc(yr(t)) + (t.yearNote ? `<small>${esc(t.yearNote)}${c("year")}</small>` : c("year")))}${row("Ended", t.ended && esc((t.approx?.includes("ended") ? "c. " : "") + t.ended) + (t.endedNote ? `<small>${esc(t.endedNote)}${c("ended")}</small>` : c("ended")))}${row("Brought back", t.revived && esc(t.revived) + (t.revivedNote ? `<small>${esc(t.revivedNote)}${c("revived")}</small>` : c("revived")))}${row("Latest update", t.lastRelease?.date && esc(date(t.lastRelease.date)) + (t.lastRelease.what ? `<small>${esc(t.lastRelease.what)}${cite(t.lastRelease.src || [], t.id)}</small>` : cite(t.lastRelease.src || [], t.id)))}${row("Why a demo", t.demo && esc(t.demo.why) + cite(t.demo.src, t.id))}${row("Runs on", known(t.platforms) && esc(t.platforms) + c("platforms"))}${row("Price", known(t.price) && esc(t.price) + c("price"))}${row("License", known(t.tags?.license) && esc(t.tags.license) + cite(t.features?.opensource?.src || [], t.id))}${row(P.has("how-brushes-work") && MARKS[t.id] ? A("how-brushes-work", "Brushes") : "", MARKS[t.id] && text(MARKS[t.id], t.id, false))}${row("AI-built", t.tags?.ai === "yes" && "Yes" + cite(t.tags.aiSrc || [], t.id))}${row("Built with", known(t.tech) && esc(t.tech) + c("tech"))}${row("From", known(t.origin) && esc(t.origin) + c("origin"))}${(t.url && row(placeRow(t.url), (t.try || []).length && !t.try.some((x) => x.url === t.url) && !shop(t.url) && `<a class="ext" href="${esc(t.url)}">${esc(place(t.url)).replace(/\./g, "<wbr>.")}</a>`)) || ""}</table>${(t.try || []).length ? `<ul class="try">${t.try.map((x) => button(t, x)).join("")}</ul>` : t.url ? `<ul class="try">${only(t)}</ul>` : ""}</aside>`;
+  return `<aside class="box" aria-label="Facts about ${esc(nm(t))}">${s ? `<figure><a href="${shown(s)}"><img src="${small(s.file)}" width="${s.w}" height="${s.h}" alt="${esc(s.alt)}"></a><figcaption>${esc(credit(s))}${pcite(s)}</figcaption></figure>` : ""}<table>${row(/^(people|community)$/.test(t.byKind) ? "Made by" : "Maker", known(t.maker) && madeBy(t) + c("maker"))}${row("Came out", esc(yr(t)) + (t.yearNote ? `<small>${esc(t.yearNote)}${c("year")}</small>` : c("year")))}${row("Ended", t.ended && esc((t.approx?.includes("ended") ? "c. " : "") + t.ended) + (t.endedNote ? `<small>${esc(t.endedNote)}${c("ended")}</small>` : c("ended")))}${row("Brought back", t.revived && esc(t.revived) + (t.revivedNote ? `<small>${esc(t.revivedNote)}${c("revived")}</small>` : c("revived")))}${row("Latest update", t.lastRelease?.date && esc(date(t.lastRelease.date)) + (t.lastRelease.what ? `<small>${esc(t.lastRelease.what)}${cite(t.lastRelease.src || [], t.id)}</small>` : cite(t.lastRelease.src || [], t.id)))}${row("Why a demo", t.demo && esc(t.demo.why) + cite(t.demo.src, t.id))}${row("Runs on", known(t.platforms) && esc(t.platforms) + c("platforms"))}${row("Price", known(t.price) && esc(t.price) + c("price"))}${row("License", known(t.tags?.license) && esc(t.tags.license) + cite(t.features?.opensource?.src || [], t.id))}${row(P.has("how-brushes-work") && MARKS[t.id] ? A("how-brushes-work", "Brushes") : "", MARKS[t.id] && text(MARKS[t.id], t.id, false))}${row("AI-built", t.tags?.ai === "yes" && "Yes" + cite(t.tags.aiSrc || [], t.id))}${row("Built with", known(t.tech) && esc(t.tech) + c("tech"))}${row("From", known(t.origin) && esc(t.origin) + c("origin"))}${(t.url && row(placeRow(t.url), (t.try || []).length && !t.try.some((x) => x.url === t.url) && !shop(t.url) && `<a class="ext" href="${esc(t.url)}">${esc(place(t.url)).replace(/\./g, "<wbr>.")}</a>`)) || ""}</table>${(t.try || []).length ? `<ul class="try">${t.try.map((x) => button(t, x)).join("")}</ul>` : t.url ? `<ul class="try">${only(t)}</ul>` : ""}</aside>`;
 };
 const catBar = (l) => `<nav class="cats" aria-label="Categories"><b>Categories</b> ${l.map((k) => A(k)).join("")}</nav>`;
 // Which answers a page needs: the facts already say where it runs and what it costs.
@@ -131,5 +142,5 @@ export const appPage = (t) => {
             .join("")}</ul>`
         : ""
     }`;
-  return h + refList() + catBar(catsOf.get(t.id));
+  return h + refList() + catBar(catsOf.get(t.id).filter((k) => !linkedMaker(t, k)));
 };

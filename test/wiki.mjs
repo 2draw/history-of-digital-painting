@@ -152,6 +152,7 @@ export default [
         ["feature/pressure", "Featureset"],
         ["category/apps-of-the-2020s", "Category"],
         ["category/new-in-2026", "Category"],
+        ["maker/adobe", "Maker"],
       ]) {
         await p.goto(t.wiki + u);
         const r = await at();

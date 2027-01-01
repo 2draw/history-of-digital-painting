@@ -23,7 +23,7 @@ const ME = { "@type": "Person", name: "Marcello Bastéa-Forte", url: "https://2d
   ORG = { "@type": "Organization", name: "2draw.net", url: "https://2draw.net/" };
 export const web = (p, home) => HERE + (home ? "" : "wiki/" + p.slug);
 const meta = (p, home) => {
-  const title = home ? NAME : `${p.title}${p.f ? " (feature)" : ""} | ${NAME}`,
+  const title = home ? NAME : `${p.m ? "Apps by " : ""}${p.title}${p.f ? " (feature)" : ""} | ${NAME}`,
     u = web(p, home),
     hide = p.pic || p.k === "search" || p.lost,
     pic = face(p, home),
@@ -65,7 +65,7 @@ const meta = (p, home) => {
     (p.lost
       ? ""
       : `
-${tag("og:site_name", NAME)}${tag("og:title", home ? NAME : p.t || p.a || p.pic ? p.title : `${p.title} | ${NAME}`)}${tag("og:description", p.desc)}${tag("og:url", u)}${tag("og:type", home ? "website" : "article")}${tag("og:image", pic.url)}${tag("og:image:width", pic.w)}${tag("og:image:height", pic.h)}${tag("og:image:alt", pic.alt)}${tag("twitter:card", "summary_large_image", "name")}${tag("twitter:creator", "@marcello3d", "name")}`) +
+${tag("og:site_name", NAME)}${tag("og:title", home ? NAME : p.t || p.a || p.pic ? p.title : `${p.m ? "Apps by " : ""}${p.title} | ${NAME}`)}${tag("og:description", p.desc)}${tag("og:url", u)}${tag("og:type", home ? "website" : "article")}${tag("og:image", pic.url)}${tag("og:image:width", pic.w)}${tag("og:image:height", pic.h)}${tag("og:image:alt", pic.alt)}${tag("twitter:card", "summary_large_image", "name")}${tag("twitter:creator", "@marcello3d", "name")}`) +
     (hide
       ? ""
       : `

@@ -150,7 +150,7 @@ const spec = (p) => {
             }
           : k === "c"
             ? {
-                badge: "Category",
+                badge: p.type,
                 sub: `${p.c.l.length} ${p.c.title === KIND.share ? "sites" : p.c.l.length === 1 ? "app" : "apps"}`,
                 stage: list(p.c.l, p.desc, p.c.title),
               }

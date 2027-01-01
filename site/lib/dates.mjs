@@ -29,10 +29,7 @@ const dayOfFile = (f) => mod.get(f) || days[f] || siteDay;
 export const dayOf = (p) => {
   const l = p.t ? [p.t] : p.c ? p.c.l : p.f ? tools.filter((t) => ["yes", "partial"].includes(t.features?.[p.f.id]?.v)) : [];
   return l.length
-    ? l
-        .map((t) => dayOfFile(`apps/${t.id}.json`))
-        .sort()
-        .at(-1)
+    ? [...l.map((t) => `apps/${t.id}.json`), ...(p.m ? [`articles/makers/${p.m.k}.md`] : [])].map(dayOfFile).sort().at(-1)
     : p.a
       ? dayOfFile(`articles/${p.a.k}.md`)
       : siteDay;

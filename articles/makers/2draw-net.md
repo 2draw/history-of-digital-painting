@@ -1,0 +1,18 @@
+---
+name: "2draw.net"
+also: "Marcello Bastéa-Forte"
+---
+Marcello Bastéa-Forte, who also made this site, opened the drawing community [[2draw]] in 2002 and has made drawing apps for it since.[^2draw:2,lascaux-sketch:2] An earlier app, SpriteDesigner, was a Java program for drawing icons and game sprites.[^spritedesigner]
+
+!lascaux-sketch
+
+Websites: [2draw.net](https://2draw.net/) and [lascaux.studio](https://lascaux.studio/)
+
+## Versions of other apps
+
+2draw.net also runs its own versions of four open-source apps. Each one posts to the site, saves a draft as you draw, and keeps a replay. This is what else is different:
+
+- **Kleki**, from [[kleki]] by bitbof: replays the strokes themselves, not a video.[^kleki:7] [Code on GitHub](https://github.com/2draw/klecks/tree/2draw)
+- **ChickenPaint**, from [[chickenpaint]] by Nicholas Sherlock: follows fast strokes more closely.[^chickenpaint:5] [Code on GitHub](https://github.com/marcello3d/chickenpaint/tree/2draw)
+- **JSPaint.exe**, from [[jspaint]] by Isaiah Odhner: keeps the canvas at one size.[^jspaint:5] [Code on GitHub](https://github.com/marcello3d/jspaint/tree/2draw)
+- **Tegaki**, from [[tegaki]] by Maxime Youdine: has a layout for phones, and two fingers zoom.[^tegaki:7] [Code on GitHub](https://github.com/marcello3d/tegaki/tree/2draw)
