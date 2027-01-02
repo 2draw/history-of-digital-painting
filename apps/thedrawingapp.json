@@ -314,18 +314,26 @@
    "by": "@JensClaessens",
    "site": "X",
    "date": "2027-01-01",
-   "url": "https://x.com/JensClaessens/status/2139135040743190559"
+   "url": "https://x.com/JensClaessens/status/2139164570438562024"
   },
   {
    "url": "https://thedrawing.app/download",
    "title": "Download the beta",
    "site": "The Drawing App",
    "read": "2027-01-01"
+  },
+  {
+   "read": "2027-01-01",
+   "title": "Introducing The Drawing App",
+   "by": "@JensClaessens",
+   "site": "X",
+   "date": "2026-12-21",
+   "url": "https://x.com/JensClaessens/status/2135067926512476538"
   }
  ],
  "status": "beta",
  "strengths": "Built-in 3D reference tool with 3,058 motion clips, plus Photoshop brush import the maker says matches within 99%.",
- "summary": "A drawing app that its maker describes as Photoshop made for artists, with a reference board, timed poses, perspective grids, and a posable 3D figure.",
+ "summary": "A drawing app that its maker calls an all-in-one canvas, combining many of the apps needed to make digital art. It has a reference board, timed poses, perspective grids, and a posable 3D figure.",
  "tech": "GPU brush engine; sculpt mode based on SculptGL; text based on Pretext; MetaHuman face rig",
  "traction": "Unknown",
  "url": "https://thedrawing.app/all-in-one",
@@ -334,7 +342,7 @@
  "era": "studio",
  "oekaki": false,
  "parents": [],
- "story": "Jens Claessens announced an open beta on January 1, 2027, along with a grant of $2,000 a month from Gumroad.[^7] Anyone can install it on an iPad; on Mac or Windows, artists ask for a key.[^8,2] The price is to be announced before release.[^3]",
+ "story": "Jens Claessens introduced The Drawing App on December 21, 2026, after two years of development by a small team.[^9] An open beta followed on January 1, 2027, along with a grant of $2,000 a month from Gumroad.[^7] Anyone can install it on an iPad; on Mac or Windows, artists ask for a key.[^8,2] The price is to be announced before release.[^3]",
  "cites": {
   "platforms": [
    2,
@@ -353,6 +361,7 @@
    1
   ],
   "summary": [
+   2,
    7,
    1,
    4
